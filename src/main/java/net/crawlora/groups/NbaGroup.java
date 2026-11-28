@@ -19,6 +19,37 @@ public final class NbaGroup {
     }
 
     /**
+     * nba-all-time-leaders (GET /nba/all-time-leaders).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object allTimeLeaders(Map<String, Object> params) {
+        return allTimeLeaders(params, null);
+    }
+
+    /**
+     * nba-all-time-leaders (GET /nba/all-time-leaders). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object allTimeLeaders(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("nba-all-time-leaders", params);
+        return client.request("nba-all-time-leaders", params, options);
+    }
+
+    /**
+     * nba-all-time-leaders (GET /nba/all-time-leaders). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object allTimeLeaders() {
+        return allTimeLeaders(Map.of(), null);
+    }
+
+    /**
      * nba-box-score (GET /nba/box-score).
      *
      * @param params operation parameters
@@ -104,6 +135,28 @@ public final class NbaGroup {
     public Object boxScoreFourFactors(Map<String, Object> params, RequestOptions options) {
         OperationGroup.checkParams("nba-box-score-four-factors", params);
         return client.request("nba-box-score-four-factors", params, options);
+    }
+
+    /**
+     * nba-box-score-matchups (GET /nba/box-score-matchups).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object boxScoreMatchups(Map<String, Object> params) {
+        return boxScoreMatchups(params, null);
+    }
+
+    /**
+     * nba-box-score-matchups (GET /nba/box-score-matchups). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object boxScoreMatchups(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("nba-box-score-matchups", params);
+        return client.request("nba-box-score-matchups", params, options);
     }
 
     /**
@@ -248,6 +301,37 @@ public final class NbaGroup {
     }
 
     /**
+     * nba-cup-standings (GET /nba/cup-standings).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object cupStandings(Map<String, Object> params) {
+        return cupStandings(params, null);
+    }
+
+    /**
+     * nba-cup-standings (GET /nba/cup-standings). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object cupStandings(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("nba-cup-standings", params);
+        return client.request("nba-cup-standings", params, options);
+    }
+
+    /**
+     * nba-cup-standings (GET /nba/cup-standings). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object cupStandings() {
+        return cupStandings(Map.of(), null);
+    }
+
+    /**
      * nba-draft-combine-anthro (GET /nba/draft-combine-anthro).
      *
      * @param params operation parameters
@@ -267,6 +351,81 @@ public final class NbaGroup {
     public Object draftCombineAnthro(Map<String, Object> params, RequestOptions options) {
         OperationGroup.checkParams("nba-draft-combine-anthro", params);
         return client.request("nba-draft-combine-anthro", params, options);
+    }
+
+    /**
+     * nba-draft-combine-drills (GET /nba/draft-combine-drills).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object draftCombineDrills(Map<String, Object> params) {
+        return draftCombineDrills(params, null);
+    }
+
+    /**
+     * nba-draft-combine-drills (GET /nba/draft-combine-drills). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object draftCombineDrills(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("nba-draft-combine-drills", params);
+        return client.request("nba-draft-combine-drills", params, options);
+    }
+
+    /**
+     * nba-draft-combine-spot-shooting (GET /nba/draft-combine-spot-shooting).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object draftCombineSpotShooting(Map<String, Object> params) {
+        return draftCombineSpotShooting(params, null);
+    }
+
+    /**
+     * nba-draft-combine-spot-shooting (GET /nba/draft-combine-spot-shooting). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object draftCombineSpotShooting(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("nba-draft-combine-spot-shooting", params);
+        return client.request("nba-draft-combine-spot-shooting", params, options);
+    }
+
+    /**
+     * nba-draft-history (GET /nba/draft-history).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object draftHistory(Map<String, Object> params) {
+        return draftHistory(params, null);
+    }
+
+    /**
+     * nba-draft-history (GET /nba/draft-history). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object draftHistory(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("nba-draft-history", params);
+        return client.request("nba-draft-history", params, options);
+    }
+
+    /**
+     * nba-draft-history (GET /nba/draft-history). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object draftHistory() {
+        return draftHistory(Map.of(), null);
     }
 
     /**
@@ -351,6 +510,59 @@ public final class NbaGroup {
     public Object gameDetail(Map<String, Object> params, RequestOptions options) {
         OperationGroup.checkParams("nba-game-detail", params);
         return client.request("nba-game-detail", params, options);
+    }
+
+    /**
+     * nba-game-finder (GET /nba/game-finder).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object gameFinder(Map<String, Object> params) {
+        return gameFinder(params, null);
+    }
+
+    /**
+     * nba-game-finder (GET /nba/game-finder). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object gameFinder(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("nba-game-finder", params);
+        return client.request("nba-game-finder", params, options);
+    }
+
+    /**
+     * nba-game-finder (GET /nba/game-finder). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object gameFinder() {
+        return gameFinder(Map.of(), null);
+    }
+
+    /**
+     * nba-game-rotation (GET /nba/game-rotation).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object gameRotation(Map<String, Object> params) {
+        return gameRotation(params, null);
+    }
+
+    /**
+     * nba-game-rotation (GET /nba/game-rotation). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object gameRotation(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("nba-game-rotation", params);
+        return client.request("nba-game-rotation", params, options);
     }
 
     /**
@@ -559,6 +771,37 @@ public final class NbaGroup {
      */
     public Object leagueGameLog() {
         return leagueGameLog(Map.of(), null);
+    }
+
+    /**
+     * nba-league-leaders (GET /nba/league-leaders).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object leagueLeaders(Map<String, Object> params) {
+        return leagueLeaders(params, null);
+    }
+
+    /**
+     * nba-league-leaders (GET /nba/league-leaders). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object leagueLeaders(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("nba-league-leaders", params);
+        return client.request("nba-league-leaders", params, options);
+    }
+
+    /**
+     * nba-league-leaders (GET /nba/league-leaders). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object leagueLeaders() {
+        return leagueLeaders(Map.of(), null);
     }
 
     /**
