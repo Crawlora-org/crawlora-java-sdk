@@ -147,6 +147,59 @@ public final class HltvGroup {
     }
 
     /**
+     * hltv-news (GET /hltv/news).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object news(Map<String, Object> params) {
+        return news(params, null);
+    }
+
+    /**
+     * hltv-news (GET /hltv/news). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object news(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("hltv-news", params);
+        return client.request("hltv-news", params, options);
+    }
+
+    /**
+     * hltv-news (GET /hltv/news). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object news() {
+        return news(Map.of(), null);
+    }
+
+    /**
+     * hltv-news-article (GET /hltv/news-article).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object newsArticle(Map<String, Object> params) {
+        return newsArticle(params, null);
+    }
+
+    /**
+     * hltv-news-article (GET /hltv/news-article). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object newsArticle(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("hltv-news-article", params);
+        return client.request("hltv-news-article", params, options);
+    }
+
+    /**
      * hltv-player (GET /hltv/player).
      *
      * @param params operation parameters

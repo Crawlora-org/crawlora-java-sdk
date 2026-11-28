@@ -103,6 +103,37 @@ public final class FDroidGroup {
     }
 
     /**
+     * fdroid-build-status (GET /fdroid/build-status).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object fdroidBuildStatus(Map<String, Object> params) {
+        return fdroidBuildStatus(params, null);
+    }
+
+    /**
+     * fdroid-build-status (GET /fdroid/build-status). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object fdroidBuildStatus(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("fdroid-build-status", params);
+        return client.request("fdroid-build-status", params, options);
+    }
+
+    /**
+     * fdroid-build-status (GET /fdroid/build-status). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object fdroidBuildStatus() {
+        return fdroidBuildStatus(Map.of(), null);
+    }
+
+    /**
      * fdroid-categories (GET /fdroid/categories).
      *
      * @param params operation parameters

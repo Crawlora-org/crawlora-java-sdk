@@ -41,6 +41,37 @@ public final class FreshaGroup {
     }
 
     /**
+     * fresha-search-count (GET /fresha/search-count).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object searchCount(Map<String, Object> params) {
+        return searchCount(params, null);
+    }
+
+    /**
+     * fresha-search-count (GET /fresha/search-count). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object searchCount(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("fresha-search-count", params);
+        return client.request("fresha-search-count", params, options);
+    }
+
+    /**
+     * fresha-search-count (GET /fresha/search-count). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object searchCount() {
+        return searchCount(Map.of(), null);
+    }
+
+    /**
      * fresha-search-venues (GET /fresha/search-venues).
      *
      * @param params operation parameters
@@ -122,6 +153,28 @@ public final class FreshaGroup {
     public Object venue(Map<String, Object> params, RequestOptions options) {
         OperationGroup.checkParams("fresha-venue", params);
         return client.request("fresha-venue", params, options);
+    }
+
+    /**
+     * fresha-venue-reviews (GET /fresha/venue-reviews).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object venueReviews(Map<String, Object> params) {
+        return venueReviews(params, null);
+    }
+
+    /**
+     * fresha-venue-reviews (GET /fresha/venue-reviews). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object venueReviews(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("fresha-venue-reviews", params);
+        return client.request("fresha-venue-reviews", params, options);
     }
 
 }

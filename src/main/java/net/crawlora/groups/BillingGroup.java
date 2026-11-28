@@ -253,6 +253,59 @@ public final class BillingGroup {
     }
 
     /**
+     * billing-me-spend-controls (GET /billing/me/spend-controls).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object meSpendControls(Map<String, Object> params) {
+        return meSpendControls(params, null);
+    }
+
+    /**
+     * billing-me-spend-controls (GET /billing/me/spend-controls). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object meSpendControls(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("billing-me-spend-controls", params);
+        return client.request("billing-me-spend-controls", params, options);
+    }
+
+    /**
+     * billing-me-spend-controls (GET /billing/me/spend-controls). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object meSpendControls() {
+        return meSpendControls(Map.of(), null);
+    }
+
+    /**
+     * billing-me-spend-controls-update (PUT /billing/me/spend-controls).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object meSpendControlsUpdate(Map<String, Object> params) {
+        return meSpendControlsUpdate(params, null);
+    }
+
+    /**
+     * billing-me-spend-controls-update (PUT /billing/me/spend-controls). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object meSpendControlsUpdate(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("billing-me-spend-controls-update", params);
+        return client.request("billing-me-spend-controls-update", params, options);
+    }
+
+    /**
      * billing-me-subscription-change (POST /billing/me/subscription/change).
      *
      * @param params operation parameters

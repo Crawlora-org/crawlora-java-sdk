@@ -50,6 +50,37 @@ public final class AutoScout24Group {
     }
 
     /**
+     * autoscout24-facets (GET /autoscout24/facets).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object autoscout24Facets(Map<String, Object> params) {
+        return autoscout24Facets(params, null);
+    }
+
+    /**
+     * autoscout24-facets (GET /autoscout24/facets). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object autoscout24Facets(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("autoscout24-facets", params);
+        return client.request("autoscout24-facets", params, options);
+    }
+
+    /**
+     * autoscout24-facets (GET /autoscout24/facets). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object autoscout24Facets() {
+        return autoscout24Facets(Map.of(), null);
+    }
+
+    /**
      * autoscout24-filters (GET /autoscout24/filters).
      *
      * @param params operation parameters
@@ -193,6 +224,37 @@ public final class AutoScout24Group {
      */
     public Object autoscout24Search() {
         return autoscout24Search(Map.of(), null);
+    }
+
+    /**
+     * autoscout24-similar (GET /autoscout24/similar).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object autoscout24Similar(Map<String, Object> params) {
+        return autoscout24Similar(params, null);
+    }
+
+    /**
+     * autoscout24-similar (GET /autoscout24/similar). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object autoscout24Similar(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("autoscout24-similar", params);
+        return client.request("autoscout24-similar", params, options);
+    }
+
+    /**
+     * autoscout24-similar (GET /autoscout24/similar). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object autoscout24Similar() {
+        return autoscout24Similar(Map.of(), null);
     }
 
     /**

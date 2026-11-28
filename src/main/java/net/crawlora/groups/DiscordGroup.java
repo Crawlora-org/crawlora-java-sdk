@@ -19,6 +19,134 @@ public final class DiscordGroup {
     }
 
     /**
+     * discord-app (GET /discord/app).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object app(Map<String, Object> params) {
+        return app(params, null);
+    }
+
+    /**
+     * discord-app (GET /discord/app). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object app(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("discord-app", params);
+        return client.request("discord-app", params, options);
+    }
+
+    /**
+     * discord-app-categories (GET /discord/app-categories).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object appCategories(Map<String, Object> params) {
+        return appCategories(params, null);
+    }
+
+    /**
+     * discord-app-categories (GET /discord/app-categories). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object appCategories(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("discord-app-categories", params);
+        return client.request("discord-app-categories", params, options);
+    }
+
+    /**
+     * discord-app-categories (GET /discord/app-categories). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object appCategories() {
+        return appCategories(Map.of(), null);
+    }
+
+    /**
+     * discord-app-rpc (GET /discord/app-rpc).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object appRpc(Map<String, Object> params) {
+        return appRpc(params, null);
+    }
+
+    /**
+     * discord-app-rpc (GET /discord/app-rpc). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object appRpc(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("discord-app-rpc", params);
+        return client.request("discord-app-rpc", params, options);
+    }
+
+    /**
+     * discord-app-similar (GET /discord/app-similar).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object appSimilar(Map<String, Object> params) {
+        return appSimilar(params, null);
+    }
+
+    /**
+     * discord-app-similar (GET /discord/app-similar). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object appSimilar(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("discord-app-similar", params);
+        return client.request("discord-app-similar", params, options);
+    }
+
+    /**
+     * discord-apps (GET /discord/apps).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object apps(Map<String, Object> params) {
+        return apps(params, null);
+    }
+
+    /**
+     * discord-apps (GET /discord/apps). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object apps(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("discord-apps", params);
+        return client.request("discord-apps", params, options);
+    }
+
+    /**
+     * discord-apps (GET /discord/apps). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object apps() {
+        return apps(Map.of(), null);
+    }
+
+    /**
      * discord-invite (GET /discord/invite).
      *
      * @param params operation parameters

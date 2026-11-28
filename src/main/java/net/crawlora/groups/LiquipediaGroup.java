@@ -107,6 +107,28 @@ public final class LiquipediaGroup {
     }
 
     /**
+     * liquipedia-embeddedin (GET /liquipedia/embeddedin).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object embeddedin(Map<String, Object> params) {
+        return embeddedin(params, null);
+    }
+
+    /**
+     * liquipedia-embeddedin (GET /liquipedia/embeddedin). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object embeddedin(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("liquipedia-embeddedin", params);
+        return client.request("liquipedia-embeddedin", params, options);
+    }
+
+    /**
      * liquipedia-enums (GET /liquipedia/enums).
      *
      * @param params operation parameters
@@ -289,6 +311,28 @@ public final class LiquipediaGroup {
      */
     public Object wikis() {
         return wikis(Map.of(), null);
+    }
+
+    /**
+     * liquipedia-wikitext (GET /liquipedia/wikitext).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object wikitext(Map<String, Object> params) {
+        return wikitext(params, null);
+    }
+
+    /**
+     * liquipedia-wikitext (GET /liquipedia/wikitext). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object wikitext(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("liquipedia-wikitext", params);
+        return client.request("liquipedia-wikitext", params, options);
     }
 
 }

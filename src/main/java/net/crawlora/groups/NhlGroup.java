@@ -19,6 +19,165 @@ public final class NhlGroup {
     }
 
     /**
+     * nhl-countries (GET /nhl/countries).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object countries(Map<String, Object> params) {
+        return countries(params, null);
+    }
+
+    /**
+     * nhl-countries (GET /nhl/countries). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object countries(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("nhl-countries", params);
+        return client.request("nhl-countries", params, options);
+    }
+
+    /**
+     * nhl-countries (GET /nhl/countries). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object countries() {
+        return countries(Map.of(), null);
+    }
+
+    /**
+     * nhl-draft-picks (GET /nhl/draft/picks).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object draftPicks(Map<String, Object> params) {
+        return draftPicks(params, null);
+    }
+
+    /**
+     * nhl-draft-picks (GET /nhl/draft/picks). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object draftPicks(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("nhl-draft-picks", params);
+        return client.request("nhl-draft-picks", params, options);
+    }
+
+    /**
+     * nhl-draft-picks (GET /nhl/draft/picks). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object draftPicks() {
+        return draftPicks(Map.of(), null);
+    }
+
+    /**
+     * nhl-draft-rankings (GET /nhl/draft/rankings).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object draftRankings(Map<String, Object> params) {
+        return draftRankings(params, null);
+    }
+
+    /**
+     * nhl-draft-rankings (GET /nhl/draft/rankings). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object draftRankings(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("nhl-draft-rankings", params);
+        return client.request("nhl-draft-rankings", params, options);
+    }
+
+    /**
+     * nhl-draft-rankings (GET /nhl/draft/rankings). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object draftRankings() {
+        return draftRankings(Map.of(), null);
+    }
+
+    /**
+     * nhl-edge-goalie (GET /nhl/edge/goalie).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object edgeGoalie(Map<String, Object> params) {
+        return edgeGoalie(params, null);
+    }
+
+    /**
+     * nhl-edge-goalie (GET /nhl/edge/goalie). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object edgeGoalie(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("nhl-edge-goalie", params);
+        return client.request("nhl-edge-goalie", params, options);
+    }
+
+    /**
+     * nhl-edge-skater (GET /nhl/edge/skater).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object edgeSkater(Map<String, Object> params) {
+        return edgeSkater(params, null);
+    }
+
+    /**
+     * nhl-edge-skater (GET /nhl/edge/skater). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object edgeSkater(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("nhl-edge-skater", params);
+        return client.request("nhl-edge-skater", params, options);
+    }
+
+    /**
+     * nhl-edge-team (GET /nhl/edge/team).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object edgeTeam(Map<String, Object> params) {
+        return edgeTeam(params, null);
+    }
+
+    /**
+     * nhl-edge-team (GET /nhl/edge/team). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object edgeTeam(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("nhl-edge-team", params);
+        return client.request("nhl-edge-team", params, options);
+    }
+
+    /**
      * nhl-gamecenter-boxscore (GET /nhl/gamecenter/boxscore).
      *
      * @param params operation parameters
@@ -41,6 +200,28 @@ public final class NhlGroup {
     }
 
     /**
+     * nhl-gamecenter-landing (GET /nhl/gamecenter/landing).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object gamecenterLanding(Map<String, Object> params) {
+        return gamecenterLanding(params, null);
+    }
+
+    /**
+     * nhl-gamecenter-landing (GET /nhl/gamecenter/landing). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object gamecenterLanding(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("nhl-gamecenter-landing", params);
+        return client.request("nhl-gamecenter-landing", params, options);
+    }
+
+    /**
      * nhl-gamecenter-play-by-play (GET /nhl/gamecenter/play-by-play).
      *
      * @param params operation parameters
@@ -60,6 +241,222 @@ public final class NhlGroup {
     public Object gamecenterPlayByPlay(Map<String, Object> params, RequestOptions options) {
         OperationGroup.checkParams("nhl-gamecenter-play-by-play", params);
         return client.request("nhl-gamecenter-play-by-play", params, options);
+    }
+
+    /**
+     * nhl-gamecenter-right-rail (GET /nhl/gamecenter/right-rail).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object gamecenterRightRail(Map<String, Object> params) {
+        return gamecenterRightRail(params, null);
+    }
+
+    /**
+     * nhl-gamecenter-right-rail (GET /nhl/gamecenter/right-rail). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object gamecenterRightRail(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("nhl-gamecenter-right-rail", params);
+        return client.request("nhl-gamecenter-right-rail", params, options);
+    }
+
+    /**
+     * nhl-gamecenter-shifts (GET /nhl/gamecenter/shifts).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object gamecenterShifts(Map<String, Object> params) {
+        return gamecenterShifts(params, null);
+    }
+
+    /**
+     * nhl-gamecenter-shifts (GET /nhl/gamecenter/shifts). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object gamecenterShifts(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("nhl-gamecenter-shifts", params);
+        return client.request("nhl-gamecenter-shifts", params, options);
+    }
+
+    /**
+     * nhl-leaders-goalies (GET /nhl/leaders/goalies).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object leadersGoalies(Map<String, Object> params) {
+        return leadersGoalies(params, null);
+    }
+
+    /**
+     * nhl-leaders-goalies (GET /nhl/leaders/goalies). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object leadersGoalies(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("nhl-leaders-goalies", params);
+        return client.request("nhl-leaders-goalies", params, options);
+    }
+
+    /**
+     * nhl-leaders-goalies (GET /nhl/leaders/goalies). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object leadersGoalies() {
+        return leadersGoalies(Map.of(), null);
+    }
+
+    /**
+     * nhl-leaders-skaters (GET /nhl/leaders/skaters).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object leadersSkaters(Map<String, Object> params) {
+        return leadersSkaters(params, null);
+    }
+
+    /**
+     * nhl-leaders-skaters (GET /nhl/leaders/skaters). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object leadersSkaters(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("nhl-leaders-skaters", params);
+        return client.request("nhl-leaders-skaters", params, options);
+    }
+
+    /**
+     * nhl-leaders-skaters (GET /nhl/leaders/skaters). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object leadersSkaters() {
+        return leadersSkaters(Map.of(), null);
+    }
+
+    /**
+     * nhl-player (GET /nhl/player).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object player(Map<String, Object> params) {
+        return player(params, null);
+    }
+
+    /**
+     * nhl-player (GET /nhl/player). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object player(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("nhl-player", params);
+        return client.request("nhl-player", params, options);
+    }
+
+    /**
+     * nhl-player-game-log (GET /nhl/player/game-log).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object playerGameLog(Map<String, Object> params) {
+        return playerGameLog(params, null);
+    }
+
+    /**
+     * nhl-player-game-log (GET /nhl/player/game-log). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object playerGameLog(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("nhl-player-game-log", params);
+        return client.request("nhl-player-game-log", params, options);
+    }
+
+    /**
+     * nhl-playoff-bracket (GET /nhl/playoff-bracket).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object playoffBracket(Map<String, Object> params) {
+        return playoffBracket(params, null);
+    }
+
+    /**
+     * nhl-playoff-bracket (GET /nhl/playoff-bracket). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object playoffBracket(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("nhl-playoff-bracket", params);
+        return client.request("nhl-playoff-bracket", params, options);
+    }
+
+    /**
+     * nhl-roster (GET /nhl/roster).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object roster(Map<String, Object> params) {
+        return roster(params, null);
+    }
+
+    /**
+     * nhl-roster (GET /nhl/roster). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object roster(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("nhl-roster", params);
+        return client.request("nhl-roster", params, options);
+    }
+
+    /**
+     * nhl-roster-seasons (GET /nhl/roster/seasons).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object rosterSeasons(Map<String, Object> params) {
+        return rosterSeasons(params, null);
+    }
+
+    /**
+     * nhl-roster-seasons (GET /nhl/roster/seasons). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object rosterSeasons(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("nhl-roster-seasons", params);
+        return client.request("nhl-roster-seasons", params, options);
     }
 
     /**
@@ -91,6 +488,37 @@ public final class NhlGroup {
      */
     public Object schedule() {
         return schedule(Map.of(), null);
+    }
+
+    /**
+     * nhl-scores (GET /nhl/scores).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object scores(Map<String, Object> params) {
+        return scores(params, null);
+    }
+
+    /**
+     * nhl-scores (GET /nhl/scores). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object scores(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("nhl-scores", params);
+        return client.request("nhl-scores", params, options);
+    }
+
+    /**
+     * nhl-scores (GET /nhl/scores). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object scores() {
+        return scores(Map.of(), null);
     }
 
     /**
@@ -153,6 +581,90 @@ public final class NhlGroup {
      */
     public Object standings() {
         return standings(Map.of(), null);
+    }
+
+    /**
+     * nhl-stats (GET /nhl/stats).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object stats(Map<String, Object> params) {
+        return stats(params, null);
+    }
+
+    /**
+     * nhl-stats (GET /nhl/stats). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object stats(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("nhl-stats", params);
+        return client.request("nhl-stats", params, options);
+    }
+
+    /**
+     * nhl-stats-config (GET /nhl/stats/config).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object statsConfig(Map<String, Object> params) {
+        return statsConfig(params, null);
+    }
+
+    /**
+     * nhl-stats-config (GET /nhl/stats/config). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object statsConfig(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("nhl-stats-config", params);
+        return client.request("nhl-stats-config", params, options);
+    }
+
+    /**
+     * nhl-stats-config (GET /nhl/stats/config). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object statsConfig() {
+        return statsConfig(Map.of(), null);
+    }
+
+    /**
+     * nhl-teams (GET /nhl/teams).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object teams(Map<String, Object> params) {
+        return teams(params, null);
+    }
+
+    /**
+     * nhl-teams (GET /nhl/teams). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object teams(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("nhl-teams", params);
+        return client.request("nhl-teams", params, options);
+    }
+
+    /**
+     * nhl-teams (GET /nhl/teams). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object teams() {
+        return teams(Map.of(), null);
     }
 
 }

@@ -19,6 +19,147 @@ public final class WebtoonGroup {
     }
 
     /**
+     * webtoon-canvas (GET /webtoon/canvas).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object canvas(Map<String, Object> params) {
+        return canvas(params, null);
+    }
+
+    /**
+     * webtoon-canvas (GET /webtoon/canvas). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object canvas(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("webtoon-canvas", params);
+        return client.request("webtoon-canvas", params, options);
+    }
+
+    /**
+     * webtoon-canvas (GET /webtoon/canvas). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object canvas() {
+        return canvas(Map.of(), null);
+    }
+
+    /**
+     * webtoon-comment-replies (GET /webtoon/comment-replies).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object commentReplies(Map<String, Object> params) {
+        return commentReplies(params, null);
+    }
+
+    /**
+     * webtoon-comment-replies (GET /webtoon/comment-replies). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object commentReplies(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("webtoon-comment-replies", params);
+        return client.request("webtoon-comment-replies", params, options);
+    }
+
+    /**
+     * webtoon-comments (GET /webtoon/comments).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object comments(Map<String, Object> params) {
+        return comments(params, null);
+    }
+
+    /**
+     * webtoon-comments (GET /webtoon/comments). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object comments(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("webtoon-comments", params);
+        return client.request("webtoon-comments", params, options);
+    }
+
+    /**
+     * webtoon-creator (GET /webtoon/creator).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object creator(Map<String, Object> params) {
+        return creator(params, null);
+    }
+
+    /**
+     * webtoon-creator (GET /webtoon/creator). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object creator(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("webtoon-creator", params);
+        return client.request("webtoon-creator", params, options);
+    }
+
+    /**
+     * webtoon-episode-likes (GET /webtoon/episode-likes).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object episodeLikes(Map<String, Object> params) {
+        return episodeLikes(params, null);
+    }
+
+    /**
+     * webtoon-episode-likes (GET /webtoon/episode-likes). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object episodeLikes(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("webtoon-episode-likes", params);
+        return client.request("webtoon-episode-likes", params, options);
+    }
+
+    /**
+     * webtoon-episodes-feed (GET /webtoon/episodes-feed).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object episodesFeed(Map<String, Object> params) {
+        return episodesFeed(params, null);
+    }
+
+    /**
+     * webtoon-episodes-feed (GET /webtoon/episodes-feed). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object episodesFeed(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("webtoon-episodes-feed", params);
+        return client.request("webtoon-episodes-feed", params, options);
+    }
+
+    /**
      * webtoon-genre (GET /webtoon/genre).
      *
      * @param params operation parameters
@@ -69,6 +210,37 @@ public final class WebtoonGroup {
      */
     public Object genres() {
         return genres(Map.of(), null);
+    }
+
+    /**
+     * webtoon-locales (GET /webtoon/locales).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object locales(Map<String, Object> params) {
+        return locales(params, null);
+    }
+
+    /**
+     * webtoon-locales (GET /webtoon/locales). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object locales(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("webtoon-locales", params);
+        return client.request("webtoon-locales", params, options);
+    }
+
+    /**
+     * webtoon-locales (GET /webtoon/locales). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object locales() {
+        return locales(Map.of(), null);
     }
 
     /**

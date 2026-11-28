@@ -376,6 +376,103 @@ public final class MotoGpGroup {
     }
 
     /**
+     * motogp-riders (GET /motogp/riders).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object motogpRiders(Map<String, Object> params) {
+        return motogpRiders(params, null);
+    }
+
+    /**
+     * motogp-riders (GET /motogp/riders). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object motogpRiders(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("motogp-riders", params);
+        return client.request("motogp-riders", params, options);
+    }
+
+    /**
+     * motogp-riders (GET /motogp/riders). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object motogpRiders() {
+        return motogpRiders(Map.of(), null);
+    }
+
+    /**
+     * motogp-rider (GET /motogp/riders/{id}).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object motogpRider(Map<String, Object> params) {
+        return motogpRider(params, null);
+    }
+
+    /**
+     * motogp-rider (GET /motogp/riders/{id}). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object motogpRider(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("motogp-rider", params);
+        return client.request("motogp-rider", params, options);
+    }
+
+    /**
+     * motogp-rider-statistics (GET /motogp/riders/{id}/statistics).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object motogpRiderStatistics(Map<String, Object> params) {
+        return motogpRiderStatistics(params, null);
+    }
+
+    /**
+     * motogp-rider-statistics (GET /motogp/riders/{id}/statistics). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object motogpRiderStatistics(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("motogp-rider-statistics", params);
+        return client.request("motogp-rider-statistics", params, options);
+    }
+
+    /**
+     * motogp-rider-stats (GET /motogp/riders/{id}/stats).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object motogpRiderStats(Map<String, Object> params) {
+        return motogpRiderStats(params, null);
+    }
+
+    /**
+     * motogp-rider-stats (GET /motogp/riders/{id}/stats). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object motogpRiderStats(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("motogp-rider-stats", params);
+        return client.request("motogp-rider-stats", params, options);
+    }
+
+    /**
      * motogp-seasons (GET /motogp/seasons).
      *
      * @param params operation parameters
@@ -492,6 +589,28 @@ public final class MotoGpGroup {
     public Object motogpStartingGrid(Map<String, Object> params, RequestOptions options) {
         OperationGroup.checkParams("motogp-starting-grid", params);
         return client.request("motogp-starting-grid", params, options);
+    }
+
+    /**
+     * motogp-teams (GET /motogp/teams).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object motogpTeams(Map<String, Object> params) {
+        return motogpTeams(params, null);
+    }
+
+    /**
+     * motogp-teams (GET /motogp/teams). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object motogpTeams(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("motogp-teams", params);
+        return client.request("motogp-teams", params, options);
     }
 
     /**

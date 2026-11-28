@@ -107,6 +107,50 @@ public final class FeverGroup {
     }
 
     /**
+     * fever-plan-places (GET /fever/plan-places).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object planPlaces(Map<String, Object> params) {
+        return planPlaces(params, null);
+    }
+
+    /**
+     * fever-plan-places (GET /fever/plan-places). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object planPlaces(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("fever-plan-places", params);
+        return client.request("fever-plan-places", params, options);
+    }
+
+    /**
+     * fever-plan-similar (GET /fever/plan-similar).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object planSimilar(Map<String, Object> params) {
+        return planSimilar(params, null);
+    }
+
+    /**
+     * fever-plan-similar (GET /fever/plan-similar). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object planSimilar(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("fever-plan-similar", params);
+        return client.request("fever-plan-similar", params, options);
+    }
+
+    /**
      * fever-plans (GET /fever/plans).
      *
      * @param params operation parameters

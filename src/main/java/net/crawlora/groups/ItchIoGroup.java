@@ -63,6 +63,28 @@ public final class ItchIoGroup {
     }
 
     /**
+     * itchio-bundle (GET /itchio/bundle).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object itchioBundle(Map<String, Object> params) {
+        return itchioBundle(params, null);
+    }
+
+    /**
+     * itchio-bundle (GET /itchio/bundle). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object itchioBundle(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("itchio-bundle", params);
+        return client.request("itchio-bundle", params, options);
+    }
+
+    /**
      * itchio-catalog (GET /itchio/catalogs/{classification}).
      *
      * @param params operation parameters
@@ -82,6 +104,59 @@ public final class ItchIoGroup {
     public Object itchioCatalog(Map<String, Object> params, RequestOptions options) {
         OperationGroup.checkParams("itchio-catalog", params);
         return client.request("itchio-catalog", params, options);
+    }
+
+    /**
+     * itchio-creator (GET /itchio/creator).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object itchioCreator(Map<String, Object> params) {
+        return itchioCreator(params, null);
+    }
+
+    /**
+     * itchio-creator (GET /itchio/creator). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object itchioCreator(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("itchio-creator", params);
+        return client.request("itchio-creator", params, options);
+    }
+
+    /**
+     * itchio-devlogs (GET /itchio/devlogs).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object itchioDevlogs(Map<String, Object> params) {
+        return itchioDevlogs(params, null);
+    }
+
+    /**
+     * itchio-devlogs (GET /itchio/devlogs). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object itchioDevlogs(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("itchio-devlogs", params);
+        return client.request("itchio-devlogs", params, options);
+    }
+
+    /**
+     * itchio-devlogs (GET /itchio/devlogs). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object itchioDevlogs() {
+        return itchioDevlogs(Map.of(), null);
     }
 
     /**
@@ -338,6 +413,125 @@ public final class ItchIoGroup {
     public Object itchioProject(Map<String, Object> params, RequestOptions options) {
         OperationGroup.checkParams("itchio-project", params);
         return client.request("itchio-project", params, options);
+    }
+
+    /**
+     * itchio-project-data (GET /itchio/project/data).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object itchioProjectData(Map<String, Object> params) {
+        return itchioProjectData(params, null);
+    }
+
+    /**
+     * itchio-project-data (GET /itchio/project/data). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object itchioProjectData(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("itchio-project-data", params);
+        return client.request("itchio-project-data", params, options);
+    }
+
+    /**
+     * itchio-project-devlog (GET /itchio/project/devlog).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object itchioProjectDevlog(Map<String, Object> params) {
+        return itchioProjectDevlog(params, null);
+    }
+
+    /**
+     * itchio-project-devlog (GET /itchio/project/devlog). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object itchioProjectDevlog(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("itchio-project-devlog", params);
+        return client.request("itchio-project-devlog", params, options);
+    }
+
+    /**
+     * itchio-sale (GET /itchio/sale).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object itchioSale(Map<String, Object> params) {
+        return itchioSale(params, null);
+    }
+
+    /**
+     * itchio-sale (GET /itchio/sale). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object itchioSale(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("itchio-sale", params);
+        return client.request("itchio-sale", params, options);
+    }
+
+    /**
+     * itchio-sales (GET /itchio/sales).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object itchioSales(Map<String, Object> params) {
+        return itchioSales(params, null);
+    }
+
+    /**
+     * itchio-sales (GET /itchio/sales). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object itchioSales(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("itchio-sales", params);
+        return client.request("itchio-sales", params, options);
+    }
+
+    /**
+     * itchio-sales (GET /itchio/sales). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object itchioSales() {
+        return itchioSales(Map.of(), null);
+    }
+
+    /**
+     * itchio-search (GET /itchio/search).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object itchioSearch(Map<String, Object> params) {
+        return itchioSearch(params, null);
+    }
+
+    /**
+     * itchio-search (GET /itchio/search). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object itchioSearch(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("itchio-search", params);
+        return client.request("itchio-search", params, options);
     }
 
     /**

@@ -217,4 +217,26 @@ public final class Platform7BrewGroup {
         return client.request("7brew-store", params, options);
     }
 
+    /**
+     * 7brew-store-reviews (GET /7brew/store-reviews).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object storeReviews(Map<String, Object> params) {
+        return storeReviews(params, null);
+    }
+
+    /**
+     * 7brew-store-reviews (GET /7brew/store-reviews). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object storeReviews(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("7brew-store-reviews", params);
+        return client.request("7brew-store-reviews", params, options);
+    }
+
 }

@@ -19,6 +19,72 @@ public final class SkyscannerGroup {
     }
 
     /**
+     * skyscanner-carhire-airport-deals (GET /skyscanner/carhire/airport-deals).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object carhireAirportDeals(Map<String, Object> params) {
+        return carhireAirportDeals(params, null);
+    }
+
+    /**
+     * skyscanner-carhire-airport-deals (GET /skyscanner/carhire/airport-deals). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object carhireAirportDeals(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("skyscanner-carhire-airport-deals", params);
+        return client.request("skyscanner-carhire-airport-deals", params, options);
+    }
+
+    /**
+     * skyscanner-carhire-autosuggest (GET /skyscanner/carhire/autosuggest).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object carhireAutosuggest(Map<String, Object> params) {
+        return carhireAutosuggest(params, null);
+    }
+
+    /**
+     * skyscanner-carhire-autosuggest (GET /skyscanner/carhire/autosuggest). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object carhireAutosuggest(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("skyscanner-carhire-autosuggest", params);
+        return client.request("skyscanner-carhire-autosuggest", params, options);
+    }
+
+    /**
+     * skyscanner-carhire-city-deals (GET /skyscanner/carhire/city-deals).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object carhireCityDeals(Map<String, Object> params) {
+        return carhireCityDeals(params, null);
+    }
+
+    /**
+     * skyscanner-carhire-city-deals (GET /skyscanner/carhire/city-deals). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object carhireCityDeals(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("skyscanner-carhire-city-deals", params);
+        return client.request("skyscanner-carhire-city-deals", params, options);
+    }
+
+    /**
      * skyscanner-currencies (GET /skyscanner/currencies).
      *
      * @param params operation parameters
@@ -47,6 +113,50 @@ public final class SkyscannerGroup {
      */
     public Object currencies() {
         return currencies(Map.of(), null);
+    }
+
+    /**
+     * skyscanner-drops (GET /skyscanner/drops).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object drops(Map<String, Object> params) {
+        return drops(params, null);
+    }
+
+    /**
+     * skyscanner-drops (GET /skyscanner/drops). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object drops(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("skyscanner-drops", params);
+        return client.request("skyscanner-drops", params, options);
+    }
+
+    /**
+     * skyscanner-flight-board (GET /skyscanner/flights/board).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object flightBoard(Map<String, Object> params) {
+        return flightBoard(params, null);
+    }
+
+    /**
+     * skyscanner-flight-board (GET /skyscanner/flights/board). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object flightBoard(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("skyscanner-flight-board", params);
+        return client.request("skyscanner-flight-board", params, options);
     }
 
     /**
@@ -178,6 +288,222 @@ public final class SkyscannerGroup {
     }
 
     /**
+     * skyscanner-flight-status (GET /skyscanner/flights/status).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object flightStatus(Map<String, Object> params) {
+        return flightStatus(params, null);
+    }
+
+    /**
+     * skyscanner-flight-status (GET /skyscanner/flights/status). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object flightStatus(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("skyscanner-flight-status", params);
+        return client.request("skyscanner-flight-status", params, options);
+    }
+
+    /**
+     * skyscanner-home-feed (GET /skyscanner/home-feed).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object homeFeed(Map<String, Object> params) {
+        return homeFeed(params, null);
+    }
+
+    /**
+     * skyscanner-home-feed (GET /skyscanner/home-feed). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object homeFeed(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("skyscanner-home-feed", params);
+        return client.request("skyscanner-home-feed", params, options);
+    }
+
+    /**
+     * skyscanner-home-feed (GET /skyscanner/home-feed). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object homeFeed() {
+        return homeFeed(Map.of(), null);
+    }
+
+    /**
+     * skyscanner-hotels-autosuggest (GET /skyscanner/hotels/autosuggest).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object hotelsAutosuggest(Map<String, Object> params) {
+        return hotelsAutosuggest(params, null);
+    }
+
+    /**
+     * skyscanner-hotels-autosuggest (GET /skyscanner/hotels/autosuggest). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object hotelsAutosuggest(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("skyscanner-hotels-autosuggest", params);
+        return client.request("skyscanner-hotels-autosuggest", params, options);
+    }
+
+    /**
+     * skyscanner-hotels-detail (GET /skyscanner/hotels/detail).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object hotelsDetail(Map<String, Object> params) {
+        return hotelsDetail(params, null);
+    }
+
+    /**
+     * skyscanner-hotels-detail (GET /skyscanner/hotels/detail). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object hotelsDetail(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("skyscanner-hotels-detail", params);
+        return client.request("skyscanner-hotels-detail", params, options);
+    }
+
+    /**
+     * skyscanner-hotels-options (GET /skyscanner/hotels/options).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object hotelsOptions(Map<String, Object> params) {
+        return hotelsOptions(params, null);
+    }
+
+    /**
+     * skyscanner-hotels-options (GET /skyscanner/hotels/options). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object hotelsOptions(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("skyscanner-hotels-options", params);
+        return client.request("skyscanner-hotels-options", params, options);
+    }
+
+    /**
+     * skyscanner-hotels-options (GET /skyscanner/hotels/options). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object hotelsOptions() {
+        return hotelsOptions(Map.of(), null);
+    }
+
+    /**
+     * skyscanner-hotels-price-insights (GET /skyscanner/hotels/price-insights).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object hotelsPriceInsights(Map<String, Object> params) {
+        return hotelsPriceInsights(params, null);
+    }
+
+    /**
+     * skyscanner-hotels-price-insights (GET /skyscanner/hotels/price-insights). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object hotelsPriceInsights(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("skyscanner-hotels-price-insights", params);
+        return client.request("skyscanner-hotels-price-insights", params, options);
+    }
+
+    /**
+     * skyscanner-hotels-prices (GET /skyscanner/hotels/prices).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object hotelsPrices(Map<String, Object> params) {
+        return hotelsPrices(params, null);
+    }
+
+    /**
+     * skyscanner-hotels-prices (GET /skyscanner/hotels/prices). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object hotelsPrices(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("skyscanner-hotels-prices", params);
+        return client.request("skyscanner-hotels-prices", params, options);
+    }
+
+    /**
+     * skyscanner-hotels-reviews (GET /skyscanner/hotels/reviews).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object hotelsReviews(Map<String, Object> params) {
+        return hotelsReviews(params, null);
+    }
+
+    /**
+     * skyscanner-hotels-reviews (GET /skyscanner/hotels/reviews). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object hotelsReviews(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("skyscanner-hotels-reviews", params);
+        return client.request("skyscanner-hotels-reviews", params, options);
+    }
+
+    /**
+     * skyscanner-hotels-search (GET /skyscanner/hotels/search).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object hotelsSearch(Map<String, Object> params) {
+        return hotelsSearch(params, null);
+    }
+
+    /**
+     * skyscanner-hotels-search (GET /skyscanner/hotels/search). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object hotelsSearch(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("skyscanner-hotels-search", params);
+        return client.request("skyscanner-hotels-search", params, options);
+    }
+
+    /**
      * skyscanner-locales (GET /skyscanner/locales).
      *
      * @param params operation parameters
@@ -240,6 +566,28 @@ public final class SkyscannerGroup {
     }
 
     /**
+     * skyscanner-place-entities (GET /skyscanner/place-entities).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object placeEntities(Map<String, Object> params) {
+        return placeEntities(params, null);
+    }
+
+    /**
+     * skyscanner-place-entities (GET /skyscanner/place-entities). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object placeEntities(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("skyscanner-place-entities", params);
+        return client.request("skyscanner-place-entities", params, options);
+    }
+
+    /**
      * skyscanner-places-autosuggest (GET /skyscanner/places/autosuggest).
      *
      * @param params operation parameters
@@ -259,6 +607,143 @@ public final class SkyscannerGroup {
     public Object placesAutosuggest(Map<String, Object> params, RequestOptions options) {
         OperationGroup.checkParams("skyscanner-places-autosuggest", params);
         return client.request("skyscanner-places-autosuggest", params, options);
+    }
+
+    /**
+     * skyscanner-savings-generator-destinations (GET /skyscanner/savings-generator/destinations).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object savingsGeneratorDestinations(Map<String, Object> params) {
+        return savingsGeneratorDestinations(params, null);
+    }
+
+    /**
+     * skyscanner-savings-generator-destinations (GET /skyscanner/savings-generator/destinations). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object savingsGeneratorDestinations(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("skyscanner-savings-generator-destinations", params);
+        return client.request("skyscanner-savings-generator-destinations", params, options);
+    }
+
+    /**
+     * skyscanner-savings-generator-insights (GET /skyscanner/savings-generator/insights).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object savingsGeneratorInsights(Map<String, Object> params) {
+        return savingsGeneratorInsights(params, null);
+    }
+
+    /**
+     * skyscanner-savings-generator-insights (GET /skyscanner/savings-generator/insights). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object savingsGeneratorInsights(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("skyscanner-savings-generator-insights", params);
+        return client.request("skyscanner-savings-generator-insights", params, options);
+    }
+
+    /**
+     * skyscanner-savings-generator-months (GET /skyscanner/savings-generator/months).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object savingsGeneratorMonths(Map<String, Object> params) {
+        return savingsGeneratorMonths(params, null);
+    }
+
+    /**
+     * skyscanner-savings-generator-months (GET /skyscanner/savings-generator/months). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object savingsGeneratorMonths(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("skyscanner-savings-generator-months", params);
+        return client.request("skyscanner-savings-generator-months", params, options);
+    }
+
+    /**
+     * skyscanner-savings-generator-months (GET /skyscanner/savings-generator/months). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object savingsGeneratorMonths() {
+        return savingsGeneratorMonths(Map.of(), null);
+    }
+
+    /**
+     * skyscanner-savings-generator-origins (GET /skyscanner/savings-generator/origins).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object savingsGeneratorOrigins(Map<String, Object> params) {
+        return savingsGeneratorOrigins(params, null);
+    }
+
+    /**
+     * skyscanner-savings-generator-origins (GET /skyscanner/savings-generator/origins). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object savingsGeneratorOrigins(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("skyscanner-savings-generator-origins", params);
+        return client.request("skyscanner-savings-generator-origins", params, options);
+    }
+
+    /**
+     * skyscanner-savings-generator-origins (GET /skyscanner/savings-generator/origins). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object savingsGeneratorOrigins() {
+        return savingsGeneratorOrigins(Map.of(), null);
+    }
+
+    /**
+     * skyscanner-savings-generator-settings (GET /skyscanner/savings-generator/settings).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object savingsGeneratorSettings(Map<String, Object> params) {
+        return savingsGeneratorSettings(params, null);
+    }
+
+    /**
+     * skyscanner-savings-generator-settings (GET /skyscanner/savings-generator/settings). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object savingsGeneratorSettings(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("skyscanner-savings-generator-settings", params);
+        return client.request("skyscanner-savings-generator-settings", params, options);
+    }
+
+    /**
+     * skyscanner-savings-generator-settings (GET /skyscanner/savings-generator/settings). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object savingsGeneratorSettings() {
+        return savingsGeneratorSettings(Map.of(), null);
     }
 
 }

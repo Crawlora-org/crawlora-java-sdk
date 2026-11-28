@@ -19,6 +19,59 @@ public final class WtaGroup {
     }
 
     /**
+     * wta-coaches (GET /wta/coaches).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object coaches(Map<String, Object> params) {
+        return coaches(params, null);
+    }
+
+    /**
+     * wta-coaches (GET /wta/coaches). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object coaches(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("wta-coaches", params);
+        return client.request("wta-coaches", params, options);
+    }
+
+    /**
+     * wta-coaches (GET /wta/coaches). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object coaches() {
+        return coaches(Map.of(), null);
+    }
+
+    /**
+     * wta-coach (GET /wta/coaches/{id}).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object coach(Map<String, Object> params) {
+        return coach(params, null);
+    }
+
+    /**
+     * wta-coach (GET /wta/coaches/{id}). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object coach(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("wta-coach", params);
+        return client.request("wta-coach", params, options);
+    }
+
+    /**
      * wta-countries (GET /wta/countries).
      *
      * @param params operation parameters
@@ -78,6 +131,235 @@ public final class WtaGroup {
      */
     public Object matchStates() {
         return matchStates(Map.of(), null);
+    }
+
+    /**
+     * wta-player-search (GET /wta/players/search).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object playerSearch(Map<String, Object> params) {
+        return playerSearch(params, null);
+    }
+
+    /**
+     * wta-player-search (GET /wta/players/search). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object playerSearch(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("wta-player-search", params);
+        return client.request("wta-player-search", params, options);
+    }
+
+    /**
+     * wta-player-search (GET /wta/players/search). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object playerSearch() {
+        return playerSearch(Map.of(), null);
+    }
+
+    /**
+     * wta-player (GET /wta/players/{id}).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object player(Map<String, Object> params) {
+        return player(params, null);
+    }
+
+    /**
+     * wta-player (GET /wta/players/{id}). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object player(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("wta-player", params);
+        return client.request("wta-player", params, options);
+    }
+
+    /**
+     * wta-player-detailed (GET /wta/players/{id}/detailed).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object playerDetailed(Map<String, Object> params) {
+        return playerDetailed(params, null);
+    }
+
+    /**
+     * wta-player-detailed (GET /wta/players/{id}/detailed). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object playerDetailed(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("wta-player-detailed", params);
+        return client.request("wta-player-detailed", params, options);
+    }
+
+    /**
+     * wta-player-head-to-head (GET /wta/players/{id}/head-to-head/{opponent_id}).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object playerHeadToHead(Map<String, Object> params) {
+        return playerHeadToHead(params, null);
+    }
+
+    /**
+     * wta-player-head-to-head (GET /wta/players/{id}/head-to-head/{opponent_id}). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object playerHeadToHead(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("wta-player-head-to-head", params);
+        return client.request("wta-player-head-to-head", params, options);
+    }
+
+    /**
+     * wta-player-matches (GET /wta/players/{id}/matches).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object playerMatches(Map<String, Object> params) {
+        return playerMatches(params, null);
+    }
+
+    /**
+     * wta-player-matches (GET /wta/players/{id}/matches). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object playerMatches(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("wta-player-matches", params);
+        return client.request("wta-player-matches", params, options);
+    }
+
+    /**
+     * wta-player-performance (GET /wta/players/{id}/performance).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object playerPerformance(Map<String, Object> params) {
+        return playerPerformance(params, null);
+    }
+
+    /**
+     * wta-player-performance (GET /wta/players/{id}/performance). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object playerPerformance(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("wta-player-performance", params);
+        return client.request("wta-player-performance", params, options);
+    }
+
+    /**
+     * wta-player-ranking-history (GET /wta/players/{id}/ranking-history).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object playerRankingHistory(Map<String, Object> params) {
+        return playerRankingHistory(params, null);
+    }
+
+    /**
+     * wta-player-ranking-history (GET /wta/players/{id}/ranking-history). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object playerRankingHistory(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("wta-player-ranking-history", params);
+        return client.request("wta-player-ranking-history", params, options);
+    }
+
+    /**
+     * wta-player-records (GET /wta/players/{id}/records).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object playerRecords(Map<String, Object> params) {
+        return playerRecords(params, null);
+    }
+
+    /**
+     * wta-player-records (GET /wta/players/{id}/records). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object playerRecords(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("wta-player-records", params);
+        return client.request("wta-player-records", params, options);
+    }
+
+    /**
+     * wta-player-tournament-groups (GET /wta/players/{id}/tournament-groups).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object playerTournamentGroups(Map<String, Object> params) {
+        return playerTournamentGroups(params, null);
+    }
+
+    /**
+     * wta-player-tournament-groups (GET /wta/players/{id}/tournament-groups). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object playerTournamentGroups(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("wta-player-tournament-groups", params);
+        return client.request("wta-player-tournament-groups", params, options);
+    }
+
+    /**
+     * wta-player-year (GET /wta/players/{id}/year/{year}).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object playerYear(Map<String, Object> params) {
+        return playerYear(params, null);
+    }
+
+    /**
+     * wta-player-year (GET /wta/players/{id}/year/{year}). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object playerYear(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("wta-player-year", params);
+        return client.request("wta-player-year", params, options);
     }
 
     /**
@@ -218,6 +500,28 @@ public final class WtaGroup {
     }
 
     /**
+     * wta-tournament-winners (GET /wta/tournaments/{group_id}/winners).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object tournamentWinners(Map<String, Object> params) {
+        return tournamentWinners(params, null);
+    }
+
+    /**
+     * wta-tournament-winners (GET /wta/tournaments/{group_id}/winners). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object tournamentWinners(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("wta-tournament-winners", params);
+        return client.request("wta-tournament-winners", params, options);
+    }
+
+    /**
      * wta-tournament (GET /wta/tournaments/{group_id}/{year}).
      *
      * @param params operation parameters
@@ -325,6 +629,28 @@ public final class WtaGroup {
     public Object tournamentPlayers(Map<String, Object> params, RequestOptions options) {
         OperationGroup.checkParams("wta-tournament-players", params);
         return client.request("wta-tournament-players", params, options);
+    }
+
+    /**
+     * wta-tournament-standings (GET /wta/tournaments/{group_id}/{year}/standings).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object tournamentStandings(Map<String, Object> params) {
+        return tournamentStandings(params, null);
+    }
+
+    /**
+     * wta-tournament-standings (GET /wta/tournaments/{group_id}/{year}/standings). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object tournamentStandings(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("wta-tournament-standings", params);
+        return client.request("wta-tournament-standings", params, options);
     }
 
 }

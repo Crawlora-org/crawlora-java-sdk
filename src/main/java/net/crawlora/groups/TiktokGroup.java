@@ -125,37 +125,6 @@ public final class TiktokGroup {
     }
 
     /**
-     * tiktok-creative-center-top-content (GET /tiktok/creative-center/top-content).
-     *
-     * @param params operation parameters
-     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
-     */
-    public Object creativeCenterTopContent(Map<String, Object> params) {
-        return creativeCenterTopContent(params, null);
-    }
-
-    /**
-     * tiktok-creative-center-top-content (GET /tiktok/creative-center/top-content). with explicit request options.
-     *
-     * @param params operation parameters
-     * @param options per-request options, or {@code null} for defaults
-     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
-     */
-    public Object creativeCenterTopContent(Map<String, Object> params, RequestOptions options) {
-        OperationGroup.checkParams("tiktok-creative-center-top-content", params);
-        return client.request("tiktok-creative-center-top-content", params, options);
-    }
-
-    /**
-     * tiktok-creative-center-top-content (GET /tiktok/creative-center/top-content). with no parameters.
-     *
-     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
-     */
-    public Object creativeCenterTopContent() {
-        return creativeCenterTopContent(Map.of(), null);
-    }
-
-    /**
      * tiktok-creative-center-videos (GET /tiktok/creative-center/videos).
      *
      * @param params operation parameters
