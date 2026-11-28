@@ -12,7 +12,7 @@ JDK's `java.net.http.HttpClient` with a hand-written JSON parser).
 - **Base URL:** `https://api.crawlora.net/api/v1`
 - **Auth:** API key (`x-api-key`) or JWT (`Authorization`)
 - **JDK:** 17+
-- **SDK source version:** `1.53.2` (5,460 operations). Maven Central currently serves `1.51.0`; `1.53.2` publication is pending the 2026-12-01 quota reset.
+- **SDK source version:** `1.53.3` (5,492 operations). Maven Central currently serves `1.51.0`; `1.53.3` publication is pending the 2026-12-01 quota reset.
 - Operation reference: [`docs/operations.md`](docs/operations.md) · recipes: [`docs/recipes.md`](docs/recipes.md)
 
 ## Install

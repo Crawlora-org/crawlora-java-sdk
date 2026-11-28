@@ -107,6 +107,112 @@ public final class ChessComGroup {
     }
 
     /**
+     * chesscom-country-clubs (GET /chesscom/country/{iso}/clubs).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object chesscomCountryClubs(Map<String, Object> params) {
+        return chesscomCountryClubs(params, null);
+    }
+
+    /**
+     * chesscom-country-clubs (GET /chesscom/country/{iso}/clubs). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object chesscomCountryClubs(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("chesscom-country-clubs", params);
+        return client.request("chesscom-country-clubs", params, options);
+    }
+
+    /**
+     * chesscom-country-players (GET /chesscom/country/{iso}/players).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object chesscomCountryPlayers(Map<String, Object> params) {
+        return chesscomCountryPlayers(params, null);
+    }
+
+    /**
+     * chesscom-country-players (GET /chesscom/country/{iso}/players). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object chesscomCountryPlayers(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("chesscom-country-players", params);
+        return client.request("chesscom-country-players", params, options);
+    }
+
+    /**
+     * chesscom-enums (GET /chesscom/enums).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object chesscomEnums(Map<String, Object> params) {
+        return chesscomEnums(params, null);
+    }
+
+    /**
+     * chesscom-enums (GET /chesscom/enums). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object chesscomEnums(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("chesscom-enums", params);
+        return client.request("chesscom-enums", params, options);
+    }
+
+    /**
+     * chesscom-enums (GET /chesscom/enums). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object chesscomEnums() {
+        return chesscomEnums(Map.of(), null);
+    }
+
+    /**
+     * chesscom-leaderboards (GET /chesscom/leaderboards).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object chesscomLeaderboards(Map<String, Object> params) {
+        return chesscomLeaderboards(params, null);
+    }
+
+    /**
+     * chesscom-leaderboards (GET /chesscom/leaderboards). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object chesscomLeaderboards(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("chesscom-leaderboards", params);
+        return client.request("chesscom-leaderboards", params, options);
+    }
+
+    /**
+     * chesscom-leaderboards (GET /chesscom/leaderboards). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object chesscomLeaderboards() {
+        return chesscomLeaderboards(Map.of(), null);
+    }
+
+    /**
      * chesscom-match-live (GET /chesscom/live-match/{id}).
      *
      * @param params operation parameters
@@ -540,6 +646,59 @@ public final class ChessComGroup {
      */
     public Object chesscomPuzzleRandom() {
         return chesscomPuzzleRandom(Map.of(), null);
+    }
+
+    /**
+     * chesscom-streamers (GET /chesscom/streamers).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object chesscomStreamers(Map<String, Object> params) {
+        return chesscomStreamers(params, null);
+    }
+
+    /**
+     * chesscom-streamers (GET /chesscom/streamers). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object chesscomStreamers(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("chesscom-streamers", params);
+        return client.request("chesscom-streamers", params, options);
+    }
+
+    /**
+     * chesscom-streamers (GET /chesscom/streamers). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object chesscomStreamers() {
+        return chesscomStreamers(Map.of(), null);
+    }
+
+    /**
+     * chesscom-titled (GET /chesscom/titled/{title}).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object chesscomTitled(Map<String, Object> params) {
+        return chesscomTitled(params, null);
+    }
+
+    /**
+     * chesscom-titled (GET /chesscom/titled/{title}). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object chesscomTitled(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("chesscom-titled", params);
+        return client.request("chesscom-titled", params, options);
     }
 
     /**
