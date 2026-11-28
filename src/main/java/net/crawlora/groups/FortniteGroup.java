@@ -63,6 +63,37 @@ public final class FortniteGroup {
     }
 
     /**
+     * fortnite-emergency-notices (GET /fortnite/emergency-notices).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object emergencyNotices(Map<String, Object> params) {
+        return emergencyNotices(params, null);
+    }
+
+    /**
+     * fortnite-emergency-notices (GET /fortnite/emergency-notices). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object emergencyNotices(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("fortnite-emergency-notices", params);
+        return client.request("fortnite-emergency-notices", params, options);
+    }
+
+    /**
+     * fortnite-emergency-notices (GET /fortnite/emergency-notices). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object emergencyNotices() {
+        return emergencyNotices(Map.of(), null);
+    }
+
+    /**
      * fortnite-enums (GET /fortnite/enums).
      *
      * @param params operation parameters
@@ -91,6 +122,59 @@ public final class FortniteGroup {
      */
     public Object enums() {
         return enums(Map.of(), null);
+    }
+
+    /**
+     * fortnite-game-content (GET /fortnite/game-content).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object gameContent(Map<String, Object> params) {
+        return gameContent(params, null);
+    }
+
+    /**
+     * fortnite-game-content (GET /fortnite/game-content). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object gameContent(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("fortnite-game-content", params);
+        return client.request("fortnite-game-content", params, options);
+    }
+
+    /**
+     * fortnite-game-content-keys (GET /fortnite/game-content-keys).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object gameContentKeys(Map<String, Object> params) {
+        return gameContentKeys(params, null);
+    }
+
+    /**
+     * fortnite-game-content-keys (GET /fortnite/game-content-keys). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object gameContentKeys(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("fortnite-game-content-keys", params);
+        return client.request("fortnite-game-content-keys", params, options);
+    }
+
+    /**
+     * fortnite-game-content-keys (GET /fortnite/game-content-keys). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object gameContentKeys() {
+        return gameContentKeys(Map.of(), null);
     }
 
     /**
@@ -263,6 +347,130 @@ public final class FortniteGroup {
      */
     public Object islands() {
         return islands(Map.of(), null);
+    }
+
+    /**
+     * fortnite-news (GET /fortnite/news).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object news(Map<String, Object> params) {
+        return news(params, null);
+    }
+
+    /**
+     * fortnite-news (GET /fortnite/news). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object news(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("fortnite-news", params);
+        return client.request("fortnite-news", params, options);
+    }
+
+    /**
+     * fortnite-news (GET /fortnite/news). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object news() {
+        return news(Map.of(), null);
+    }
+
+    /**
+     * fortnite-playlist-info (GET /fortnite/playlist-info).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object playlistInfo(Map<String, Object> params) {
+        return playlistInfo(params, null);
+    }
+
+    /**
+     * fortnite-playlist-info (GET /fortnite/playlist-info). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object playlistInfo(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("fortnite-playlist-info", params);
+        return client.request("fortnite-playlist-info", params, options);
+    }
+
+    /**
+     * fortnite-playlist-info (GET /fortnite/playlist-info). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object playlistInfo() {
+        return playlistInfo(Map.of(), null);
+    }
+
+    /**
+     * fortnite-shop-sections (GET /fortnite/shop-sections).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object shopSections(Map<String, Object> params) {
+        return shopSections(params, null);
+    }
+
+    /**
+     * fortnite-shop-sections (GET /fortnite/shop-sections). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object shopSections(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("fortnite-shop-sections", params);
+        return client.request("fortnite-shop-sections", params, options);
+    }
+
+    /**
+     * fortnite-shop-sections (GET /fortnite/shop-sections). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object shopSections() {
+        return shopSections(Map.of(), null);
+    }
+
+    /**
+     * fortnite-tournament-info (GET /fortnite/tournament-info).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object tournamentInfo(Map<String, Object> params) {
+        return tournamentInfo(params, null);
+    }
+
+    /**
+     * fortnite-tournament-info (GET /fortnite/tournament-info). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object tournamentInfo(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("fortnite-tournament-info", params);
+        return client.request("fortnite-tournament-info", params, options);
+    }
+
+    /**
+     * fortnite-tournament-info (GET /fortnite/tournament-info). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object tournamentInfo() {
+        return tournamentInfo(Map.of(), null);
     }
 
 }

@@ -248,3 +248,20 @@ Object channel = client.twitch().channel(Map.of("login", "caedrel"));
 Object streams = client.twitch().streams(Map.of("game", "league-of-legends", "limit", 20));
 Object track = client.soundCloud().soundcloudTrack(Map.of("url", "https://soundcloud.com/artist/track-name"));
 ```
+
+## Recipe Search in v1.53.0
+
+Search AllRecipes through the generated client; the full endpoint contract is in [`operations.md`](operations.md).
+
+```java
+Object recipes = client.request("allrecipes-search", Map.of("q", "vegetarian pasta"));
+```
+
+## Racing, Golf, and Tennis in v1.53.0
+
+The current contract includes NASCAR race schedules, PGA Tour player records, MotoGP riders, and WTA player and tournament data. See [`operations.md`](operations.md) for every operation.
+
+```java
+Object tracks = client.request("nascar-tracks", Map.of());
+Object players = client.request("wta-player-search", Map.of("q", "Iga Swiatek"));
+```

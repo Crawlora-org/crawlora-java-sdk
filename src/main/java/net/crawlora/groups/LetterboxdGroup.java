@@ -41,6 +41,28 @@ public final class LetterboxdGroup {
     }
 
     /**
+     * letterboxd-film-members (GET /letterboxd/film/{slug}/members).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object filmMembers(Map<String, Object> params) {
+        return filmMembers(params, null);
+    }
+
+    /**
+     * letterboxd-film-members (GET /letterboxd/film/{slug}/members). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object filmMembers(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("letterboxd-film-members", params);
+        return client.request("letterboxd-film-members", params, options);
+    }
+
+    /**
      * letterboxd-film-rating-histogram (GET /letterboxd/film/{slug}/rating-histogram).
      *
      * @param params operation parameters
@@ -126,6 +148,59 @@ public final class LetterboxdGroup {
     public Object member(Map<String, Object> params, RequestOptions options) {
         OperationGroup.checkParams("letterboxd-member", params);
         return client.request("letterboxd-member", params, options);
+    }
+
+    /**
+     * letterboxd-member-film-activity (GET /letterboxd/member/{username}/film/{slug}/activity).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object memberFilmActivity(Map<String, Object> params) {
+        return memberFilmActivity(params, null);
+    }
+
+    /**
+     * letterboxd-member-film-activity (GET /letterboxd/member/{username}/film/{slug}/activity). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object memberFilmActivity(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("letterboxd-member-film-activity", params);
+        return client.request("letterboxd-member-film-activity", params, options);
+    }
+
+    /**
+     * letterboxd-options (GET /letterboxd/options).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object options(Map<String, Object> params) {
+        return options(params, null);
+    }
+
+    /**
+     * letterboxd-options (GET /letterboxd/options). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object options(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("letterboxd-options", params);
+        return client.request("letterboxd-options", params, options);
+    }
+
+    /**
+     * letterboxd-options (GET /letterboxd/options). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object options() {
+        return options(Map.of(), null);
     }
 
     /**

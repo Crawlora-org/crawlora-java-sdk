@@ -19,6 +19,231 @@ public final class SerebiiGroup {
     }
 
     /**
+     * serebii-abilitydex-ability (GET /serebii/abilitydex/ability).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object abilitydexAbility(Map<String, Object> params) {
+        return abilitydexAbility(params, null);
+    }
+
+    /**
+     * serebii-abilitydex-ability (GET /serebii/abilitydex/ability). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object abilitydexAbility(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("serebii-abilitydex-ability", params);
+        return client.request("serebii-abilitydex-ability", params, options);
+    }
+
+    /**
+     * serebii-abilitydex-ability-list (GET /serebii/abilitydex/ability-list).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object abilitydexAbilityList(Map<String, Object> params) {
+        return abilitydexAbilityList(params, null);
+    }
+
+    /**
+     * serebii-abilitydex-ability-list (GET /serebii/abilitydex/ability-list). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object abilitydexAbilityList(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("serebii-abilitydex-ability-list", params);
+        return client.request("serebii-abilitydex-ability-list", params, options);
+    }
+
+    /**
+     * serebii-abilitydex-ability-list (GET /serebii/abilitydex/ability-list). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object abilitydexAbilityList() {
+        return abilitydexAbilityList(Map.of(), null);
+    }
+
+    /**
+     * serebii-attackdex-move (GET /serebii/attackdex/move).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object attackdexMove(Map<String, Object> params) {
+        return attackdexMove(params, null);
+    }
+
+    /**
+     * serebii-attackdex-move (GET /serebii/attackdex/move). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object attackdexMove(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("serebii-attackdex-move", params);
+        return client.request("serebii-attackdex-move", params, options);
+    }
+
+    /**
+     * serebii-attackdex-move-list (GET /serebii/attackdex/move-list).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object attackdexMoveList(Map<String, Object> params) {
+        return attackdexMoveList(params, null);
+    }
+
+    /**
+     * serebii-attackdex-move-list (GET /serebii/attackdex/move-list). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object attackdexMoveList(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("serebii-attackdex-move-list", params);
+        return client.request("serebii-attackdex-move-list", params, options);
+    }
+
+    /**
+     * serebii-itemdex-item (GET /serebii/itemdex/item).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object itemdexItem(Map<String, Object> params) {
+        return itemdexItem(params, null);
+    }
+
+    /**
+     * serebii-itemdex-item (GET /serebii/itemdex/item). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object itemdexItem(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("serebii-itemdex-item", params);
+        return client.request("serebii-itemdex-item", params, options);
+    }
+
+    /**
+     * serebii-itemdex-item-list (GET /serebii/itemdex/item-list).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object itemdexItemList(Map<String, Object> params) {
+        return itemdexItemList(params, null);
+    }
+
+    /**
+     * serebii-itemdex-item-list (GET /serebii/itemdex/item-list). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object itemdexItemList(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("serebii-itemdex-item-list", params);
+        return client.request("serebii-itemdex-item-list", params, options);
+    }
+
+    /**
+     * serebii-itemdex-item-list (GET /serebii/itemdex/item-list). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object itemdexItemList() {
+        return itemdexItemList(Map.of(), null);
+    }
+
+    /**
+     * serebii-news (GET /serebii/news).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object news(Map<String, Object> params) {
+        return news(params, null);
+    }
+
+    /**
+     * serebii-news (GET /serebii/news). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object news(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("serebii-news", params);
+        return client.request("serebii-news", params, options);
+    }
+
+    /**
+     * serebii-news (GET /serebii/news). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object news() {
+        return news(Map.of(), null);
+    }
+
+    /**
+     * serebii-pokedex-pokemon (GET /serebii/pokedex/pokemon).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object pokedexPokemon(Map<String, Object> params) {
+        return pokedexPokemon(params, null);
+    }
+
+    /**
+     * serebii-pokedex-pokemon (GET /serebii/pokedex/pokemon). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object pokedexPokemon(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("serebii-pokedex-pokemon", params);
+        return client.request("serebii-pokedex-pokemon", params, options);
+    }
+
+    /**
+     * serebii-pokedex-pokemon-list (GET /serebii/pokedex/pokemon-list).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object pokedexPokemonList(Map<String, Object> params) {
+        return pokedexPokemonList(params, null);
+    }
+
+    /**
+     * serebii-pokedex-pokemon-list (GET /serebii/pokedex/pokemon-list). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object pokedexPokemonList(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("serebii-pokedex-pokemon-list", params);
+        return client.request("serebii-pokedex-pokemon-list", params, options);
+    }
+
+    /**
      * serebii-pokemongo-event-detail-community-day (GET /serebii/pokemongo/communityday/{filename}).
      *
      * @param params operation parameters
@@ -297,6 +522,59 @@ public final class SerebiiGroup {
     }
 
     /**
+     * serebii-pokemongo-pokemon (GET /serebii/pokemongo/pokemon).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object pokemongoPokemon(Map<String, Object> params) {
+        return pokemongoPokemon(params, null);
+    }
+
+    /**
+     * serebii-pokemongo-pokemon (GET /serebii/pokemongo/pokemon). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object pokemongoPokemon(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("serebii-pokemongo-pokemon", params);
+        return client.request("serebii-pokemongo-pokemon", params, options);
+    }
+
+    /**
+     * serebii-pokemongo-pokemon-list (GET /serebii/pokemongo/pokemon-list).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object pokemongoPokemonList(Map<String, Object> params) {
+        return pokemongoPokemonList(params, null);
+    }
+
+    /**
+     * serebii-pokemongo-pokemon-list (GET /serebii/pokemongo/pokemon-list). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object pokemongoPokemonList(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("serebii-pokemongo-pokemon-list", params);
+        return client.request("serebii-pokemongo-pokemon-list", params, options);
+    }
+
+    /**
+     * serebii-pokemongo-pokemon-list (GET /serebii/pokemongo/pokemon-list). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object pokemongoPokemonList() {
+        return pokemongoPokemonList(Map.of(), null);
+    }
+
+    /**
      * serebii-pokemongo-raid-bosses (GET /serebii/pokemongo/raid-bosses).
      *
      * @param params operation parameters
@@ -403,6 +681,37 @@ public final class SerebiiGroup {
     }
 
     /**
+     * serebii-pokemongo-team-go-rocket (GET /serebii/pokemongo/team-go-rocket).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object pokemongoTeamGoRocket(Map<String, Object> params) {
+        return pokemongoTeamGoRocket(params, null);
+    }
+
+    /**
+     * serebii-pokemongo-team-go-rocket (GET /serebii/pokemongo/team-go-rocket). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object pokemongoTeamGoRocket(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("serebii-pokemongo-team-go-rocket", params);
+        return client.request("serebii-pokemongo-team-go-rocket", params, options);
+    }
+
+    /**
+     * serebii-pokemongo-team-go-rocket (GET /serebii/pokemongo/team-go-rocket). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object pokemongoTeamGoRocket() {
+        return pokemongoTeamGoRocket(Map.of(), null);
+    }
+
+    /**
      * serebii-pokemongo-event-detail-ticket (GET /serebii/pokemongo/ticketevents/{filename}).
      *
      * @param params operation parameters
@@ -453,6 +762,59 @@ public final class SerebiiGroup {
      */
     public Object pokemongoUnownEvents() {
         return pokemongoUnownEvents(Map.of(), null);
+    }
+
+    /**
+     * serebii-scarletviolet-tera-raid-events (GET /serebii/scarletviolet/tera-raid-events).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object scarletvioletTeraRaidEvents(Map<String, Object> params) {
+        return scarletvioletTeraRaidEvents(params, null);
+    }
+
+    /**
+     * serebii-scarletviolet-tera-raid-events (GET /serebii/scarletviolet/tera-raid-events). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object scarletvioletTeraRaidEvents(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("serebii-scarletviolet-tera-raid-events", params);
+        return client.request("serebii-scarletviolet-tera-raid-events", params, options);
+    }
+
+    /**
+     * serebii-scarletviolet-tera-raid-events (GET /serebii/scarletviolet/tera-raid-events). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object scarletvioletTeraRaidEvents() {
+        return scarletvioletTeraRaidEvents(Map.of(), null);
+    }
+
+    /**
+     * serebii-serial-codes (GET /serebii/serial-codes).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object serialCodes(Map<String, Object> params) {
+        return serialCodes(params, null);
+    }
+
+    /**
+     * serebii-serial-codes (GET /serebii/serial-codes). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object serialCodes(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("serebii-serial-codes", params);
+        return client.request("serebii-serial-codes", params, options);
     }
 
 }

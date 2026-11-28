@@ -226,6 +226,28 @@ public final class SpeedrunComGroup {
     }
 
     /**
+     * speedrun-game-summary (GET /speedrun/games/{id}/summary).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object speedrunGameSummary(Map<String, Object> params) {
+        return speedrunGameSummary(params, null);
+    }
+
+    /**
+     * speedrun-game-summary (GET /speedrun/games/{id}/summary). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object speedrunGameSummary(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("speedrun-game-summary", params);
+        return client.request("speedrun-game-summary", params, options);
+    }
+
+    /**
      * speedrun-variables (GET /speedrun/games/{id}/variables).
      *
      * @param params operation parameters
@@ -492,6 +514,81 @@ public final class SpeedrunComGroup {
     public Object speedrunRun(Map<String, Object> params, RequestOptions options) {
         OperationGroup.checkParams("speedrun-run", params);
         return client.request("speedrun-run", params, options);
+    }
+
+    /**
+     * speedrun-series (GET /speedrun/series).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object speedrunSeries(Map<String, Object> params) {
+        return speedrunSeries(params, null);
+    }
+
+    /**
+     * speedrun-series (GET /speedrun/series). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object speedrunSeries(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("speedrun-series", params);
+        return client.request("speedrun-series", params, options);
+    }
+
+    /**
+     * speedrun-series (GET /speedrun/series). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object speedrunSeries() {
+        return speedrunSeries(Map.of(), null);
+    }
+
+    /**
+     * speedrun-series-detail (GET /speedrun/series/{id}).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object speedrunSeriesDetail(Map<String, Object> params) {
+        return speedrunSeriesDetail(params, null);
+    }
+
+    /**
+     * speedrun-series-detail (GET /speedrun/series/{id}). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object speedrunSeriesDetail(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("speedrun-series-detail", params);
+        return client.request("speedrun-series-detail", params, options);
+    }
+
+    /**
+     * speedrun-series-games (GET /speedrun/series/{id}/games).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object speedrunSeriesGames(Map<String, Object> params) {
+        return speedrunSeriesGames(params, null);
+    }
+
+    /**
+     * speedrun-series-games (GET /speedrun/series/{id}/games). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object speedrunSeriesGames(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("speedrun-series-games", params);
+        return client.request("speedrun-series-games", params, options);
     }
 
 }

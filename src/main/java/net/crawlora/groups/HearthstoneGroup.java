@@ -72,6 +72,37 @@ public final class HearthstoneGroup {
     }
 
     /**
+     * hearthstone-deck (GET /hearthstone/deck).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object deck(Map<String, Object> params) {
+        return deck(params, null);
+    }
+
+    /**
+     * hearthstone-deck (GET /hearthstone/deck). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object deck(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("hearthstone-deck", params);
+        return client.request("hearthstone-deck", params, options);
+    }
+
+    /**
+     * hearthstone-deck (GET /hearthstone/deck). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object deck() {
+        return deck(Map.of(), null);
+    }
+
+    /**
      * hearthstone-filters (GET /hearthstone/filters).
      *
      * @param params operation parameters
@@ -100,6 +131,68 @@ public final class HearthstoneGroup {
      */
     public Object filters() {
         return filters(Map.of(), null);
+    }
+
+    /**
+     * hearthstone-leaderboards (GET /hearthstone/leaderboards).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object leaderboards(Map<String, Object> params) {
+        return leaderboards(params, null);
+    }
+
+    /**
+     * hearthstone-leaderboards (GET /hearthstone/leaderboards). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object leaderboards(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("hearthstone-leaderboards", params);
+        return client.request("hearthstone-leaderboards", params, options);
+    }
+
+    /**
+     * hearthstone-leaderboards (GET /hearthstone/leaderboards). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object leaderboards() {
+        return leaderboards(Map.of(), null);
+    }
+
+    /**
+     * hearthstone-news (GET /hearthstone/news).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object news(Map<String, Object> params) {
+        return news(params, null);
+    }
+
+    /**
+     * hearthstone-news (GET /hearthstone/news). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object news(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("hearthstone-news", params);
+        return client.request("hearthstone-news", params, options);
+    }
+
+    /**
+     * hearthstone-news (GET /hearthstone/news). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object news() {
+        return news(Map.of(), null);
     }
 
 }

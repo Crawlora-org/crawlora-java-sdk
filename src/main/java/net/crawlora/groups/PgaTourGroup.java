@@ -156,6 +156,94 @@ public final class PgaTourGroup {
     }
 
     /**
+     * pgatour-player (GET /pgatour/players/{player_id}).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object pgatourPlayer(Map<String, Object> params) {
+        return pgatourPlayer(params, null);
+    }
+
+    /**
+     * pgatour-player (GET /pgatour/players/{player_id}). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object pgatourPlayer(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("pgatour-player", params);
+        return client.request("pgatour-player", params, options);
+    }
+
+    /**
+     * pgatour-player-career (GET /pgatour/players/{player_id}/career).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object pgatourPlayerCareer(Map<String, Object> params) {
+        return pgatourPlayerCareer(params, null);
+    }
+
+    /**
+     * pgatour-player-career (GET /pgatour/players/{player_id}/career). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object pgatourPlayerCareer(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("pgatour-player-career", params);
+        return client.request("pgatour-player-career", params, options);
+    }
+
+    /**
+     * pgatour-player-results (GET /pgatour/players/{player_id}/results).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object pgatourPlayerResults(Map<String, Object> params) {
+        return pgatourPlayerResults(params, null);
+    }
+
+    /**
+     * pgatour-player-results (GET /pgatour/players/{player_id}/results). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object pgatourPlayerResults(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("pgatour-player-results", params);
+        return client.request("pgatour-player-results", params, options);
+    }
+
+    /**
+     * pgatour-player-stats (GET /pgatour/players/{player_id}/stats).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object pgatourPlayerStats(Map<String, Object> params) {
+        return pgatourPlayerStats(params, null);
+    }
+
+    /**
+     * pgatour-player-stats (GET /pgatour/players/{player_id}/stats). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object pgatourPlayerStats(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("pgatour-player-stats", params);
+        return client.request("pgatour-player-stats", params, options);
+    }
+
+    /**
      * pgatour-schedule (GET /pgatour/schedule).
      *
      * @param params operation parameters
@@ -215,6 +303,72 @@ public final class PgaTourGroup {
      */
     public Object pgatourScheduleSeasons() {
         return pgatourScheduleSeasons(Map.of(), null);
+    }
+
+    /**
+     * pgatour-scorecard (GET /pgatour/scorecard).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object pgatourScorecard(Map<String, Object> params) {
+        return pgatourScorecard(params, null);
+    }
+
+    /**
+     * pgatour-scorecard (GET /pgatour/scorecard). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object pgatourScorecard(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("pgatour-scorecard", params);
+        return client.request("pgatour-scorecard", params, options);
+    }
+
+    /**
+     * pgatour-scorecard-stats (GET /pgatour/scorecard-stats).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object pgatourScorecardStats(Map<String, Object> params) {
+        return pgatourScorecardStats(params, null);
+    }
+
+    /**
+     * pgatour-scorecard-stats (GET /pgatour/scorecard-stats). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object pgatourScorecardStats(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("pgatour-scorecard-stats", params);
+        return client.request("pgatour-scorecard-stats", params, options);
+    }
+
+    /**
+     * pgatour-shot-details (GET /pgatour/shot-details).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object pgatourShotDetails(Map<String, Object> params) {
+        return pgatourShotDetails(params, null);
+    }
+
+    /**
+     * pgatour-shot-details (GET /pgatour/shot-details). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object pgatourShotDetails(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("pgatour-shot-details", params);
+        return client.request("pgatour-shot-details", params, options);
     }
 
     /**

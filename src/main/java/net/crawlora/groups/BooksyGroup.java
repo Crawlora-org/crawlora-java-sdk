@@ -41,6 +41,50 @@ public final class BooksyGroup {
     }
 
     /**
+     * booksy-business-review-photos (GET /booksy/business-review-photos).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object businessReviewPhotos(Map<String, Object> params) {
+        return businessReviewPhotos(params, null);
+    }
+
+    /**
+     * booksy-business-review-photos (GET /booksy/business-review-photos). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object businessReviewPhotos(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("booksy-business-review-photos", params);
+        return client.request("booksy-business-review-photos", params, options);
+    }
+
+    /**
+     * booksy-business-reviews (GET /booksy/business-reviews).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object businessReviews(Map<String, Object> params) {
+        return businessReviews(params, null);
+    }
+
+    /**
+     * booksy-business-reviews (GET /booksy/business-reviews). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object businessReviews(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("booksy-business-reviews", params);
+        return client.request("booksy-business-reviews", params, options);
+    }
+
+    /**
      * booksy-businesses (GET /booksy/businesses).
      *
      * @param params operation parameters

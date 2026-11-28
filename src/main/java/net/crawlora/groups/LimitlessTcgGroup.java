@@ -231,6 +231,112 @@ public final class LimitlessTcgGroup {
     }
 
     /**
+     * limitless-onepiece-card (GET /limitless/onepiece/card).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object limitlessOnepieceCard(Map<String, Object> params) {
+        return limitlessOnepieceCard(params, null);
+    }
+
+    /**
+     * limitless-onepiece-card (GET /limitless/onepiece/card). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object limitlessOnepieceCard(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("limitless-onepiece-card", params);
+        return client.request("limitless-onepiece-card", params, options);
+    }
+
+    /**
+     * limitless-onepiece-cards (GET /limitless/onepiece/cards).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object limitlessOnepieceCards(Map<String, Object> params) {
+        return limitlessOnepieceCards(params, null);
+    }
+
+    /**
+     * limitless-onepiece-cards (GET /limitless/onepiece/cards). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object limitlessOnepieceCards(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("limitless-onepiece-cards", params);
+        return client.request("limitless-onepiece-cards", params, options);
+    }
+
+    /**
+     * limitless-online-metagame (GET /limitless/online/metagame).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object limitlessOnlineMetagame(Map<String, Object> params) {
+        return limitlessOnlineMetagame(params, null);
+    }
+
+    /**
+     * limitless-online-metagame (GET /limitless/online/metagame). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object limitlessOnlineMetagame(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("limitless-online-metagame", params);
+        return client.request("limitless-online-metagame", params, options);
+    }
+
+    /**
+     * limitless-online-metagame (GET /limitless/online/metagame). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object limitlessOnlineMetagame() {
+        return limitlessOnlineMetagame(Map.of(), null);
+    }
+
+    /**
+     * limitless-online-metagame-filters (GET /limitless/online/metagame/filters).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object limitlessOnlineMetagameFilters(Map<String, Object> params) {
+        return limitlessOnlineMetagameFilters(params, null);
+    }
+
+    /**
+     * limitless-online-metagame-filters (GET /limitless/online/metagame/filters). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object limitlessOnlineMetagameFilters(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("limitless-online-metagame-filters", params);
+        return client.request("limitless-online-metagame-filters", params, options);
+    }
+
+    /**
+     * limitless-online-metagame-filters (GET /limitless/online/metagame/filters). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object limitlessOnlineMetagameFilters() {
+        return limitlessOnlineMetagameFilters(Map.of(), null);
+    }
+
+    /**
      * limitless-online-pairings (GET /limitless/online/pairings).
      *
      * @param params operation parameters
@@ -381,6 +487,50 @@ public final class LimitlessTcgGroup {
     }
 
     /**
+     * limitless-pocket-card (GET /limitless/pocket/card).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object limitlessPocketCard(Map<String, Object> params) {
+        return limitlessPocketCard(params, null);
+    }
+
+    /**
+     * limitless-pocket-card (GET /limitless/pocket/card). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object limitlessPocketCard(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("limitless-pocket-card", params);
+        return client.request("limitless-pocket-card", params, options);
+    }
+
+    /**
+     * limitless-pocket-cards (GET /limitless/pocket/cards).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object limitlessPocketCards(Map<String, Object> params) {
+        return limitlessPocketCards(params, null);
+    }
+
+    /**
+     * limitless-pocket-cards (GET /limitless/pocket/cards). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object limitlessPocketCards(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("limitless-pocket-cards", params);
+        return client.request("limitless-pocket-cards", params, options);
+    }
+
+    /**
      * limitless-tournament (GET /limitless/tournament).
      *
      * @param params operation parameters
@@ -400,6 +550,28 @@ public final class LimitlessTcgGroup {
     public Object limitlessTournament(Map<String, Object> params, RequestOptions options) {
         OperationGroup.checkParams("limitless-tournament", params);
         return client.request("limitless-tournament", params, options);
+    }
+
+    /**
+     * limitless-tournament-statistics (GET /limitless/tournament/statistics).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object limitlessTournamentStatistics(Map<String, Object> params) {
+        return limitlessTournamentStatistics(params, null);
+    }
+
+    /**
+     * limitless-tournament-statistics (GET /limitless/tournament/statistics). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object limitlessTournamentStatistics(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("limitless-tournament-statistics", params);
+        return client.request("limitless-tournament-statistics", params, options);
     }
 
     /**

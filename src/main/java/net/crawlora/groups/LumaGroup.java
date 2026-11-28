@@ -138,6 +138,28 @@ public final class LumaGroup {
     }
 
     /**
+     * luma-discover (GET /luma/discover).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object discover(Map<String, Object> params) {
+        return discover(params, null);
+    }
+
+    /**
+     * luma-discover (GET /luma/discover). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object discover(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("luma-discover", params);
+        return client.request("luma-discover", params, options);
+    }
+
+    /**
      * luma-event (GET /luma/event).
      *
      * @param params operation parameters
@@ -223,6 +245,37 @@ public final class LumaGroup {
     public Object placeEvents(Map<String, Object> params, RequestOptions options) {
         OperationGroup.checkParams("luma-place-events", params);
         return client.request("luma-place-events", params, options);
+    }
+
+    /**
+     * luma-places (GET /luma/places).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object places(Map<String, Object> params) {
+        return places(params, null);
+    }
+
+    /**
+     * luma-places (GET /luma/places). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object places(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("luma-places", params);
+        return client.request("luma-places", params, options);
+    }
+
+    /**
+     * luma-places (GET /luma/places). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object places() {
+        return places(Map.of(), null);
     }
 
 }

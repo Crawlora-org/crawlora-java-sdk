@@ -50,6 +50,169 @@ public final class NascarGroup {
     }
 
     /**
+     * nascar-live-points (GET /nascar/live-points).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object livePoints(Map<String, Object> params) {
+        return livePoints(params, null);
+    }
+
+    /**
+     * nascar-live-points (GET /nascar/live-points). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object livePoints(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("nascar-live-points", params);
+        return client.request("nascar-live-points", params, options);
+    }
+
+    /**
+     * nascar-live-points (GET /nascar/live-points). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object livePoints() {
+        return livePoints(Map.of(), null);
+    }
+
+    /**
+     * nascar-lap-averages (GET /nascar/race/{season}/{series}/{race}/lap-averages).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object lapAverages(Map<String, Object> params) {
+        return lapAverages(params, null);
+    }
+
+    /**
+     * nascar-lap-averages (GET /nascar/race/{season}/{series}/{race}/lap-averages). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object lapAverages(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("nascar-lap-averages", params);
+        return client.request("nascar-lap-averages", params, options);
+    }
+
+    /**
+     * nascar-lap-notes (GET /nascar/race/{season}/{series}/{race}/lap-notes).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object lapNotes(Map<String, Object> params) {
+        return lapNotes(params, null);
+    }
+
+    /**
+     * nascar-lap-notes (GET /nascar/race/{season}/{series}/{race}/lap-notes). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object lapNotes(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("nascar-lap-notes", params);
+        return client.request("nascar-lap-notes", params, options);
+    }
+
+    /**
+     * nascar-lap-times (GET /nascar/race/{season}/{series}/{race}/lap-times).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object lapTimes(Map<String, Object> params) {
+        return lapTimes(params, null);
+    }
+
+    /**
+     * nascar-lap-times (GET /nascar/race/{season}/{series}/{race}/lap-times). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object lapTimes(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("nascar-lap-times", params);
+        return client.request("nascar-lap-times", params, options);
+    }
+
+    /**
+     * nascar-race-live-feed (GET /nascar/race/{season}/{series}/{race}/live-feed).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object raceLiveFeed(Map<String, Object> params) {
+        return raceLiveFeed(params, null);
+    }
+
+    /**
+     * nascar-race-live-feed (GET /nascar/race/{season}/{series}/{race}/live-feed). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object raceLiveFeed(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("nascar-race-live-feed", params);
+        return client.request("nascar-race-live-feed", params, options);
+    }
+
+    /**
+     * nascar-loop-data (GET /nascar/race/{season}/{series}/{race}/loop-data).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object loopData(Map<String, Object> params) {
+        return loopData(params, null);
+    }
+
+    /**
+     * nascar-loop-data (GET /nascar/race/{season}/{series}/{race}/loop-data). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object loopData(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("nascar-loop-data", params);
+        return client.request("nascar-loop-data", params, options);
+    }
+
+    /**
+     * nascar-pit-stops (GET /nascar/race/{season}/{series}/{race}/pit-stops).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object pitStops(Map<String, Object> params) {
+        return pitStops(params, null);
+    }
+
+    /**
+     * nascar-pit-stops (GET /nascar/race/{season}/{series}/{race}/pit-stops). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object pitStops(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("nascar-pit-stops", params);
+        return client.request("nascar-pit-stops", params, options);
+    }
+
+    /**
      * nascar-races (GET /nascar/races).
      *
      * @param params operation parameters
@@ -103,6 +266,28 @@ public final class NascarGroup {
     }
 
     /**
+     * nascar-schedule (GET /nascar/schedule/{season}/{series}).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object schedule(Map<String, Object> params) {
+        return schedule(params, null);
+    }
+
+    /**
+     * nascar-schedule (GET /nascar/schedule/{season}/{series}). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object schedule(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("nascar-schedule", params);
+        return client.request("nascar-schedule", params, options);
+    }
+
+    /**
      * nascar-series (GET /nascar/series).
      *
      * @param params operation parameters
@@ -131,6 +316,103 @@ public final class NascarGroup {
      */
     public Object series() {
         return series(Map.of(), null);
+    }
+
+    /**
+     * nascar-driver-standings (GET /nascar/standings/drivers/{series}).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object driverStandings(Map<String, Object> params) {
+        return driverStandings(params, null);
+    }
+
+    /**
+     * nascar-driver-standings (GET /nascar/standings/drivers/{series}). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object driverStandings(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("nascar-driver-standings", params);
+        return client.request("nascar-driver-standings", params, options);
+    }
+
+    /**
+     * nascar-manufacturer-standings (GET /nascar/standings/manufacturers/{season}/{series}).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object manufacturerStandings(Map<String, Object> params) {
+        return manufacturerStandings(params, null);
+    }
+
+    /**
+     * nascar-manufacturer-standings (GET /nascar/standings/manufacturers/{season}/{series}). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object manufacturerStandings(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("nascar-manufacturer-standings", params);
+        return client.request("nascar-manufacturer-standings", params, options);
+    }
+
+    /**
+     * nascar-owner-standings (GET /nascar/standings/owners/{season}/{series}).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object ownerStandings(Map<String, Object> params) {
+        return ownerStandings(params, null);
+    }
+
+    /**
+     * nascar-owner-standings (GET /nascar/standings/owners/{season}/{series}). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object ownerStandings(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("nascar-owner-standings", params);
+        return client.request("nascar-owner-standings", params, options);
+    }
+
+    /**
+     * nascar-tracks (GET /nascar/tracks).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object tracks(Map<String, Object> params) {
+        return tracks(params, null);
+    }
+
+    /**
+     * nascar-tracks (GET /nascar/tracks). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object tracks(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("nascar-tracks", params);
+        return client.request("nascar-tracks", params, options);
+    }
+
+    /**
+     * nascar-tracks (GET /nascar/tracks). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object tracks() {
+        return tracks(Map.of(), null);
     }
 
     /**
