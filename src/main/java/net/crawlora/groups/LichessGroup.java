@@ -19,6 +19,125 @@ public final class LichessGroup {
     }
 
     /**
+     * lichess-broadcast (GET /lichess/broadcast).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object broadcast(Map<String, Object> params) {
+        return broadcast(params, null);
+    }
+
+    /**
+     * lichess-broadcast (GET /lichess/broadcast). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object broadcast(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("lichess-broadcast", params);
+        return client.request("lichess-broadcast", params, options);
+    }
+
+    /**
+     * lichess-broadcast-round (GET /lichess/broadcast/round).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object broadcastRound(Map<String, Object> params) {
+        return broadcastRound(params, null);
+    }
+
+    /**
+     * lichess-broadcast-round (GET /lichess/broadcast/round). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object broadcastRound(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("lichess-broadcast-round", params);
+        return client.request("lichess-broadcast-round", params, options);
+    }
+
+    /**
+     * lichess-broadcast-round-pgn (GET /lichess/broadcast/round/pgn).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object broadcastRoundPgn(Map<String, Object> params) {
+        return broadcastRoundPgn(params, null);
+    }
+
+    /**
+     * lichess-broadcast-round-pgn (GET /lichess/broadcast/round/pgn). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object broadcastRoundPgn(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("lichess-broadcast-round-pgn", params);
+        return client.request("lichess-broadcast-round-pgn", params, options);
+    }
+
+    /**
+     * lichess-broadcasts-search (GET /lichess/broadcasts/search).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object broadcastsSearch(Map<String, Object> params) {
+        return broadcastsSearch(params, null);
+    }
+
+    /**
+     * lichess-broadcasts-search (GET /lichess/broadcasts/search). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object broadcastsSearch(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("lichess-broadcasts-search", params);
+        return client.request("lichess-broadcasts-search", params, options);
+    }
+
+    /**
+     * lichess-broadcasts-top (GET /lichess/broadcasts/top).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object broadcastsTop(Map<String, Object> params) {
+        return broadcastsTop(params, null);
+    }
+
+    /**
+     * lichess-broadcasts-top (GET /lichess/broadcasts/top). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object broadcastsTop(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("lichess-broadcasts-top", params);
+        return client.request("lichess-broadcasts-top", params, options);
+    }
+
+    /**
+     * lichess-broadcasts-top (GET /lichess/broadcasts/top). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object broadcastsTop() {
+        return broadcastsTop(Map.of(), null);
+    }
+
+    /**
      * lichess-cloud-eval (GET /lichess/cloud-eval).
      *
      * @param params operation parameters
@@ -38,6 +157,28 @@ public final class LichessGroup {
     public Object cloudEval(Map<String, Object> params, RequestOptions options) {
         OperationGroup.checkParams("lichess-cloud-eval", params);
         return client.request("lichess-cloud-eval", params, options);
+    }
+
+    /**
+     * lichess-crosstable (GET /lichess/crosstable).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object crosstable(Map<String, Object> params) {
+        return crosstable(params, null);
+    }
+
+    /**
+     * lichess-crosstable (GET /lichess/crosstable). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object crosstable(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("lichess-crosstable", params);
+        return client.request("lichess-crosstable", params, options);
     }
 
     /**
@@ -69,6 +210,134 @@ public final class LichessGroup {
      */
     public Object enums() {
         return enums(Map.of(), null);
+    }
+
+    /**
+     * lichess-fide-player (GET /lichess/fide/player).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object fidePlayer(Map<String, Object> params) {
+        return fidePlayer(params, null);
+    }
+
+    /**
+     * lichess-fide-player (GET /lichess/fide/player). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object fidePlayer(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("lichess-fide-player", params);
+        return client.request("lichess-fide-player", params, options);
+    }
+
+    /**
+     * lichess-fide-search (GET /lichess/fide/search).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object fideSearch(Map<String, Object> params) {
+        return fideSearch(params, null);
+    }
+
+    /**
+     * lichess-fide-search (GET /lichess/fide/search). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object fideSearch(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("lichess-fide-search", params);
+        return client.request("lichess-fide-search", params, options);
+    }
+
+    /**
+     * lichess-leaderboard (GET /lichess/leaderboard).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object leaderboard(Map<String, Object> params) {
+        return leaderboard(params, null);
+    }
+
+    /**
+     * lichess-leaderboard (GET /lichess/leaderboard). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object leaderboard(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("lichess-leaderboard", params);
+        return client.request("lichess-leaderboard", params, options);
+    }
+
+    /**
+     * lichess-leaderboards (GET /lichess/leaderboards).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object leaderboards(Map<String, Object> params) {
+        return leaderboards(params, null);
+    }
+
+    /**
+     * lichess-leaderboards (GET /lichess/leaderboards). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object leaderboards(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("lichess-leaderboards", params);
+        return client.request("lichess-leaderboards", params, options);
+    }
+
+    /**
+     * lichess-leaderboards (GET /lichess/leaderboards). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object leaderboards() {
+        return leaderboards(Map.of(), null);
+    }
+
+    /**
+     * lichess-opening-masters (GET /lichess/opening-explorer/masters).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object openingMasters(Map<String, Object> params) {
+        return openingMasters(params, null);
+    }
+
+    /**
+     * lichess-opening-masters (GET /lichess/opening-explorer/masters). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object openingMasters(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("lichess-opening-masters", params);
+        return client.request("lichess-opening-masters", params, options);
+    }
+
+    /**
+     * lichess-opening-masters (GET /lichess/opening-explorer/masters). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object openingMasters() {
+        return openingMasters(Map.of(), null);
     }
 
     /**
@@ -262,6 +531,28 @@ public final class LichessGroup {
     }
 
     /**
+     * lichess-swiss (GET /lichess/swiss).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object swiss(Map<String, Object> params) {
+        return swiss(params, null);
+    }
+
+    /**
+     * lichess-swiss (GET /lichess/swiss). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object swiss(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("lichess-swiss", params);
+        return client.request("lichess-swiss", params, options);
+    }
+
+    /**
      * lichess-tablebase (GET /lichess/tablebase).
      *
      * @param params operation parameters
@@ -281,6 +572,253 @@ public final class LichessGroup {
     public Object tablebase(Map<String, Object> params, RequestOptions options) {
         OperationGroup.checkParams("lichess-tablebase", params);
         return client.request("lichess-tablebase", params, options);
+    }
+
+    /**
+     * lichess-team-swiss (GET /lichess/team/swiss).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object teamSwiss(Map<String, Object> params) {
+        return teamSwiss(params, null);
+    }
+
+    /**
+     * lichess-team-swiss (GET /lichess/team/swiss). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object teamSwiss(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("lichess-team-swiss", params);
+        return client.request("lichess-team-swiss", params, options);
+    }
+
+    /**
+     * lichess-teams (GET /lichess/teams).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object teams(Map<String, Object> params) {
+        return teams(params, null);
+    }
+
+    /**
+     * lichess-teams (GET /lichess/teams). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object teams(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("lichess-teams", params);
+        return client.request("lichess-teams", params, options);
+    }
+
+    /**
+     * lichess-teams (GET /lichess/teams). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object teams() {
+        return teams(Map.of(), null);
+    }
+
+    /**
+     * lichess-teams-search (GET /lichess/teams/search).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object teamsSearch(Map<String, Object> params) {
+        return teamsSearch(params, null);
+    }
+
+    /**
+     * lichess-teams-search (GET /lichess/teams/search). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object teamsSearch(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("lichess-teams-search", params);
+        return client.request("lichess-teams-search", params, options);
+    }
+
+    /**
+     * lichess-tournament (GET /lichess/tournament).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object tournament(Map<String, Object> params) {
+        return tournament(params, null);
+    }
+
+    /**
+     * lichess-tournament (GET /lichess/tournament). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object tournament(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("lichess-tournament", params);
+        return client.request("lichess-tournament", params, options);
+    }
+
+    /**
+     * lichess-tournament-results (GET /lichess/tournament/results).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object tournamentResults(Map<String, Object> params) {
+        return tournamentResults(params, null);
+    }
+
+    /**
+     * lichess-tournament-results (GET /lichess/tournament/results). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object tournamentResults(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("lichess-tournament-results", params);
+        return client.request("lichess-tournament-results", params, options);
+    }
+
+    /**
+     * lichess-tournaments (GET /lichess/tournaments).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object tournaments(Map<String, Object> params) {
+        return tournaments(params, null);
+    }
+
+    /**
+     * lichess-tournaments (GET /lichess/tournaments). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object tournaments(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("lichess-tournaments", params);
+        return client.request("lichess-tournaments", params, options);
+    }
+
+    /**
+     * lichess-tournaments (GET /lichess/tournaments). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object tournaments() {
+        return tournaments(Map.of(), null);
+    }
+
+    /**
+     * lichess-tv-channels (GET /lichess/tv/channels).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object tvChannels(Map<String, Object> params) {
+        return tvChannels(params, null);
+    }
+
+    /**
+     * lichess-tv-channels (GET /lichess/tv/channels). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object tvChannels(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("lichess-tv-channels", params);
+        return client.request("lichess-tv-channels", params, options);
+    }
+
+    /**
+     * lichess-tv-channels (GET /lichess/tv/channels). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object tvChannels() {
+        return tvChannels(Map.of(), null);
+    }
+
+    /**
+     * lichess-user (GET /lichess/user).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object user(Map<String, Object> params) {
+        return user(params, null);
+    }
+
+    /**
+     * lichess-user (GET /lichess/user). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object user(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("lichess-user", params);
+        return client.request("lichess-user", params, options);
+    }
+
+    /**
+     * lichess-user-perf (GET /lichess/user/perf).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object userPerf(Map<String, Object> params) {
+        return userPerf(params, null);
+    }
+
+    /**
+     * lichess-user-perf (GET /lichess/user/perf). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object userPerf(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("lichess-user-perf", params);
+        return client.request("lichess-user-perf", params, options);
+    }
+
+    /**
+     * lichess-user-rating-history (GET /lichess/user/rating-history).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object userRatingHistory(Map<String, Object> params) {
+        return userRatingHistory(params, null);
+    }
+
+    /**
+     * lichess-user-rating-history (GET /lichess/user/rating-history). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object userRatingHistory(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("lichess-user-rating-history", params);
+        return client.request("lichess-user-rating-history", params, options);
     }
 
     /**

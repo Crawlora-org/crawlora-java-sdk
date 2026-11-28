@@ -4147,6 +4147,14 @@ public abstract class ClientGroups {
     }
 
     /**
+     * Typed accessor for the "ufc" operation group.
+     * @return a new {@link UfcGroup} bound to this client
+     */
+    public UfcGroup ufc() {
+        return new UfcGroup((CrawloraClient) this);
+    }
+
+    /**
      * Typed accessor for the "ufcstats" operation group.
      * @return a new {@link UfcstatsGroup} bound to this client
      */
