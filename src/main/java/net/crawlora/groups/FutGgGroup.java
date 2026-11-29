@@ -81,6 +81,68 @@ public final class FutGgGroup {
     }
 
     /**
+     * futgg-fc27-cheapest-by-rating (GET /futgg/fc27/cheapest-by-rating).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object futggFc27CheapestByRating(Map<String, Object> params) {
+        return futggFc27CheapestByRating(params, null);
+    }
+
+    /**
+     * futgg-fc27-cheapest-by-rating (GET /futgg/fc27/cheapest-by-rating). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object futggFc27CheapestByRating(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("futgg-fc27-cheapest-by-rating", params);
+        return client.request("futgg-fc27-cheapest-by-rating", params, options);
+    }
+
+    /**
+     * futgg-fc27-cheapest-by-rating (GET /futgg/fc27/cheapest-by-rating). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object futggFc27CheapestByRating() {
+        return futggFc27CheapestByRating(Map.of(), null);
+    }
+
+    /**
+     * futgg-fc27-cheapest-price-per-rating (GET /futgg/fc27/cheapest-price-per-rating).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object futggFc27CheapestPricePerRating(Map<String, Object> params) {
+        return futggFc27CheapestPricePerRating(params, null);
+    }
+
+    /**
+     * futgg-fc27-cheapest-price-per-rating (GET /futgg/fc27/cheapest-price-per-rating). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object futggFc27CheapestPricePerRating(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("futgg-fc27-cheapest-price-per-rating", params);
+        return client.request("futgg-fc27-cheapest-price-per-rating", params, options);
+    }
+
+    /**
+     * futgg-fc27-cheapest-price-per-rating (GET /futgg/fc27/cheapest-price-per-rating). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object futggFc27CheapestPricePerRating() {
+        return futggFc27CheapestPricePerRating(Map.of(), null);
+    }
+
+    /**
      * futgg-fc27-chemistry-style-roles (GET /futgg/fc27/chemistry-style-roles).
      *
      * @param params operation parameters
@@ -666,6 +728,68 @@ public final class FutGgGroup {
      */
     public Object futggFc27Prices() {
         return futggFc27Prices(Map.of(), null);
+    }
+
+    /**
+     * futgg-fc27-recent-changes (GET /futgg/fc27/recent-changes).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object futggFc27RecentChanges(Map<String, Object> params) {
+        return futggFc27RecentChanges(params, null);
+    }
+
+    /**
+     * futgg-fc27-recent-changes (GET /futgg/fc27/recent-changes). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object futggFc27RecentChanges(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("futgg-fc27-recent-changes", params);
+        return client.request("futgg-fc27-recent-changes", params, options);
+    }
+
+    /**
+     * futgg-fc27-recent-changes (GET /futgg/fc27/recent-changes). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object futggFc27RecentChanges() {
+        return futggFc27RecentChanges(Map.of(), null);
+    }
+
+    /**
+     * futgg-fc27-rush (GET /futgg/fc27/rush).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object futggFc27Rush(Map<String, Object> params) {
+        return futggFc27Rush(params, null);
+    }
+
+    /**
+     * futgg-fc27-rush (GET /futgg/fc27/rush). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object futggFc27Rush(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("futgg-fc27-rush", params);
+        return client.request("futgg-fc27-rush", params, options);
+    }
+
+    /**
+     * futgg-fc27-rush (GET /futgg/fc27/rush). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object futggFc27Rush() {
+        return futggFc27Rush(Map.of(), null);
     }
 
     /**

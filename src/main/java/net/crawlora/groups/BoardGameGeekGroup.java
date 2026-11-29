@@ -19,6 +19,112 @@ public final class BoardGameGeekGroup {
     }
 
     /**
+     * boardgamegeek-blog (GET /boardgamegeek/blog/{id}).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object boardgamegeekBlog(Map<String, Object> params) {
+        return boardgamegeekBlog(params, null);
+    }
+
+    /**
+     * boardgamegeek-blog (GET /boardgamegeek/blog/{id}). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object boardgamegeekBlog(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("boardgamegeek-blog", params);
+        return client.request("boardgamegeek-blog", params, options);
+    }
+
+    /**
+     * boardgamegeek-blogpost (GET /boardgamegeek/blogpost/{id}).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object boardgamegeekBlogpost(Map<String, Object> params) {
+        return boardgamegeekBlogpost(params, null);
+    }
+
+    /**
+     * boardgamegeek-blogpost (GET /boardgamegeek/blogpost/{id}). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object boardgamegeekBlogpost(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("boardgamegeek-blogpost", params);
+        return client.request("boardgamegeek-blogpost", params, options);
+    }
+
+    /**
+     * boardgamegeek-blogposts (GET /boardgamegeek/blogposts).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object boardgamegeekBlogposts(Map<String, Object> params) {
+        return boardgamegeekBlogposts(params, null);
+    }
+
+    /**
+     * boardgamegeek-blogposts (GET /boardgamegeek/blogposts). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object boardgamegeekBlogposts(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("boardgamegeek-blogposts", params);
+        return client.request("boardgamegeek-blogposts", params, options);
+    }
+
+    /**
+     * boardgamegeek-blogposts (GET /boardgamegeek/blogposts). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object boardgamegeekBlogposts() {
+        return boardgamegeekBlogposts(Map.of(), null);
+    }
+
+    /**
+     * boardgamegeek-blogs (GET /boardgamegeek/blogs).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object boardgamegeekBlogs(Map<String, Object> params) {
+        return boardgamegeekBlogs(params, null);
+    }
+
+    /**
+     * boardgamegeek-blogs (GET /boardgamegeek/blogs). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object boardgamegeekBlogs(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("boardgamegeek-blogs", params);
+        return client.request("boardgamegeek-blogs", params, options);
+    }
+
+    /**
+     * boardgamegeek-blogs (GET /boardgamegeek/blogs). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object boardgamegeekBlogs() {
+        return boardgamegeekBlogs(Map.of(), null);
+    }
+
+    /**
      * boardgamegeek-cardsets (GET /boardgamegeek/cardsets/{id}).
      *
      * @param params operation parameters

@@ -218,6 +218,37 @@ public final class KlookGroup {
     }
 
     /**
+     * klook-cities (GET /klook/cities).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object cities(Map<String, Object> params) {
+        return cities(params, null);
+    }
+
+    /**
+     * klook-cities (GET /klook/cities). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object cities(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("klook-cities", params);
+        return client.request("klook-cities", params, options);
+    }
+
+    /**
+     * klook-cities (GET /klook/cities). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object cities() {
+        return cities(Map.of(), null);
+    }
+
+    /**
      * klook-destinations (GET /klook/destinations).
      *
      * @param params operation parameters
