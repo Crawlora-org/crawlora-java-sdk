@@ -226,6 +226,28 @@ public final class MaxPrepsGroup {
     }
 
     /**
+     * maxpreps-season-brackets (GET /maxpreps/season-brackets).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object maxprepsSeasonBrackets(Map<String, Object> params) {
+        return maxprepsSeasonBrackets(params, null);
+    }
+
+    /**
+     * maxpreps-season-brackets (GET /maxpreps/season-brackets). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object maxprepsSeasonBrackets(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("maxpreps-season-brackets", params);
+        return client.request("maxpreps-season-brackets", params, options);
+    }
+
+    /**
      * maxpreps-season-navigation (GET /maxpreps/season-navigation).
      *
      * @param params operation parameters
@@ -439,6 +461,50 @@ public final class MaxPrepsGroup {
     public Object maxprepsTeamSchedule(Map<String, Object> params, RequestOptions options) {
         OperationGroup.checkParams("maxpreps-team-schedule", params);
         return client.request("maxpreps-team-schedule", params, options);
+    }
+
+    /**
+     * maxpreps-team-season-game-stats (GET /maxpreps/team-season-game-stats).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object maxprepsTeamSeasonGameStats(Map<String, Object> params) {
+        return maxprepsTeamSeasonGameStats(params, null);
+    }
+
+    /**
+     * maxpreps-team-season-game-stats (GET /maxpreps/team-season-game-stats). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object maxprepsTeamSeasonGameStats(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("maxpreps-team-season-game-stats", params);
+        return client.request("maxpreps-team-season-game-stats", params, options);
+    }
+
+    /**
+     * maxpreps-team-season-stats (GET /maxpreps/team-season-stats).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object maxprepsTeamSeasonStats(Map<String, Object> params) {
+        return maxprepsTeamSeasonStats(params, null);
+    }
+
+    /**
+     * maxpreps-team-season-stats (GET /maxpreps/team-season-stats). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object maxprepsTeamSeasonStats(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("maxpreps-team-season-stats", params);
+        return client.request("maxpreps-team-season-stats", params, options);
     }
 
     /**

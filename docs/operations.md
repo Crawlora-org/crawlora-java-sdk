@@ -2,7 +2,7 @@
 
 Generated from `openapi/public.json`. Deprecated, admin, and internal operations are excluded from this SDK contract.
 
-Total operations: `5608`
+Total operations: `5611`
 
 | Group | SDK method | Operation ID | HTTP | Params | Auth | Response | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2804,6 +2804,7 @@ Total operations: `5608`
 | maxPreps | `maxPreps.maxprepsSchoolSeasons` | `maxpreps-school-seasons` | `GET /maxpreps/school-seasons` | `schoolId` (query String required) | `ApiKeyAuth` | `MaxPrepsMaxprepsSchoolSeasonsResponse` |  |
 | maxPreps | `maxPreps.maxprepsSchoolZipSearch` | `maxpreps-school-zip-search` | `GET /maxpreps/school-zip-search` | `zipCode` (query String required)<br>`searchText` (query String)<br>`maxDistance` (query Integer)<br>`allSeasonId` (query String)<br>`sportSeasonId` (query String)<br>`searchByState` (query Boolean)<br>`searchCity` (query String)<br>`includeDeleted` (query Boolean)<br>`historicalOnly` (query Boolean)<br>`publishedOnly` (query Boolean)<br>`startFrom` (query Integer) | `ApiKeyAuth` | `MaxPrepsMaxprepsSchoolZipSearchResponse` |  |
 | maxPreps | `maxPreps.maxprepsScoreboard` | `maxpreps-scoreboard` | `GET /maxpreps/scoreboard` | `context` (query String required)<br>`id` (query String)<br>`genderSport` (query String required)<br>`level` (query String required)<br>`excludeTbaDate` (query Boolean)<br>`nationalTeamCount` (query Integer) | `ApiKeyAuth` | `MaxPrepsMaxprepsScoreboardResponse` |  |
+| maxPreps | `maxPreps.maxprepsSeasonBrackets` | `maxpreps-season-brackets` | `GET /maxpreps/season-brackets` | `stateCode` (query String required)<br>`sportSeasonId` (query String required) | `ApiKeyAuth` | `MaxPrepsMaxprepsSeasonBracketsResponse` |  |
 | maxPreps | `maxPreps.maxprepsSeasonNavigation` | `maxpreps-season-navigation` | `GET /maxpreps/season-navigation` | `allSeasonId` (query String required)<br>`season` (query String) | `ApiKeyAuth` | `MaxPrepsMaxprepsSeasonNavigationResponse` |  |
 | maxPreps | `maxPreps.maxprepsSports` | `maxpreps-sports` | `GET /maxpreps/sports` | none | `ApiKeyAuth` | `MaxPrepsMaxprepsSportsResponse` |  |
 | maxPreps | `maxPreps.maxprepsStates` | `maxpreps-states` | `GET /maxpreps/states` | none | `ApiKeyAuth` | `MaxPrepsMaxprepsStatesResponse` |  |
@@ -2813,6 +2814,8 @@ Total operations: `5608`
 | maxPreps | `maxPreps.maxprepsTeamRankings` | `maxpreps-team-rankings` | `GET /maxpreps/team-rankings` | `type` (query String required)<br>`allSeasonId` (query String required)<br>`sportSeasonId` (query String required)<br>`stateCode` (query String)<br>`sectionId` (query String)<br>`count` (query Integer)<br>`teamSize` (query Integer)<br>`page` (query Integer) | `ApiKeyAuth` | `MaxPrepsMaxprepsTeamRankingsResponse` |  |
 | maxPreps | `maxPreps.maxprepsTeamRosterSummary` | `maxpreps-team-roster-summary` | `GET /maxpreps/team-roster-summary` | `teamId` (query String required)<br>`sportSeasonId` (query String required) | `ApiKeyAuth` | `MaxPrepsMaxprepsTeamRosterSummaryResponse` |  |
 | maxPreps | `maxPreps.maxprepsTeamSchedule` | `maxpreps-team-schedule` | `GET /maxpreps/team-schedule` | `teamId` (query String required)<br>`sportSeasonId` (query String required) | `ApiKeyAuth` | `MaxPrepsMaxprepsTeamScheduleResponse` |  |
+| maxPreps | `maxPreps.maxprepsTeamSeasonGameStats` | `maxpreps-team-season-game-stats` | `GET /maxpreps/team-season-game-stats` | `teamId` (query String required)<br>`sportSeasonId` (query String required) | `ApiKeyAuth` | `MaxPrepsMaxprepsTeamSeasonGameStatsResponse` |  |
+| maxPreps | `maxPreps.maxprepsTeamSeasonStats` | `maxpreps-team-season-stats` | `GET /maxpreps/team-season-stats` | `teamId` (query String required)<br>`sportSeasonId` (query String required) | `ApiKeyAuth` | `MaxPrepsMaxprepsTeamSeasonStatsResponse` |  |
 | maxPreps | `maxPreps.maxprepsTeamStatLeaders` | `maxpreps-team-stat-leaders` | `GET /maxpreps/team-stat-leaders` | `teamId` (query String required)<br>`sportSeasonId` (query String required) | `ApiKeyAuth` | `MaxPrepsMaxprepsTeamStatLeadersResponse` |  |
 | maxPreps | `maxPreps.maxprepsTournamentSports` | `maxpreps-tournament-sports` | `GET /maxpreps/tournament-sports` | `stateCode` (query String) | `ApiKeyAuth` | `MaxPrepsMaxprepsTournamentSportsResponse` |  |
 | mcDonalds | `mcDonalds.mcdonaldsCategories` | `mcdonalds-categories` | `GET /mcdonalds/categories` | `country` (query String) | `ApiKeyAuth` | `McDonaldsMcdonaldsCategoriesResponse` |  |
