@@ -85,6 +85,28 @@ public final class MtggoldfishGroup {
     }
 
     /**
+     * mtggoldfish-card-decks (GET /mtggoldfish/card-decks).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object cardDecks(Map<String, Object> params) {
+        return cardDecks(params, null);
+    }
+
+    /**
+     * mtggoldfish-card-decks (GET /mtggoldfish/card-decks). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object cardDecks(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("mtggoldfish-card-decks", params);
+        return client.request("mtggoldfish-card-decks", params, options);
+    }
+
+    /**
      * mtggoldfish-deck (GET /mtggoldfish/deck).
      *
      * @param params operation parameters

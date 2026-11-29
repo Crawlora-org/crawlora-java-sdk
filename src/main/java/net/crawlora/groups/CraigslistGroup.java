@@ -169,6 +169,59 @@ public final class CraigslistGroup {
     }
 
     /**
+     * craigslist-new-postings (GET /craigslist/new-postings).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object newPostings(Map<String, Object> params) {
+        return newPostings(params, null);
+    }
+
+    /**
+     * craigslist-new-postings (GET /craigslist/new-postings). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object newPostings(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("craigslist-new-postings", params);
+        return client.request("craigslist-new-postings", params, options);
+    }
+
+    /**
+     * craigslist-new-postings-index (GET /craigslist/new-postings/index).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object newPostingsIndex(Map<String, Object> params) {
+        return newPostingsIndex(params, null);
+    }
+
+    /**
+     * craigslist-new-postings-index (GET /craigslist/new-postings/index). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object newPostingsIndex(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("craigslist-new-postings-index", params);
+        return client.request("craigslist-new-postings-index", params, options);
+    }
+
+    /**
+     * craigslist-new-postings-index (GET /craigslist/new-postings/index). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object newPostingsIndex() {
+        return newPostingsIndex(Map.of(), null);
+    }
+
+    /**
      * craigslist-posting (GET /craigslist/posting).
      *
      * @param params operation parameters

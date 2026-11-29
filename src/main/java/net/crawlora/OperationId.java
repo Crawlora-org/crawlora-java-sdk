@@ -699,6 +699,7 @@ public final class OperationId {
     public static final String COPART_LOT_IMAGES = "copart-lot-images";
     public static final String COPART_SEARCH = "copart-search";
     public static final String COPART_SUGGEST = "copart-suggest";
+    public static final String COPART_TODAYS_AUCTIONS = "copart-todays-auctions";
     public static final String COSTCO_CATEGORIES = "costco-categories";
     public static final String COSTCO_PRODUCT = "costco-product";
     public static final String COSTCO_PRODUCT_AVAILABILITY = "costco-product-availability";
@@ -735,12 +736,15 @@ public final class OperationId {
     public static final String COURTYARD_RECENT_PULLS = "courtyard-recent-pulls";
     public static final String COURTYARD_RECENTLY_LISTED = "courtyard-recently-listed";
     public static final String COURTYARD_TRANSACTION = "courtyard-transaction";
+    public static final String COURTYARD_USER = "courtyard-user";
     public static final String CRAIGSLIST_AREAS = "craigslist-areas";
     public static final String CRAIGSLIST_CATEGORIES = "craigslist-categories";
     public static final String CRAIGSLIST_CATEGORY_COUNTS = "craigslist-category-counts";
     public static final String CRAIGSLIST_CATEGORY_FILTERS = "craigslist-category-filters";
     public static final String CRAIGSLIST_LIKELY_CATEGORIES = "craigslist-likely-categories";
     public static final String CRAIGSLIST_LOCATIONS = "craigslist-locations";
+    public static final String CRAIGSLIST_NEW_POSTINGS = "craigslist-new-postings";
+    public static final String CRAIGSLIST_NEW_POSTINGS_INDEX = "craigslist-new-postings-index";
     public static final String CRAIGSLIST_POSTING = "craigslist-posting";
     public static final String CRAIGSLIST_SEARCH = "craigslist-search";
     public static final String CRAIGSLIST_SUGGEST = "craigslist-suggest";
@@ -2930,6 +2934,7 @@ public final class OperationId {
     public static final String MTGGOLDFISH_ARCHETYPE = "mtggoldfish-archetype";
     public static final String MTGGOLDFISH_AUTOCOMPLETE = "mtggoldfish-autocomplete";
     public static final String MTGGOLDFISH_CARD = "mtggoldfish-card";
+    public static final String MTGGOLDFISH_CARD_DECKS = "mtggoldfish-card-decks";
     public static final String MTGGOLDFISH_DECK = "mtggoldfish-deck";
     public static final String MTGGOLDFISH_DECK_SEARCH = "mtggoldfish-deck-search";
     public static final String MTGGOLDFISH_FILTERS = "mtggoldfish-filters";
@@ -4218,6 +4223,7 @@ public final class OperationId {
     public static final String SNKRDUNK_BRANDS = "snkrdunk-brands";
     public static final String SNKRDUNK_CATEGORIES = "snkrdunk-categories";
     public static final String SNKRDUNK_FILTERS = "snkrdunk-filters";
+    public static final String SNKRDUNK_MARKET = "snkrdunk-market";
     public static final String SNKRDUNK_PRICE_CHART = "snkrdunk-price-chart";
     public static final String SNKRDUNK_PRODUCT = "snkrdunk-product";
     public static final String SNKRDUNK_PRODUCT_LISTINGS = "snkrdunk-product-listings";

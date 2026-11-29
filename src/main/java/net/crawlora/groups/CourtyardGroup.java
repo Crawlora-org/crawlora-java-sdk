@@ -702,4 +702,26 @@ public final class CourtyardGroup {
         return recentPulls(Map.of(), null);
     }
 
+    /**
+     * courtyard-user (GET /courtyard/user).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object user(Map<String, Object> params) {
+        return user(params, null);
+    }
+
+    /**
+     * courtyard-user (GET /courtyard/user). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object user(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("courtyard-user", params);
+        return client.request("courtyard-user", params, options);
+    }
+
 }
