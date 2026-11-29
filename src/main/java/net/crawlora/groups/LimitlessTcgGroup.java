@@ -41,6 +41,28 @@ public final class LimitlessTcgGroup {
     }
 
     /**
+     * limitless-card-page (GET /limitless/card/page).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object limitlessCardPage(Map<String, Object> params) {
+        return limitlessCardPage(params, null);
+    }
+
+    /**
+     * limitless-card-page (GET /limitless/card/page). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object limitlessCardPage(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("limitless-card-page", params);
+        return client.request("limitless-card-page", params, options);
+    }
+
+    /**
      * limitless-cards (GET /limitless/cards).
      *
      * @param params operation parameters
@@ -82,6 +104,28 @@ public final class LimitlessTcgGroup {
     public Object limitlessDeck(Map<String, Object> params, RequestOptions options) {
         OperationGroup.checkParams("limitless-deck", params);
         return client.request("limitless-deck", params, options);
+    }
+
+    /**
+     * limitless-deck-cards (GET /limitless/deck/cards).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object limitlessDeckCards(Map<String, Object> params) {
+        return limitlessDeckCards(params, null);
+    }
+
+    /**
+     * limitless-deck-cards (GET /limitless/deck/cards). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object limitlessDeckCards(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("limitless-deck-cards", params);
+        return client.request("limitless-deck-cards", params, options);
     }
 
     /**
@@ -337,6 +381,28 @@ public final class LimitlessTcgGroup {
     }
 
     /**
+     * limitless-online-organizer (GET /limitless/online/organizer).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object limitlessOnlineOrganizer(Map<String, Object> params) {
+        return limitlessOnlineOrganizer(params, null);
+    }
+
+    /**
+     * limitless-online-organizer (GET /limitless/online/organizer). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object limitlessOnlineOrganizer(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("limitless-online-organizer", params);
+        return client.request("limitless-online-organizer", params, options);
+    }
+
+    /**
      * limitless-online-pairings (GET /limitless/online/pairings).
      *
      * @param params operation parameters
@@ -356,6 +422,37 @@ public final class LimitlessTcgGroup {
     public Object limitlessOnlinePairings(Map<String, Object> params, RequestOptions options) {
         OperationGroup.checkParams("limitless-online-pairings", params);
         return client.request("limitless-online-pairings", params, options);
+    }
+
+    /**
+     * limitless-online-schedule (GET /limitless/online/schedule).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object limitlessOnlineSchedule(Map<String, Object> params) {
+        return limitlessOnlineSchedule(params, null);
+    }
+
+    /**
+     * limitless-online-schedule (GET /limitless/online/schedule). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object limitlessOnlineSchedule(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("limitless-online-schedule", params);
+        return client.request("limitless-online-schedule", params, options);
+    }
+
+    /**
+     * limitless-online-schedule (GET /limitless/online/schedule). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object limitlessOnlineSchedule() {
+        return limitlessOnlineSchedule(Map.of(), null);
     }
 
     /**
@@ -550,6 +647,28 @@ public final class LimitlessTcgGroup {
     public Object limitlessTournament(Map<String, Object> params, RequestOptions options) {
         OperationGroup.checkParams("limitless-tournament", params);
         return client.request("limitless-tournament", params, options);
+    }
+
+    /**
+     * limitless-tournament-cards (GET /limitless/tournament/cards).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object limitlessTournamentCards(Map<String, Object> params) {
+        return limitlessTournamentCards(params, null);
+    }
+
+    /**
+     * limitless-tournament-cards (GET /limitless/tournament/cards). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object limitlessTournamentCards(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("limitless-tournament-cards", params);
+        return client.request("limitless-tournament-cards", params, options);
     }
 
     /**

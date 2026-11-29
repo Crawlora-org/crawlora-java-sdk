@@ -72,6 +72,37 @@ public final class DiscordGroup {
     }
 
     /**
+     * discord-app-collections (GET /discord/app-collections).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object appCollections(Map<String, Object> params) {
+        return appCollections(params, null);
+    }
+
+    /**
+     * discord-app-collections (GET /discord/app-collections). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object appCollections(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("discord-app-collections", params);
+        return client.request("discord-app-collections", params, options);
+    }
+
+    /**
+     * discord-app-collections (GET /discord/app-collections). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object appCollections() {
+        return appCollections(Map.of(), null);
+    }
+
+    /**
      * discord-app-rpc (GET /discord/app-rpc).
      *
      * @param params operation parameters
@@ -219,6 +250,50 @@ public final class DiscordGroup {
      */
     public Object servers() {
         return servers(Map.of(), null);
+    }
+
+    /**
+     * discord-template (GET /discord/template).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object template(Map<String, Object> params) {
+        return template(params, null);
+    }
+
+    /**
+     * discord-template (GET /discord/template). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object template(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("discord-template", params);
+        return client.request("discord-template", params, options);
+    }
+
+    /**
+     * discord-widget (GET /discord/widget).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object widget(Map<String, Object> params) {
+        return widget(params, null);
+    }
+
+    /**
+     * discord-widget (GET /discord/widget). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object widget(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("discord-widget", params);
+        return client.request("discord-widget", params, options);
     }
 
 }

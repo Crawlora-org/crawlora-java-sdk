@@ -19,6 +19,28 @@ public final class AllRecipesGroup {
     }
 
     /**
+     * allrecipes-author (GET /allrecipes/author).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object allrecipesAuthor(Map<String, Object> params) {
+        return allrecipesAuthor(params, null);
+    }
+
+    /**
+     * allrecipes-author (GET /allrecipes/author). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object allrecipesAuthor(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("allrecipes-author", params);
+        return client.request("allrecipes-author", params, options);
+    }
+
+    /**
      * allrecipes-categories (GET /allrecipes/categories).
      *
      * @param params operation parameters
@@ -100,6 +122,37 @@ public final class AllRecipesGroup {
     public Object allrecipesRecipe(Map<String, Object> params, RequestOptions options) {
         OperationGroup.checkParams("allrecipes-recipe", params);
         return client.request("allrecipes-recipe", params, options);
+    }
+
+    /**
+     * allrecipes-reviews (GET /allrecipes/reviews).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object allrecipesReviews(Map<String, Object> params) {
+        return allrecipesReviews(params, null);
+    }
+
+    /**
+     * allrecipes-reviews (GET /allrecipes/reviews). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object allrecipesReviews(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("allrecipes-reviews", params);
+        return client.request("allrecipes-reviews", params, options);
+    }
+
+    /**
+     * allrecipes-reviews (GET /allrecipes/reviews). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object allrecipesReviews() {
+        return allrecipesReviews(Map.of(), null);
     }
 
     /**

@@ -297,6 +297,15 @@ public final class SpotHeroGroup {
     }
 
     /**
+     * spothero-events (GET /spothero/events). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object spotheroEvents() {
+        return spotheroEvents(Map.of(), null);
+    }
+
+    /**
      * spothero-events-nearby (GET /spothero/events/nearby).
      *
      * @param params operation parameters
@@ -363,6 +372,50 @@ public final class SpotHeroGroup {
     }
 
     /**
+     * spothero-event-details (GET /spothero/events/{id}/details).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object spotheroEventDetails(Map<String, Object> params) {
+        return spotheroEventDetails(params, null);
+    }
+
+    /**
+     * spothero-event-details (GET /spothero/events/{id}/details). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object spotheroEventDetails(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("spothero-event-details", params);
+        return client.request("spothero-event-details", params, options);
+    }
+
+    /**
+     * spothero-facilities-lookup (GET /spothero/facilities/lookup).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object spotheroFacilitiesLookup(Map<String, Object> params) {
+        return spotheroFacilitiesLookup(params, null);
+    }
+
+    /**
+     * spothero-facilities-lookup (GET /spothero/facilities/lookup). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object spotheroFacilitiesLookup(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("spothero-facilities-lookup", params);
+        return client.request("spothero-facilities-lookup", params, options);
+    }
+
+    /**
      * spothero-facility (GET /spothero/facilities/{id}).
      *
      * @param params operation parameters
@@ -385,6 +438,28 @@ public final class SpotHeroGroup {
     }
 
     /**
+     * spothero-facility-details (GET /spothero/facilities/{id}/details).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object spotheroFacilityDetails(Map<String, Object> params) {
+        return spotheroFacilityDetails(params, null);
+    }
+
+    /**
+     * spothero-facility-details (GET /spothero/facilities/{id}/details). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object spotheroFacilityDetails(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("spothero-facility-details", params);
+        return client.request("spothero-facility-details", params, options);
+    }
+
+    /**
      * spothero-facility-monthly (GET /spothero/facilities/{id}/monthly).
      *
      * @param params operation parameters
@@ -404,6 +479,28 @@ public final class SpotHeroGroup {
     public Object spotheroFacilityMonthly(Map<String, Object> params, RequestOptions options) {
         OperationGroup.checkParams("spothero-facility-monthly", params);
         return client.request("spothero-facility-monthly", params, options);
+    }
+
+    /**
+     * spothero-facility-reviews (GET /spothero/facilities/{id}/reviews).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object spotheroFacilityReviews(Map<String, Object> params) {
+        return spotheroFacilityReviews(params, null);
+    }
+
+    /**
+     * spothero-facility-reviews (GET /spothero/facilities/{id}/reviews). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object spotheroFacilityReviews(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("spothero-facility-reviews", params);
+        return client.request("spothero-facility-reviews", params, options);
     }
 
     /**
@@ -448,6 +545,81 @@ public final class SpotHeroGroup {
     public Object spotheroMonthlySearch(Map<String, Object> params, RequestOptions options) {
         OperationGroup.checkParams("spothero-monthly-search", params);
         return client.request("spothero-monthly-search", params, options);
+    }
+
+    /**
+     * spothero-performers (GET /spothero/performers).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object spotheroPerformers(Map<String, Object> params) {
+        return spotheroPerformers(params, null);
+    }
+
+    /**
+     * spothero-performers (GET /spothero/performers). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object spotheroPerformers(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("spothero-performers", params);
+        return client.request("spothero-performers", params, options);
+    }
+
+    /**
+     * spothero-performers (GET /spothero/performers). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object spotheroPerformers() {
+        return spotheroPerformers(Map.of(), null);
+    }
+
+    /**
+     * spothero-performers-search (GET /spothero/performers/search).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object spotheroPerformersSearch(Map<String, Object> params) {
+        return spotheroPerformersSearch(params, null);
+    }
+
+    /**
+     * spothero-performers-search (GET /spothero/performers/search). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object spotheroPerformersSearch(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("spothero-performers-search", params);
+        return client.request("spothero-performers-search", params, options);
+    }
+
+    /**
+     * spothero-performer (GET /spothero/performers/{id}).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object spotheroPerformer(Map<String, Object> params) {
+        return spotheroPerformer(params, null);
+    }
+
+    /**
+     * spothero-performer (GET /spothero/performers/{id}). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object spotheroPerformer(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("spothero-performer", params);
+        return client.request("spothero-performer", params, options);
     }
 
     /**
