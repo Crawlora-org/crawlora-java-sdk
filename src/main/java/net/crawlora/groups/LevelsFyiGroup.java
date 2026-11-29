@@ -72,6 +72,28 @@ public final class LevelsFyiGroup {
     }
 
     /**
+     * levelsfyi-community-comments (GET /levelsfyi/community-comments).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object levelsfyiCommunityComments(Map<String, Object> params) {
+        return levelsfyiCommunityComments(params, null);
+    }
+
+    /**
+     * levelsfyi-community-comments (GET /levelsfyi/community-comments). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object levelsfyiCommunityComments(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("levelsfyi-community-comments", params);
+        return client.request("levelsfyi-community-comments", params, options);
+    }
+
+    /**
      * levelsfyi-community-feed (GET /levelsfyi/community-feed).
      *
      * @param params operation parameters
@@ -378,6 +400,37 @@ public final class LevelsFyiGroup {
     public Object levelsfyiLocations(Map<String, Object> params, RequestOptions options) {
         OperationGroup.checkParams("levelsfyi-locations", params);
         return client.request("levelsfyi-locations", params, options);
+    }
+
+    /**
+     * levelsfyi-news-stories (GET /levelsfyi/news-stories).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object levelsfyiNewsStories(Map<String, Object> params) {
+        return levelsfyiNewsStories(params, null);
+    }
+
+    /**
+     * levelsfyi-news-stories (GET /levelsfyi/news-stories). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object levelsfyiNewsStories(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("levelsfyi-news-stories", params);
+        return client.request("levelsfyi-news-stories", params, options);
+    }
+
+    /**
+     * levelsfyi-news-stories (GET /levelsfyi/news-stories). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object levelsfyiNewsStories() {
+        return levelsfyiNewsStories(Map.of(), null);
     }
 
     /**

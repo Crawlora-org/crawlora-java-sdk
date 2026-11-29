@@ -614,6 +614,28 @@ public final class MotoGpGroup {
     }
 
     /**
+     * motogp-team (GET /motogp/teams/{id}).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object motogpTeam(Map<String, Object> params) {
+        return motogpTeam(params, null);
+    }
+
+    /**
+     * motogp-team (GET /motogp/teams/{id}). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object motogpTeam(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("motogp-team", params);
+        return client.request("motogp-team", params, options);
+    }
+
+    /**
      * motogp-world-standings (GET /motogp/world-standings).
      *
      * @param params operation parameters

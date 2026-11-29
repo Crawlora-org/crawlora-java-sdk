@@ -15,7 +15,7 @@ public final class Operations {
     private Operations() {}
 
     /** Total number of operations in the contract. */
-    public static final int OPERATION_COUNT = 5548;
+    public static final int OPERATION_COUNT = 5572;
 
     /** Immutable map of operation id to its runtime metadata. */
     public static final Map<String, Operation> OPERATIONS = buildOperations();
@@ -6428,6 +6428,10 @@ public final class Operations {
             new QueryParam("gender", false, "string", List.of("M", "F", "R")),
             new QueryParam("open_now", false, "boolean", List.of()),
             new QueryParam("has_special_offers", false, "boolean", List.of()),
+            new QueryParam("has_online_services", false, "boolean", List.of()),
+            new QueryParam("accept_booksy_pay", false, "boolean", List.of()),
+            new QueryParam("accept_booksy_gift_cards", false, "boolean", List.of()),
+            new QueryParam("has_traveling_services", false, "boolean", List.of()),
             new QueryParam("business_ids", false, "string", List.of())),
             List.of(),
             null,
@@ -25525,15 +25529,36 @@ public final class Operations {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
+        m.put("fresha-landing-pages", new Operation(
+            "fresha-landing-pages",
+            "GET",
+            "/fresha/landing-pages",
+            List.of(),
+            List.of(
+            new QueryParam("kind", true, "string", List.of("city", "business_type_city", "treatment_type_city", "business_type_country", "global_business_type", "global_treatment_type")),
+            new QueryParam("country", false, "string", List.of()),
+            new QueryParam("city", false, "string", List.of()),
+            new QueryParam("business_type", false, "string", List.of()),
+            new QueryParam("treatment_type", false, "string", List.of()),
+            new QueryParam("limit", false, "integer", List.of()),
+            new QueryParam("offset", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
+            List.of()));
         m.put("fresha-landing-venues", new Operation(
             "fresha-landing-venues",
             "GET",
             "/fresha/landing-venues",
             List.of(),
             List.of(
-            new QueryParam("city", true, "string", List.of()),
+            new QueryParam("city", false, "string", List.of()),
             new QueryParam("business_type", false, "string", List.of()),
-            new QueryParam("treatment_type", false, "string", List.of())),
+            new QueryParam("treatment_type", false, "string", List.of()),
+            new QueryParam("district", false, "string", List.of()),
+            new QueryParam("country", false, "string", List.of())),
             List.of(),
             null,
             false,
@@ -26095,6 +26120,9 @@ public final class Operations {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
+    }
+
+    private static void putOperations29(Map<String, Operation> m) {
         m.put("fussballde-team-matches", new Operation(
             "fussballde-team-matches",
             "GET",
@@ -26114,9 +26142,6 @@ public final class Operations {
             List.of("ApiKeyAuth"),
             true,
             List.of()));
-    }
-
-    private static void putOperations29(Map<String, Operation> m) {
         m.put("fussballde-team-squad", new Operation(
             "fussballde-team-squad",
             "GET",
@@ -27033,6 +27058,9 @@ public final class Operations {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
+    }
+
+    private static void putOperations30(Map<String, Operation> m) {
         m.put("gemrate-categories", new Operation(
             "gemrate-categories",
             "GET",
@@ -27045,9 +27073,6 @@ public final class Operations {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-    }
-
-    private static void putOperations30(Map<String, Operation> m) {
         m.put("gemrate-grading-trends", new Operation(
             "gemrate-grading-trends",
             "GET",
@@ -27879,6 +27904,9 @@ public final class Operations {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
+    }
+
+    private static void putOperations31(Map<String, Operation> m) {
         m.put("glovo-store-menu", new Operation(
             "glovo-store-menu",
             "GET",
@@ -27896,9 +27924,6 @@ public final class Operations {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-    }
-
-    private static void putOperations31(Map<String, Operation> m) {
         m.put("glovo-store-products", new Operation(
             "glovo-store-products",
             "GET",
@@ -28718,6 +28743,9 @@ public final class Operations {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
+    }
+
+    private static void putOperations32(Map<String, Operation> m) {
         m.put("google-finance-context", new Operation(
             "google-finance-context",
             "GET",
@@ -28731,9 +28759,6 @@ public final class Operations {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-    }
-
-    private static void putOperations32(Map<String, Operation> m) {
         m.put("google-finance-financials", new Operation(
             "google-finance-financials",
             "GET",
@@ -29561,6 +29586,9 @@ public final class Operations {
             List.of("ApiKeyAuth"),
             true,
             List.of()));
+    }
+
+    private static void putOperations33(Map<String, Operation> m) {
         m.put("gosugamers-player", new Operation(
             "gosugamers-player",
             "GET",
@@ -29575,9 +29603,6 @@ public final class Operations {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-    }
-
-    private static void putOperations33(Map<String, Operation> m) {
         m.put("gosugamers-rankings", new Operation(
             "gosugamers-rankings",
             "GET",
@@ -30469,6 +30494,9 @@ public final class Operations {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
+    }
+
+    private static void putOperations34(Map<String, Operation> m) {
         m.put("guardian-article", new Operation(
             "guardian-article",
             "GET",
@@ -30482,9 +30510,6 @@ public final class Operations {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-    }
-
-    private static void putOperations34(Map<String, Operation> m) {
         m.put("guardian-author", new Operation(
             "guardian-author",
             "GET",
@@ -31348,6 +31373,9 @@ public final class Operations {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
+    }
+
+    private static void putOperations35(Map<String, Operation> m) {
         m.put("hemmings-clubs", new Operation(
             "hemmings-clubs",
             "GET",
@@ -31366,9 +31394,6 @@ public final class Operations {
             List.of("ApiKeyAuth"),
             true,
             List.of()));
-    }
-
-    private static void putOperations35(Map<String, Operation> m) {
         m.put("hemmings-club", new Operation(
             "hemmings-club",
             "GET",
@@ -32006,6 +32031,30 @@ public final class Operations {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
+        m.put("hltv-events-archive", new Operation(
+            "hltv-events-archive",
+            "GET",
+            "/hltv/events-archive",
+            List.of(),
+            List.of(
+            new QueryParam("start_date", false, "string", List.of()),
+            new QueryParam("end_date", false, "string", List.of()),
+            new QueryParam("event_type", false, "array", List.of("MAJOR", "INTLLAN", "REGIONALLAN", "LOCALLAN", "ONLINE", "OTHER")),
+            new QueryParam("game_type", false, "string", List.of("CS16")),
+            new QueryParam("valve_ranked", false, "string", List.of("RANKED", "UNRANKED")),
+            new QueryParam("prize_min", false, "integer", List.of()),
+            new QueryParam("prize_max", false, "integer", List.of()),
+            new QueryParam("team", false, "array", List.of()),
+            new QueryParam("require_all_teams", false, "boolean", List.of()),
+            new QueryParam("player", false, "array", List.of()),
+            new QueryParam("require_all_players", false, "boolean", List.of()),
+            new QueryParam("offset", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
+            List.of()));
         m.put("hltv-match", new Operation(
             "hltv-match",
             "GET",
@@ -32095,6 +32144,11 @@ public final class Operations {
             new QueryParam("offset", false, "integer", List.of()),
             new QueryParam("event", false, "integer", List.of()),
             new QueryParam("team", false, "integer", List.of()),
+            new QueryParam("player", false, "integer", List.of()),
+            new QueryParam("opponent", false, "integer", List.of()),
+            new QueryParam("best_of", false, "integer", List.of("1", "3", "5")),
+            new QueryParam("playoff_match_type", false, "string", List.of("GRAND_FINAL", "PLAYOFFS", "PRE_PLAYOFF")),
+            new QueryParam("valve_ranked", false, "string", List.of("RANKED", "UNRANKED")),
             new QueryParam("map", false, "string", List.of()),
             new QueryParam("stars", false, "integer", List.of("1", "2", "3", "4", "5"))),
             List.of(),
@@ -32241,6 +32295,9 @@ public final class Operations {
             List.of("ApiKeyAuth"),
             true,
             List.of()));
+    }
+
+    private static void putOperations36(Map<String, Operation> m) {
         m.put("hm-search-suggestions", new Operation(
             "hm-search-suggestions",
             "GET",
@@ -32270,9 +32327,6 @@ public final class Operations {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-    }
-
-    private static void putOperations36(Map<String, Operation> m) {
         m.put("hollywoodreporter-article", new Operation(
             "hollywoodreporter-article",
             "GET",
@@ -33081,6 +33135,9 @@ public final class Operations {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
+    }
+
+    private static void putOperations37(Map<String, Operation> m) {
         m.put("imdb-title-company-credits", new Operation(
             "imdb-title-company-credits",
             "GET",
@@ -33110,9 +33167,6 @@ public final class Operations {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-    }
-
-    private static void putOperations37(Map<String, Operation> m) {
         m.put("imdb-title-credits", new Operation(
             "imdb-title-credits",
             "GET",
@@ -33897,6 +33951,9 @@ public final class Operations {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
+    }
+
+    private static void putOperations38(Map<String, Operation> m) {
         m.put("instagram-post", new Operation(
             "instagram-post",
             "GET",
@@ -33921,9 +33978,6 @@ public final class Operations {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-    }
-
-    private static void putOperations38(Map<String, Operation> m) {
         m.put("instagram-reels", new Operation(
             "instagram-reels",
             "GET",
@@ -34691,6 +34745,9 @@ public final class Operations {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
+    }
+
+    private static void putOperations39(Map<String, Operation> m) {
         m.put("jerusalempost-article", new Operation(
             "jerusalempost-article",
             "GET",
@@ -34717,9 +34774,6 @@ public final class Operations {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-    }
-
-    private static void putOperations39(Map<String, Operation> m) {
         m.put("jerusalempost-authors", new Operation(
             "jerusalempost-authors",
             "GET",
@@ -35587,6 +35641,9 @@ public final class Operations {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
+    }
+
+    private static void putOperations40(Map<String, Operation> m) {
         m.put("justwatch-new", new Operation(
             "justwatch-new",
             "GET",
@@ -35620,9 +35677,6 @@ public final class Operations {
             List.of("ApiKeyAuth"),
             true,
             List.of("cursor")));
-    }
-
-    private static void putOperations40(Map<String, Operation> m) {
         m.put("justwatch-provider-titles", new Operation(
             "justwatch-provider-titles",
             "GET",
@@ -36459,6 +36513,9 @@ public final class Operations {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
+    }
+
+    private static void putOperations41(Map<String, Operation> m) {
         m.put("kick-languages", new Operation(
             "kick-languages",
             "GET",
@@ -36488,9 +36545,6 @@ public final class Operations {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-    }
-
-    private static void putOperations41(Map<String, Operation> m) {
         m.put("kick-search-categories", new Operation(
             "kick-search-categories",
             "GET",
@@ -37311,6 +37365,9 @@ public final class Operations {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
+    }
+
+    private static void putOperations42(Map<String, Operation> m) {
         m.put("latimes-article", new Operation(
             "latimes-article",
             "GET",
@@ -37337,9 +37394,6 @@ public final class Operations {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-    }
-
-    private static void putOperations42(Map<String, Operation> m) {
         m.put("latimes-headlines", new Operation(
             "latimes-headlines",
             "GET",
@@ -37640,16 +37694,32 @@ public final class Operations {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
+        m.put("levelsfyi-community-comments", new Operation(
+            "levelsfyi-community-comments",
+            "GET",
+            "/levelsfyi/community-comments",
+            List.of(),
+            List.of(
+            new QueryParam("thread_id", true, "integer", List.of()),
+            new QueryParam("order", false, "string", List.of("DESC", "ASC")),
+            new QueryParam("limit", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
         m.put("levelsfyi-community-feed", new Operation(
             "levelsfyi-community-feed",
             "GET",
             "/levelsfyi/community-feed",
             List.of(),
             List.of(
-            new QueryParam("type", true, "string", List.of("trending", "new")),
+            new QueryParam("type", true, "string", List.of("trending", "new", "relevance", "topOfLastMonth")),
             new QueryParam("community_id", false, "integer", List.of()),
             new QueryParam("search", false, "string", List.of()),
-            new QueryParam("limit", false, "integer", List.of())),
+            new QueryParam("limit", false, "integer", List.of()),
+            new QueryParam("skip_thread_ids", false, "array", List.of())),
             List.of(),
             null,
             false,
@@ -37795,6 +37865,20 @@ public final class Operations {
             false,
             List.of("ApiKeyAuth"),
             false,
+            List.of()));
+        m.put("levelsfyi-news-stories", new Operation(
+            "levelsfyi-news-stories",
+            "GET",
+            "/levelsfyi/news-stories",
+            List.of(),
+            List.of(
+            new QueryParam("limit", false, "integer", List.of()),
+            new QueryParam("offset", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
             List.of()));
         m.put("levelsfyi-salaries", new Operation(
             "levelsfyi-salaries",
@@ -38109,6 +38193,9 @@ public final class Operations {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
+    }
+
+    private static void putOperations43(Map<String, Operation> m) {
         m.put("lichess-leaderboards", new Operation(
             "lichess-leaderboards",
             "GET",
@@ -38171,9 +38258,6 @@ public final class Operations {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-    }
-
-    private static void putOperations43(Map<String, Operation> m) {
         m.put("lichess-puzzle-batch", new Operation(
             "lichess-puzzle-batch",
             "GET",
@@ -39050,6 +39134,9 @@ public final class Operations {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
+    }
+
+    private static void putOperations44(Map<String, Operation> m) {
         m.put("limitless-pocket-cards", new Operation(
             "limitless-pocket-cards",
             "GET",
@@ -39115,9 +39202,6 @@ public final class Operations {
             List.of("ApiKeyAuth"),
             true,
             List.of()));
-    }
-
-    private static void putOperations44(Map<String, Operation> m) {
         m.put("limitless-tournaments-japan", new Operation(
             "limitless-tournaments-japan",
             "GET",
@@ -39989,6 +40073,9 @@ public final class Operations {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
+    }
+
+    private static void putOperations45(Map<String, Operation> m) {
         m.put("lolesports-gpr", new Operation(
             "lolesports-gpr",
             "GET",
@@ -40045,9 +40132,6 @@ public final class Operations {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-    }
-
-    private static void putOperations45(Map<String, Operation> m) {
         m.put("lolesports-schedule", new Operation(
             "lolesports-schedule",
             "GET",
@@ -40349,6 +40433,35 @@ public final class Operations {
             List.of(
             new QueryParam("latitude", false, "number", List.of()),
             new QueryParam("longitude", false, "number", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("luma-user", new Operation(
+            "luma-user",
+            "GET",
+            "/luma/user",
+            List.of(),
+            List.of(
+            new QueryParam("user", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("luma-user-events", new Operation(
+            "luma-user-events",
+            "GET",
+            "/luma/user-events",
+            List.of(),
+            List.of(
+            new QueryParam("user", true, "string", List.of()),
+            new QueryParam("period", false, "string", List.of("future", "past")),
+            new QueryParam("pagination_limit", false, "integer", List.of()),
+            new QueryParam("pagination_cursor", false, "string", List.of())),
             List.of(),
             null,
             false,
@@ -40789,6 +40902,9 @@ public final class Operations {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
+    }
+
+    private static void putOperations46(Map<String, Operation> m) {
         m.put("maxpreps-rankings-groupings", new Operation(
             "maxpreps-rankings-groupings",
             "GET",
@@ -40889,9 +41005,6 @@ public final class Operations {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-    }
-
-    private static void putOperations46(Map<String, Operation> m) {
         m.put("maxpreps-school-seasons", new Operation(
             "maxpreps-school-seasons",
             "GET",
@@ -41642,6 +41755,9 @@ public final class Operations {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
+    }
+
+    private static void putOperations47(Map<String, Operation> m) {
         m.put("metaculus-comments-feed", new Operation(
             "metaculus-comments-feed",
             "GET",
@@ -41719,9 +41835,6 @@ public final class Operations {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-    }
-
-    private static void putOperations47(Map<String, Operation> m) {
         m.put("metaculus-question-options", new Operation(
             "metaculus-question-options",
             "GET",
@@ -42663,6 +42776,9 @@ public final class Operations {
             List.of("ApiKeyAuth"),
             true,
             List.of()));
+    }
+
+    private static void putOperations48(Map<String, Operation> m) {
         m.put("mlb-statcast-catcher-blocking-details", new Operation(
             "mlb-statcast-catcher-blocking-details",
             "GET",
@@ -42819,9 +42935,6 @@ public final class Operations {
             List.of("ApiKeyAuth"),
             true,
             List.of()));
-    }
-
-    private static void putOperations48(Map<String, Operation> m) {
         m.put("mlb-statcast-catcher-throwing-details", new Operation(
             "mlb-statcast-catcher-throwing-details",
             "GET",
@@ -43843,6 +43956,9 @@ public final class Operations {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
+    }
+
+    private static void putOperations49(Map<String, Operation> m) {
         m.put("modrinth-projects", new Operation(
             "modrinth-projects",
             "GET",
@@ -43922,9 +44038,6 @@ public final class Operations {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-    }
-
-    private static void putOperations49(Map<String, Operation> m) {
         m.put("modrinth-forge-updates", new Operation(
             "modrinth-forge-updates",
             "GET",
@@ -44625,6 +44738,9 @@ public final class Operations {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
+    }
+
+    private static void putOperations50(Map<String, Operation> m) {
         m.put("motogp-seasons", new Operation(
             "motogp-seasons",
             "GET",
@@ -44708,16 +44824,25 @@ public final class Operations {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-    }
-
-    private static void putOperations50(Map<String, Operation> m) {
+        m.put("motogp-team", new Operation(
+            "motogp-team",
+            "GET",
+            "/motogp/teams/{id}",
+            List.of("id"),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
         m.put("motogp-world-standings", new Operation(
             "motogp-world-standings",
             "GET",
             "/motogp/world-standings",
             List.of(),
             List.of(
-            new QueryParam("type", true, "string", List.of("team", "constructor")),
+            new QueryParam("type", true, "string", List.of("team", "constructor", "rider")),
             new QueryParam("season_uuid", true, "string", List.of()),
             new QueryParam("category_uuid", true, "string", List.of())),
             List.of(),
@@ -45149,6 +45274,18 @@ public final class Operations {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
+        m.put("nascar-final-driver-standings", new Operation(
+            "nascar-final-driver-standings",
+            "GET",
+            "/nascar/standings/final-drivers/{season}/{series}",
+            List.of("season", "series"),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
         m.put("nascar-manufacturer-standings", new Operation(
             "nascar-manufacturer-standings",
             "GET",
@@ -45405,6 +45542,9 @@ public final class Operations {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
+    }
+
+    private static void putOperations51(Map<String, Operation> m) {
         m.put("nba-box-score", new Operation(
             "nba-box-score",
             "GET",
@@ -45524,9 +45664,6 @@ public final class Operations {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-    }
-
-    private static void putOperations51(Map<String, Operation> m) {
         m.put("nba-box-score-summary", new Operation(
             "nba-box-score-summary",
             "GET",
@@ -45811,10 +45948,10 @@ public final class Operations {
             List.of(),
             List.of(
             new QueryParam("league_id", false, "string", List.of("00")),
-            new QueryParam("stat_category", false, "string", List.of("Points", "Rebounds")),
-            new QueryParam("player_or_team", false, "string", List.of("Team")),
-            new QueryParam("player_scope", false, "string", List.of()),
-            new QueryParam("game_scope", false, "string", List.of("Season"))),
+            new QueryParam("stat_category", false, "string", List.of("Points", "Rebounds", "Assists", "Defense", "Clutch", "Efficiency", "Fast Break", "Scoring Breakdown")),
+            new QueryParam("player_or_team", false, "string", List.of("Team", "Player")),
+            new QueryParam("player_scope", false, "string", List.of("All Players", "Rookies")),
+            new QueryParam("game_scope", false, "string", List.of("Season", "Last 10", "Yesterday"))),
             List.of(),
             null,
             false,
@@ -45830,10 +45967,10 @@ public final class Operations {
             new QueryParam("league_id", false, "string", List.of("00")),
             new QueryParam("season", false, "string", List.of()),
             new QueryParam("season_type", false, "string", List.of("Regular Season")),
-            new QueryParam("game_scope", false, "string", List.of("Season")),
-            new QueryParam("player_scope", false, "string", List.of()),
-            new QueryParam("player_or_team", false, "string", List.of("Player")),
-            new QueryParam("stat_type", false, "string", List.of("Traditional"))),
+            new QueryParam("game_scope", false, "string", List.of("Season", "Last 10", "Yesterday")),
+            new QueryParam("player_scope", false, "string", List.of("All Players", "Rookies")),
+            new QueryParam("player_or_team", false, "string", List.of("Player", "Team")),
+            new QueryParam("stat_type", false, "string", List.of("Traditional", "Advanced", "Tracking"))),
             List.of(),
             null,
             false,
@@ -45952,7 +46089,7 @@ public final class Operations {
             new QueryParam("season_type", false, "string", List.of("Regular Season")),
             new QueryParam("measure_type", false, "string", List.of("Base")),
             new QueryParam("per_mode", false, "string", List.of("PerGame")),
-            new QueryParam("group_quantity", false, "integer", List.of("5"))),
+            new QueryParam("group_quantity", false, "integer", List.of("2", "3", "4", "5"))),
             List.of(),
             null,
             false,
@@ -46057,9 +46194,9 @@ public final class Operations {
             new QueryParam("season_type", false, "string", List.of("Regular Season", "Playoffs", "Pre Season", "All Star")),
             new QueryParam("per_mode", false, "string", List.of("PerGame", "Totals", "Per36", "Per48", "Per100Possessions", "MinutesPer", "PerPossession")),
             new QueryParam("measure_type", false, "string", List.of("Base", "Advanced", "Misc", "Scoring", "Defense", "Opponent")),
-            new QueryParam("clutch_time", false, "string", List.of("Last 5 Minutes")),
-            new QueryParam("ahead_behind", false, "string", List.of("Ahead or Behind")),
-            new QueryParam("point_diff", false, "integer", List.of("5"))),
+            new QueryParam("clutch_time", false, "string", List.of("Last 5 Minutes", "Last 4 Minutes", "Last 3 Minutes", "Last 2 Minutes", "Last 1 Minute", "Last 30 Seconds", "Last 10 Seconds")),
+            new QueryParam("ahead_behind", false, "string", List.of("Ahead or Behind", "Behind or Tied", "Ahead or Tied")),
+            new QueryParam("point_diff", false, "integer", List.of())),
             List.of(),
             null,
             false,
@@ -46274,11 +46411,36 @@ public final class Operations {
             "/nba/player-stats",
             List.of(),
             List.of(
-            new QueryParam("league_id", false, "string", List.of("00")),
+            new QueryParam("league_id", false, "string", List.of("00", "20", "10")),
             new QueryParam("season", false, "string", List.of()),
-            new QueryParam("season_type", false, "string", List.of("Regular Season", "Playoffs", "Pre Season", "All Star")),
-            new QueryParam("measure_type", false, "string", List.of("Base", "Advanced", "Misc", "Scoring", "Defense", "Opponent")),
-            new QueryParam("per_mode", false, "string", List.of("PerGame", "Totals", "Per36", "Per48", "Per100Possessions", "MinutesPer", "PerPossession"))),
+            new QueryParam("season_type", false, "string", List.of("Regular Season", "Playoffs", "Pre Season", "All Star", "PlayIn", "IST")),
+            new QueryParam("measure_type", false, "string", List.of("Base", "Advanced", "Misc", "Scoring", "Defense", "Usage")),
+            new QueryParam("per_mode", false, "string", List.of("PerGame", "Totals", "Per36", "Per48", "Per40", "PerMinute", "Per100Possessions", "Per100Plays", "MinutesPer", "PerPossession")),
+            new QueryParam("location", false, "string", List.of("Home", "Road")),
+            new QueryParam("outcome", false, "string", List.of("W", "L")),
+            new QueryParam("season_segment", false, "string", List.of("Pre All-Star", "Post All-Star")),
+            new QueryParam("game_segment", false, "string", List.of("First Half", "Second Half", "Overtime")),
+            new QueryParam("last_n_games", false, "integer", List.of()),
+            new QueryParam("month", false, "integer", List.of()),
+            new QueryParam("period", false, "integer", List.of()),
+            new QueryParam("date_from", false, "string", List.of()),
+            new QueryParam("date_to", false, "string", List.of()),
+            new QueryParam("conference", false, "string", List.of("East", "West")),
+            new QueryParam("vs_conference", false, "string", List.of("East", "West")),
+            new QueryParam("division", false, "string", List.of("Atlantic", "Central", "Southeast", "Northwest", "Pacific", "Southwest")),
+            new QueryParam("vs_division", false, "string", List.of("Atlantic", "Central", "Southeast", "Northwest", "Pacific", "Southwest")),
+            new QueryParam("team_id", false, "integer", List.of()),
+            new QueryParam("opponent_team_id", false, "integer", List.of()),
+            new QueryParam("player_position", false, "string", List.of("G", "F", "C")),
+            new QueryParam("starter_bench", false, "string", List.of("Starters", "Bench")),
+            new QueryParam("player_experience", false, "string", List.of("Rookie", "Sophomore", "Veteran")),
+            new QueryParam("plus_minus", false, "string", List.of("Y", "N")),
+            new QueryParam("pace_adjust", false, "string", List.of("Y", "N")),
+            new QueryParam("shot_clock_range", false, "string", List.of("24-22", "22-18 Very Early", "18-15 Early", "15-7 Average", "7-4 Late", "4-0 Very Late", "ShotClock Off")),
+            new QueryParam("college", false, "string", List.of()),
+            new QueryParam("country", false, "string", List.of()),
+            new QueryParam("draft_year", false, "string", List.of()),
+            new QueryParam("draft_pick", false, "string", List.of("1st Round", "2nd Round", "1st Pick", "Lottery Pick", "Undrafted"))),
             List.of(),
             null,
             false,
@@ -46356,7 +46518,7 @@ public final class Operations {
             new QueryParam("season", false, "string", List.of()),
             new QueryParam("season_type", false, "string", List.of("Regular Season")),
             new QueryParam("per_mode", false, "string", List.of("PerGame")),
-            new QueryParam("defense_category", false, "string", List.of("Overall", "3 Pointers"))),
+            new QueryParam("defense_category", false, "string", List.of("Overall", "3 Pointers", "2 Pointers", "Less Than 6Ft", "Less Than 10Ft", "Greater Than 15Ft"))),
             List.of(),
             null,
             false,
@@ -46373,7 +46535,8 @@ public final class Operations {
             new QueryParam("season", false, "string", List.of()),
             new QueryParam("season_type", false, "string", List.of("Regular Season")),
             new QueryParam("per_mode", false, "string", List.of("PerGame")),
-            new QueryParam("pt_measure_type", false, "string", List.of("SpeedDistance"))),
+            new QueryParam("pt_measure_type", false, "string", List.of("SpeedDistance", "Drives", "Defense", "CatchShoot", "Passing", "Possessions", "PullUpShot", "Rebounding", "Efficiency", "ElbowTouch", "PostTouch", "PaintTouch")),
+            new QueryParam("player_or_team", false, "string", List.of("Player", "Team"))),
             List.of(),
             null,
             false,
@@ -46406,7 +46569,7 @@ public final class Operations {
             new QueryParam("league_id", false, "string", List.of("00")),
             new QueryParam("season", false, "string", List.of()),
             new QueryParam("season_type", false, "string", List.of("Regular Season")),
-            new QueryParam("context_measure", false, "string", List.of("FGA", "FG_PCT"))),
+            new QueryParam("context_measure", false, "string", List.of("FGA", "FGM", "FG3A", "FG3M", "FG_PCT", "FG3_PCT", "EFG_PCT", "TS_PCT", "PTS", "PTS_FB", "PTS_OFF_TOV", "PTS_2ND_CHANCE"))),
             List.of(),
             null,
             false,
@@ -46428,6 +46591,9 @@ public final class Operations {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
+    }
+
+    private static void putOperations52(Map<String, Operation> m) {
         m.put("nba-synergy-play-types", new Operation(
             "nba-synergy-play-types",
             "GET",
@@ -46437,10 +46603,10 @@ public final class Operations {
             new QueryParam("league_id", false, "string", List.of("00")),
             new QueryParam("season_year", false, "string", List.of()),
             new QueryParam("season_type", false, "string", List.of("Regular Season")),
-            new QueryParam("play_type", false, "string", List.of("Isolation")),
+            new QueryParam("play_type", false, "string", List.of("Cut", "Handoff", "Isolation", "Misc", "OffScreen", "Postup", "PRBallHandler", "PRRollMan", "Spotup", "Transition")),
             new QueryParam("per_mode", false, "string", List.of("PerGame")),
-            new QueryParam("player_or_team", false, "string", List.of("T")),
-            new QueryParam("type_grouping", false, "string", List.of("offensive"))),
+            new QueryParam("player_or_team", false, "string", List.of("T", "P")),
+            new QueryParam("type_grouping", false, "string", List.of("offensive", "defensive"))),
             List.of(),
             null,
             false,
@@ -46570,9 +46736,6 @@ public final class Operations {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-    }
-
-    private static void putOperations52(Map<String, Operation> m) {
         m.put("nba-team-details", new Operation(
             "nba-team-details",
             "GET",
@@ -46679,7 +46842,7 @@ public final class Operations {
             new QueryParam("season_type", false, "string", List.of("Regular Season")),
             new QueryParam("measure_type", false, "string", List.of("Base")),
             new QueryParam("per_mode", false, "string", List.of("PerGame")),
-            new QueryParam("distance_range", false, "string", List.of())),
+            new QueryParam("distance_range", false, "string", List.of("By Zone", "5ft Range", "8ft Range"))),
             List.of(),
             null,
             false,
@@ -46692,11 +46855,32 @@ public final class Operations {
             "/nba/team-stats",
             List.of(),
             List.of(
-            new QueryParam("league_id", false, "string", List.of("00")),
+            new QueryParam("league_id", false, "string", List.of("00", "20", "10")),
             new QueryParam("season", false, "string", List.of()),
-            new QueryParam("season_type", false, "string", List.of("Regular Season", "Playoffs", "Pre Season", "All Star")),
-            new QueryParam("measure_type", false, "string", List.of("Base", "Advanced", "Misc", "Scoring", "Defense", "Opponent")),
-            new QueryParam("per_mode", false, "string", List.of("PerGame", "Totals", "Per36", "Per48", "Per100Possessions", "MinutesPer", "PerPossession"))),
+            new QueryParam("season_type", false, "string", List.of("Regular Season", "Playoffs", "Pre Season", "All Star", "PlayIn", "IST")),
+            new QueryParam("measure_type", false, "string", List.of("Base", "Advanced", "Misc", "Scoring", "Defense", "Opponent", "Four Factors")),
+            new QueryParam("per_mode", false, "string", List.of("PerGame", "Totals", "Per36", "Per48", "Per40", "PerMinute", "Per100Possessions", "Per100Plays", "MinutesPer", "PerPossession")),
+            new QueryParam("location", false, "string", List.of("Home", "Road")),
+            new QueryParam("outcome", false, "string", List.of("W", "L")),
+            new QueryParam("season_segment", false, "string", List.of("Pre All-Star", "Post All-Star")),
+            new QueryParam("game_segment", false, "string", List.of("First Half", "Second Half", "Overtime")),
+            new QueryParam("last_n_games", false, "integer", List.of()),
+            new QueryParam("month", false, "integer", List.of()),
+            new QueryParam("period", false, "integer", List.of()),
+            new QueryParam("date_from", false, "string", List.of()),
+            new QueryParam("date_to", false, "string", List.of()),
+            new QueryParam("conference", false, "string", List.of("East", "West")),
+            new QueryParam("vs_conference", false, "string", List.of("East", "West")),
+            new QueryParam("division", false, "string", List.of("Atlantic", "Central", "Southeast", "Northwest", "Pacific", "Southwest")),
+            new QueryParam("vs_division", false, "string", List.of("Atlantic", "Central", "Southeast", "Northwest", "Pacific", "Southwest")),
+            new QueryParam("team_id", false, "integer", List.of()),
+            new QueryParam("opponent_team_id", false, "integer", List.of()),
+            new QueryParam("player_position", false, "string", List.of("G", "F", "C")),
+            new QueryParam("starter_bench", false, "string", List.of("Starters", "Bench")),
+            new QueryParam("player_experience", false, "string", List.of("Rookie", "Sophomore", "Veteran")),
+            new QueryParam("plus_minus", false, "string", List.of("Y", "N")),
+            new QueryParam("pace_adjust", false, "string", List.of("Y", "N")),
+            new QueryParam("shot_clock_range", false, "string", List.of("24-22", "22-18 Very Early", "18-15 Early", "15-7 Average", "7-4 Late", "4-0 Very Late", "ShotClock Off"))),
             List.of(),
             null,
             false,
@@ -46709,12 +46893,12 @@ public final class Operations {
             "/nba/team-stats-leaders",
             List.of(),
             List.of(
-            new QueryParam("stat_category", true, "string", List.of("PTS", "REB", "AST", "BLK", "STL", "TOV")),
+            new QueryParam("stat_category", true, "string", List.of("PTS", "FGM", "FGA", "FG_PCT", "FG3M", "FG3A", "FG3_PCT", "FTM", "FTA", "FT_PCT", "OREB", "DREB", "REB", "AST", "STL", "BLK", "TOV", "PF", "EFF", "AST_TOV", "STL_TOV", "MIN")),
             new QueryParam("league_id", false, "string", List.of("00")),
             new QueryParam("season", false, "string", List.of()),
-            new QueryParam("season_type", false, "string", List.of("Regular Season", "Playoffs", "Pre Season", "All Star")),
-            new QueryParam("per_mode", false, "string", List.of("PerGame", "Totals", "Per36", "Per48", "Per100Possessions", "MinutesPer", "PerPossession")),
-            new QueryParam("scope", false, "string", List.of("S"))),
+            new QueryParam("season_type", false, "string", List.of("Regular Season", "Playoffs", "Pre Season", "PlayIn")),
+            new QueryParam("per_mode", false, "string", List.of("PerGame", "Totals", "Per48")),
+            new QueryParam("scope", false, "string", List.of("S", "Rookies", "RS"))),
             List.of(),
             null,
             false,
@@ -47281,6 +47465,9 @@ public final class Operations {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
+    }
+
+    private static void putOperations53(Map<String, Operation> m) {
         m.put("newsmax-author", new Operation(
             "newsmax-author",
             "GET",
@@ -47384,9 +47571,6 @@ public final class Operations {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-    }
-
-    private static void putOperations53(Map<String, Operation> m) {
         m.put("newsweek-sections", new Operation(
             "newsweek-sections",
             "GET",
@@ -47721,6 +47905,50 @@ public final class Operations {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
+        m.put("nhl-club-schedule", new Operation(
+            "nhl-club-schedule",
+            "GET",
+            "/nhl/club-schedule",
+            List.of(),
+            List.of(
+            new QueryParam("team", true, "string", List.of()),
+            new QueryParam("season", false, "string", List.of()),
+            new QueryParam("month", false, "string", List.of()),
+            new QueryParam("week", false, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("nhl-club-stats", new Operation(
+            "nhl-club-stats",
+            "GET",
+            "/nhl/club-stats",
+            List.of(),
+            List.of(
+            new QueryParam("team", true, "string", List.of()),
+            new QueryParam("season", false, "string", List.of()),
+            new QueryParam("game_type", false, "string", List.of("2", "3"))),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("nhl-club-stats-seasons", new Operation(
+            "nhl-club-stats-seasons",
+            "GET",
+            "/nhl/club-stats/seasons",
+            List.of(),
+            List.of(
+            new QueryParam("team", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
         m.put("nhl-countries", new Operation(
             "nhl-countries",
             "GET",
@@ -47769,7 +47997,8 @@ public final class Operations {
             List.of(
             new QueryParam("player_id", true, "string", List.of()),
             new QueryParam("season", false, "string", List.of()),
-            new QueryParam("game_type", false, "string", List.of("2", "3"))),
+            new QueryParam("game_type", false, "string", List.of("2", "3")),
+            new QueryParam("section", false, "string", List.of("detail", "comparison", "5v5", "shot-location", "save-percentage"))),
             List.of(),
             null,
             false,
@@ -47784,7 +48013,8 @@ public final class Operations {
             List.of(
             new QueryParam("player_id", true, "string", List.of()),
             new QueryParam("season", false, "string", List.of()),
-            new QueryParam("game_type", false, "string", List.of("2", "3"))),
+            new QueryParam("game_type", false, "string", List.of("2", "3")),
+            new QueryParam("section", false, "string", List.of("detail", "comparison", "shot-speed", "skating-speed", "skating-distance", "zone-time", "shot-location"))),
             List.of(),
             null,
             false,
@@ -47799,7 +48029,8 @@ public final class Operations {
             List.of(
             new QueryParam("team_id", true, "string", List.of()),
             new QueryParam("season", false, "string", List.of()),
-            new QueryParam("game_type", false, "string", List.of("2", "3"))),
+            new QueryParam("game_type", false, "string", List.of("2", "3")),
+            new QueryParam("section", false, "string", List.of("detail", "comparison", "zone-time", "shot-speed", "skating-speed", "skating-distance", "shot-location"))),
             List.of(),
             null,
             false,
@@ -47871,6 +48102,19 @@ public final class Operations {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
+        m.put("nhl-gamecenter-story", new Operation(
+            "nhl-gamecenter-story",
+            "GET",
+            "/nhl/gamecenter/story",
+            List.of(),
+            List.of(
+            new QueryParam("game_id", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
         m.put("nhl-leaders-goalies", new Operation(
             "nhl-leaders-goalies",
             "GET",
@@ -47931,6 +48175,21 @@ public final class Operations {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
+        m.put("nhl-players-search", new Operation(
+            "nhl-players-search",
+            "GET",
+            "/nhl/players/search",
+            List.of(),
+            List.of(
+            new QueryParam("q", true, "string", List.of()),
+            new QueryParam("limit", false, "integer", List.of()),
+            new QueryParam("active", false, "string", List.of("true", "false"))),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
         m.put("nhl-playoff-bracket", new Operation(
             "nhl-playoff-bracket",
             "GET",
@@ -47938,6 +48197,19 @@ public final class Operations {
             List.of(),
             List.of(
             new QueryParam("year", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("nhl-prospects", new Operation(
+            "nhl-prospects",
+            "GET",
+            "/nhl/prospects",
+            List.of(),
+            List.of(
+            new QueryParam("team", true, "string", List.of())),
             List.of(),
             null,
             false,
@@ -48022,6 +48294,21 @@ public final class Operations {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
+        m.put("nhl-standings-seasons", new Operation(
+            "nhl-standings-seasons",
+            "GET",
+            "/nhl/standings/seasons",
+            List.of(),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+    }
+
+    private static void putOperations54(Map<String, Operation> m) {
         m.put("nhl-stats", new Operation(
             "nhl-stats",
             "GET",
@@ -48245,9 +48532,6 @@ public final class Operations {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-    }
-
-    private static void putOperations54(Map<String, Operation> m) {
         m.put("ninetofivegoogle-news", new Operation(
             "ninetofivegoogle-news",
             "GET",
@@ -48820,6 +49104,9 @@ public final class Operations {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
+    }
+
+    private static void putOperations55(Map<String, Operation> m) {
         m.put("nzherald-sections", new Operation(
             "nzherald-sections",
             "GET",
@@ -49022,9 +49309,6 @@ public final class Operations {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-    }
-
-    private static void putOperations55(Map<String, Operation> m) {
         m.put("oldnavy-product-availability", new Operation(
             "oldnavy-product-availability",
             "GET",
@@ -49727,6 +50011,9 @@ public final class Operations {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
+    }
+
+    private static void putOperations56(Map<String, Operation> m) {
         m.put("openf1-race-control", new Operation(
             "openf1-race-control",
             "GET",
@@ -49996,9 +50283,6 @@ public final class Operations {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-    }
-
-    private static void putOperations56(Map<String, Operation> m) {
         m.put("openligadb-leagues", new Operation(
             "openligadb-leagues",
             "GET",
@@ -50617,6 +50901,9 @@ public final class Operations {
             List.of("ApiKeyAuth"),
             true,
             List.of("cursor")));
+    }
+
+    private static void putOperations57(Map<String, Operation> m) {
         m.put("opensea-profile-items", new Operation(
             "opensea-profile-items",
             "GET",
@@ -50828,9 +51115,6 @@ public final class Operations {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-    }
-
-    private static void putOperations57(Map<String, Operation> m) {
         m.put("pagesix-news", new Operation(
             "pagesix-news",
             "GET",
@@ -51471,6 +51755,9 @@ public final class Operations {
             List.of("ApiKeyAuth"),
             true,
             List.of()));
+    }
+
+    private static void putOperations58(Map<String, Operation> m) {
         m.put("papajohns-nutrition", new Operation(
             "papajohns-nutrition",
             "GET",
@@ -51669,9 +51956,6 @@ public final class Operations {
             List.of("ApiKeyAuth"),
             true,
             List.of()));
-    }
-
-    private static void putOperations58(Map<String, Operation> m) {
         m.put("pcgamer-headlines", new Operation(
             "pcgamer-headlines",
             "GET",
@@ -52131,6 +52415,20 @@ public final class Operations {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
+        m.put("pgatour-hole-by-hole", new Operation(
+            "pgatour-hole-by-hole",
+            "GET",
+            "/pgatour/hole-by-hole",
+            List.of(),
+            List.of(
+            new QueryParam("tournament_id", true, "string", List.of()),
+            new QueryParam("round", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
         m.put("pgatour-leaderboard", new Operation(
             "pgatour-leaderboard",
             "GET",
@@ -52212,6 +52510,44 @@ public final class Operations {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
+        m.put("pgatour-priority-rankings", new Operation(
+            "pgatour-priority-rankings",
+            "GET",
+            "/pgatour/priority-rankings",
+            List.of(),
+            List.of(
+            new QueryParam("tour", false, "string", List.of("R", "S", "H", "Y")),
+            new QueryParam("year", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("pgatour-records", new Operation(
+            "pgatour-records",
+            "GET",
+            "/pgatour/records",
+            List.of(),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("pgatour-record-stat", new Operation(
+            "pgatour-record-stat",
+            "GET",
+            "/pgatour/records/{record_id}",
+            List.of("record_id"),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
         m.put("pgatour-schedule", new Operation(
             "pgatour-schedule",
             "GET",
@@ -52239,6 +52575,9 @@ public final class Operations {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
+    }
+
+    private static void putOperations59(Map<String, Operation> m) {
         m.put("pgatour-scorecard", new Operation(
             "pgatour-scorecard",
             "GET",
@@ -52282,6 +52621,18 @@ public final class Operations {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
+        m.put("pgatour-signature-standings", new Operation(
+            "pgatour-signature-standings",
+            "GET",
+            "/pgatour/signature-standings",
+            List.of(),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
         m.put("pgatour-stats", new Operation(
             "pgatour-stats",
             "GET",
@@ -52319,6 +52670,19 @@ public final class Operations {
             List.of(
             new QueryParam("tour", false, "string", List.of("R", "S", "H", "Y")),
             new QueryParam("year", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("pgatour-tournament-leaderboard", new Operation(
+            "pgatour-tournament-leaderboard",
+            "GET",
+            "/pgatour/tournament-leaderboard",
+            List.of(),
+            List.of(
+            new QueryParam("tournament_id", true, "string", List.of())),
             List.of(),
             null,
             false,
@@ -52485,9 +52849,6 @@ public final class Operations {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-    }
-
-    private static void putOperations59(Map<String, Operation> m) {
         m.put("philstar-article", new Operation(
             "philstar-article",
             "GET",
@@ -53006,6 +53367,9 @@ public final class Operations {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
+    }
+
+    private static void putOperations60(Map<String, Operation> m) {
         m.put("pizzahut-stores", new Operation(
             "pizzahut-stores",
             "GET",
@@ -53324,9 +53688,6 @@ public final class Operations {
             List.of("ApiKeyAuth"),
             true,
             List.of()));
-    }
-
-    private static void putOperations60(Map<String, Operation> m) {
         m.put("pokedata-products-facets", new Operation(
             "pokedata-products-facets",
             "GET",
@@ -53901,6 +54262,9 @@ public final class Operations {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
+    }
+
+    private static void putOperations61(Map<String, Operation> m) {
         m.put("polymarket-market-clarifications", new Operation(
             "polymarket-market-clarifications",
             "GET",
@@ -54196,9 +54560,6 @@ public final class Operations {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-    }
-
-    private static void putOperations61(Map<String, Operation> m) {
         m.put("polymarket-spotlights", new Operation(
             "polymarket-spotlights",
             "GET",
@@ -54735,6 +55096,9 @@ public final class Operations {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
+    }
+
+    private static void putOperations62(Map<String, Operation> m) {
         m.put("poshmark-category", new Operation(
             "poshmark-category",
             "GET",
@@ -55042,9 +55406,6 @@ public final class Operations {
             List.of("ApiKeyAuth"),
             true,
             List.of()));
-    }
-
-    private static void putOperations62(Map<String, Operation> m) {
         m.put("pristine-marketplace-collection-products", new Operation(
             "pristine-marketplace-collection-products",
             "GET",
@@ -55576,6 +55937,9 @@ public final class Operations {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
+    }
+
+    private static void putOperations63(Map<String, Operation> m) {
         m.put("psa-price-guide-sets", new Operation(
             "psa-price-guide-sets",
             "GET",
@@ -55854,9 +56218,6 @@ public final class Operations {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-    }
-
-    private static void putOperations63(Map<String, Operation> m) {
         m.put("punch-author", new Operation(
             "punch-author",
             "GET",
@@ -56391,6 +56752,9 @@ public final class Operations {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
+    }
+
+    private static void putOperations64(Map<String, Operation> m) {
         m.put("rawstory-news", new Operation(
             "rawstory-news",
             "GET",
@@ -56693,9 +57057,6 @@ public final class Operations {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-    }
-
-    private static void putOperations64(Map<String, Operation> m) {
         m.put("reddit-archive-time-series", new Operation(
             "reddit-archive-time-series",
             "GET",
@@ -57252,6 +57613,9 @@ public final class Operations {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
+    }
+
+    private static void putOperations65(Map<String, Operation> m) {
         m.put("rednote-note", new Operation(
             "rednote-note",
             "GET",
@@ -57535,9 +57899,6 @@ public final class Operations {
             List.of("ApiKeyAuth"),
             true,
             List.of("cursor")));
-    }
-
-    private static void putOperations65(Map<String, Operation> m) {
         m.put("research-results", new Operation(
             "research-results",
             "GET",
@@ -58080,6 +58441,9 @@ public final class Operations {
             List.of("ApiKeyAuth"),
             true,
             List.of()));
+    }
+
+    private static void putOperations66(Map<String, Operation> m) {
         m.put("reverb-shop-feedback", new Operation(
             "reverb-shop-feedback",
             "GET",
@@ -58390,9 +58754,6 @@ public final class Operations {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-    }
-
-    private static void putOperations66(Map<String, Operation> m) {
         m.put("rollingstone-news", new Operation(
             "rollingstone-news",
             "GET",
@@ -58973,6 +59334,9 @@ public final class Operations {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
+    }
+
+    private static void putOperations67(Map<String, Operation> m) {
         m.put("rottentomatoes-series", new Operation(
             "rottentomatoes-series",
             "GET",
@@ -59246,9 +59610,6 @@ public final class Operations {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-    }
-
-    private static void putOperations67(Map<String, Operation> m) {
         m.put("samsclub-product-related", new Operation(
             "samsclub-product-related",
             "GET",
@@ -59792,6 +60153,9 @@ public final class Operations {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
+    }
+
+    private static void putOperations68(Map<String, Operation> m) {
         m.put("scryfall-tagger-filters", new Operation(
             "scryfall-tagger-filters",
             "GET",
@@ -60085,9 +60449,6 @@ public final class Operations {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-    }
-
-    private static void putOperations68(Map<String, Operation> m) {
         m.put("sec-company-submissions", new Operation(
             "sec-company-submissions",
             "GET",
@@ -60632,6 +60993,9 @@ public final class Operations {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
+    }
+
+    private static void putOperations69(Map<String, Operation> m) {
         m.put("serebii-pokemongo-raid-bosses", new Operation(
             "serebii-pokemongo-raid-bosses",
             "GET",
@@ -60895,9 +61259,6 @@ public final class Operations {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-    }
-
-    private static void putOperations69(Map<String, Operation> m) {
         m.put("shakeshack-nearby", new Operation(
             "shakeshack-nearby",
             "GET",
@@ -61433,6 +61794,9 @@ public final class Operations {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
+    }
+
+    private static void putOperations70(Map<String, Operation> m) {
         m.put("shopee-home", new Operation(
             "shopee-home",
             "GET",
@@ -61743,9 +62107,6 @@ public final class Operations {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-    }
-
-    private static void putOperations70(Map<String, Operation> m) {
         m.put("similarweb-search", new Operation(
             "similarweb-search",
             "GET",
@@ -62356,6 +62717,9 @@ public final class Operations {
             List.of("ApiKeyAuth"),
             true,
             List.of()));
+    }
+
+    private static void putOperations71(Map<String, Operation> m) {
         m.put("skyscanner-hotels-search", new Operation(
             "skyscanner-hotels-search",
             "GET",
@@ -62664,9 +63028,6 @@ public final class Operations {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-    }
-
-    private static void putOperations71(Map<String, Operation> m) {
         m.put("slickdeals-deal", new Operation(
             "slickdeals-deal",
             "GET",
@@ -63222,6 +63583,9 @@ public final class Operations {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
+    }
+
+    private static void putOperations72(Map<String, Operation> m) {
         m.put("sofascore-event-average-positions", new Operation(
             "sofascore-event-average-positions",
             "GET",
@@ -63499,9 +63863,6 @@ public final class Operations {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-    }
-
-    private static void putOperations72(Map<String, Operation> m) {
         m.put("sofascore-event-team-shotmap", new Operation(
             "sofascore-event-team-shotmap",
             "GET",
@@ -64042,6 +64403,9 @@ public final class Operations {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
+    }
+
+    private static void putOperations73(Map<String, Operation> m) {
         m.put("sofascore-stage", new Operation(
             "sofascore-stage",
             "GET",
@@ -64329,9 +64693,6 @@ public final class Operations {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-    }
-
-    private static void putOperations73(Map<String, Operation> m) {
         m.put("sofascore-team-season-statistics", new Operation(
             "sofascore-team-season-statistics",
             "GET",
@@ -64891,6 +65252,9 @@ public final class Operations {
             List.of("ApiKeyAuth"),
             true,
             List.of()));
+    }
+
+    private static void putOperations74(Map<String, Operation> m) {
         m.put("songkick-search", new Operation(
             "songkick-search",
             "GET",
@@ -65176,9 +65540,6 @@ public final class Operations {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-    }
-
-    private static void putOperations74(Map<String, Operation> m) {
         m.put("soundcloud-search", new Operation(
             "soundcloud-search",
             "GET",
@@ -65457,6 +65818,35 @@ public final class Operations {
             false,
             List.of("ApiKeyAuth"),
             false,
+            List.of()));
+        m.put("speedrun-derived-games", new Operation(
+            "speedrun-derived-games",
+            "GET",
+            "/speedrun/games/{id}/derived-games",
+            List.of("id"),
+            List.of(
+            new QueryParam("name", false, "string", List.of()),
+            new QueryParam("abbreviation", false, "string", List.of()),
+            new QueryParam("released", false, "integer", List.of()),
+            new QueryParam("platform", false, "string", List.of()),
+            new QueryParam("region", false, "string", List.of()),
+            new QueryParam("gametype", false, "string", List.of()),
+            new QueryParam("genre", false, "string", List.of()),
+            new QueryParam("engine", false, "string", List.of()),
+            new QueryParam("developer", false, "string", List.of()),
+            new QueryParam("publisher", false, "string", List.of()),
+            new QueryParam("orderby", false, "string", List.of("name.int", "name.jap", "abbreviation", "released", "created", "similarity")),
+            new QueryParam("direction", false, "string", List.of("asc", "desc")),
+            new QueryParam("_bulk", false, "boolean", List.of()),
+            new QueryParam("romhack", false, "boolean", List.of()),
+            new QueryParam("embed", false, "array", List.of("categories", "levels", "variables", "platforms", "regions", "gametypes", "genres", "engines", "developers", "publishers")),
+            new QueryParam("max", false, "integer", List.of()),
+            new QueryParam("offset", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
             List.of()));
         m.put("speedrun-levels", new Operation(
             "speedrun-levels",
@@ -65767,6 +66157,9 @@ public final class Operations {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
+    }
+
+    private static void putOperations75(Map<String, Operation> m) {
         m.put("sportingnews-headlines", new Operation(
             "sportingnews-headlines",
             "GET",
@@ -66084,9 +66477,6 @@ public final class Operations {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-    }
-
-    private static void putOperations75(Map<String, Operation> m) {
         m.put("sportskeeda-football-options", new Operation(
             "sportskeeda-football-options",
             "GET",
@@ -66618,6 +67008,9 @@ public final class Operations {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
+    }
+
+    private static void putOperations76(Map<String, Operation> m) {
         m.put("spothero-cities", new Operation(
             "spothero-cities",
             "GET",
@@ -66963,9 +67356,6 @@ public final class Operations {
             List.of("ApiKeyAuth"),
             true,
             List.of()));
-    }
-
-    private static void putOperations76(Map<String, Operation> m) {
         m.put("spotify-podcasts-show", new Operation(
             "spotify-podcasts-show",
             "GET",
@@ -67576,6 +67966,9 @@ public final class Operations {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
+    }
+
+    private static void putOperations77(Map<String, Operation> m) {
         m.put("starbucks-menu", new Operation(
             "starbucks-menu",
             "GET",
@@ -67901,9 +68294,6 @@ public final class Operations {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-    }
-
-    private static void putOperations77(Map<String, Operation> m) {
         m.put("steam-search", new Operation(
             "steam-search",
             "GET",
@@ -68439,6 +68829,9 @@ public final class Operations {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
+    }
+
+    private static void putOperations78(Map<String, Operation> m) {
         m.put("streeteasy-rentals-search", new Operation(
             "streeteasy-rentals-search",
             "GET",
@@ -68803,9 +69196,6 @@ public final class Operations {
             List.of("ApiKeyAuth"),
             true,
             List.of()));
-    }
-
-    private static void putOperations78(Map<String, Operation> m) {
         m.put("substack-explore", new Operation(
             "substack-explore",
             "GET",
@@ -69340,6 +69730,9 @@ public final class Operations {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
+    }
+
+    private static void putOperations79(Map<String, Operation> m) {
         m.put("swiggy-restaurant-menu", new Operation(
             "swiggy-restaurant-menu",
             "GET",
@@ -69657,9 +70050,6 @@ public final class Operations {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-    }
-
-    private static void putOperations79(Map<String, Operation> m) {
         m.put("tcgplayer-filters", new Operation(
             "tcgplayer-filters",
             "GET",
@@ -70205,6 +70595,9 @@ public final class Operations {
             List.of("ApiKeyAuth"),
             true,
             List.of()));
+    }
+
+    private static void putOperations80(Map<String, Operation> m) {
         m.put("theage-article", new Operation(
             "theage-article",
             "GET",
@@ -70492,9 +70885,6 @@ public final class Operations {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-    }
-
-    private static void putOperations80(Map<String, Operation> m) {
         m.put("thebodyshop-sitemap-urls", new Operation(
             "thebodyshop-sitemap-urls",
             "GET",
@@ -70992,6 +71382,9 @@ public final class Operations {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
+    }
+
+    private static void putOperations81(Map<String, Operation> m) {
         m.put("therealreal-similar", new Operation(
             "therealreal-similar",
             "GET",
@@ -71268,9 +71661,6 @@ public final class Operations {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-    }
-
-    private static void putOperations81(Map<String, Operation> m) {
         m.put("threads-profile-reposts", new Operation(
             "threads-profile-reposts",
             "GET",
@@ -71807,6 +72197,9 @@ public final class Operations {
             List.of("ApiKeyAuth"),
             true,
             List.of("cursor")));
+    }
+
+    private static void putOperations82(Map<String, Operation> m) {
         m.put("tiktok-mobile-anchor-list", new Operation(
             "tiktok-mobile-anchor-list",
             "GET",
@@ -72105,9 +72498,6 @@ public final class Operations {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-    }
-
-    private static void putOperations82(Map<String, Operation> m) {
         m.put("tiktok-mobile-music-collection-list", new Operation(
             "tiktok-mobile-music-collection-list",
             "GET",
@@ -72678,6 +73068,9 @@ public final class Operations {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
+    }
+
+    private static void putOperations83(Map<String, Operation> m) {
         m.put("tiktok-mobile-user-recommendations", new Operation(
             "tiktok-mobile-user-recommendations",
             "GET",
@@ -72983,9 +73376,6 @@ public final class Operations {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-    }
-
-    private static void putOperations83(Map<String, Operation> m) {
         m.put("time-author", new Operation(
             "time-author",
             "GET",
@@ -73499,6 +73889,9 @@ public final class Operations {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
+    }
+
+    private static void putOperations84(Map<String, Operation> m) {
         m.put("tokopedia-search", new Operation(
             "tokopedia-search",
             "GET",
@@ -73786,9 +74179,6 @@ public final class Operations {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-    }
-
-    private static void putOperations84(Map<String, Operation> m) {
         m.put("tripadvisor-autocomplete", new Operation(
             "tripadvisor-autocomplete",
             "GET",
@@ -74349,6 +74739,9 @@ public final class Operations {
             List.of("ApiKeyAuth"),
             true,
             List.of()));
+    }
+
+    private static void putOperations85(Map<String, Operation> m) {
         m.put("ufc-events", new Operation(
             "ufc-events",
             "GET",
@@ -74652,9 +75045,6 @@ public final class Operations {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-    }
-
-    private static void putOperations85(Map<String, Operation> m) {
         m.put("usatoday-author", new Operation(
             "usatoday-author",
             "GET",
@@ -75135,6 +75525,9 @@ public final class Operations {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
+    }
+
+    private static void putOperations86(Map<String, Operation> m) {
         m.put("vestiaire-search", new Operation(
             "vestiaire-search",
             "GET",
@@ -75446,9 +75839,6 @@ public final class Operations {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-    }
-
-    private static void putOperations86(Map<String, Operation> m) {
         m.put("vlr-forum-threads", new Operation(
             "vlr-forum-threads",
             "GET",
@@ -75969,6 +76359,9 @@ public final class Operations {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
+    }
+
+    private static void putOperations87(Map<String, Operation> m) {
         m.put("wallapop-item-detail", new Operation(
             "wallapop-item-detail",
             "GET",
@@ -76279,9 +76672,6 @@ public final class Operations {
             List.of("ApiKeyAuth"),
             true,
             List.of()));
-    }
-
-    private static void putOperations87(Map<String, Operation> m) {
         m.put("wayfair-category", new Operation(
             "wayfair-category",
             "GET",
@@ -76795,6 +77185,9 @@ public final class Operations {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
+    }
+
+    private static void putOperations88(Map<String, Operation> m) {
         m.put("wendys-time-slots", new Operation(
             "wendys-time-slots",
             "GET",
@@ -77085,9 +77478,6 @@ public final class Operations {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-    }
-
-    private static void putOperations88(Map<String, Operation> m) {
         m.put("wish-search", new Operation(
             "wish-search",
             "GET",
@@ -77584,6 +77974,30 @@ public final class Operations {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
+        m.put("wta-match-point-by-point", new Operation(
+            "wta-match-point-by-point",
+            "GET",
+            "/wta/tournaments/{group_id}/{year}/matches/{match_id}/point-by-point",
+            List.of("group_id", "year", "match_id"),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("wta-match-stats", new Operation(
+            "wta-match-stats",
+            "GET",
+            "/wta/tournaments/{group_id}/{year}/matches/{match_id}/stats",
+            List.of("group_id", "year", "match_id"),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
         m.put("wta-tournament-order-of-play", new Operation(
             "wta-tournament-order-of-play",
             "GET",
@@ -77596,6 +78010,9 @@ public final class Operations {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
+    }
+
+    private static void putOperations89(Map<String, Operation> m) {
         m.put("wta-tournament-players", new Operation(
             "wta-tournament-players",
             "GET",
@@ -77942,9 +78359,6 @@ public final class Operations {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-    }
-
-    private static void putOperations89(Map<String, Operation> m) {
         m.put("yahoo-autos-article", new Operation(
             "yahoo-autos-article",
             "GET",
@@ -78419,6 +78833,9 @@ public final class Operations {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
+    }
+
+    private static void putOperations90(Map<String, Operation> m) {
         m.put("yahoo-finance-ticker-options-expiration", new Operation(
             "yahoo-finance-ticker-options-expiration",
             "GET",
@@ -78733,9 +79150,6 @@ public final class Operations {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-    }
-
-    private static void putOperations90(Map<String, Operation> m) {
         m.put("yahoo-search", new Operation(
             "yahoo-search",
             "GET",
@@ -79217,6 +79631,9 @@ public final class Operations {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
+    }
+
+    private static void putOperations91(Map<String, Operation> m) {
         m.put("yahoo-sports-news", new Operation(
             "yahoo-sports-news",
             "GET",
@@ -79546,9 +79963,6 @@ public final class Operations {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-    }
-
-    private static void putOperations91(Map<String, Operation> m) {
         m.put("yahoo-sports-team-roster", new Operation(
             "yahoo-sports-team-roster",
             "GET",
@@ -80032,6 +80446,9 @@ public final class Operations {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
+    }
+
+    private static void putOperations92(Map<String, Operation> m) {
         m.put("youtube-comments", new Operation(
             "youtube-comments",
             "GET",
@@ -80363,9 +80780,6 @@ public final class Operations {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-    }
-
-    private static void putOperations92(Map<String, Operation> m) {
         m.put("zara-search", new Operation(
             "zara-search",
             "GET",
@@ -83238,6 +83652,7 @@ public final class Operations {
         }
         {
             Map<String, String> group = new LinkedHashMap<>();
+            group.put("landingPages", "fresha-landing-pages");
             group.put("landingVenues", "fresha-landing-venues");
             group.put("searchCount", "fresha-search-count");
             group.put("searchVenues", "fresha-search-venues");
@@ -83854,6 +84269,7 @@ public final class Operations {
             group.put("coach", "hltv-coach");
             group.put("event", "hltv-event");
             group.put("events", "hltv-events");
+            group.put("eventsArchive", "hltv-events-archive");
             group.put("match", "hltv-match");
             group.put("matches", "hltv-matches");
             group.put("news", "hltv-news");
@@ -84461,6 +84877,7 @@ public final class Operations {
             Map<String, String> group = new LinkedHashMap<>();
             group.put("levelsfyiCities", "levelsfyi-cities");
             group.put("levelsfyiCommunities", "levelsfyi-communities");
+            group.put("levelsfyiCommunityComments", "levelsfyi-community-comments");
             group.put("levelsfyiCommunityFeed", "levelsfyi-community-feed");
             group.put("levelsfyiCommunityThread", "levelsfyi-community-thread");
             group.put("levelsfyiCompaniesByLevel", "levelsfyi-companies-by-level");
@@ -84473,6 +84890,7 @@ public final class Operations {
             group.put("levelsfyiJobFamilies", "levelsfyi-job-families");
             group.put("levelsfyiJobTitles", "levelsfyi-job-titles");
             group.put("levelsfyiLocations", "levelsfyi-locations");
+            group.put("levelsfyiNewsStories", "levelsfyi-news-stories");
             group.put("levelsfyiSalaries", "levelsfyi-salaries");
             group.put("levelsfyiSitemap", "levelsfyi-sitemap");
             group.put("levelsfyiTopCompanies", "levelsfyi-top-companies");
@@ -84684,6 +85102,8 @@ public final class Operations {
             group.put("placeCalendars", "luma-place-calendars");
             group.put("placeEvents", "luma-place-events");
             group.put("places", "luma-places");
+            group.put("user", "luma-user");
+            group.put("userEvents", "luma-user-events");
             g.put("luma", Map.copyOf(group));
         }
         {
@@ -85078,6 +85498,7 @@ public final class Operations {
             group.put("motogpStandingsFiles", "motogp-standings-files");
             group.put("motogpStartingGrid", "motogp-starting-grid");
             group.put("motogpTeams", "motogp-teams");
+            group.put("motogpTeam", "motogp-team");
             group.put("motogpWorldStandings", "motogp-world-standings");
             g.put("motoGp", Map.copyOf(group));
         }
@@ -85118,6 +85539,7 @@ public final class Operations {
             group.put("schedule", "nascar-schedule");
             group.put("series", "nascar-series");
             group.put("driverStandings", "nascar-driver-standings");
+            group.put("finalDriverStandings", "nascar-final-driver-standings");
             group.put("manufacturerStandings", "nascar-manufacturer-standings");
             group.put("ownerStandings", "nascar-owner-standings");
             group.put("tracks", "nascar-tracks");
@@ -85349,6 +85771,9 @@ public final class Operations {
         }
         {
             Map<String, String> group = new LinkedHashMap<>();
+            group.put("clubSchedule", "nhl-club-schedule");
+            group.put("clubStats", "nhl-club-stats");
+            group.put("clubStatsSeasons", "nhl-club-stats-seasons");
             group.put("countries", "nhl-countries");
             group.put("draftPicks", "nhl-draft-picks");
             group.put("draftRankings", "nhl-draft-rankings");
@@ -85360,17 +85785,21 @@ public final class Operations {
             group.put("gamecenterPlayByPlay", "nhl-gamecenter-play-by-play");
             group.put("gamecenterRightRail", "nhl-gamecenter-right-rail");
             group.put("gamecenterShifts", "nhl-gamecenter-shifts");
+            group.put("gamecenterStory", "nhl-gamecenter-story");
             group.put("leadersGoalies", "nhl-leaders-goalies");
             group.put("leadersSkaters", "nhl-leaders-skaters");
             group.put("player", "nhl-player");
             group.put("playerGameLog", "nhl-player-game-log");
+            group.put("playersSearch", "nhl-players-search");
             group.put("playoffBracket", "nhl-playoff-bracket");
+            group.put("prospects", "nhl-prospects");
             group.put("roster", "nhl-roster");
             group.put("rosterSeasons", "nhl-roster-seasons");
             group.put("schedule", "nhl-schedule");
             group.put("scores", "nhl-scores");
             group.put("seasons", "nhl-seasons");
             group.put("standings", "nhl-standings");
+            group.put("standingsSeasons", "nhl-standings-seasons");
             group.put("stats", "nhl-stats");
             group.put("statsConfig", "nhl-stats-config");
             group.put("teams", "nhl-teams");
@@ -85790,20 +86219,26 @@ public final class Operations {
             group.put("pgatourCups", "pgatour-cups");
             group.put("pgatourCupStandings", "pgatour-cup-standings");
             group.put("pgatourCupOptions", "pgatour-cup-options");
+            group.put("pgatourHoleByHole", "pgatour-hole-by-hole");
             group.put("pgatourLeaderboard", "pgatour-leaderboard");
             group.put("pgatourPlayers", "pgatour-players");
             group.put("pgatourPlayer", "pgatour-player");
             group.put("pgatourPlayerCareer", "pgatour-player-career");
             group.put("pgatourPlayerResults", "pgatour-player-results");
             group.put("pgatourPlayerStats", "pgatour-player-stats");
+            group.put("pgatourPriorityRankings", "pgatour-priority-rankings");
+            group.put("pgatourRecords", "pgatour-records");
+            group.put("pgatourRecordStat", "pgatour-record-stat");
             group.put("pgatourSchedule", "pgatour-schedule");
             group.put("pgatourScheduleSeasons", "pgatour-schedule-seasons");
             group.put("pgatourScorecard", "pgatour-scorecard");
             group.put("pgatourScorecardStats", "pgatour-scorecard-stats");
             group.put("pgatourShotDetails", "pgatour-shot-details");
+            group.put("pgatourSignatureStandings", "pgatour-signature-standings");
             group.put("pgatourStats", "pgatour-stats");
             group.put("pgatourStatDetail", "pgatour-stat-detail");
             group.put("pgatourStatOptions", "pgatour-stat-options");
+            group.put("pgatourTournamentLeaderboard", "pgatour-tournament-leaderboard");
             group.put("pgatourTournamentLinks", "pgatour-tournament-links");
             group.put("pgatourTournamentBroadcast", "pgatour-tournament-broadcast");
             group.put("pgatourTournamentCourseStats", "pgatour-tournament-course-stats");
@@ -87101,6 +87536,7 @@ public final class Operations {
             group.put("speedrunGames", "speedrun-games");
             group.put("speedrunGameDetail", "speedrun-game-detail");
             group.put("speedrunCategories", "speedrun-categories");
+            group.put("speedrunDerivedGames", "speedrun-derived-games");
             group.put("speedrunLevels", "speedrun-levels");
             group.put("speedrunRecords", "speedrun-records");
             group.put("speedrunGameSummary", "speedrun-game-summary");
@@ -88380,6 +88816,8 @@ public final class Operations {
             group.put("tournament", "wta-tournament");
             group.put("tournamentDraws", "wta-tournament-draws");
             group.put("tournamentMatches", "wta-tournament-matches");
+            group.put("matchPointByPoint", "wta-match-point-by-point");
+            group.put("matchStats", "wta-match-stats");
             group.put("tournamentOrderOfPlay", "wta-tournament-order-of-play");
             group.put("tournamentPlayers", "wta-tournament-players");
             group.put("tournamentStandings", "wta-tournament-standings");

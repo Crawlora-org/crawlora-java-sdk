@@ -94,6 +94,28 @@ public final class PgaTourGroup {
     }
 
     /**
+     * pgatour-hole-by-hole (GET /pgatour/hole-by-hole).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object pgatourHoleByHole(Map<String, Object> params) {
+        return pgatourHoleByHole(params, null);
+    }
+
+    /**
+     * pgatour-hole-by-hole (GET /pgatour/hole-by-hole). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object pgatourHoleByHole(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("pgatour-hole-by-hole", params);
+        return client.request("pgatour-hole-by-hole", params, options);
+    }
+
+    /**
      * pgatour-leaderboard (GET /pgatour/leaderboard).
      *
      * @param params operation parameters
@@ -244,6 +266,90 @@ public final class PgaTourGroup {
     }
 
     /**
+     * pgatour-priority-rankings (GET /pgatour/priority-rankings).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object pgatourPriorityRankings(Map<String, Object> params) {
+        return pgatourPriorityRankings(params, null);
+    }
+
+    /**
+     * pgatour-priority-rankings (GET /pgatour/priority-rankings). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object pgatourPriorityRankings(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("pgatour-priority-rankings", params);
+        return client.request("pgatour-priority-rankings", params, options);
+    }
+
+    /**
+     * pgatour-priority-rankings (GET /pgatour/priority-rankings). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object pgatourPriorityRankings() {
+        return pgatourPriorityRankings(Map.of(), null);
+    }
+
+    /**
+     * pgatour-records (GET /pgatour/records).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object pgatourRecords(Map<String, Object> params) {
+        return pgatourRecords(params, null);
+    }
+
+    /**
+     * pgatour-records (GET /pgatour/records). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object pgatourRecords(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("pgatour-records", params);
+        return client.request("pgatour-records", params, options);
+    }
+
+    /**
+     * pgatour-records (GET /pgatour/records). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object pgatourRecords() {
+        return pgatourRecords(Map.of(), null);
+    }
+
+    /**
+     * pgatour-record-stat (GET /pgatour/records/{record_id}).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object pgatourRecordStat(Map<String, Object> params) {
+        return pgatourRecordStat(params, null);
+    }
+
+    /**
+     * pgatour-record-stat (GET /pgatour/records/{record_id}). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object pgatourRecordStat(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("pgatour-record-stat", params);
+        return client.request("pgatour-record-stat", params, options);
+    }
+
+    /**
      * pgatour-schedule (GET /pgatour/schedule).
      *
      * @param params operation parameters
@@ -372,6 +478,37 @@ public final class PgaTourGroup {
     }
 
     /**
+     * pgatour-signature-standings (GET /pgatour/signature-standings).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object pgatourSignatureStandings(Map<String, Object> params) {
+        return pgatourSignatureStandings(params, null);
+    }
+
+    /**
+     * pgatour-signature-standings (GET /pgatour/signature-standings). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object pgatourSignatureStandings(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("pgatour-signature-standings", params);
+        return client.request("pgatour-signature-standings", params, options);
+    }
+
+    /**
+     * pgatour-signature-standings (GET /pgatour/signature-standings). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object pgatourSignatureStandings() {
+        return pgatourSignatureStandings(Map.of(), null);
+    }
+
+    /**
      * pgatour-stats (GET /pgatour/stats).
      *
      * @param params operation parameters
@@ -444,6 +581,28 @@ public final class PgaTourGroup {
     public Object pgatourStatOptions(Map<String, Object> params, RequestOptions options) {
         OperationGroup.checkParams("pgatour-stat-options", params);
         return client.request("pgatour-stat-options", params, options);
+    }
+
+    /**
+     * pgatour-tournament-leaderboard (GET /pgatour/tournament-leaderboard).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object pgatourTournamentLeaderboard(Map<String, Object> params) {
+        return pgatourTournamentLeaderboard(params, null);
+    }
+
+    /**
+     * pgatour-tournament-leaderboard (GET /pgatour/tournament-leaderboard). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object pgatourTournamentLeaderboard(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("pgatour-tournament-leaderboard", params);
+        return client.request("pgatour-tournament-leaderboard", params, options);
     }
 
     /**
