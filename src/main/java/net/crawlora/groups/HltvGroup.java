@@ -94,6 +94,37 @@ public final class HltvGroup {
     }
 
     /**
+     * hltv-events-archive (GET /hltv/events-archive).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object eventsArchive(Map<String, Object> params) {
+        return eventsArchive(params, null);
+    }
+
+    /**
+     * hltv-events-archive (GET /hltv/events-archive). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object eventsArchive(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("hltv-events-archive", params);
+        return client.request("hltv-events-archive", params, options);
+    }
+
+    /**
+     * hltv-events-archive (GET /hltv/events-archive). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object eventsArchive() {
+        return eventsArchive(Map.of(), null);
+    }
+
+    /**
      * hltv-match (GET /hltv/match).
      *
      * @param params operation parameters

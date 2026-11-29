@@ -319,6 +319,28 @@ public final class WebtoonGroup {
     }
 
     /**
+     * webtoon-search-suggest (GET /webtoon/search-suggest).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object searchSuggest(Map<String, Object> params) {
+        return searchSuggest(params, null);
+    }
+
+    /**
+     * webtoon-search-suggest (GET /webtoon/search-suggest). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object searchSuggest(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("webtoon-search-suggest", params);
+        return client.request("webtoon-search-suggest", params, options);
+    }
+
+    /**
      * webtoon-series (GET /webtoon/series).
      *
      * @param params operation parameters

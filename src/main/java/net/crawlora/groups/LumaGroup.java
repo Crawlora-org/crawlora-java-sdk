@@ -278,4 +278,48 @@ public final class LumaGroup {
         return places(Map.of(), null);
     }
 
+    /**
+     * luma-user (GET /luma/user).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object user(Map<String, Object> params) {
+        return user(params, null);
+    }
+
+    /**
+     * luma-user (GET /luma/user). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object user(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("luma-user", params);
+        return client.request("luma-user", params, options);
+    }
+
+    /**
+     * luma-user-events (GET /luma/user-events).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object userEvents(Map<String, Object> params) {
+        return userEvents(params, null);
+    }
+
+    /**
+     * luma-user-events (GET /luma/user-events). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object userEvents(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("luma-user-events", params);
+        return client.request("luma-user-events", params, options);
+    }
+
 }

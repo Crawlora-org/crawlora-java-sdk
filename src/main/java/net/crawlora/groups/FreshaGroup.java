@@ -19,6 +19,28 @@ public final class FreshaGroup {
     }
 
     /**
+     * fresha-landing-pages (GET /fresha/landing-pages).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object landingPages(Map<String, Object> params) {
+        return landingPages(params, null);
+    }
+
+    /**
+     * fresha-landing-pages (GET /fresha/landing-pages). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object landingPages(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("fresha-landing-pages", params);
+        return client.request("fresha-landing-pages", params, options);
+    }
+
+    /**
      * fresha-landing-venues (GET /fresha/landing-venues).
      *
      * @param params operation parameters
@@ -38,6 +60,15 @@ public final class FreshaGroup {
     public Object landingVenues(Map<String, Object> params, RequestOptions options) {
         OperationGroup.checkParams("fresha-landing-venues", params);
         return client.request("fresha-landing-venues", params, options);
+    }
+
+    /**
+     * fresha-landing-venues (GET /fresha/landing-venues). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object landingVenues() {
+        return landingVenues(Map.of(), null);
     }
 
     /**

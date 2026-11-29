@@ -182,6 +182,28 @@ public final class SpeedrunComGroup {
     }
 
     /**
+     * speedrun-derived-games (GET /speedrun/games/{id}/derived-games).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object speedrunDerivedGames(Map<String, Object> params) {
+        return speedrunDerivedGames(params, null);
+    }
+
+    /**
+     * speedrun-derived-games (GET /speedrun/games/{id}/derived-games). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object speedrunDerivedGames(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("speedrun-derived-games", params);
+        return client.request("speedrun-derived-games", params, options);
+    }
+
+    /**
      * speedrun-levels (GET /speedrun/games/{id}/levels).
      *
      * @param params operation parameters

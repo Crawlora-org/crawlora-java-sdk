@@ -588,6 +588,50 @@ public final class WtaGroup {
     }
 
     /**
+     * wta-match-point-by-point (GET /wta/tournaments/{group_id}/{year}/matches/{match_id}/point-by-point).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object matchPointByPoint(Map<String, Object> params) {
+        return matchPointByPoint(params, null);
+    }
+
+    /**
+     * wta-match-point-by-point (GET /wta/tournaments/{group_id}/{year}/matches/{match_id}/point-by-point). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object matchPointByPoint(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("wta-match-point-by-point", params);
+        return client.request("wta-match-point-by-point", params, options);
+    }
+
+    /**
+     * wta-match-stats (GET /wta/tournaments/{group_id}/{year}/matches/{match_id}/stats).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object matchStats(Map<String, Object> params) {
+        return matchStats(params, null);
+    }
+
+    /**
+     * wta-match-stats (GET /wta/tournaments/{group_id}/{year}/matches/{match_id}/stats). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object matchStats(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("wta-match-stats", params);
+        return client.request("wta-match-stats", params, options);
+    }
+
+    /**
      * wta-tournament-order-of-play (GET /wta/tournaments/{group_id}/{year}/order-of-play).
      *
      * @param params operation parameters
