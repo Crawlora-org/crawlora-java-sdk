@@ -2744,6 +2744,7 @@ public final class OperationId {
     public static final String MAX_PREPS_MAXPREPS_SCHOOL_SEASONS = "maxpreps-school-seasons";
     public static final String MAX_PREPS_MAXPREPS_SCHOOL_ZIP_SEARCH = "maxpreps-school-zip-search";
     public static final String MAX_PREPS_MAXPREPS_SCOREBOARD = "maxpreps-scoreboard";
+    public static final String MAX_PREPS_MAXPREPS_SEASON_BRACKETS = "maxpreps-season-brackets";
     public static final String MAX_PREPS_MAXPREPS_SEASON_NAVIGATION = "maxpreps-season-navigation";
     public static final String MAX_PREPS_MAXPREPS_SPORTS = "maxpreps-sports";
     public static final String MAX_PREPS_MAXPREPS_STATES = "maxpreps-states";
@@ -2753,6 +2754,8 @@ public final class OperationId {
     public static final String MAX_PREPS_MAXPREPS_TEAM_RANKINGS = "maxpreps-team-rankings";
     public static final String MAX_PREPS_MAXPREPS_TEAM_ROSTER_SUMMARY = "maxpreps-team-roster-summary";
     public static final String MAX_PREPS_MAXPREPS_TEAM_SCHEDULE = "maxpreps-team-schedule";
+    public static final String MAX_PREPS_MAXPREPS_TEAM_SEASON_GAME_STATS = "maxpreps-team-season-game-stats";
+    public static final String MAX_PREPS_MAXPREPS_TEAM_SEASON_STATS = "maxpreps-team-season-stats";
     public static final String MAX_PREPS_MAXPREPS_TEAM_STAT_LEADERS = "maxpreps-team-stat-leaders";
     public static final String MAX_PREPS_MAXPREPS_TOURNAMENT_SPORTS = "maxpreps-tournament-sports";
     public static final String MC_DONALDS_MCDONALDS_CATEGORIES = "mcdonalds-categories";
