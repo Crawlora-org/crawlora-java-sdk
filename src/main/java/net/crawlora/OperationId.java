@@ -386,6 +386,10 @@ public final class OperationId {
     public static final String BO3_TOURNAMENTS = "bo3-tournaments";
     public static final String BO3_TRANSFERS = "bo3-transfers";
     public static final String BO3_VALORANT_LEADERBOARD = "bo3-valorant-leaderboard";
+    public static final String BOARD_GAME_GEEK_BOARDGAMEGEEK_BLOG = "boardgamegeek-blog";
+    public static final String BOARD_GAME_GEEK_BOARDGAMEGEEK_BLOGPOST = "boardgamegeek-blogpost";
+    public static final String BOARD_GAME_GEEK_BOARDGAMEGEEK_BLOGPOSTS = "boardgamegeek-blogposts";
+    public static final String BOARD_GAME_GEEK_BOARDGAMEGEEK_BLOGS = "boardgamegeek-blogs";
     public static final String BOARD_GAME_GEEK_BOARDGAMEGEEK_CARDSETS = "boardgamegeek-cardsets";
     public static final String BOARD_GAME_GEEK_BOARDGAMEGEEK_ENTITY = "boardgamegeek-entity";
     public static final String BOARD_GAME_GEEK_BOARDGAMEGEEK_GAME = "boardgamegeek-game";
@@ -1726,6 +1730,8 @@ public final class OperationId {
     public static final String FUSSBALL_DE_FUSSBALLDE_TOP_SCORERS = "fussballde-top-scorers";
     public static final String FUT_GG_FUTGG_FC27_CAMPAIGN_SQUADS = "futgg-fc27-campaign-squads";
     public static final String FUT_GG_FUTGG_FC27_CATALOG = "futgg-fc27-catalog";
+    public static final String FUT_GG_FUTGG_FC27_CHEAPEST_BY_RATING = "futgg-fc27-cheapest-by-rating";
+    public static final String FUT_GG_FUTGG_FC27_CHEAPEST_PRICE_PER_RATING = "futgg-fc27-cheapest-price-per-rating";
     public static final String FUT_GG_FUTGG_FC27_CHEMISTRY_STYLE_ROLES = "futgg-fc27-chemistry-style-roles";
     public static final String FUT_GG_FUTGG_FC27_DEFINITIONS = "futgg-fc27-definitions";
     public static final String FUT_GG_FUTGG_FC27_EVOLUTION = "futgg-fc27-evolution";
@@ -1747,6 +1753,8 @@ public final class OperationId {
     public static final String FUT_GG_FUTGG_FC27_PRICE_INDEX = "futgg-fc27-price-index";
     public static final String FUT_GG_FUTGG_FC27_PRICE_RANGE_CHANGES = "futgg-fc27-price-range-changes";
     public static final String FUT_GG_FUTGG_FC27_PRICES = "futgg-fc27-prices";
+    public static final String FUT_GG_FUTGG_FC27_RECENT_CHANGES = "futgg-fc27-recent-changes";
+    public static final String FUT_GG_FUTGG_FC27_RUSH = "futgg-fc27-rush";
     public static final String FUT_GG_FUTGG_FC27_SBC_CATEGORIES = "futgg-fc27-sbc-categories";
     public static final String FUT_GG_FUTGG_FC27_SBC_SET = "futgg-fc27-sbc-set";
     public static final String FUT_GG_FUTGG_FC27_SBC_SET_BY_CHALLENGE = "futgg-fc27-sbc-set-by-challenge";
@@ -2440,6 +2448,7 @@ public final class OperationId {
     public static final String KLOOK_ATTRACTIONS_SEARCH = "klook-attractions-search";
     public static final String KLOOK_ATTRACTIONS_SUGGEST = "klook-attractions-suggest";
     public static final String KLOOK_CATEGORIES = "klook-categories";
+    public static final String KLOOK_CITIES = "klook-cities";
     public static final String KLOOK_DESTINATIONS = "klook-destinations";
     public static final String KLOOK_HOT = "klook-hot";
     public static final String KLOOK_INTERESTS = "klook-interests";
@@ -2921,6 +2930,8 @@ public final class OperationId {
     public static final String MODRINTH_ORGANIZATIONS = "modrinth-organizations";
     public static final String MODRINTH_PROJECT = "modrinth-project";
     public static final String MODRINTH_PROJECT_DISCLOSURES = "modrinth-project-disclosures";
+    public static final String MODRINTH_PROJECT_MEMBERS = "modrinth-project-members";
+    public static final String MODRINTH_PROJECT_ORGANIZATION = "modrinth-project-organization";
     public static final String MODRINTH_PROJECT_VERSION = "modrinth-project-version";
     public static final String MODRINTH_PROJECT_VERSIONS = "modrinth-project-versions";
     public static final String MODRINTH_PROJECTS = "modrinth-projects";
@@ -2931,6 +2942,12 @@ public final class OperationId {
     public static final String MODRINTH_SEARCH_V3_OPTIONS = "modrinth-search-v3-options";
     public static final String MODRINTH_STATISTICS = "modrinth-statistics";
     public static final String MODRINTH_TAGS = "modrinth-tags";
+    public static final String MODRINTH_TEAM_MEMBERS = "modrinth-team-members";
+    public static final String MODRINTH_TEAMS = "modrinth-teams";
+    public static final String MODRINTH_USER = "modrinth-user";
+    public static final String MODRINTH_USER_COLLECTIONS = "modrinth-user-collections";
+    public static final String MODRINTH_USER_PROJECTS = "modrinth-user-projects";
+    public static final String MODRINTH_USERS = "modrinth-users";
     public static final String MODRINTH_VERSION = "modrinth-version";
     public static final String MODRINTH_VERSIONS = "modrinth-versions";
     public static final String MONCLER_CATEGORIES = "moncler-categories";

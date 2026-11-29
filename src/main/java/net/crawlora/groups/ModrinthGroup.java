@@ -332,6 +332,50 @@ public final class ModrinthGroup {
     }
 
     /**
+     * modrinth-project-members (GET /modrinth/project/{id}/members).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object projectMembers(Map<String, Object> params) {
+        return projectMembers(params, null);
+    }
+
+    /**
+     * modrinth-project-members (GET /modrinth/project/{id}/members). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object projectMembers(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("modrinth-project-members", params);
+        return client.request("modrinth-project-members", params, options);
+    }
+
+    /**
+     * modrinth-project-organization (GET /modrinth/project/{id}/organization).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object projectOrganization(Map<String, Object> params) {
+        return projectOrganization(params, null);
+    }
+
+    /**
+     * modrinth-project-organization (GET /modrinth/project/{id}/organization). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object projectOrganization(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("modrinth-project-organization", params);
+        return client.request("modrinth-project-organization", params, options);
+    }
+
+    /**
      * modrinth-project-versions (GET /modrinth/project/{id}/version).
      *
      * @param params operation parameters
@@ -526,6 +570,50 @@ public final class ModrinthGroup {
     }
 
     /**
+     * modrinth-team-members (GET /modrinth/team/{id}/members).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object teamMembers(Map<String, Object> params) {
+        return teamMembers(params, null);
+    }
+
+    /**
+     * modrinth-team-members (GET /modrinth/team/{id}/members). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object teamMembers(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("modrinth-team-members", params);
+        return client.request("modrinth-team-members", params, options);
+    }
+
+    /**
+     * modrinth-teams (GET /modrinth/teams).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object teams(Map<String, Object> params) {
+        return teams(params, null);
+    }
+
+    /**
+     * modrinth-teams (GET /modrinth/teams). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object teams(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("modrinth-teams", params);
+        return client.request("modrinth-teams", params, options);
+    }
+
+    /**
      * modrinth-forge-updates (GET /modrinth/updates/{id}/forge_updates.json).
      *
      * @param params operation parameters
@@ -545,6 +633,94 @@ public final class ModrinthGroup {
     public Object forgeUpdates(Map<String, Object> params, RequestOptions options) {
         OperationGroup.checkParams("modrinth-forge-updates", params);
         return client.request("modrinth-forge-updates", params, options);
+    }
+
+    /**
+     * modrinth-user (GET /modrinth/user/{id}).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object user(Map<String, Object> params) {
+        return user(params, null);
+    }
+
+    /**
+     * modrinth-user (GET /modrinth/user/{id}). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object user(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("modrinth-user", params);
+        return client.request("modrinth-user", params, options);
+    }
+
+    /**
+     * modrinth-user-collections (GET /modrinth/user/{id}/collections).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object userCollections(Map<String, Object> params) {
+        return userCollections(params, null);
+    }
+
+    /**
+     * modrinth-user-collections (GET /modrinth/user/{id}/collections). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object userCollections(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("modrinth-user-collections", params);
+        return client.request("modrinth-user-collections", params, options);
+    }
+
+    /**
+     * modrinth-user-projects (GET /modrinth/user/{id}/projects).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object userProjects(Map<String, Object> params) {
+        return userProjects(params, null);
+    }
+
+    /**
+     * modrinth-user-projects (GET /modrinth/user/{id}/projects). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object userProjects(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("modrinth-user-projects", params);
+        return client.request("modrinth-user-projects", params, options);
+    }
+
+    /**
+     * modrinth-users (GET /modrinth/users).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object users(Map<String, Object> params) {
+        return users(params, null);
+    }
+
+    /**
+     * modrinth-users (GET /modrinth/users). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object users(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("modrinth-users", params);
+        return client.request("modrinth-users", params, options);
     }
 
     /**
