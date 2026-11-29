@@ -81,6 +81,50 @@ public final class ZedgeGroup {
     }
 
     /**
+     * zedge-creator (GET /zedge/creator).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object creator(Map<String, Object> params) {
+        return creator(params, null);
+    }
+
+    /**
+     * zedge-creator (GET /zedge/creator). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object creator(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("zedge-creator", params);
+        return client.request("zedge-creator", params, options);
+    }
+
+    /**
+     * zedge-creator-items (GET /zedge/creator/items).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object creatorItems(Map<String, Object> params) {
+        return creatorItems(params, null);
+    }
+
+    /**
+     * zedge-creator-items (GET /zedge/creator/items). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object creatorItems(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("zedge-creator-items", params);
+        return client.request("zedge-creator-items", params, options);
+    }
+
+    /**
      * zedge-creators (GET /zedge/creators).
      *
      * @param params operation parameters

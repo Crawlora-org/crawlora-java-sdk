@@ -134,6 +134,59 @@ public final class HemmingsGroup {
     }
 
     /**
+     * hemmings-clubs (GET /hemmings/clubs).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object clubs(Map<String, Object> params) {
+        return clubs(params, null);
+    }
+
+    /**
+     * hemmings-clubs (GET /hemmings/clubs). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object clubs(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("hemmings-clubs", params);
+        return client.request("hemmings-clubs", params, options);
+    }
+
+    /**
+     * hemmings-clubs (GET /hemmings/clubs). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object clubs() {
+        return clubs(Map.of(), null);
+    }
+
+    /**
+     * hemmings-club (GET /hemmings/clubs/lookup).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object club(Map<String, Object> params) {
+        return club(params, null);
+    }
+
+    /**
+     * hemmings-club (GET /hemmings/clubs/lookup). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object club(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("hemmings-club", params);
+        return client.request("hemmings-club", params, options);
+    }
+
+    /**
      * hemmings-dealers (GET /hemmings/dealers).
      *
      * @param params operation parameters
@@ -215,6 +268,90 @@ public final class HemmingsGroup {
      */
     public Object dealerShowroom() {
         return dealerShowroom(Map.of(), null);
+    }
+
+    /**
+     * hemmings-events (GET /hemmings/events).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object events(Map<String, Object> params) {
+        return events(params, null);
+    }
+
+    /**
+     * hemmings-events (GET /hemmings/events). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object events(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("hemmings-events", params);
+        return client.request("hemmings-events", params, options);
+    }
+
+    /**
+     * hemmings-events (GET /hemmings/events). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object events() {
+        return events(Map.of(), null);
+    }
+
+    /**
+     * hemmings-events-filters (GET /hemmings/events/filters).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object eventsFilters(Map<String, Object> params) {
+        return eventsFilters(params, null);
+    }
+
+    /**
+     * hemmings-events-filters (GET /hemmings/events/filters). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object eventsFilters(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("hemmings-events-filters", params);
+        return client.request("hemmings-events-filters", params, options);
+    }
+
+    /**
+     * hemmings-events-filters (GET /hemmings/events/filters). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object eventsFilters() {
+        return eventsFilters(Map.of(), null);
+    }
+
+    /**
+     * hemmings-event (GET /hemmings/events/lookup).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object event(Map<String, Object> params) {
+        return event(params, null);
+    }
+
+    /**
+     * hemmings-event (GET /hemmings/events/lookup). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object event(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("hemmings-event", params);
+        return client.request("hemmings-event", params, options);
     }
 
     /**
@@ -361,6 +498,90 @@ public final class HemmingsGroup {
      */
     public Object metros() {
         return metros(Map.of(), null);
+    }
+
+    /**
+     * hemmings-museums (GET /hemmings/museums).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object museums(Map<String, Object> params) {
+        return museums(params, null);
+    }
+
+    /**
+     * hemmings-museums (GET /hemmings/museums). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object museums(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("hemmings-museums", params);
+        return client.request("hemmings-museums", params, options);
+    }
+
+    /**
+     * hemmings-museums (GET /hemmings/museums). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object museums() {
+        return museums(Map.of(), null);
+    }
+
+    /**
+     * hemmings-museums-filters (GET /hemmings/museums/filters).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object museumsFilters(Map<String, Object> params) {
+        return museumsFilters(params, null);
+    }
+
+    /**
+     * hemmings-museums-filters (GET /hemmings/museums/filters). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object museumsFilters(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("hemmings-museums-filters", params);
+        return client.request("hemmings-museums-filters", params, options);
+    }
+
+    /**
+     * hemmings-museums-filters (GET /hemmings/museums/filters). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object museumsFilters() {
+        return museumsFilters(Map.of(), null);
+    }
+
+    /**
+     * hemmings-museum (GET /hemmings/museums/lookup).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object museum(Map<String, Object> params) {
+        return museum(params, null);
+    }
+
+    /**
+     * hemmings-museum (GET /hemmings/museums/lookup). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object museum(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("hemmings-museum", params);
+        return client.request("hemmings-museum", params, options);
     }
 
     /**

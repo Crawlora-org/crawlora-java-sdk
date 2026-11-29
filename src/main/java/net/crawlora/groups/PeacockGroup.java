@@ -147,6 +147,121 @@ public final class PeacockGroup {
     }
 
     /**
+     * peacock-sitemap-urls (GET /peacock/sitemap-urls).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object sitemapUrls(Map<String, Object> params) {
+        return sitemapUrls(params, null);
+    }
+
+    /**
+     * peacock-sitemap-urls (GET /peacock/sitemap-urls). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object sitemapUrls(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("peacock-sitemap-urls", params);
+        return client.request("peacock-sitemap-urls", params, options);
+    }
+
+    /**
+     * peacock-sitemaps (GET /peacock/sitemaps).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object sitemaps(Map<String, Object> params) {
+        return sitemaps(params, null);
+    }
+
+    /**
+     * peacock-sitemaps (GET /peacock/sitemaps). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object sitemaps(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("peacock-sitemaps", params);
+        return client.request("peacock-sitemaps", params, options);
+    }
+
+    /**
+     * peacock-sitemaps (GET /peacock/sitemaps). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object sitemaps() {
+        return sitemaps(Map.of(), null);
+    }
+
+    /**
+     * peacock-sports (GET /peacock/sports).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object sports(Map<String, Object> params) {
+        return sports(params, null);
+    }
+
+    /**
+     * peacock-sports (GET /peacock/sports). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object sports(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("peacock-sports", params);
+        return client.request("peacock-sports", params, options);
+    }
+
+    /**
+     * peacock-sports (GET /peacock/sports). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object sports() {
+        return sports(Map.of(), null);
+    }
+
+    /**
+     * peacock-sports-leagues (GET /peacock/sports/leagues).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object sportsLeagues(Map<String, Object> params) {
+        return sportsLeagues(params, null);
+    }
+
+    /**
+     * peacock-sports-leagues (GET /peacock/sports/leagues). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object sportsLeagues(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("peacock-sports-leagues", params);
+        return client.request("peacock-sports-leagues", params, options);
+    }
+
+    /**
+     * peacock-sports-leagues (GET /peacock/sports/leagues). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object sportsLeagues() {
+        return sportsLeagues(Map.of(), null);
+    }
+
+    /**
      * peacock-title (GET /peacock/title).
      *
      * @param params operation parameters
@@ -166,6 +281,37 @@ public final class PeacockGroup {
     public Object title(Map<String, Object> params, RequestOptions options) {
         OperationGroup.checkParams("peacock-title", params);
         return client.request("peacock-title", params, options);
+    }
+
+    /**
+     * peacock-vod-channels (GET /peacock/vod-channels).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object vodChannels(Map<String, Object> params) {
+        return vodChannels(params, null);
+    }
+
+    /**
+     * peacock-vod-channels (GET /peacock/vod-channels). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object vodChannels(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("peacock-vod-channels", params);
+        return client.request("peacock-vod-channels", params, options);
+    }
+
+    /**
+     * peacock-vod-channels (GET /peacock/vod-channels). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object vodChannels() {
+        return vodChannels(Map.of(), null);
     }
 
 }

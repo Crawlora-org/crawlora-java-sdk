@@ -240,6 +240,59 @@ public final class AptoideGroup {
     }
 
     /**
+     * aptoide-stores (GET /aptoide/stores).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object stores(Map<String, Object> params) {
+        return stores(params, null);
+    }
+
+    /**
+     * aptoide-stores (GET /aptoide/stores). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object stores(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("aptoide-stores", params);
+        return client.request("aptoide-stores", params, options);
+    }
+
+    /**
+     * aptoide-stores (GET /aptoide/stores). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object stores() {
+        return stores(Map.of(), null);
+    }
+
+    /**
+     * aptoide-updates (POST /aptoide/updates).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object updates(Map<String, Object> params) {
+        return updates(params, null);
+    }
+
+    /**
+     * aptoide-updates (POST /aptoide/updates). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object updates(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("aptoide-updates", params);
+        return client.request("aptoide-updates", params, options);
+    }
+
+    /**
      * aptoide-versions (GET /aptoide/versions).
      *
      * @param params operation parameters
