@@ -112,6 +112,37 @@ public final class NetShortGroup {
     }
 
     /**
+     * netshort-hot (GET /netshort/hot).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object netshortHot(Map<String, Object> params) {
+        return netshortHot(params, null);
+    }
+
+    /**
+     * netshort-hot (GET /netshort/hot). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object netshortHot(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("netshort-hot", params);
+        return client.request("netshort-hot", params, options);
+    }
+
+    /**
+     * netshort-hot (GET /netshort/hot). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object netshortHot() {
+        return netshortHot(Map.of(), null);
+    }
+
+    /**
      * netshort-label (GET /netshort/label).
      *
      * @param params operation parameters
@@ -162,6 +193,37 @@ public final class NetShortGroup {
      */
     public Object netshortPlots() {
         return netshortPlots(Map.of(), null);
+    }
+
+    /**
+     * netshort-popular-labels (GET /netshort/popular-labels).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object netshortPopularLabels(Map<String, Object> params) {
+        return netshortPopularLabels(params, null);
+    }
+
+    /**
+     * netshort-popular-labels (GET /netshort/popular-labels). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object netshortPopularLabels(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("netshort-popular-labels", params);
+        return client.request("netshort-popular-labels", params, options);
+    }
+
+    /**
+     * netshort-popular-labels (GET /netshort/popular-labels). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object netshortPopularLabels() {
+        return netshortPopularLabels(Map.of(), null);
     }
 
     /**

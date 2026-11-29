@@ -2,7 +2,7 @@
 
 Generated from `openapi/public.json`. Deprecated, admin, and internal operations are excluded from this SDK contract.
 
-Total operations: `5492`
+Total operations: `5511`
 
 | Group | SDK method | Operation ID | HTTP | Params | Auth | Response | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -217,6 +217,8 @@ Total operations: `5492`
 | aptoide | `aptoide.search` | `aptoide-search` | `GET /aptoide/search` | `query` (query String required)<br>`type` (query String)<br>`trusted` (query Boolean)<br>`offset` (query Integer)<br>`limit` (query Integer) | `ApiKeyAuth` | `AptoideSearchResponse` |  |
 | aptoide | `aptoide.similar` | `aptoide-similar` | `GET /aptoide/similar` | `package` (query String)<br>`app_id` (query Integer)<br>`offset` (query Integer)<br>`limit` (query Integer) | `ApiKeyAuth` | `AptoideSimilarResponse` |  |
 | aptoide | `aptoide.store` | `aptoide-store` | `GET /aptoide/store` | `store` (query String required)<br>`sort` (query String)<br>`order` (query String)<br>`offset` (query Integer)<br>`limit` (query Integer) | `ApiKeyAuth` | `AptoideStoreResponse` |  |
+| aptoide | `aptoide.stores` | `aptoide-stores` | `GET /aptoide/stores` | `order` (query String)<br>`featured` (query Boolean)<br>`offset` (query Integer)<br>`limit` (query Integer) | `ApiKeyAuth` | `AptoideStoresResponse` |  |
+| aptoide | `aptoide.updates` | `aptoide-updates` | `POST /aptoide/updates` | `body` (body String required) | `ApiKeyAuth` | `AptoideUpdatesResponse` |  |
 | aptoide | `aptoide.versions` | `aptoide-versions` | `GET /aptoide/versions` | `package` (query String)<br>`app_id` (query Integer)<br>`store` (query String)<br>`offset` (query Integer)<br>`limit` (query Integer) | `ApiKeyAuth` | `AptoideVersionsResponse` |  |
 | arbys | `arbys.categories` | `arbys-categories` | `GET /arbys/categories` | `store_id` (query Integer) | `ApiKeyAuth` | `ArbysCategoriesResponse` |  |
 | arbys | `arbys.directory` | `arbys-directory` | `GET /arbys/directory` | `state` (query String)<br>`city` (query String) | `ApiKeyAuth` | `ArbysDirectoryResponse` |  |
@@ -2107,14 +2109,22 @@ Total operations: `5492`
 | hemmings | `hemmings.partnerAuctions` | `hemmings-partner-auctions` | `GET /hemmings/auctions/partners` | none | `ApiKeyAuth` | `HemmingsPartnerAuctionsResponse` |  |
 | hemmings | `hemmings.soldAuctions` | `hemmings-sold-auctions` | `GET /hemmings/auctions/sold` | none | `ApiKeyAuth` | `HemmingsSoldAuctionsResponse` |  |
 | hemmings | `hemmings.catalog` | `hemmings-catalog` | `GET /hemmings/catalog` | `make` (query String)<br>`model` (query String) | `ApiKeyAuth` | `HemmingsCatalogResponse` |  |
+| hemmings | `hemmings.clubs` | `hemmings-clubs` | `GET /hemmings/clubs` | `make` (query String)<br>`model` (query String)<br>`state` (query String)<br>`club_name` (query String)<br>`order_by` (query String)<br>`page` (query Integer) | `ApiKeyAuth` | `HemmingsClubsResponse` |  |
+| hemmings | `hemmings.club` | `hemmings-club` | `GET /hemmings/clubs/lookup` | `club_id` (query String required) | `ApiKeyAuth` | `HemmingsClubResponse` |  |
 | hemmings | `hemmings.dealers` | `hemmings-dealers` | `GET /hemmings/dealers` | `page` (query Integer)<br>`order_by` (query String) | `ApiKeyAuth` | `HemmingsDealersResponse` |  |
 | hemmings | `hemmings.dealersByLocation` | `hemmings-dealers-by-location` | `GET /hemmings/dealers/by-location` | `location` (query String required) | `ApiKeyAuth` | `HemmingsDealersByLocationResponse` |  |
 | hemmings | `hemmings.dealerShowroom` | `hemmings-dealer-showroom` | `GET /hemmings/dealers/showroom` | none | `ApiKeyAuth` | `HemmingsDealerShowroomResponse` |  |
+| hemmings | `hemmings.events` | `hemmings-events` | `GET /hemmings/events` | `start_date` (query String)<br>`end_date` (query String)<br>`category` (query String)<br>`state` (query String)<br>`region` (query String)<br>`sort` (query String)<br>`page` (query Integer) | `ApiKeyAuth` | `HemmingsEventsResponse` |  |
+| hemmings | `hemmings.eventsFilters` | `hemmings-events-filters` | `GET /hemmings/events/filters` | `start_date` (query String)<br>`end_date` (query String)<br>`category` (query String)<br>`state` (query String)<br>`region` (query String) | `ApiKeyAuth` | `HemmingsEventsFiltersResponse` |  |
+| hemmings | `hemmings.event` | `hemmings-event` | `GET /hemmings/events/lookup` | `listing_id` (query String required) | `ApiKeyAuth` | `HemmingsEventResponse` |  |
 | hemmings | `hemmings.filters` | `hemmings-filters` | `GET /hemmings/listings/filters` | `metro` (query String)<br>`browse_category` (query String)<br>`dealer` (query String)<br>`make` (query String)<br>`model` (query String) | `ApiKeyAuth` | `HemmingsFiltersResponse` |  |
 | hemmings | `hemmings.listing` | `hemmings-listing` | `GET /hemmings/listings/lookup` | `listing` (query String required) | `ApiKeyAuth` | `HemmingsListingResponse` |  |
 | hemmings | `hemmings.search` | `hemmings-search` | `GET /hemmings/listings/search` | `metro` (query String)<br>`browse_category` (query String)<br>`dealer` (query String)<br>`auction_id` (query Integer)<br>`q` (query String)<br>`make` (query String)<br>`model` (query String)<br>`year` (query Integer)<br>`min_year` (query Integer)<br>`max_year` (query Integer)<br>`min_price` (query Integer)<br>`max_price` (query Integer)<br>`category` (query String)<br>`transmission_type` (query String)<br>`seller_type` (query String)<br>`condition` (query String)<br>`listing_type` (query String)<br>`listing_status` (query String)<br>`country` (query List<String>)<br>`zip` (query String)<br>`distance` (query String)<br>`images_only` (query Boolean)<br>`prices_only` (query Boolean)<br>`sort` (query String)<br>`page` (query Integer)<br>`per_page` (query String) | `ApiKeyAuth` | `HemmingsSearchResponse` |  |
 | hemmings | `hemmings.soldClassifieds` | `hemmings-sold-classifieds` | `GET /hemmings/listings/sold` | none | `ApiKeyAuth` | `HemmingsSoldClassifiedsResponse` |  |
 | hemmings | `hemmings.metros` | `hemmings-metros` | `GET /hemmings/metros` | none | `ApiKeyAuth` | `HemmingsMetrosResponse` |  |
+| hemmings | `hemmings.museums` | `hemmings-museums` | `GET /hemmings/museums` | `keyword` (query String)<br>`name` (query String)<br>`make` (query String)<br>`state` (query String)<br>`country` (query String)<br>`region` (query String)<br>`page` (query Integer) | `ApiKeyAuth` | `HemmingsMuseumsResponse` |  |
+| hemmings | `hemmings.museumsFilters` | `hemmings-museums-filters` | `GET /hemmings/museums/filters` | `keyword` (query String)<br>`name` (query String)<br>`make` (query String)<br>`state` (query String)<br>`country` (query String)<br>`region` (query String) | `ApiKeyAuth` | `HemmingsMuseumsFiltersResponse` |  |
+| hemmings | `hemmings.museum` | `hemmings-museum` | `GET /hemmings/museums/lookup` | `museum_id` (query String required) | `ApiKeyAuth` | `HemmingsMuseumResponse` |  |
 | hemmings | `hemmings.partsFilters` | `hemmings-parts-filters` | `GET /hemmings/parts/filters` | `q` (query String)<br>`category` (query String)<br>`sub_category` (query String)<br>`make` (query String)<br>`model` (query String)<br>`listing_seller_id` (query String)<br>`seller_type` (query String)<br>`condition` (query String)<br>`is_buynow` (query Boolean) | `ApiKeyAuth` | `HemmingsPartsFiltersResponse` |  |
 | hemmings | `hemmings.part` | `hemmings-part` | `GET /hemmings/parts/lookup` | `url` (query String required) | `ApiKeyAuth` | `HemmingsPartResponse` |  |
 | hemmings | `hemmings.parts` | `hemmings-parts` | `GET /hemmings/parts/search` | `q` (query String)<br>`category` (query String)<br>`sub_category` (query String)<br>`make` (query String)<br>`model` (query String)<br>`listing_seller_id` (query String)<br>`seller_type` (query String)<br>`condition` (query String)<br>`is_buynow` (query Boolean)<br>`sort` (query String)<br>`page` (query Integer) | `ApiKeyAuth` | `HemmingsPartsResponse` |  |
@@ -3121,8 +3131,10 @@ Total operations: `5492`
 | netShort | `netShort.netshortBrowse` | `netshort-browse` | `GET /netshort/browse` | `language` (query String)<br>`page` (query Integer) | `ApiKeyAuth` | `NetShortNetshortBrowseResponse` |  |
 | netShort | `netShort.netshortGenres` | `netshort-genres` | `GET /netshort/genres` | `language` (query String) | `ApiKeyAuth` | `NetShortNetshortGenresResponse` |  |
 | netShort | `netShort.netshortHome` | `netshort-home` | `GET /netshort/home` | `language` (query String) | `ApiKeyAuth` | `NetShortNetshortHomeResponse` |  |
+| netShort | `netShort.netshortHot` | `netshort-hot` | `GET /netshort/hot` | `language` (query String)<br>`page` (query Integer) | `ApiKeyAuth` | `NetShortNetshortHotResponse` |  |
 | netShort | `netShort.netshortLabel` | `netshort-label` | `GET /netshort/label` | `label_id` (query String required)<br>`name` (query String required)<br>`page` (query Integer) | `ApiKeyAuth` | `NetShortNetshortLabelResponse` |  |
 | netShort | `netShort.netshortPlots` | `netshort-plots` | `GET /netshort/plots` | `language` (query String)<br>`page` (query Integer) | `ApiKeyAuth` | `NetShortNetshortPlotsResponse` |  |
+| netShort | `netShort.netshortPopularLabels` | `netshort-popular-labels` | `GET /netshort/popular-labels` | `language` (query String) | `ApiKeyAuth` | `NetShortNetshortPopularLabelsResponse` |  |
 | netShort | `netShort.netshortSearch` | `netshort-search` | `GET /netshort/search` | `query` (query String required)<br>`page` (query Integer)<br>`page_size` (query Integer)<br>`language` (query String) | `ApiKeyAuth` | `NetShortNetshortSearchResponse` |  |
 | netShort | `netShort.netshortTitle` | `netshort-title` | `GET /netshort/title` | `title_id` (query String required)<br>`slug` (query String) | `ApiKeyAuth` | `NetShortNetshortTitleResponse` |  |
 | netShort | `netShort.netshortToplist` | `netshort-toplist` | `GET /netshort/toplist` | `board` (query String required) | `ApiKeyAuth` | `NetShortNetshortToplistResponse` |  |
@@ -3462,7 +3474,12 @@ Total operations: `5492`
 | peacock | `peacock.genres` | `peacock-genres` | `GET /peacock/genres` | `category` (query String) | `ApiKeyAuth` | `PeacockGenresResponse` |  |
 | peacock | `peacock.page` | `peacock-page` | `GET /peacock/page` | `slug` (query String required) | `ApiKeyAuth` | `PeacockPageResponse` |  |
 | peacock | `peacock.season` | `peacock-season` | `GET /peacock/season` | `slug` (query String required)<br>`season` (query Integer required) | `ApiKeyAuth` | `PeacockSeasonResponse` |  |
+| peacock | `peacock.sitemapUrls` | `peacock-sitemap-urls` | `GET /peacock/sitemap-urls` | `sitemap` (query String required)<br>`page` (query Integer)<br>`per_page` (query Integer) | `ApiKeyAuth` | `PeacockSitemapUrlsResponse` |  |
+| peacock | `peacock.sitemaps` | `peacock-sitemaps` | `GET /peacock/sitemaps` | none | `ApiKeyAuth` | `PeacockSitemapsResponse` |  |
+| peacock | `peacock.sports` | `peacock-sports` | `GET /peacock/sports` | `league` (query String)<br>`page` (query Integer)<br>`per_page` (query String) | `ApiKeyAuth` | `PeacockSportsResponse` |  |
+| peacock | `peacock.sportsLeagues` | `peacock-sports-leagues` | `GET /peacock/sports/leagues` | none | `ApiKeyAuth` | `PeacockSportsLeaguesResponse` |  |
 | peacock | `peacock.title` | `peacock-title` | `GET /peacock/title` | `slug` (query String required) | `ApiKeyAuth` | `PeacockTitleResponse` |  |
+| peacock | `peacock.vodChannels` | `peacock-vod-channels` | `GET /peacock/vod-channels` | none | `ApiKeyAuth` | `PeacockVodChannelsResponse` |  |
 | people | `people.article` | `people-article` | `GET /people/article` | `url` (query String required) | `ApiKeyAuth` | `PeopleArticleResponse` |  |
 | people | `people.author` | `people-author` | `GET /people/author` | `url` (query String required) | `ApiKeyAuth` | `PeopleAuthorResponse` |  |
 | people | `people.headlines` | `people-headlines` | `GET /people/headlines` | `section` (query String required) | `ApiKeyAuth` | `PeopleHeadlinesResponse` |  |
@@ -5485,6 +5502,8 @@ Total operations: `5492`
 | zdnet | `zdnet.sections` | `zdnet-sections` | `GET /zdnet/sections` | none | `ApiKeyAuth` | `ZdnetSectionsResponse` |  |
 | zedge | `zedge.browse` | `zedge-browse` | `GET /zedge/browse` | `item_type` (query String)<br>`categories` (query String)<br>`tags` (query String)<br>`colors` (query String)<br>`sort` (query String)<br>`price` (query String)<br>`min_price` (query Integer)<br>`max_price` (query Integer)<br>`min_duration` (query Integer)<br>`max_duration` (query Integer)<br>`profile_type` (query String)<br>`size` (query Integer)<br>`next` (query String) | `ApiKeyAuth` | `ZedgeBrowseResponse` |  |
 | zedge | `zedge.categories` | `zedge-categories` | `GET /zedge/categories` | `item_type` (query String) | `ApiKeyAuth` | `ZedgeCategoriesResponse` |  |
+| zedge | `zedge.creator` | `zedge-creator` | `GET /zedge/creator` | `id` (query String required) | `ApiKeyAuth` | `ZedgeCreatorResponse` |  |
+| zedge | `zedge.creatorItems` | `zedge-creator-items` | `GET /zedge/creator/items` | `id` (query String required)<br>`content_type` (query String)<br>`size` (query Integer)<br>`next` (query String) | `ApiKeyAuth` | `ZedgeCreatorItemsResponse` |  |
 | zedge | `zedge.creators` | `zedge-creators` | `GET /zedge/creators` | `keyword` (query String)<br>`size` (query Integer)<br>`next` (query String) | `ApiKeyAuth` | `ZedgeCreatorsResponse` |  |
 | zedge | `zedge.item` | `zedge-item` | `GET /zedge/item` | `id` (query String required) | `ApiKeyAuth` | `ZedgeItemResponse` |  |
 | zedge | `zedge.tags` | `zedge-tags` | `GET /zedge/tags` | `keyword` (query String required) | `ApiKeyAuth` | `ZedgeTagsResponse` |  |
