@@ -433,28 +433,6 @@ public final class ChessComGroup {
     }
 
     /**
-     * chesscom-player-live-games-base-time (GET /chesscom/player/{username}/games/live/{base_time}).
-     *
-     * @param params operation parameters
-     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
-     */
-    public Object chesscomPlayerLiveGamesBaseTime(Map<String, Object> params) {
-        return chesscomPlayerLiveGamesBaseTime(params, null);
-    }
-
-    /**
-     * chesscom-player-live-games-base-time (GET /chesscom/player/{username}/games/live/{base_time}). with explicit request options.
-     *
-     * @param params operation parameters
-     * @param options per-request options, or {@code null} for defaults
-     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
-     */
-    public Object chesscomPlayerLiveGamesBaseTime(Map<String, Object> params, RequestOptions options) {
-        OperationGroup.checkParams("chesscom-player-live-games-base-time", params);
-        return client.request("chesscom-player-live-games-base-time", params, options);
-    }
-
-    /**
      * chesscom-player-live-games (GET /chesscom/player/{username}/games/live/{base_time}/{increment}).
      *
      * @param params operation parameters

@@ -19,6 +19,59 @@ public final class UfcGroup {
     }
 
     /**
+     * ufc-athletes (GET /ufc/athletes).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object athletes(Map<String, Object> params) {
+        return athletes(params, null);
+    }
+
+    /**
+     * ufc-athletes (GET /ufc/athletes). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object athletes(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("ufc-athletes", params);
+        return client.request("ufc-athletes", params, options);
+    }
+
+    /**
+     * ufc-athletes (GET /ufc/athletes). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object athletes() {
+        return athletes(Map.of(), null);
+    }
+
+    /**
+     * ufc-athlete (GET /ufc/athletes/{slug}).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object athlete(Map<String, Object> params) {
+        return athlete(params, null);
+    }
+
+    /**
+     * ufc-athlete (GET /ufc/athletes/{slug}). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object athlete(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("ufc-athlete", params);
+        return client.request("ufc-athlete", params, options);
+    }
+
+    /**
      * ufc-events (GET /ufc/events).
      *
      * @param params operation parameters
