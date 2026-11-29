@@ -112,6 +112,37 @@ public final class SnkrdunkGroup {
     }
 
     /**
+     * snkrdunk-market (GET /snkrdunk/market).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object market(Map<String, Object> params) {
+        return market(params, null);
+    }
+
+    /**
+     * snkrdunk-market (GET /snkrdunk/market). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object market(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("snkrdunk-market", params);
+        return client.request("snkrdunk-market", params, options);
+    }
+
+    /**
+     * snkrdunk-market (GET /snkrdunk/market). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object market() {
+        return market(Map.of(), null);
+    }
+
+    /**
      * snkrdunk-product (GET /snkrdunk/product).
      *
      * @param params operation parameters
