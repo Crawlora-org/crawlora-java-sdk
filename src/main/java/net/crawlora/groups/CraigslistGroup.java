@@ -125,6 +125,28 @@ public final class CraigslistGroup {
     }
 
     /**
+     * craigslist-hubs (GET /craigslist/hubs).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object hubs(Map<String, Object> params) {
+        return hubs(params, null);
+    }
+
+    /**
+     * craigslist-hubs (GET /craigslist/hubs). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object hubs(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("craigslist-hubs", params);
+        return client.request("craigslist-hubs", params, options);
+    }
+
+    /**
      * craigslist-likely-categories (GET /craigslist/likely-categories).
      *
      * @param params operation parameters
@@ -166,6 +188,28 @@ public final class CraigslistGroup {
     public Object locations(Map<String, Object> params, RequestOptions options) {
         OperationGroup.checkParams("craigslist-locations", params);
         return client.request("craigslist-locations", params, options);
+    }
+
+    /**
+     * craigslist-nearby-postal (GET /craigslist/nearby-postal).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object nearbyPostal(Map<String, Object> params) {
+        return nearbyPostal(params, null);
+    }
+
+    /**
+     * craigslist-nearby-postal (GET /craigslist/nearby-postal). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object nearbyPostal(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("craigslist-nearby-postal", params);
+        return client.request("craigslist-nearby-postal", params, options);
     }
 
     /**

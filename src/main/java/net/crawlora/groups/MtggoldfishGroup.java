@@ -310,6 +310,28 @@ public final class MtggoldfishGroup {
     }
 
     /**
+     * mtggoldfish-search (GET /mtggoldfish/search).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object search(Map<String, Object> params) {
+        return search(params, null);
+    }
+
+    /**
+     * mtggoldfish-search (GET /mtggoldfish/search). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object search(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("mtggoldfish-search", params);
+        return client.request("mtggoldfish-search", params, options);
+    }
+
+    /**
      * mtggoldfish-set (GET /mtggoldfish/set).
      *
      * @param params operation parameters
