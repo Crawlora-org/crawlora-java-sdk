@@ -419,6 +419,7 @@ public final class OperationId {
     public static final String BOOKSY_BUSINESSES = "booksy-businesses";
     public static final String BOOKSY_CATEGORIES = "booksy-categories";
     public static final String BOOKSY_TREATMENT_HINTS = "booksy-treatment-hints";
+    public static final String BOOKSY_TREATMENTS = "booksy-treatments";
     public static final String BOOTS_SEARCH = "boots-search";
     public static final String BOOTS_SUGGEST = "boots-suggest";
     public static final String BOSTON_GLOBE_BOSTONGLOBE_NEWS = "bostonglobe-news";
