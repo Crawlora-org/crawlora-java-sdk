@@ -15,6 +15,8 @@ JDK's `java.net.http.HttpClient` with a hand-written JSON parser).
 - **SDK source version:** `1.53.7` (5,611 operations). Maven Central currently serves `1.51.0`.
 - Operation reference: [`docs/operations.md`](docs/operations.md) · recipes: [`docs/recipes.md`](docs/recipes.md)
 
+[Try in Playground](https://crawlora.net/playground/bing-search?utm_source=maven-central&utm_medium=referral&utm_campaign=crawlora-java-sdk&utm_content=playground) · [Sign up](https://crawlora.net/signup?utm_source=maven-central&utm_medium=referral&utm_campaign=crawlora-java-sdk&utm_content=signup) · [Get an API key](https://crawlora.net/app/api-keys?utm_source=maven-central&utm_medium=referral&utm_campaign=crawlora-java-sdk&utm_content=api-keys) · [Pricing](https://crawlora.net/pricing?utm_source=maven-central&utm_medium=referral&utm_campaign=crawlora-java-sdk&utm_content=pricing)
+
 ## Install
 
 Published to [Maven Central](https://central.sonatype.com/artifact/net.crawlora/crawlora-sdk) under the `net.crawlora` namespace — no extra repository configuration needed.
