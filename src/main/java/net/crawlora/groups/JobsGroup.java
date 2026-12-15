@@ -173,6 +173,50 @@ public final class JobsGroup {
     }
 
     /**
+     * jobs-gupy-board (GET /jobs/gupy/board).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object gupyBoard(Map<String, Object> params) {
+        return gupyBoard(params, null);
+    }
+
+    /**
+     * jobs-gupy-board (GET /jobs/gupy/board). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object gupyBoard(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("jobs-gupy-board", params);
+        return client.request("jobs-gupy-board", params, options);
+    }
+
+    /**
+     * jobs-gupy-job (GET /jobs/gupy/job).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object gupyJob(Map<String, Object> params) {
+        return gupyJob(params, null);
+    }
+
+    /**
+     * jobs-gupy-job (GET /jobs/gupy/job). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object gupyJob(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("jobs-gupy-job", params);
+        return client.request("jobs-gupy-job", params, options);
+    }
+
+    /**
      * jobs-hiring-signals (GET /jobs/hiring-signals).
      *
      * @param params operation parameters

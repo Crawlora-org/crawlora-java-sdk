@@ -178,6 +178,37 @@ public final class ModrinthGroup {
     }
 
     /**
+     * modrinth-news (GET /modrinth/news).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object news(Map<String, Object> params) {
+        return news(params, null);
+    }
+
+    /**
+     * modrinth-news (GET /modrinth/news). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object news(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("modrinth-news", params);
+        return client.request("modrinth-news", params, options);
+    }
+
+    /**
+     * modrinth-news (GET /modrinth/news). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object news() {
+        return news(Map.of(), null);
+    }
+
+    /**
      * modrinth-organization (GET /modrinth/organization/{id}).
      *
      * @param params operation parameters

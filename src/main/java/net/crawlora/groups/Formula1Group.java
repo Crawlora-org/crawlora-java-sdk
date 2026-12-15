@@ -125,6 +125,165 @@ public final class Formula1Group {
     }
 
     /**
+     * formula1-fantasy-circuits (GET /formula1/fantasy/circuits).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object fantasyCircuits(Map<String, Object> params) {
+        return fantasyCircuits(params, null);
+    }
+
+    /**
+     * formula1-fantasy-circuits (GET /formula1/fantasy/circuits). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object fantasyCircuits(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("formula1-fantasy-circuits", params);
+        return client.request("formula1-fantasy-circuits", params, options);
+    }
+
+    /**
+     * formula1-fantasy-circuits (GET /formula1/fantasy/circuits). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object fantasyCircuits() {
+        return fantasyCircuits(Map.of(), null);
+    }
+
+    /**
+     * formula1-fantasy-player-stats (GET /formula1/fantasy/player-stats).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object fantasyPlayerStats(Map<String, Object> params) {
+        return fantasyPlayerStats(params, null);
+    }
+
+    /**
+     * formula1-fantasy-player-stats (GET /formula1/fantasy/player-stats). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object fantasyPlayerStats(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("formula1-fantasy-player-stats", params);
+        return client.request("formula1-fantasy-player-stats", params, options);
+    }
+
+    /**
+     * formula1-fantasy-players (GET /formula1/fantasy/players).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object fantasyPlayers(Map<String, Object> params) {
+        return fantasyPlayers(params, null);
+    }
+
+    /**
+     * formula1-fantasy-players (GET /formula1/fantasy/players). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object fantasyPlayers(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("formula1-fantasy-players", params);
+        return client.request("formula1-fantasy-players", params, options);
+    }
+
+    /**
+     * formula1-fantasy-reference (GET /formula1/fantasy/reference).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object fantasyReference(Map<String, Object> params) {
+        return fantasyReference(params, null);
+    }
+
+    /**
+     * formula1-fantasy-reference (GET /formula1/fantasy/reference). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object fantasyReference(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("formula1-fantasy-reference", params);
+        return client.request("formula1-fantasy-reference", params, options);
+    }
+
+    /**
+     * formula1-fantasy-schedule (GET /formula1/fantasy/schedule).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object fantasySchedule(Map<String, Object> params) {
+        return fantasySchedule(params, null);
+    }
+
+    /**
+     * formula1-fantasy-schedule (GET /formula1/fantasy/schedule). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object fantasySchedule(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("formula1-fantasy-schedule", params);
+        return client.request("formula1-fantasy-schedule", params, options);
+    }
+
+    /**
+     * formula1-fantasy-schedule (GET /formula1/fantasy/schedule). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object fantasySchedule() {
+        return fantasySchedule(Map.of(), null);
+    }
+
+    /**
+     * formula1-fantasy-translations (GET /formula1/fantasy/translations).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object fantasyTranslations(Map<String, Object> params) {
+        return fantasyTranslations(params, null);
+    }
+
+    /**
+     * formula1-fantasy-translations (GET /formula1/fantasy/translations). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object fantasyTranslations(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("formula1-fantasy-translations", params);
+        return client.request("formula1-fantasy-translations", params, options);
+    }
+
+    /**
+     * formula1-fantasy-translations (GET /formula1/fantasy/translations). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object fantasyTranslations() {
+        return fantasyTranslations(Map.of(), null);
+    }
+
+    /**
      * formula1-filters (GET /formula1/filters).
      *
      * @param params operation parameters

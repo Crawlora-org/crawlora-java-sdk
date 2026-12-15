@@ -526,28 +526,6 @@ public final class MotoGpGroup {
     }
 
     /**
-     * motogp-standings (GET /motogp/standings).
-     *
-     * @param params operation parameters
-     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
-     */
-    public Object motogpStandings(Map<String, Object> params) {
-        return motogpStandings(params, null);
-    }
-
-    /**
-     * motogp-standings (GET /motogp/standings). with explicit request options.
-     *
-     * @param params operation parameters
-     * @param options per-request options, or {@code null} for defaults
-     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
-     */
-    public Object motogpStandings(Map<String, Object> params, RequestOptions options) {
-        OperationGroup.checkParams("motogp-standings", params);
-        return client.request("motogp-standings", params, options);
-    }
-
-    /**
      * motogp-standings-files (GET /motogp/standings-files).
      *
      * @param params operation parameters

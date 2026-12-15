@@ -63,6 +63,50 @@ public final class SofaScoreGroup {
     }
 
     /**
+     * sofascore-daily-categories (GET /sofascore/daily-categories).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object sofascoreDailyCategories(Map<String, Object> params) {
+        return sofascoreDailyCategories(params, null);
+    }
+
+    /**
+     * sofascore-daily-categories (GET /sofascore/daily-categories). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object sofascoreDailyCategories(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("sofascore-daily-categories", params);
+        return client.request("sofascore-daily-categories", params, options);
+    }
+
+    /**
+     * sofascore-default-tournaments (GET /sofascore/default-tournaments).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object sofascoreDefaultTournaments(Map<String, Object> params) {
+        return sofascoreDefaultTournaments(params, null);
+    }
+
+    /**
+     * sofascore-default-tournaments (GET /sofascore/default-tournaments). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object sofascoreDefaultTournaments(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("sofascore-default-tournaments", params);
+        return client.request("sofascore-default-tournaments", params, options);
+    }
+
+    /**
      * sofascore-draft (GET /sofascore/draft).
      *
      * @param params operation parameters
@@ -833,6 +877,28 @@ public final class SofaScoreGroup {
     }
 
     /**
+     * sofascore-media (GET /sofascore/media).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object sofascoreMedia(Map<String, Object> params) {
+        return sofascoreMedia(params, null);
+    }
+
+    /**
+     * sofascore-media (GET /sofascore/media). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object sofascoreMedia(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("sofascore-media", params);
+        return client.request("sofascore-media", params, options);
+    }
+
+    /**
      * sofascore-mma-card (GET /sofascore/mma-card).
      *
      * @param params operation parameters
@@ -874,6 +940,68 @@ public final class SofaScoreGroup {
     public Object sofascoreMmaSchedule(Map<String, Object> params, RequestOptions options) {
         OperationGroup.checkParams("sofascore-mma-schedule", params);
         return client.request("sofascore-mma-schedule", params, options);
+    }
+
+    /**
+     * sofascore-newly-added-events (GET /sofascore/newly-added-events).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object sofascoreNewlyAddedEvents(Map<String, Object> params) {
+        return sofascoreNewlyAddedEvents(params, null);
+    }
+
+    /**
+     * sofascore-newly-added-events (GET /sofascore/newly-added-events). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object sofascoreNewlyAddedEvents(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("sofascore-newly-added-events", params);
+        return client.request("sofascore-newly-added-events", params, options);
+    }
+
+    /**
+     * sofascore-newly-added-events (GET /sofascore/newly-added-events). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object sofascoreNewlyAddedEvents() {
+        return sofascoreNewlyAddedEvents(Map.of(), null);
+    }
+
+    /**
+     * sofascore-news-posts (GET /sofascore/news-posts).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object sofascoreNewsPosts(Map<String, Object> params) {
+        return sofascoreNewsPosts(params, null);
+    }
+
+    /**
+     * sofascore-news-posts (GET /sofascore/news-posts). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object sofascoreNewsPosts(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("sofascore-news-posts", params);
+        return client.request("sofascore-news-posts", params, options);
+    }
+
+    /**
+     * sofascore-news-posts (GET /sofascore/news-posts). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object sofascoreNewsPosts() {
+        return sofascoreNewsPosts(Map.of(), null);
     }
 
     /**
@@ -2035,6 +2163,50 @@ public final class SofaScoreGroup {
     }
 
     /**
+     * sofascore-team-stage-races (GET /sofascore/team-stage-races).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object sofascoreTeamStageRaces(Map<String, Object> params) {
+        return sofascoreTeamStageRaces(params, null);
+    }
+
+    /**
+     * sofascore-team-stage-races (GET /sofascore/team-stage-races). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object sofascoreTeamStageRaces(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("sofascore-team-stage-races", params);
+        return client.request("sofascore-team-stage-races", params, options);
+    }
+
+    /**
+     * sofascore-team-stage-seasons (GET /sofascore/team-stage-seasons).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object sofascoreTeamStageSeasons(Map<String, Object> params) {
+        return sofascoreTeamStageSeasons(params, null);
+    }
+
+    /**
+     * sofascore-team-stage-seasons (GET /sofascore/team-stage-seasons). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object sofascoreTeamStageSeasons(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("sofascore-team-stage-seasons", params);
+        return client.request("sofascore-team-stage-seasons", params, options);
+    }
+
+    /**
      * sofascore-team-statistics-seasons (GET /sofascore/team-statistics-seasons).
      *
      * @param params operation parameters
@@ -2164,6 +2336,28 @@ public final class SofaScoreGroup {
     public Object sofascoreTournamentCuptree(Map<String, Object> params, RequestOptions options) {
         OperationGroup.checkParams("sofascore-tournament-cuptree", params);
         return client.request("sofascore-tournament-cuptree", params, options);
+    }
+
+    /**
+     * sofascore-tournament-featured-events (GET /sofascore/tournament-featured-events).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object sofascoreTournamentFeaturedEvents(Map<String, Object> params) {
+        return sofascoreTournamentFeaturedEvents(params, null);
+    }
+
+    /**
+     * sofascore-tournament-featured-events (GET /sofascore/tournament-featured-events). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object sofascoreTournamentFeaturedEvents(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("sofascore-tournament-featured-events", params);
+        return client.request("sofascore-tournament-featured-events", params, options);
     }
 
     /**
@@ -2450,6 +2644,37 @@ public final class SofaScoreGroup {
     public Object sofascoreTournamentsWithFeature(Map<String, Object> params, RequestOptions options) {
         OperationGroup.checkParams("sofascore-tournaments-with-feature", params);
         return client.request("sofascore-tournaments-with-feature", params, options);
+    }
+
+    /**
+     * sofascore-transfer-feed (GET /sofascore/transfer-feed).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object sofascoreTransferFeed(Map<String, Object> params) {
+        return sofascoreTransferFeed(params, null);
+    }
+
+    /**
+     * sofascore-transfer-feed (GET /sofascore/transfer-feed). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object sofascoreTransferFeed(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("sofascore-transfer-feed", params);
+        return client.request("sofascore-transfer-feed", params, options);
+    }
+
+    /**
+     * sofascore-transfer-feed (GET /sofascore/transfer-feed). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object sofascoreTransferFeed() {
+        return sofascoreTransferFeed(Map.of(), null);
     }
 
     /**

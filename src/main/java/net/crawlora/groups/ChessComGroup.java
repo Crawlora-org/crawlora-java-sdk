@@ -477,28 +477,6 @@ public final class ChessComGroup {
     }
 
     /**
-     * chesscom-player-is-online (GET /chesscom/player/{username}/is-online).
-     *
-     * @param params operation parameters
-     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
-     */
-    public Object chesscomPlayerIsOnline(Map<String, Object> params) {
-        return chesscomPlayerIsOnline(params, null);
-    }
-
-    /**
-     * chesscom-player-is-online (GET /chesscom/player/{username}/is-online). with explicit request options.
-     *
-     * @param params operation parameters
-     * @param options per-request options, or {@code null} for defaults
-     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
-     */
-    public Object chesscomPlayerIsOnline(Map<String, Object> params, RequestOptions options) {
-        OperationGroup.checkParams("chesscom-player-is-online", params);
-        return client.request("chesscom-player-is-online", params, options);
-    }
-
-    /**
      * chesscom-player-matches (GET /chesscom/player/{username}/matches).
      *
      * @param params operation parameters

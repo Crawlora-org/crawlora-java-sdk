@@ -522,6 +522,28 @@ public final class SerebiiGroup {
     }
 
     /**
+     * serebii-pokemongo-page (GET /serebii/pokemongo/page).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object pokemongoPage(Map<String, Object> params) {
+        return pokemongoPage(params, null);
+    }
+
+    /**
+     * serebii-pokemongo-page (GET /serebii/pokemongo/page). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object pokemongoPage(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("serebii-pokemongo-page", params);
+        return client.request("serebii-pokemongo-page", params, options);
+    }
+
+    /**
      * serebii-pokemongo-pokemon (GET /serebii/pokemongo/pokemon).
      *
      * @param params operation parameters

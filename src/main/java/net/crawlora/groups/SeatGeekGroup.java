@@ -191,6 +191,37 @@ public final class SeatGeekGroup {
     }
 
     /**
+     * seatgeek-performers (GET /seatgeek/performers).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object seatgeekPerformers(Map<String, Object> params) {
+        return seatgeekPerformers(params, null);
+    }
+
+    /**
+     * seatgeek-performers (GET /seatgeek/performers). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object seatgeekPerformers(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("seatgeek-performers", params);
+        return client.request("seatgeek-performers", params, options);
+    }
+
+    /**
+     * seatgeek-performers (GET /seatgeek/performers). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object seatgeekPerformers() {
+        return seatgeekPerformers(Map.of(), null);
+    }
+
+    /**
      * seatgeek-search (GET /seatgeek/search).
      *
      * @param params operation parameters
@@ -276,6 +307,37 @@ public final class SeatGeekGroup {
     public Object seatgeekVenueEvents(Map<String, Object> params, RequestOptions options) {
         OperationGroup.checkParams("seatgeek-venue-events", params);
         return client.request("seatgeek-venue-events", params, options);
+    }
+
+    /**
+     * seatgeek-venues (GET /seatgeek/venues).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object seatgeekVenues(Map<String, Object> params) {
+        return seatgeekVenues(params, null);
+    }
+
+    /**
+     * seatgeek-venues (GET /seatgeek/venues). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object seatgeekVenues(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("seatgeek-venues", params);
+        return client.request("seatgeek-venues", params, options);
+    }
+
+    /**
+     * seatgeek-venues (GET /seatgeek/venues). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object seatgeekVenues() {
+        return seatgeekVenues(Map.of(), null);
     }
 
 }

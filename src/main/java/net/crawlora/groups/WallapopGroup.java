@@ -146,4 +146,136 @@ public final class WallapopGroup {
         return client.request("wallapop-search", params, options);
     }
 
+    /**
+     * wallapop-seller (GET /wallapop/seller).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object seller(Map<String, Object> params) {
+        return seller(params, null);
+    }
+
+    /**
+     * wallapop-seller (GET /wallapop/seller). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object seller(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("wallapop-seller", params);
+        return client.request("wallapop-seller", params, options);
+    }
+
+    /**
+     * wallapop-seller-extra-info (GET /wallapop/seller-extra-info).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object sellerExtraInfo(Map<String, Object> params) {
+        return sellerExtraInfo(params, null);
+    }
+
+    /**
+     * wallapop-seller-extra-info (GET /wallapop/seller-extra-info). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object sellerExtraInfo(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("wallapop-seller-extra-info", params);
+        return client.request("wallapop-seller-extra-info", params, options);
+    }
+
+    /**
+     * wallapop-seller-items (GET /wallapop/seller-items).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object sellerItems(Map<String, Object> params) {
+        return sellerItems(params, null);
+    }
+
+    /**
+     * wallapop-seller-items (GET /wallapop/seller-items). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object sellerItems(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("wallapop-seller-items", params);
+        return client.request("wallapop-seller-items", params, options);
+    }
+
+    /**
+     * wallapop-seller-reviews (GET /wallapop/seller-reviews).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object sellerReviews(Map<String, Object> params) {
+        return sellerReviews(params, null);
+    }
+
+    /**
+     * wallapop-seller-reviews (GET /wallapop/seller-reviews). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object sellerReviews(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("wallapop-seller-reviews", params);
+        return client.request("wallapop-seller-reviews", params, options);
+    }
+
+    /**
+     * wallapop-seller-reviews-summary (GET /wallapop/seller-reviews-summary).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object sellerReviewsSummary(Map<String, Object> params) {
+        return sellerReviewsSummary(params, null);
+    }
+
+    /**
+     * wallapop-seller-reviews-summary (GET /wallapop/seller-reviews-summary). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object sellerReviewsSummary(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("wallapop-seller-reviews-summary", params);
+        return client.request("wallapop-seller-reviews-summary", params, options);
+    }
+
+    /**
+     * wallapop-seller-stats (GET /wallapop/seller-stats).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object sellerStats(Map<String, Object> params) {
+        return sellerStats(params, null);
+    }
+
+    /**
+     * wallapop-seller-stats (GET /wallapop/seller-stats). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object sellerStats(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("wallapop-seller-stats", params);
+        return client.request("wallapop-seller-stats", params, options);
+    }
+
 }

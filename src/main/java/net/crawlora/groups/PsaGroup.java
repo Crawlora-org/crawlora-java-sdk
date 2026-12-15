@@ -116,6 +116,28 @@ public final class PsaGroup {
     }
 
     /**
+     * psa-cardfacts-card (GET /psa/cardfacts/card).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object cardfactsCard(Map<String, Object> params) {
+        return cardfactsCard(params, null);
+    }
+
+    /**
+     * psa-cardfacts-card (GET /psa/cardfacts/card). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object cardfactsCard(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("psa-cardfacts-card", params);
+        return client.request("psa-cardfacts-card", params, options);
+    }
+
+    /**
      * psa-cardfacts-categories (GET /psa/cardfacts/categories).
      *
      * @param params operation parameters
@@ -166,6 +188,28 @@ public final class PsaGroup {
     public Object cardfactsChecklist(Map<String, Object> params, RequestOptions options) {
         OperationGroup.checkParams("psa-cardfacts-checklist", params);
         return client.request("psa-cardfacts-checklist", params, options);
+    }
+
+    /**
+     * psa-cardfacts-population (GET /psa/cardfacts/population).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object cardfactsPopulation(Map<String, Object> params) {
+        return cardfactsPopulation(params, null);
+    }
+
+    /**
+     * psa-cardfacts-population (GET /psa/cardfacts/population). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object cardfactsPopulation(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("psa-cardfacts-population", params);
+        return client.request("psa-cardfacts-population", params, options);
     }
 
     /**
@@ -457,6 +501,50 @@ public final class PsaGroup {
     public Object ticketfactsGallery(Map<String, Object> params, RequestOptions options) {
         OperationGroup.checkParams("psa-ticketfacts-gallery", params);
         return client.request("psa-ticketfacts-gallery", params, options);
+    }
+
+    /**
+     * psa-ticketfacts-population (GET /psa/ticketfacts/population).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object ticketfactsPopulation(Map<String, Object> params) {
+        return ticketfactsPopulation(params, null);
+    }
+
+    /**
+     * psa-ticketfacts-population (GET /psa/ticketfacts/population). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object ticketfactsPopulation(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("psa-ticketfacts-population", params);
+        return client.request("psa-ticketfacts-population", params, options);
+    }
+
+    /**
+     * psa-ticketfacts-prices (GET /psa/ticketfacts/prices).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object ticketfactsPrices(Map<String, Object> params) {
+        return ticketfactsPrices(params, null);
+    }
+
+    /**
+     * psa-ticketfacts-prices (GET /psa/ticketfacts/prices). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object ticketfactsPrices(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("psa-ticketfacts-prices", params);
+        return client.request("psa-ticketfacts-prices", params, options);
     }
 
     /**

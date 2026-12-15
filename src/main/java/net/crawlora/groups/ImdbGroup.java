@@ -19,6 +19,50 @@ public final class ImdbGroup {
     }
 
     /**
+     * imdb-born-today (GET /imdb/born-today).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object bornToday(Map<String, Object> params) {
+        return bornToday(params, null);
+    }
+
+    /**
+     * imdb-born-today (GET /imdb/born-today). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object bornToday(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("imdb-born-today", params);
+        return client.request("imdb-born-today", params, options);
+    }
+
+    /**
+     * imdb-calendar (GET /imdb/calendar).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object calendar(Map<String, Object> params) {
+        return calendar(params, null);
+    }
+
+    /**
+     * imdb-calendar (GET /imdb/calendar). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object calendar(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("imdb-calendar", params);
+        return client.request("imdb-calendar", params, options);
+    }
+
+    /**
      * imdb-charts (GET /imdb/charts).
      *
      * @param params operation parameters
@@ -47,6 +91,68 @@ public final class ImdbGroup {
      */
     public Object charts() {
         return charts(Map.of(), null);
+    }
+
+    /**
+     * imdb-charts-box-office (GET /imdb/charts/box-office).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object chartsBoxOffice(Map<String, Object> params) {
+        return chartsBoxOffice(params, null);
+    }
+
+    /**
+     * imdb-charts-box-office (GET /imdb/charts/box-office). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object chartsBoxOffice(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("imdb-charts-box-office", params);
+        return client.request("imdb-charts-box-office", params, options);
+    }
+
+    /**
+     * imdb-charts-box-office (GET /imdb/charts/box-office). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object chartsBoxOffice() {
+        return chartsBoxOffice(Map.of(), null);
+    }
+
+    /**
+     * imdb-charts-names (GET /imdb/charts/names).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object chartsNames(Map<String, Object> params) {
+        return chartsNames(params, null);
+    }
+
+    /**
+     * imdb-charts-names (GET /imdb/charts/names). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object chartsNames(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("imdb-charts-names", params);
+        return client.request("imdb-charts-names", params, options);
+    }
+
+    /**
+     * imdb-charts-names (GET /imdb/charts/names). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object chartsNames() {
+        return chartsNames(Map.of(), null);
     }
 
     /**
@@ -202,6 +308,68 @@ public final class ImdbGroup {
      */
     public Object nameImages() {
         return nameImages(Map.of(), null);
+    }
+
+    /**
+     * imdb-name-quotes (GET /imdb/name/quotes).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object nameQuotes(Map<String, Object> params) {
+        return nameQuotes(params, null);
+    }
+
+    /**
+     * imdb-name-quotes (GET /imdb/name/quotes). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object nameQuotes(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("imdb-name-quotes", params);
+        return client.request("imdb-name-quotes", params, options);
+    }
+
+    /**
+     * imdb-name-quotes (GET /imdb/name/quotes). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object nameQuotes() {
+        return nameQuotes(Map.of(), null);
+    }
+
+    /**
+     * imdb-name-trivia (GET /imdb/name/trivia).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object nameTrivia(Map<String, Object> params) {
+        return nameTrivia(params, null);
+    }
+
+    /**
+     * imdb-name-trivia (GET /imdb/name/trivia). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object nameTrivia(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("imdb-name-trivia", params);
+        return client.request("imdb-name-trivia", params, options);
+    }
+
+    /**
+     * imdb-name-trivia (GET /imdb/name/trivia). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object nameTrivia() {
+        return nameTrivia(Map.of(), null);
     }
 
     /**

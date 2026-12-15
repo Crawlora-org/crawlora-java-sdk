@@ -450,4 +450,48 @@ public final class BoardGameGeekGroup {
         return client.request("boardgamegeek-threads", params, options);
     }
 
+    /**
+     * boardgamegeek-user (GET /boardgamegeek/user/{id}).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object boardgamegeekUser(Map<String, Object> params) {
+        return boardgamegeekUser(params, null);
+    }
+
+    /**
+     * boardgamegeek-user (GET /boardgamegeek/user/{id}). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object boardgamegeekUser(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("boardgamegeek-user", params);
+        return client.request("boardgamegeek-user", params, options);
+    }
+
+    /**
+     * boardgamegeek-users (GET /boardgamegeek/users).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object boardgamegeekUsers(Map<String, Object> params) {
+        return boardgamegeekUsers(params, null);
+    }
+
+    /**
+     * boardgamegeek-users (GET /boardgamegeek/users). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object boardgamegeekUsers(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("boardgamegeek-users", params);
+        return client.request("boardgamegeek-users", params, options);
+    }
+
 }
