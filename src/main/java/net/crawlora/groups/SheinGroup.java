@@ -147,6 +147,37 @@ public final class SheinGroup {
     }
 
     /**
+     * shein-countries (GET /shein/countries).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object countries(Map<String, Object> params) {
+        return countries(params, null);
+    }
+
+    /**
+     * shein-countries (GET /shein/countries). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object countries(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("shein-countries", params);
+        return client.request("shein-countries", params, options);
+    }
+
+    /**
+     * shein-countries (GET /shein/countries). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object countries() {
+        return countries(Map.of(), null);
+    }
+
+    /**
      * shein-deals-products (GET /shein/deals/products).
      *
      * @param params operation parameters

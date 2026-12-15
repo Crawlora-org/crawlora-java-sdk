@@ -349,4 +349,35 @@ public final class SnkrdunkGroup {
         return client.request("snkrdunk-trading-cards-used", params, options);
     }
 
+    /**
+     * snkrdunk-used-listing (GET /snkrdunk/used-listing).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object usedListing(Map<String, Object> params) {
+        return usedListing(params, null);
+    }
+
+    /**
+     * snkrdunk-used-listing (GET /snkrdunk/used-listing). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object usedListing(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("snkrdunk-used-listing", params);
+        return client.request("snkrdunk-used-listing", params, options);
+    }
+
+    /**
+     * snkrdunk-used-listing (GET /snkrdunk/used-listing). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object usedListing() {
+        return usedListing(Map.of(), null);
+    }
+
 }

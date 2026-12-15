@@ -41,28 +41,6 @@ public final class DiscogsGroup {
     }
 
     /**
-     * discogs-artist-releases (GET /discogs/artist/{id}/releases).
-     *
-     * @param params operation parameters
-     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
-     */
-    public Object artistReleases(Map<String, Object> params) {
-        return artistReleases(params, null);
-    }
-
-    /**
-     * discogs-artist-releases (GET /discogs/artist/{id}/releases). with explicit request options.
-     *
-     * @param params operation parameters
-     * @param options per-request options, or {@code null} for defaults
-     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
-     */
-    public Object artistReleases(Map<String, Object> params, RequestOptions options) {
-        OperationGroup.checkParams("discogs-artist-releases", params);
-        return client.request("discogs-artist-releases", params, options);
-    }
-
-    /**
      * discogs-label (GET /discogs/label/{id}).
      *
      * @param params operation parameters
@@ -129,6 +107,28 @@ public final class DiscogsGroup {
     }
 
     /**
+     * discogs-master-versions (GET /discogs/master/{id}/versions).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object masterVersions(Map<String, Object> params) {
+        return masterVersions(params, null);
+    }
+
+    /**
+     * discogs-master-versions (GET /discogs/master/{id}/versions). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object masterVersions(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("discogs-master-versions", params);
+        return client.request("discogs-master-versions", params, options);
+    }
+
+    /**
      * discogs-release (GET /discogs/release/{id}).
      *
      * @param params operation parameters
@@ -170,6 +170,28 @@ public final class DiscogsGroup {
     public Object search(Map<String, Object> params, RequestOptions options) {
         OperationGroup.checkParams("discogs-search", params);
         return client.request("discogs-search", params, options);
+    }
+
+    /**
+     * discogs-search-facets (GET /discogs/search/facets).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object searchFacets(Map<String, Object> params) {
+        return searchFacets(params, null);
+    }
+
+    /**
+     * discogs-search-facets (GET /discogs/search/facets). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object searchFacets(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("discogs-search-facets", params);
+        return client.request("discogs-search-facets", params, options);
     }
 
 }

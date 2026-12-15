@@ -240,6 +240,28 @@ public final class AptoideGroup {
     }
 
     /**
+     * aptoide-store-comments (GET /aptoide/store/comments).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object storeComments(Map<String, Object> params) {
+        return storeComments(params, null);
+    }
+
+    /**
+     * aptoide-store-comments (GET /aptoide/store/comments). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object storeComments(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("aptoide-store-comments", params);
+        return client.request("aptoide-store-comments", params, options);
+    }
+
+    /**
      * aptoide-stores (GET /aptoide/stores).
      *
      * @param params operation parameters

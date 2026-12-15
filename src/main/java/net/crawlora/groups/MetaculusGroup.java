@@ -41,37 +41,6 @@ public final class MetaculusGroup {
     }
 
     /**
-     * metaculus-comments-feed (GET /metaculus/comments-feed).
-     *
-     * @param params operation parameters
-     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
-     */
-    public Object commentsFeed(Map<String, Object> params) {
-        return commentsFeed(params, null);
-    }
-
-    /**
-     * metaculus-comments-feed (GET /metaculus/comments-feed). with explicit request options.
-     *
-     * @param params operation parameters
-     * @param options per-request options, or {@code null} for defaults
-     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
-     */
-    public Object commentsFeed(Map<String, Object> params, RequestOptions options) {
-        OperationGroup.checkParams("metaculus-comments-feed", params);
-        return client.request("metaculus-comments-feed", params, options);
-    }
-
-    /**
-     * metaculus-comments-feed (GET /metaculus/comments-feed). with no parameters.
-     *
-     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
-     */
-    public Object commentsFeed() {
-        return commentsFeed(Map.of(), null);
-    }
-
-    /**
      * metaculus-project-questions (GET /metaculus/project/{slug}/questions).
      *
      * @param params operation parameters
@@ -232,37 +201,6 @@ public final class MetaculusGroup {
      */
     public Object questions() {
         return questions(Map.of(), null);
-    }
-
-    /**
-     * metaculus-top-comments (GET /metaculus/top-comments).
-     *
-     * @param params operation parameters
-     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
-     */
-    public Object topComments(Map<String, Object> params) {
-        return topComments(params, null);
-    }
-
-    /**
-     * metaculus-top-comments (GET /metaculus/top-comments). with explicit request options.
-     *
-     * @param params operation parameters
-     * @param options per-request options, or {@code null} for defaults
-     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
-     */
-    public Object topComments(Map<String, Object> params, RequestOptions options) {
-        OperationGroup.checkParams("metaculus-top-comments", params);
-        return client.request("metaculus-top-comments", params, options);
-    }
-
-    /**
-     * metaculus-top-comments (GET /metaculus/top-comments). with no parameters.
-     *
-     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
-     */
-    public Object topComments() {
-        return topComments(Map.of(), null);
     }
 
     /**

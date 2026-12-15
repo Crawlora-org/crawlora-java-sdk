@@ -63,6 +63,28 @@ public final class TrustpilotGroup {
     }
 
     /**
+     * trustpilot-business-latest-reviews (GET /trustpilot/business/{slug}/latest-reviews).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object businessLatestReviews(Map<String, Object> params) {
+        return businessLatestReviews(params, null);
+    }
+
+    /**
+     * trustpilot-business-latest-reviews (GET /trustpilot/business/{slug}/latest-reviews). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object businessLatestReviews(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("trustpilot-business-latest-reviews", params);
+        return client.request("trustpilot-business-latest-reviews", params, options);
+    }
+
+    /**
      * trustpilot-business-related (GET /trustpilot/business/{slug}/related).
      *
      * @param params operation parameters
@@ -104,6 +126,28 @@ public final class TrustpilotGroup {
     public Object businessReviews(Map<String, Object> params, RequestOptions options) {
         OperationGroup.checkParams("trustpilot-business-reviews", params);
         return client.request("trustpilot-business-reviews", params, options);
+    }
+
+    /**
+     * trustpilot-business-summary (GET /trustpilot/business/{slug}/summary).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object businessSummary(Map<String, Object> params) {
+        return businessSummary(params, null);
+    }
+
+    /**
+     * trustpilot-business-summary (GET /trustpilot/business/{slug}/summary). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object businessSummary(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("trustpilot-business-summary", params);
+        return client.request("trustpilot-business-summary", params, options);
     }
 
     /**
@@ -179,6 +223,28 @@ public final class TrustpilotGroup {
     public Object category(Map<String, Object> params, RequestOptions options) {
         OperationGroup.checkParams("trustpilot-category", params);
         return client.request("trustpilot-category", params, options);
+    }
+
+    /**
+     * trustpilot-review (GET /trustpilot/reviews/{id}).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object review(Map<String, Object> params) {
+        return review(params, null);
+    }
+
+    /**
+     * trustpilot-review (GET /trustpilot/reviews/{id}). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object review(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("trustpilot-review", params);
+        return client.request("trustpilot-review", params, options);
     }
 
 }

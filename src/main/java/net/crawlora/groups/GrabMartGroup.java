@@ -182,6 +182,28 @@ public final class GrabMartGroup {
     }
 
     /**
+     * grabmart-search (GET /grabmart/search).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object grabmartSearch(Map<String, Object> params) {
+        return grabmartSearch(params, null);
+    }
+
+    /**
+     * grabmart-search (GET /grabmart/search). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object grabmartSearch(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("grabmart-search", params);
+        return client.request("grabmart-search", params, options);
+    }
+
+    /**
      * grabmart-shop (GET /grabmart/shop).
      *
      * @param params operation parameters

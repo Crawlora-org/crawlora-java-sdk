@@ -128,4 +128,26 @@ public final class TelegramGroup {
         return client.request("telegram-post", params, options);
     }
 
+    /**
+     * telegram-user (GET /telegram/user).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object user(Map<String, Object> params) {
+        return user(params, null);
+    }
+
+    /**
+     * telegram-user (GET /telegram/user). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object user(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("telegram-user", params);
+        return client.request("telegram-user", params, options);
+    }
+
 }

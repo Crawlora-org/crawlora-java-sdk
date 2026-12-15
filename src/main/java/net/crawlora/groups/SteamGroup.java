@@ -271,6 +271,169 @@ public final class SteamGroup {
     }
 
     /**
+     * steam-guides (GET /steam/guides).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object guides(Map<String, Object> params) {
+        return guides(params, null);
+    }
+
+    /**
+     * steam-guides (GET /steam/guides). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object guides(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("steam-guides", params);
+        return client.request("steam-guides", params, options);
+    }
+
+    /**
+     * steam-guides-author (GET /steam/guides/authors/{profile}).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object guidesAuthor(Map<String, Object> params) {
+        return guidesAuthor(params, null);
+    }
+
+    /**
+     * steam-guides-author (GET /steam/guides/authors/{profile}). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object guidesAuthor(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("steam-guides-author", params);
+        return client.request("steam-guides-author", params, options);
+    }
+
+    /**
+     * steam-guides-author-discovery (GET /steam/guides/authors/{profile}/discovery).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object guidesAuthorDiscovery(Map<String, Object> params) {
+        return guidesAuthorDiscovery(params, null);
+    }
+
+    /**
+     * steam-guides-author-discovery (GET /steam/guides/authors/{profile}/discovery). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object guidesAuthorDiscovery(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("steam-guides-author-discovery", params);
+        return client.request("steam-guides-author-discovery", params, options);
+    }
+
+    /**
+     * steam-guides-discovery (GET /steam/guides/discovery).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object guidesDiscovery(Map<String, Object> params) {
+        return guidesDiscovery(params, null);
+    }
+
+    /**
+     * steam-guides-discovery (GET /steam/guides/discovery). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object guidesDiscovery(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("steam-guides-discovery", params);
+        return client.request("steam-guides-discovery", params, options);
+    }
+
+    /**
+     * steam-guides-featured (GET /steam/guides/featured).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object guidesFeatured(Map<String, Object> params) {
+        return guidesFeatured(params, null);
+    }
+
+    /**
+     * steam-guides-featured (GET /steam/guides/featured). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object guidesFeatured(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("steam-guides-featured", params);
+        return client.request("steam-guides-featured", params, options);
+    }
+
+    /**
+     * steam-guides-featured (GET /steam/guides/featured). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object guidesFeatured() {
+        return guidesFeatured(Map.of(), null);
+    }
+
+    /**
+     * steam-guide (GET /steam/guides/{id}).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object guide(Map<String, Object> params) {
+        return guide(params, null);
+    }
+
+    /**
+     * steam-guide (GET /steam/guides/{id}). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object guide(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("steam-guide", params);
+        return client.request("steam-guide", params, options);
+    }
+
+    /**
+     * steam-guide-comments (GET /steam/guides/{id}/comments).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object guideComments(Map<String, Object> params) {
+        return guideComments(params, null);
+    }
+
+    /**
+     * steam-guide-comments (GET /steam/guides/{id}/comments). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object guideComments(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("steam-guide-comments", params);
+        return client.request("steam-guide-comments", params, options);
+    }
+
+    /**
      * steam-items (GET /steam/items).
      *
      * @param params operation parameters

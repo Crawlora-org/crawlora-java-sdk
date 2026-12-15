@@ -19,6 +19,37 @@ public final class IndeedGroup {
     }
 
     /**
+     * indeed-countries (GET /indeed/countries).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object countries(Map<String, Object> params) {
+        return countries(params, null);
+    }
+
+    /**
+     * indeed-countries (GET /indeed/countries). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object countries(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("indeed-countries", params);
+        return client.request("indeed-countries", params, options);
+    }
+
+    /**
+     * indeed-countries (GET /indeed/countries). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object countries() {
+        return countries(Map.of(), null);
+    }
+
+    /**
      * indeed-job (GET /indeed/job).
      *
      * @param params operation parameters

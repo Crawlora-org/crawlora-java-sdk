@@ -41,6 +41,59 @@ public final class AutotraderGroup {
     }
 
     /**
+     * autotrader-makes (GET /autotrader/makes).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object makes(Map<String, Object> params) {
+        return makes(params, null);
+    }
+
+    /**
+     * autotrader-makes (GET /autotrader/makes). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object makes(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("autotrader-makes", params);
+        return client.request("autotrader-makes", params, options);
+    }
+
+    /**
+     * autotrader-makes (GET /autotrader/makes). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object makes() {
+        return makes(Map.of(), null);
+    }
+
+    /**
+     * autotrader-models (GET /autotrader/models).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object models(Map<String, Object> params) {
+        return models(params, null);
+    }
+
+    /**
+     * autotrader-models (GET /autotrader/models). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object models(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("autotrader-models", params);
+        return client.request("autotrader-models", params, options);
+    }
+
+    /**
      * autotrader-search (GET /autotrader/search).
      *
      * @param params operation parameters
@@ -69,6 +122,28 @@ public final class AutotraderGroup {
      */
     public Object search() {
         return search(Map.of(), null);
+    }
+
+    /**
+     * autotrader-trims (GET /autotrader/trims).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object trims(Map<String, Object> params) {
+        return trims(params, null);
+    }
+
+    /**
+     * autotrader-trims (GET /autotrader/trims). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object trims(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("autotrader-trims", params);
+        return client.request("autotrader-trims", params, options);
     }
 
     /**

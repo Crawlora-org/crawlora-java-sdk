@@ -19,144 +19,299 @@ public final class WishGroup {
     }
 
     /**
-     * wish-categories (GET /wish/categories).
+     * wishshop-collections (GET /wishshop/collections).
      *
      * @param params operation parameters
      * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
      */
-    public Object categories(Map<String, Object> params) {
-        return categories(params, null);
+    public Object wishshopCollections(Map<String, Object> params) {
+        return wishshopCollections(params, null);
     }
 
     /**
-     * wish-categories (GET /wish/categories). with explicit request options.
-     *
-     * @param params operation parameters
-     * @param options per-request options, or {@code null} for defaults
-     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
-     */
-    public Object categories(Map<String, Object> params, RequestOptions options) {
-        OperationGroup.checkParams("wish-categories", params);
-        return client.request("wish-categories", params, options);
-    }
-
-    /**
-     * wish-categories (GET /wish/categories). with no parameters.
-     *
-     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
-     */
-    public Object categories() {
-        return categories(Map.of(), null);
-    }
-
-    /**
-     * wish-product (GET /wish/product/{id}).
-     *
-     * @param params operation parameters
-     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
-     */
-    public Object product(Map<String, Object> params) {
-        return product(params, null);
-    }
-
-    /**
-     * wish-product (GET /wish/product/{id}). with explicit request options.
+     * wishshop-collections (GET /wishshop/collections). with explicit request options.
      *
      * @param params operation parameters
      * @param options per-request options, or {@code null} for defaults
      * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
      */
-    public Object product(Map<String, Object> params, RequestOptions options) {
-        OperationGroup.checkParams("wish-product", params);
-        return client.request("wish-product", params, options);
+    public Object wishshopCollections(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("wishshop-collections", params);
+        return client.request("wishshop-collections", params, options);
     }
 
     /**
-     * wish-product-related (GET /wish/product/{id}/related).
+     * wishshop-collections (GET /wishshop/collections). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object wishshopCollections() {
+        return wishshopCollections(Map.of(), null);
+    }
+
+    /**
+     * wishshop-collection-products (GET /wishshop/collections/{handle}/products).
      *
      * @param params operation parameters
      * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
      */
-    public Object productRelated(Map<String, Object> params) {
-        return productRelated(params, null);
+    public Object wishshopCollectionProducts(Map<String, Object> params) {
+        return wishshopCollectionProducts(params, null);
     }
 
     /**
-     * wish-product-related (GET /wish/product/{id}/related). with explicit request options.
-     *
-     * @param params operation parameters
-     * @param options per-request options, or {@code null} for defaults
-     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
-     */
-    public Object productRelated(Map<String, Object> params, RequestOptions options) {
-        OperationGroup.checkParams("wish-product-related", params);
-        return client.request("wish-product-related", params, options);
-    }
-
-    /**
-     * wish-product-reviews (GET /wish/product/{id}/reviews).
-     *
-     * @param params operation parameters
-     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
-     */
-    public Object productReviews(Map<String, Object> params) {
-        return productReviews(params, null);
-    }
-
-    /**
-     * wish-product-reviews (GET /wish/product/{id}/reviews). with explicit request options.
+     * wishshop-collection-products (GET /wishshop/collections/{handle}/products). with explicit request options.
      *
      * @param params operation parameters
      * @param options per-request options, or {@code null} for defaults
      * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
      */
-    public Object productReviews(Map<String, Object> params, RequestOptions options) {
-        OperationGroup.checkParams("wish-product-reviews", params);
-        return client.request("wish-product-reviews", params, options);
+    public Object wishshopCollectionProducts(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("wishshop-collection-products", params);
+        return client.request("wishshop-collection-products", params, options);
     }
 
     /**
-     * wish-search (GET /wish/search).
+     * wishshop-pages (GET /wishshop/pages).
      *
      * @param params operation parameters
      * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
      */
-    public Object search(Map<String, Object> params) {
-        return search(params, null);
+    public Object wishshopPages(Map<String, Object> params) {
+        return wishshopPages(params, null);
     }
 
     /**
-     * wish-search (GET /wish/search). with explicit request options.
-     *
-     * @param params operation parameters
-     * @param options per-request options, or {@code null} for defaults
-     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
-     */
-    public Object search(Map<String, Object> params, RequestOptions options) {
-        OperationGroup.checkParams("wish-search", params);
-        return client.request("wish-search", params, options);
-    }
-
-    /**
-     * wish-suggest (GET /wish/suggest).
-     *
-     * @param params operation parameters
-     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
-     */
-    public Object suggest(Map<String, Object> params) {
-        return suggest(params, null);
-    }
-
-    /**
-     * wish-suggest (GET /wish/suggest). with explicit request options.
+     * wishshop-pages (GET /wishshop/pages). with explicit request options.
      *
      * @param params operation parameters
      * @param options per-request options, or {@code null} for defaults
      * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
      */
-    public Object suggest(Map<String, Object> params, RequestOptions options) {
-        OperationGroup.checkParams("wish-suggest", params);
-        return client.request("wish-suggest", params, options);
+    public Object wishshopPages(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("wishshop-pages", params);
+        return client.request("wishshop-pages", params, options);
+    }
+
+    /**
+     * wishshop-pages (GET /wishshop/pages). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object wishshopPages() {
+        return wishshopPages(Map.of(), null);
+    }
+
+    /**
+     * wishshop-page (GET /wishshop/pages/{handle}).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object wishshopPage(Map<String, Object> params) {
+        return wishshopPage(params, null);
+    }
+
+    /**
+     * wishshop-page (GET /wishshop/pages/{handle}). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object wishshopPage(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("wishshop-page", params);
+        return client.request("wishshop-page", params, options);
+    }
+
+    /**
+     * wishshop-products (GET /wishshop/products).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object wishshopProducts(Map<String, Object> params) {
+        return wishshopProducts(params, null);
+    }
+
+    /**
+     * wishshop-products (GET /wishshop/products). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object wishshopProducts(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("wishshop-products", params);
+        return client.request("wishshop-products", params, options);
+    }
+
+    /**
+     * wishshop-products (GET /wishshop/products). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object wishshopProducts() {
+        return wishshopProducts(Map.of(), null);
+    }
+
+    /**
+     * wishshop-product (GET /wishshop/products/{handle}).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object wishshopProduct(Map<String, Object> params) {
+        return wishshopProduct(params, null);
+    }
+
+    /**
+     * wishshop-product (GET /wishshop/products/{handle}). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object wishshopProduct(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("wishshop-product", params);
+        return client.request("wishshop-product", params, options);
+    }
+
+    /**
+     * wishshop-product-recommendations (GET /wishshop/products/{handle}/recommendations).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object wishshopProductRecommendations(Map<String, Object> params) {
+        return wishshopProductRecommendations(params, null);
+    }
+
+    /**
+     * wishshop-product-recommendations (GET /wishshop/products/{handle}/recommendations). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object wishshopProductRecommendations(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("wishshop-product-recommendations", params);
+        return client.request("wishshop-product-recommendations", params, options);
+    }
+
+    /**
+     * wishshop-search-suggest (GET /wishshop/search/suggest).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object wishshopSearchSuggest(Map<String, Object> params) {
+        return wishshopSearchSuggest(params, null);
+    }
+
+    /**
+     * wishshop-search-suggest (GET /wishshop/search/suggest). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object wishshopSearchSuggest(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("wishshop-search-suggest", params);
+        return client.request("wishshop-search-suggest", params, options);
+    }
+
+    /**
+     * wishshop-sitemap-urls (GET /wishshop/sitemap/urls).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object wishshopSitemapUrls(Map<String, Object> params) {
+        return wishshopSitemapUrls(params, null);
+    }
+
+    /**
+     * wishshop-sitemap-urls (GET /wishshop/sitemap/urls). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object wishshopSitemapUrls(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("wishshop-sitemap-urls", params);
+        return client.request("wishshop-sitemap-urls", params, options);
+    }
+
+    /**
+     * wishshop-sitemap-urls (GET /wishshop/sitemap/urls). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object wishshopSitemapUrls() {
+        return wishshopSitemapUrls(Map.of(), null);
+    }
+
+    /**
+     * wishshop-sitemaps (GET /wishshop/sitemaps).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object wishshopSitemaps(Map<String, Object> params) {
+        return wishshopSitemaps(params, null);
+    }
+
+    /**
+     * wishshop-sitemaps (GET /wishshop/sitemaps). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object wishshopSitemaps(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("wishshop-sitemaps", params);
+        return client.request("wishshop-sitemaps", params, options);
+    }
+
+    /**
+     * wishshop-sitemaps (GET /wishshop/sitemaps). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object wishshopSitemaps() {
+        return wishshopSitemaps(Map.of(), null);
+    }
+
+    /**
+     * wishshop-store (GET /wishshop/store).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object wishshopStore(Map<String, Object> params) {
+        return wishshopStore(params, null);
+    }
+
+    /**
+     * wishshop-store (GET /wishshop/store). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object wishshopStore(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("wishshop-store", params);
+        return client.request("wishshop-store", params, options);
+    }
+
+    /**
+     * wishshop-store (GET /wishshop/store). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object wishshopStore() {
+        return wishshopStore(Map.of(), null);
     }
 
 }

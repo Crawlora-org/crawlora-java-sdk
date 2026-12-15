@@ -94,6 +94,28 @@ public final class FotMobGroup {
     }
 
     /**
+     * fotmob-fixture-difficulty (GET /fotmob/fixture-difficulty).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object fotmobFixtureDifficulty(Map<String, Object> params) {
+        return fotmobFixtureDifficulty(params, null);
+    }
+
+    /**
+     * fotmob-fixture-difficulty (GET /fotmob/fixture-difficulty). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object fotmobFixtureDifficulty(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("fotmob-fixture-difficulty", params);
+        return client.request("fotmob-fixture-difficulty", params, options);
+    }
+
+    /**
      * fotmob-latest-news (GET /fotmob/latest-news).
      *
      * @param params operation parameters
@@ -288,6 +310,28 @@ public final class FotMobGroup {
     }
 
     /**
+     * fotmob-match-news (GET /fotmob/match-news).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object fotmobMatchNews(Map<String, Object> params) {
+        return fotmobMatchNews(params, null);
+    }
+
+    /**
+     * fotmob-match-news (GET /fotmob/match-news). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object fotmobMatchNews(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("fotmob-match-news", params);
+        return client.request("fotmob-match-news", params, options);
+    }
+
+    /**
      * fotmob-matches (GET /fotmob/matches).
      *
      * @param params operation parameters
@@ -373,28 +417,6 @@ public final class FotMobGroup {
     public Object fotmobPlayer(Map<String, Object> params, RequestOptions options) {
         OperationGroup.checkParams("fotmob-player", params);
         return client.request("fotmob-player", params, options);
-    }
-
-    /**
-     * fotmob-player-injuries (GET /fotmob/player-injuries).
-     *
-     * @param params operation parameters
-     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
-     */
-    public Object fotmobPlayerInjuries(Map<String, Object> params) {
-        return fotmobPlayerInjuries(params, null);
-    }
-
-    /**
-     * fotmob-player-injuries (GET /fotmob/player-injuries). with explicit request options.
-     *
-     * @param params operation parameters
-     * @param options per-request options, or {@code null} for defaults
-     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
-     */
-    public Object fotmobPlayerInjuries(Map<String, Object> params, RequestOptions options) {
-        OperationGroup.checkParams("fotmob-player-injuries", params);
-        return client.request("fotmob-player-injuries", params, options);
     }
 
     /**

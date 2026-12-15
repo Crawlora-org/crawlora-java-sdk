@@ -19,6 +19,28 @@ public final class RoverGroup {
     }
 
     /**
+     * rover-reviews (GET /rover/reviews).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object reviews(Map<String, Object> params) {
+        return reviews(params, null);
+    }
+
+    /**
+     * rover-reviews (GET /rover/reviews). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object reviews(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("rover-reviews", params);
+        return client.request("rover-reviews", params, options);
+    }
+
+    /**
      * rover-sitter-search (GET /rover/search).
      *
      * @param params operation parameters

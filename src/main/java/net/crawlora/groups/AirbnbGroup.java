@@ -172,4 +172,26 @@ public final class AirbnbGroup {
         return client.request("airbnb-search", params, options);
     }
 
+    /**
+     * airbnb-search-filters (GET /airbnb/search-filters).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object searchFilters(Map<String, Object> params) {
+        return searchFilters(params, null);
+    }
+
+    /**
+     * airbnb-search-filters (GET /airbnb/search-filters). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object searchFilters(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("airbnb-search-filters", params);
+        return client.request("airbnb-search-filters", params, options);
+    }
+
 }

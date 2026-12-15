@@ -19,6 +19,50 @@ public final class TwitchGroup {
     }
 
     /**
+     * twitch-category-banner (GET /twitch/category-banner).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object categoryBanner(Map<String, Object> params) {
+        return categoryBanner(params, null);
+    }
+
+    /**
+     * twitch-category-banner (GET /twitch/category-banner). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object categoryBanner(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("twitch-category-banner", params);
+        return client.request("twitch-category-banner", params, options);
+    }
+
+    /**
+     * twitch-category-directory (GET /twitch/category-directory).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object categoryDirectory(Map<String, Object> params) {
+        return categoryDirectory(params, null);
+    }
+
+    /**
+     * twitch-category-directory (GET /twitch/category-directory). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object categoryDirectory(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("twitch-category-directory", params);
+        return client.request("twitch-category-directory", params, options);
+    }
+
+    /**
      * twitch-channel (GET /twitch/channel).
      *
      * @param params operation parameters
@@ -38,6 +82,248 @@ public final class TwitchGroup {
     public Object channel(Map<String, Object> params, RequestOptions options) {
         OperationGroup.checkParams("twitch-channel", params);
         return client.request("twitch-channel", params, options);
+    }
+
+    /**
+     * twitch-channel-about (GET /twitch/channel-about).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object channelAbout(Map<String, Object> params) {
+        return channelAbout(params, null);
+    }
+
+    /**
+     * twitch-channel-about (GET /twitch/channel-about). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object channelAbout(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("twitch-channel-about", params);
+        return client.request("twitch-channel-about", params, options);
+    }
+
+    /**
+     * twitch-channel-badges (GET /twitch/channel-badges).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object channelBadges(Map<String, Object> params) {
+        return channelBadges(params, null);
+    }
+
+    /**
+     * twitch-channel-badges (GET /twitch/channel-badges). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object channelBadges(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("twitch-channel-badges", params);
+        return client.request("twitch-channel-badges", params, options);
+    }
+
+    /**
+     * twitch-channel-collaborators (GET /twitch/channel-collaborators).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object channelCollaborators(Map<String, Object> params) {
+        return channelCollaborators(params, null);
+    }
+
+    /**
+     * twitch-channel-collaborators (GET /twitch/channel-collaborators). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object channelCollaborators(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("twitch-channel-collaborators", params);
+        return client.request("twitch-channel-collaborators", params, options);
+    }
+
+    /**
+     * twitch-channel-drops (GET /twitch/channel-drops).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object channelDrops(Map<String, Object> params) {
+        return channelDrops(params, null);
+    }
+
+    /**
+     * twitch-channel-drops (GET /twitch/channel-drops). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object channelDrops(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("twitch-channel-drops", params);
+        return client.request("twitch-channel-drops", params, options);
+    }
+
+    /**
+     * twitch-channel-goals (GET /twitch/channel-goals).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object channelGoals(Map<String, Object> params) {
+        return channelGoals(params, null);
+    }
+
+    /**
+     * twitch-channel-goals (GET /twitch/channel-goals). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object channelGoals(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("twitch-channel-goals", params);
+        return client.request("twitch-channel-goals", params, options);
+    }
+
+    /**
+     * twitch-channel-guests (GET /twitch/channel-guests).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object channelGuests(Map<String, Object> params) {
+        return channelGuests(params, null);
+    }
+
+    /**
+     * twitch-channel-guests (GET /twitch/channel-guests). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object channelGuests(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("twitch-channel-guests", params);
+        return client.request("twitch-channel-guests", params, options);
+    }
+
+    /**
+     * twitch-channel-home-carousel (GET /twitch/channel-home-carousel).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object channelHomeCarousel(Map<String, Object> params) {
+        return channelHomeCarousel(params, null);
+    }
+
+    /**
+     * twitch-channel-home-carousel (GET /twitch/channel-home-carousel). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object channelHomeCarousel(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("twitch-channel-home-carousel", params);
+        return client.request("twitch-channel-home-carousel", params, options);
+    }
+
+    /**
+     * twitch-channel-leaderboards (GET /twitch/channel-leaderboards).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object channelLeaderboards(Map<String, Object> params) {
+        return channelLeaderboards(params, null);
+    }
+
+    /**
+     * twitch-channel-leaderboards (GET /twitch/channel-leaderboards). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object channelLeaderboards(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("twitch-channel-leaderboards", params);
+        return client.request("twitch-channel-leaderboards", params, options);
+    }
+
+    /**
+     * twitch-channel-panels (GET /twitch/channel-panels).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object channelPanels(Map<String, Object> params) {
+        return channelPanels(params, null);
+    }
+
+    /**
+     * twitch-channel-panels (GET /twitch/channel-panels). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object channelPanels(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("twitch-channel-panels", params);
+        return client.request("twitch-channel-panels", params, options);
+    }
+
+    /**
+     * twitch-channel-shell (GET /twitch/channel-shell).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object channelShell(Map<String, Object> params) {
+        return channelShell(params, null);
+    }
+
+    /**
+     * twitch-channel-shell (GET /twitch/channel-shell). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object channelShell(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("twitch-channel-shell", params);
+        return client.request("twitch-channel-shell", params, options);
+    }
+
+    /**
+     * twitch-channel-support-buttons (GET /twitch/channel-support-buttons).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object channelSupportButtons(Map<String, Object> params) {
+        return channelSupportButtons(params, null);
+    }
+
+    /**
+     * twitch-channel-support-buttons (GET /twitch/channel-support-buttons). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object channelSupportButtons(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("twitch-channel-support-buttons", params);
+        return client.request("twitch-channel-support-buttons", params, options);
     }
 
     /**

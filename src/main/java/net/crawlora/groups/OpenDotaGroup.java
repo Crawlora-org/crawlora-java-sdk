@@ -244,6 +244,50 @@ public final class OpenDotaGroup {
     }
 
     /**
+     * opendota-hero-players (GET /opendota/hero-players).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object opendotaHeroPlayers(Map<String, Object> params) {
+        return opendotaHeroPlayers(params, null);
+    }
+
+    /**
+     * opendota-hero-players (GET /opendota/hero-players). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object opendotaHeroPlayers(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("opendota-hero-players", params);
+        return client.request("opendota-hero-players", params, options);
+    }
+
+    /**
+     * opendota-hero-rankings (GET /opendota/hero-rankings).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object opendotaHeroRankings(Map<String, Object> params) {
+        return opendotaHeroRankings(params, null);
+    }
+
+    /**
+     * opendota-hero-rankings (GET /opendota/hero-rankings). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object opendotaHeroRankings(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("opendota-hero-rankings", params);
+        return client.request("opendota-hero-rankings", params, options);
+    }
+
+    /**
      * opendota-hero-stats (GET /opendota/hero-stats).
      *
      * @param params operation parameters
@@ -487,6 +531,37 @@ public final class OpenDotaGroup {
     }
 
     /**
+     * opendota-metadata (GET /opendota/metadata).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object opendotaMetadata(Map<String, Object> params) {
+        return opendotaMetadata(params, null);
+    }
+
+    /**
+     * opendota-metadata (GET /opendota/metadata). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object opendotaMetadata(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("opendota-metadata", params);
+        return client.request("opendota-metadata", params, options);
+    }
+
+    /**
+     * opendota-metadata (GET /opendota/metadata). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object opendotaMetadata() {
+        return opendotaMetadata(Map.of(), null);
+    }
+
+    /**
      * opendota-patch-notes (GET /opendota/patch-notes).
      *
      * @param params operation parameters
@@ -515,6 +590,314 @@ public final class OpenDotaGroup {
      */
     public Object opendotaPatchNotes() {
         return opendotaPatchNotes(Map.of(), null);
+    }
+
+    /**
+     * opendota-player (GET /opendota/player).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object opendotaPlayer(Map<String, Object> params) {
+        return opendotaPlayer(params, null);
+    }
+
+    /**
+     * opendota-player (GET /opendota/player). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object opendotaPlayer(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("opendota-player", params);
+        return client.request("opendota-player", params, options);
+    }
+
+    /**
+     * opendota-player-counts (GET /opendota/player-counts).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object opendotaPlayerCounts(Map<String, Object> params) {
+        return opendotaPlayerCounts(params, null);
+    }
+
+    /**
+     * opendota-player-counts (GET /opendota/player-counts). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object opendotaPlayerCounts(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("opendota-player-counts", params);
+        return client.request("opendota-player-counts", params, options);
+    }
+
+    /**
+     * opendota-player-heroes (GET /opendota/player-heroes).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object opendotaPlayerHeroes(Map<String, Object> params) {
+        return opendotaPlayerHeroes(params, null);
+    }
+
+    /**
+     * opendota-player-heroes (GET /opendota/player-heroes). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object opendotaPlayerHeroes(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("opendota-player-heroes", params);
+        return client.request("opendota-player-heroes", params, options);
+    }
+
+    /**
+     * opendota-player-histograms (GET /opendota/player-histograms).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object opendotaPlayerHistograms(Map<String, Object> params) {
+        return opendotaPlayerHistograms(params, null);
+    }
+
+    /**
+     * opendota-player-histograms (GET /opendota/player-histograms). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object opendotaPlayerHistograms(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("opendota-player-histograms", params);
+        return client.request("opendota-player-histograms", params, options);
+    }
+
+    /**
+     * opendota-player-matches (GET /opendota/player-matches).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object opendotaPlayerMatches(Map<String, Object> params) {
+        return opendotaPlayerMatches(params, null);
+    }
+
+    /**
+     * opendota-player-matches (GET /opendota/player-matches). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object opendotaPlayerMatches(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("opendota-player-matches", params);
+        return client.request("opendota-player-matches", params, options);
+    }
+
+    /**
+     * opendota-player-peers (GET /opendota/player-peers).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object opendotaPlayerPeers(Map<String, Object> params) {
+        return opendotaPlayerPeers(params, null);
+    }
+
+    /**
+     * opendota-player-peers (GET /opendota/player-peers). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object opendotaPlayerPeers(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("opendota-player-peers", params);
+        return client.request("opendota-player-peers", params, options);
+    }
+
+    /**
+     * opendota-player-pros (GET /opendota/player-pros).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object opendotaPlayerPros(Map<String, Object> params) {
+        return opendotaPlayerPros(params, null);
+    }
+
+    /**
+     * opendota-player-pros (GET /opendota/player-pros). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object opendotaPlayerPros(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("opendota-player-pros", params);
+        return client.request("opendota-player-pros", params, options);
+    }
+
+    /**
+     * opendota-player-rankings (GET /opendota/player-rankings).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object opendotaPlayerRankings(Map<String, Object> params) {
+        return opendotaPlayerRankings(params, null);
+    }
+
+    /**
+     * opendota-player-rankings (GET /opendota/player-rankings). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object opendotaPlayerRankings(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("opendota-player-rankings", params);
+        return client.request("opendota-player-rankings", params, options);
+    }
+
+    /**
+     * opendota-player-ratings (GET /opendota/player-ratings).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object opendotaPlayerRatings(Map<String, Object> params) {
+        return opendotaPlayerRatings(params, null);
+    }
+
+    /**
+     * opendota-player-ratings (GET /opendota/player-ratings). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object opendotaPlayerRatings(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("opendota-player-ratings", params);
+        return client.request("opendota-player-ratings", params, options);
+    }
+
+    /**
+     * opendota-player-recent-matches (GET /opendota/player-recent-matches).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object opendotaPlayerRecentMatches(Map<String, Object> params) {
+        return opendotaPlayerRecentMatches(params, null);
+    }
+
+    /**
+     * opendota-player-recent-matches (GET /opendota/player-recent-matches). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object opendotaPlayerRecentMatches(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("opendota-player-recent-matches", params);
+        return client.request("opendota-player-recent-matches", params, options);
+    }
+
+    /**
+     * opendota-player-totals (GET /opendota/player-totals).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object opendotaPlayerTotals(Map<String, Object> params) {
+        return opendotaPlayerTotals(params, null);
+    }
+
+    /**
+     * opendota-player-totals (GET /opendota/player-totals). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object opendotaPlayerTotals(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("opendota-player-totals", params);
+        return client.request("opendota-player-totals", params, options);
+    }
+
+    /**
+     * opendota-player-wardmap (GET /opendota/player-wardmap).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object opendotaPlayerWardmap(Map<String, Object> params) {
+        return opendotaPlayerWardmap(params, null);
+    }
+
+    /**
+     * opendota-player-wardmap (GET /opendota/player-wardmap). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object opendotaPlayerWardmap(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("opendota-player-wardmap", params);
+        return client.request("opendota-player-wardmap", params, options);
+    }
+
+    /**
+     * opendota-player-wl (GET /opendota/player-wl).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object opendotaPlayerWl(Map<String, Object> params) {
+        return opendotaPlayerWl(params, null);
+    }
+
+    /**
+     * opendota-player-wl (GET /opendota/player-wl). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object opendotaPlayerWl(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("opendota-player-wl", params);
+        return client.request("opendota-player-wl", params, options);
+    }
+
+    /**
+     * opendota-player-wordcloud (GET /opendota/player-wordcloud).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object opendotaPlayerWordcloud(Map<String, Object> params) {
+        return opendotaPlayerWordcloud(params, null);
+    }
+
+    /**
+     * opendota-player-wordcloud (GET /opendota/player-wordcloud). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object opendotaPlayerWordcloud(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("opendota-player-wordcloud", params);
+        return client.request("opendota-player-wordcloud", params, options);
     }
 
     /**
@@ -686,6 +1069,59 @@ public final class OpenDotaGroup {
     }
 
     /**
+     * opendota-schema (GET /opendota/schema).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object opendotaSchema(Map<String, Object> params) {
+        return opendotaSchema(params, null);
+    }
+
+    /**
+     * opendota-schema (GET /opendota/schema). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object opendotaSchema(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("opendota-schema", params);
+        return client.request("opendota-schema", params, options);
+    }
+
+    /**
+     * opendota-schema (GET /opendota/schema). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object opendotaSchema() {
+        return opendotaSchema(Map.of(), null);
+    }
+
+    /**
+     * opendota-search (GET /opendota/search).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object opendotaSearch(Map<String, Object> params) {
+        return opendotaSearch(params, null);
+    }
+
+    /**
+     * opendota-search (GET /opendota/search). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object opendotaSearch(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("opendota-search", params);
+        return client.request("opendota-search", params, options);
+    }
+
+    /**
      * opendota-team (GET /opendota/team).
      *
      * @param params operation parameters
@@ -802,6 +1238,37 @@ public final class OpenDotaGroup {
      */
     public Object opendotaTeams() {
         return opendotaTeams(Map.of(), null);
+    }
+
+    /**
+     * opendota-top-players (GET /opendota/top-players).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object opendotaTopPlayers(Map<String, Object> params) {
+        return opendotaTopPlayers(params, null);
+    }
+
+    /**
+     * opendota-top-players (GET /opendota/top-players). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object opendotaTopPlayers(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("opendota-top-players", params);
+        return client.request("opendota-top-players", params, options);
+    }
+
+    /**
+     * opendota-top-players (GET /opendota/top-players). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object opendotaTopPlayers() {
+        return opendotaTopPlayers(Map.of(), null);
     }
 
 }

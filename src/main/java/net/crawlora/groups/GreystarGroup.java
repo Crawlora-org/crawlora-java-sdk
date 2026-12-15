@@ -209,6 +209,59 @@ public final class GreystarGroup {
     }
 
     /**
+     * greystar-people (GET /greystar/people).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object people(Map<String, Object> params) {
+        return people(params, null);
+    }
+
+    /**
+     * greystar-people (GET /greystar/people). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object people(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("greystar-people", params);
+        return client.request("greystar-people", params, options);
+    }
+
+    /**
+     * greystar-people (GET /greystar/people). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object people() {
+        return people(Map.of(), null);
+    }
+
+    /**
+     * greystar-person (GET /greystar/person).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object person(Map<String, Object> params) {
+        return person(params, null);
+    }
+
+    /**
+     * greystar-person (GET /greystar/person). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object person(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("greystar-person", params);
+        return client.request("greystar-person", params, options);
+    }
+
+    /**
      * greystar-property (GET /greystar/properties/{id}).
      *
      * @param params operation parameters

@@ -19,6 +19,28 @@ public final class EpicGamesStoreGroup {
     }
 
     /**
+     * epicgames-addons (GET /epicgames/addons).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object epicgamesAddons(Map<String, Object> params) {
+        return epicgamesAddons(params, null);
+    }
+
+    /**
+     * epicgames-addons (GET /epicgames/addons). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object epicgamesAddons(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("epicgames-addons", params);
+        return client.request("epicgames-addons", params, options);
+    }
+
+    /**
      * epicgames-free-promotions (GET /epicgames/free-promotions).
      *
      * @param params operation parameters
@@ -47,6 +69,81 @@ public final class EpicGamesStoreGroup {
      */
     public Object epicgamesFreePromotions() {
         return epicgamesFreePromotions(Map.of(), null);
+    }
+
+    /**
+     * epicgames-offer (GET /epicgames/offer).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object epicgamesOffer(Map<String, Object> params) {
+        return epicgamesOffer(params, null);
+    }
+
+    /**
+     * epicgames-offer (GET /epicgames/offer). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object epicgamesOffer(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("epicgames-offer", params);
+        return client.request("epicgames-offer", params, options);
+    }
+
+    /**
+     * epicgames-product (GET /epicgames/product/{slug}).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object epicgamesProduct(Map<String, Object> params) {
+        return epicgamesProduct(params, null);
+    }
+
+    /**
+     * epicgames-product (GET /epicgames/product/{slug}). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object epicgamesProduct(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("epicgames-product", params);
+        return client.request("epicgames-product", params, options);
+    }
+
+    /**
+     * epicgames-search (GET /epicgames/search).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object epicgamesSearch(Map<String, Object> params) {
+        return epicgamesSearch(params, null);
+    }
+
+    /**
+     * epicgames-search (GET /epicgames/search). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object epicgamesSearch(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("epicgames-search", params);
+        return client.request("epicgames-search", params, options);
+    }
+
+    /**
+     * epicgames-search (GET /epicgames/search). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object epicgamesSearch() {
+        return epicgamesSearch(Map.of(), null);
     }
 
 }

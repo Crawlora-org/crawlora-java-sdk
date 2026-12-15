@@ -297,6 +297,28 @@ public final class CricbuzzGroup {
     }
 
     /**
+     * cricbuzz-auction-team-bids (GET /cricbuzz/auction/team-bids).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object auctionTeamBids(Map<String, Object> params) {
+        return auctionTeamBids(params, null);
+    }
+
+    /**
+     * cricbuzz-auction-team-bids (GET /cricbuzz/auction/team-bids). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object auctionTeamBids(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("cricbuzz-auction-team-bids", params);
+        return client.request("cricbuzz-auction-team-bids", params, options);
+    }
+
+    /**
      * cricbuzz-auction-teams (GET /cricbuzz/auction/teams).
      *
      * @param params operation parameters
@@ -422,6 +444,28 @@ public final class CricbuzzGroup {
     public Object auctionVideos(Map<String, Object> params, RequestOptions options) {
         OperationGroup.checkParams("cricbuzz-auction-videos", params);
         return client.request("cricbuzz-auction-videos", params, options);
+    }
+
+    /**
+     * cricbuzz-balls-map (GET /cricbuzz/balls-map).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object ballsMap(Map<String, Object> params) {
+        return ballsMap(params, null);
+    }
+
+    /**
+     * cricbuzz-balls-map (GET /cricbuzz/balls-map). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object ballsMap(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("cricbuzz-balls-map", params);
+        return client.request("cricbuzz-balls-map", params, options);
     }
 
     /**
@@ -625,6 +669,37 @@ public final class CricbuzzGroup {
      */
     public Object newsTopics() {
         return newsTopics(Map.of(), null);
+    }
+
+    /**
+     * cricbuzz-photos (GET /cricbuzz/photos).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object photos(Map<String, Object> params) {
+        return photos(params, null);
+    }
+
+    /**
+     * cricbuzz-photos (GET /cricbuzz/photos). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object photos(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("cricbuzz-photos", params);
+        return client.request("cricbuzz-photos", params, options);
+    }
+
+    /**
+     * cricbuzz-photos (GET /cricbuzz/photos). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object photos() {
+        return photos(Map.of(), null);
     }
 
     /**

@@ -333,6 +333,37 @@ public final class DramaBoxGroup {
     }
 
     /**
+     * dramabox-recommend-channel (GET /dramabox/recommend-channel).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object dramaboxRecommendChannel(Map<String, Object> params) {
+        return dramaboxRecommendChannel(params, null);
+    }
+
+    /**
+     * dramabox-recommend-channel (GET /dramabox/recommend-channel). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object dramaboxRecommendChannel(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("dramabox-recommend-channel", params);
+        return client.request("dramabox-recommend-channel", params, options);
+    }
+
+    /**
+     * dramabox-recommend-channel (GET /dramabox/recommend-channel). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object dramaboxRecommendChannel() {
+        return dramaboxRecommendChannel(Map.of(), null);
+    }
+
+    /**
      * dramabox-search (GET /dramabox/search).
      *
      * @param params operation parameters

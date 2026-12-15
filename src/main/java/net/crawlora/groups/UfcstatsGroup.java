@@ -19,6 +19,134 @@ public final class UfcstatsGroup {
     }
 
     /**
+     * ufcstats-events (GET /ufcstats/events).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object events(Map<String, Object> params) {
+        return events(params, null);
+    }
+
+    /**
+     * ufcstats-events (GET /ufcstats/events). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object events(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("ufcstats-events", params);
+        return client.request("ufcstats-events", params, options);
+    }
+
+    /**
+     * ufcstats-events (GET /ufcstats/events). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object events() {
+        return events(Map.of(), null);
+    }
+
+    /**
+     * ufcstats-event (GET /ufcstats/events/{id}).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object event(Map<String, Object> params) {
+        return event(params, null);
+    }
+
+    /**
+     * ufcstats-event (GET /ufcstats/events/{id}). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object event(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("ufcstats-event", params);
+        return client.request("ufcstats-event", params, options);
+    }
+
+    /**
+     * ufcstats-fighters (GET /ufcstats/fighters).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object fighters(Map<String, Object> params) {
+        return fighters(params, null);
+    }
+
+    /**
+     * ufcstats-fighters (GET /ufcstats/fighters). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object fighters(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("ufcstats-fighters", params);
+        return client.request("ufcstats-fighters", params, options);
+    }
+
+    /**
+     * ufcstats-fighters (GET /ufcstats/fighters). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object fighters() {
+        return fighters(Map.of(), null);
+    }
+
+    /**
+     * ufcstats-fighter (GET /ufcstats/fighters/{id}).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object fighter(Map<String, Object> params) {
+        return fighter(params, null);
+    }
+
+    /**
+     * ufcstats-fighter (GET /ufcstats/fighters/{id}). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object fighter(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("ufcstats-fighter", params);
+        return client.request("ufcstats-fighter", params, options);
+    }
+
+    /**
+     * ufcstats-fight (GET /ufcstats/fights/{id}).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object fight(Map<String, Object> params) {
+        return fight(params, null);
+    }
+
+    /**
+     * ufcstats-fight (GET /ufcstats/fights/{id}). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object fight(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("ufcstats-fight", params);
+        return client.request("ufcstats-fight", params, options);
+    }
+
+    /**
      * ufcstats-stat-leaders (GET /ufcstats/stat-leaders/{category}).
      *
      * @param params operation parameters

@@ -235,6 +235,28 @@ public final class SkyscannerGroup {
     }
 
     /**
+     * skyscanner-flights-price-calendar-explore (GET /skyscanner/flights/price-calendar/explore).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object flightsPriceCalendarExplore(Map<String, Object> params) {
+        return flightsPriceCalendarExplore(params, null);
+    }
+
+    /**
+     * skyscanner-flights-price-calendar-explore (GET /skyscanner/flights/price-calendar/explore). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object flightsPriceCalendarExplore(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("skyscanner-flights-price-calendar-explore", params);
+        return client.request("skyscanner-flights-price-calendar-explore", params, options);
+    }
+
+    /**
      * skyscanner-flights-price-calendar-months (GET /skyscanner/flights/price-calendar/months).
      *
      * @param params operation parameters
@@ -382,6 +404,37 @@ public final class SkyscannerGroup {
     public Object hotelsDetail(Map<String, Object> params, RequestOptions options) {
         OperationGroup.checkParams("skyscanner-hotels-detail", params);
         return client.request("skyscanner-hotels-detail", params, options);
+    }
+
+    /**
+     * skyscanner-hotels-nearby-pois (GET /skyscanner/hotels/nearby-pois).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object hotelsNearbyPois(Map<String, Object> params) {
+        return hotelsNearbyPois(params, null);
+    }
+
+    /**
+     * skyscanner-hotels-nearby-pois (GET /skyscanner/hotels/nearby-pois). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object hotelsNearbyPois(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("skyscanner-hotels-nearby-pois", params);
+        return client.request("skyscanner-hotels-nearby-pois", params, options);
+    }
+
+    /**
+     * skyscanner-hotels-nearby-pois (GET /skyscanner/hotels/nearby-pois). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object hotelsNearbyPois() {
+        return hotelsNearbyPois(Map.of(), null);
     }
 
     /**

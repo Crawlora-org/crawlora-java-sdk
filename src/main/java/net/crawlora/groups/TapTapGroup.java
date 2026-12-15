@@ -41,6 +41,28 @@ public final class TapTapGroup {
     }
 
     /**
+     * taptap-app-reviews (GET /taptap/app/{id}/reviews).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object taptapAppReviews(Map<String, Object> params) {
+        return taptapAppReviews(params, null);
+    }
+
+    /**
+     * taptap-app-reviews (GET /taptap/app/{id}/reviews). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object taptapAppReviews(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("taptap-app-reviews", params);
+        return client.request("taptap-app-reviews", params, options);
+    }
+
+    /**
      * taptap-genres (GET /taptap/genres).
      *
      * @param params operation parameters
@@ -69,6 +91,37 @@ public final class TapTapGroup {
      */
     public Object taptapGenres() {
         return taptapGenres(Map.of(), null);
+    }
+
+    /**
+     * taptap-home (GET /taptap/home).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object taptapHome(Map<String, Object> params) {
+        return taptapHome(params, null);
+    }
+
+    /**
+     * taptap-home (GET /taptap/home). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object taptapHome(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("taptap-home", params);
+        return client.request("taptap-home", params, options);
+    }
+
+    /**
+     * taptap-home (GET /taptap/home). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object taptapHome() {
+        return taptapHome(Map.of(), null);
     }
 
     /**

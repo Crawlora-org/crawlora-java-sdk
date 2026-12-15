@@ -19,6 +19,28 @@ public final class VlrGroup {
     }
 
     /**
+     * vlr-comments (GET /vlr/comments).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object comments(Map<String, Object> params) {
+        return comments(params, null);
+    }
+
+    /**
+     * vlr-comments (GET /vlr/comments). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object comments(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("vlr-comments", params);
+        return client.request("vlr-comments", params, options);
+    }
+
+    /**
      * vlr-event (GET /vlr/event).
      *
      * @param params operation parameters
