@@ -19,6 +19,28 @@ public final class FanaticsLiveGroup {
     }
 
     /**
+     * fanaticslive-break (GET /fanaticslive/break/{id}).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object fanaticsliveBreak(Map<String, Object> params) {
+        return fanaticsliveBreak(params, null);
+    }
+
+    /**
+     * fanaticslive-break (GET /fanaticslive/break/{id}). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object fanaticsliveBreak(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("fanaticslive-break", params);
+        return client.request("fanaticslive-break", params, options);
+    }
+
+    /**
      * fanaticslive-browse (GET /fanaticslive/browse).
      *
      * @param params operation parameters
@@ -210,6 +232,59 @@ public final class FanaticsLiveGroup {
     public Object fanaticsliveInstantRips(Map<String, Object> params, RequestOptions options) {
         OperationGroup.checkParams("fanaticslive-instant-rips", params);
         return client.request("fanaticslive-instant-rips", params, options);
+    }
+
+    /**
+     * fanaticslive-show-spots (GET /fanaticslive/show/{id}/spots).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object fanaticsliveShowSpots(Map<String, Object> params) {
+        return fanaticsliveShowSpots(params, null);
+    }
+
+    /**
+     * fanaticslive-show-spots (GET /fanaticslive/show/{id}/spots). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object fanaticsliveShowSpots(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("fanaticslive-show-spots", params);
+        return client.request("fanaticslive-show-spots", params, options);
+    }
+
+    /**
+     * fanaticslive-spot-search (GET /fanaticslive/spots/search).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object fanaticsliveSpotSearch(Map<String, Object> params) {
+        return fanaticsliveSpotSearch(params, null);
+    }
+
+    /**
+     * fanaticslive-spot-search (GET /fanaticslive/spots/search). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object fanaticsliveSpotSearch(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("fanaticslive-spot-search", params);
+        return client.request("fanaticslive-spot-search", params, options);
+    }
+
+    /**
+     * fanaticslive-spot-search (GET /fanaticslive/spots/search). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object fanaticsliveSpotSearch() {
+        return fanaticsliveSpotSearch(Map.of(), null);
     }
 
 }

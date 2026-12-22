@@ -72,6 +72,50 @@ public final class BilibiliGroup {
     }
 
     /**
+     * bilibili-creator (GET /bilibili/creator).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object creator(Map<String, Object> params) {
+        return creator(params, null);
+    }
+
+    /**
+     * bilibili-creator (GET /bilibili/creator). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object creator(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("bilibili-creator", params);
+        return client.request("bilibili-creator", params, options);
+    }
+
+    /**
+     * bilibili-creator-top-video (GET /bilibili/creator-top-video).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object creatorTopVideo(Map<String, Object> params) {
+        return creatorTopVideo(params, null);
+    }
+
+    /**
+     * bilibili-creator-top-video (GET /bilibili/creator-top-video). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object creatorTopVideo(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("bilibili-creator-top-video", params);
+        return client.request("bilibili-creator-top-video", params, options);
+    }
+
+    /**
      * bilibili-guochuang-home (GET /bilibili/guochuang-home).
      *
      * @param params operation parameters

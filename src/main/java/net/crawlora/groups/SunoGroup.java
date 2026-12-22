@@ -19,6 +19,28 @@ public final class SunoGroup {
     }
 
     /**
+     * suno-comments (GET /suno/comments).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object comments(Map<String, Object> params) {
+        return comments(params, null);
+    }
+
+    /**
+     * suno-comments (GET /suno/comments). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object comments(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("suno-comments", params);
+        return client.request("suno-comments", params, options);
+    }
+
+    /**
      * suno-contest (GET /suno/contest).
      *
      * @param params operation parameters

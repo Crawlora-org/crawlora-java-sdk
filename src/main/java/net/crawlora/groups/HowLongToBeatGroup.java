@@ -50,6 +50,28 @@ public final class HowLongToBeatGroup {
     }
 
     /**
+     * hltb-game-reviews (GET /hltb/game-reviews).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object hltbGameReviews(Map<String, Object> params) {
+        return hltbGameReviews(params, null);
+    }
+
+    /**
+     * hltb-game-reviews (GET /hltb/game-reviews). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object hltbGameReviews(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("hltb-game-reviews", params);
+        return client.request("hltb-game-reviews", params, options);
+    }
+
+    /**
      * hltb-game (GET /hltb/game/{id}).
      *
      * @param params operation parameters
@@ -69,6 +91,37 @@ public final class HowLongToBeatGroup {
     public Object hltbGame(Map<String, Object> params, RequestOptions options) {
         OperationGroup.checkParams("hltb-game", params);
         return client.request("hltb-game", params, options);
+    }
+
+    /**
+     * hltb-lists (GET /hltb/lists).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object hltbLists(Map<String, Object> params) {
+        return hltbLists(params, null);
+    }
+
+    /**
+     * hltb-lists (GET /hltb/lists). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object hltbLists(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("hltb-lists", params);
+        return client.request("hltb-lists", params, options);
+    }
+
+    /**
+     * hltb-lists (GET /hltb/lists). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object hltbLists() {
+        return hltbLists(Map.of(), null);
     }
 
     /**
@@ -162,6 +215,90 @@ public final class HowLongToBeatGroup {
      */
     public Object hltbStats() {
         return hltbStats(Map.of(), null);
+    }
+
+    /**
+     * hltb-user-reviews (GET /hltb/user-reviews).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object hltbUserReviews(Map<String, Object> params) {
+        return hltbUserReviews(params, null);
+    }
+
+    /**
+     * hltb-user-reviews (GET /hltb/user-reviews). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object hltbUserReviews(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("hltb-user-reviews", params);
+        return client.request("hltb-user-reviews", params, options);
+    }
+
+    /**
+     * hltb-user-stats (GET /hltb/user-stats).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object hltbUserStats(Map<String, Object> params) {
+        return hltbUserStats(params, null);
+    }
+
+    /**
+     * hltb-user-stats (GET /hltb/user-stats). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object hltbUserStats(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("hltb-user-stats", params);
+        return client.request("hltb-user-stats", params, options);
+    }
+
+    /**
+     * hltb-user-stats (GET /hltb/user-stats). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object hltbUserStats() {
+        return hltbUserStats(Map.of(), null);
+    }
+
+    /**
+     * hltb-users (GET /hltb/users).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object hltbUsers(Map<String, Object> params) {
+        return hltbUsers(params, null);
+    }
+
+    /**
+     * hltb-users (GET /hltb/users). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object hltbUsers(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("hltb-users", params);
+        return client.request("hltb-users", params, options);
+    }
+
+    /**
+     * hltb-users (GET /hltb/users). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object hltbUsers() {
+        return hltbUsers(Map.of(), null);
     }
 
 }

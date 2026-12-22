@@ -950,6 +950,81 @@ public final class DatasetsGroup {
     }
 
     /**
+     * datasets-bilibili-creators-facets (GET /datasets/bilibili-creators/facets).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object bilibiliCreatorsFacets(Map<String, Object> params) {
+        return bilibiliCreatorsFacets(params, null);
+    }
+
+    /**
+     * datasets-bilibili-creators-facets (GET /datasets/bilibili-creators/facets). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object bilibiliCreatorsFacets(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("datasets-bilibili-creators-facets", params);
+        return client.request("datasets-bilibili-creators-facets", params, options);
+    }
+
+    /**
+     * datasets-bilibili-creators-item (GET /datasets/bilibili-creators/items/{mid}).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object bilibiliCreatorsItem(Map<String, Object> params) {
+        return bilibiliCreatorsItem(params, null);
+    }
+
+    /**
+     * datasets-bilibili-creators-item (GET /datasets/bilibili-creators/items/{mid}). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object bilibiliCreatorsItem(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("datasets-bilibili-creators-item", params);
+        return client.request("datasets-bilibili-creators-item", params, options);
+    }
+
+    /**
+     * datasets-bilibili-creators-search (GET /datasets/bilibili-creators/search).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object bilibiliCreatorsSearch(Map<String, Object> params) {
+        return bilibiliCreatorsSearch(params, null);
+    }
+
+    /**
+     * datasets-bilibili-creators-search (GET /datasets/bilibili-creators/search). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object bilibiliCreatorsSearch(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("datasets-bilibili-creators-search", params);
+        return client.request("datasets-bilibili-creators-search", params, options);
+    }
+
+    /**
+     * datasets-bilibili-creators-search (GET /datasets/bilibili-creators/search). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object bilibiliCreatorsSearch() {
+        return bilibiliCreatorsSearch(Map.of(), null);
+    }
+
+    /**
      * datasets-boxofficemojo-facets (GET /datasets/boxofficemojo/facets).
      *
      * @param params operation parameters

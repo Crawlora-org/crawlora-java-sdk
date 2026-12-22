@@ -178,6 +178,37 @@ public final class SheinGroup {
     }
 
     /**
+     * shein-deals-categories (GET /shein/deals/categories).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object dealsCategories(Map<String, Object> params) {
+        return dealsCategories(params, null);
+    }
+
+    /**
+     * shein-deals-categories (GET /shein/deals/categories). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object dealsCategories(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("shein-deals-categories", params);
+        return client.request("shein-deals-categories", params, options);
+    }
+
+    /**
+     * shein-deals-categories (GET /shein/deals/categories). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object dealsCategories() {
+        return dealsCategories(Map.of(), null);
+    }
+
+    /**
      * shein-deals-products (GET /shein/deals/products).
      *
      * @param params operation parameters
@@ -237,6 +268,37 @@ public final class SheinGroup {
      */
     public Object dealsTabs() {
         return dealsTabs(Map.of(), null);
+    }
+
+    /**
+     * shein-home-channels (GET /shein/home/channels).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object homeChannels(Map<String, Object> params) {
+        return homeChannels(params, null);
+    }
+
+    /**
+     * shein-home-channels (GET /shein/home/channels). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object homeChannels(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("shein-home-channels", params);
+        return client.request("shein-home-channels", params, options);
+    }
+
+    /**
+     * shein-home-channels (GET /shein/home/channels). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object homeChannels() {
+        return homeChannels(Map.of(), null);
     }
 
     /**

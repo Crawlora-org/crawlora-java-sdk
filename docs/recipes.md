@@ -265,3 +265,28 @@ The current contract includes NASCAR race schedules, PGA Tour player records, Mo
 Object tracks = client.request("nascar-tracks", Map.of());
 Object players = client.request("wta-player-search", Map.of("q", "Iga Swiatek"));
 ```
+
+
+## Additional Platform Catalogs
+
+Yahoo Flea catalog relation lookup:
+
+```java
+Object related = client.request("yahooflea-catalog-related-catalogs", Map.of("catalog_id", "catalog-id"));
+```
+
+
+```java
+Object arenaClub = client.request("arenaclub-auction-wins", Map.of());
+Object refurbished = client.request("backmarket-categories", Map.of("market", "us"));
+Object beckett = client.request("beckett-pop-report-card", Map.of("master_item_id", 12345, "grade_value", "10"));
+Object bunjang = client.request("bunjang-categories", Map.of());
+Object cardTrader = client.request("cardtrader-blueprint", Map.of("id", 123, "game", "magic"));
+Object collectr = client.request("collectr-filters", Map.of("kind", "categories"));
+Object dlsite = client.request("dlsite-genres", Map.of("site", "maniax"));
+Object kream = client.request("kream-brand-products", Map.of("slug", "brand-slug"));
+Object vividSeats = client.request("vividseats-categories", Map.of("category_id", "2"));
+Object auctions = client.request("yahooauctions-categories", Map.of());
+Object flea = client.request("yahooflea-barter-fan-favorites", Map.of("q", "cards"));
+Object yuyutei = client.request("yuyutei-card", Map.of("game", "ws", "set", "set-id", "card_id", "card-id"));
+```
