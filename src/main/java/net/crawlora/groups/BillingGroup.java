@@ -72,6 +72,59 @@ public final class BillingGroup {
     }
 
     /**
+     * billing-me-credit-packs (GET /billing/me/credit-packs).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object meCreditPacks(Map<String, Object> params) {
+        return meCreditPacks(params, null);
+    }
+
+    /**
+     * billing-me-credit-packs (GET /billing/me/credit-packs). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object meCreditPacks(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("billing-me-credit-packs", params);
+        return client.request("billing-me-credit-packs", params, options);
+    }
+
+    /**
+     * billing-me-credit-packs (GET /billing/me/credit-packs). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object meCreditPacks() {
+        return meCreditPacks(Map.of(), null);
+    }
+
+    /**
+     * billing-me-credit-pack-checkout (POST /billing/me/credit-packs/checkout).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object meCreditPackCheckout(Map<String, Object> params) {
+        return meCreditPackCheckout(params, null);
+    }
+
+    /**
+     * billing-me-credit-pack-checkout (POST /billing/me/credit-packs/checkout). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object meCreditPackCheckout(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("billing-me-credit-pack-checkout", params);
+        return client.request("billing-me-credit-pack-checkout", params, options);
+    }
+
+    /**
      * billing-me-events (GET /billing/me/events).
      *
      * @param params operation parameters

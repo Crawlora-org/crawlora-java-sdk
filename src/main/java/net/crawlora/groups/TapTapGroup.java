@@ -125,6 +125,28 @@ public final class TapTapGroup {
     }
 
     /**
+     * taptap-post (GET /taptap/post/{id}).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object taptapPost(Map<String, Object> params) {
+        return taptapPost(params, null);
+    }
+
+    /**
+     * taptap-post (GET /taptap/post/{id}). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object taptapPost(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("taptap-post", params);
+        return client.request("taptap-post", params, options);
+    }
+
+    /**
      * taptap-tag-games (GET /taptap/tag/{tag_slug}).
      *
      * @param params operation parameters

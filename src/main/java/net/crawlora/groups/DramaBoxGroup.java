@@ -19,6 +19,28 @@ public final class DramaBoxGroup {
     }
 
     /**
+     * dramabox-book-comments (GET /dramabox/book-comments).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object dramaboxBookComments(Map<String, Object> params) {
+        return dramaboxBookComments(params, null);
+    }
+
+    /**
+     * dramabox-book-comments (GET /dramabox/book-comments). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object dramaboxBookComments(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("dramabox-book-comments", params);
+        return client.request("dramabox-book-comments", params, options);
+    }
+
+    /**
      * dramabox-browse (GET /dramabox/browse).
      *
      * @param params operation parameters
@@ -140,6 +162,50 @@ public final class DramaBoxGroup {
      */
     public Object dramaboxChannels() {
         return dramaboxChannels(Map.of(), null);
+    }
+
+    /**
+     * dramabox-chapter-comments (GET /dramabox/chapter-comments).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object dramaboxChapterComments(Map<String, Object> params) {
+        return dramaboxChapterComments(params, null);
+    }
+
+    /**
+     * dramabox-chapter-comments (GET /dramabox/chapter-comments). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object dramaboxChapterComments(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("dramabox-chapter-comments", params);
+        return client.request("dramabox-chapter-comments", params, options);
+    }
+
+    /**
+     * dramabox-comment-replies (GET /dramabox/comment-replies).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object dramaboxCommentReplies(Map<String, Object> params) {
+        return dramaboxCommentReplies(params, null);
+    }
+
+    /**
+     * dramabox-comment-replies (GET /dramabox/comment-replies). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object dramaboxCommentReplies(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("dramabox-comment-replies", params);
+        return client.request("dramabox-comment-replies", params, options);
     }
 
     /**

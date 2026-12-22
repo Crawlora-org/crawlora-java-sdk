@@ -188,18 +188,12 @@ def render_operations(model):
     op_items = list(model.operations.items())
     chunk_count = (len(op_items) + chunk_size - 1) // chunk_size
     for chunk_index in range(chunk_count):
-        lines.append(f"        putOperations{chunk_index}(m);")
+        lines.append(f"        OperationChunk{chunk_index}.populate(m);")
     lines.extend([
         "        return Map.copyOf(m);",
         "    }",
         "",
     ])
-    for chunk_index in range(chunk_count):
-        lines.append(f"    private static void putOperations{chunk_index}(Map<String, Operation> m) {{")
-        for operation_id, op in op_items[chunk_index * chunk_size:(chunk_index + 1) * chunk_size]:
-            lines.append(f"        m.put({java_string(operation_id)}, {_operation_literal(op)});")
-        lines.append("    }")
-        lines.append("")
     group_items = list(model.groups.items())
     group_chunk_size = 30
     group_chunk_count = (len(group_items) + group_chunk_size - 1) // group_chunk_size
@@ -228,6 +222,26 @@ def render_operations(model):
         lines.append("")
     lines.extend(["}", ""])
     return "\n".join(lines)
+
+
+def render_operation_chunk(index, operations):
+    lines = [
+        "package net.crawlora;",
+        "",
+        GENERATED_NOTE,
+        "",
+        "import java.util.List;",
+        "import java.util.Map;",
+        "",
+        f"final class OperationChunk{index} {{",
+        f"    private OperationChunk{index}() {{}}",
+        "",
+        "    static void populate(Map<String, Operation> m) {",
+    ]
+    for operation_id, op in operations:
+        lines.append(f"        m.put({java_string(operation_id)}, {_operation_literal(op)});")
+    lines.extend(["    }", "}"])
+    return "\n".join(lines) + "\n"
 
 
 def render_operation_ids(model):
@@ -389,6 +403,16 @@ def main():
     base = ROOT / "src" / "main" / "java" / "net" / "crawlora"
     base.mkdir(parents=True, exist_ok=True)
     (base / "Operations.java").write_text(render_operations(model))
+    chunk_size = 60
+    op_items = list(model.operations.items())
+    chunk_count = (len(op_items) + chunk_size - 1) // chunk_size
+    for stale in base.glob("OperationChunk*.java"):
+        stale.unlink()
+    for chunk_index in range(chunk_count):
+        start = chunk_index * chunk_size
+        (base / f"OperationChunk{chunk_index}.java").write_text(
+            render_operation_chunk(chunk_index, op_items[start:start + chunk_size])
+        )
     (base / "OperationId.java").write_text(render_operation_ids(model))
     (base / "ClientGroups.java").write_text(render_client_groups(model))
 

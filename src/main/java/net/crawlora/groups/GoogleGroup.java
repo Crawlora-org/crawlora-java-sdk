@@ -19,6 +19,266 @@ public final class GoogleGroup {
     }
 
     /**
+     * google-ads-transparency-ad (GET /google/ads-transparency/ad/{advertiser_id}/{creative_id}).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object adsTransparencyAd(Map<String, Object> params) {
+        return adsTransparencyAd(params, null);
+    }
+
+    /**
+     * google-ads-transparency-ad (GET /google/ads-transparency/ad/{advertiser_id}/{creative_id}). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object adsTransparencyAd(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("google-ads-transparency-ad", params);
+        return client.request("google-ads-transparency-ad", params, options);
+    }
+
+    /**
+     * google-ads-transparency-ads (GET /google/ads-transparency/ads).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object adsTransparencyAds(Map<String, Object> params) {
+        return adsTransparencyAds(params, null);
+    }
+
+    /**
+     * google-ads-transparency-ads (GET /google/ads-transparency/ads). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object adsTransparencyAds(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("google-ads-transparency-ads", params);
+        return client.request("google-ads-transparency-ads", params, options);
+    }
+
+    /**
+     * google-ads-transparency-ads (GET /google/ads-transparency/ads). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object adsTransparencyAds() {
+        return adsTransparencyAds(Map.of(), null);
+    }
+
+    /**
+     * google-ads-transparency-advertisers-search (GET /google/ads-transparency/advertisers/search).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object adsTransparencyAdvertisersSearch(Map<String, Object> params) {
+        return adsTransparencyAdvertisersSearch(params, null);
+    }
+
+    /**
+     * google-ads-transparency-advertisers-search (GET /google/ads-transparency/advertisers/search). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object adsTransparencyAdvertisersSearch(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("google-ads-transparency-advertisers-search", params);
+        return client.request("google-ads-transparency-advertisers-search", params, options);
+    }
+
+    /**
+     * google-ads-transparency-advertiser (GET /google/ads-transparency/advertisers/{advertiser_id}).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object adsTransparencyAdvertiser(Map<String, Object> params) {
+        return adsTransparencyAdvertiser(params, null);
+    }
+
+    /**
+     * google-ads-transparency-advertiser (GET /google/ads-transparency/advertisers/{advertiser_id}). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object adsTransparencyAdvertiser(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("google-ads-transparency-advertiser", params);
+        return client.request("google-ads-transparency-advertiser", params, options);
+    }
+
+    /**
+     * google-ads-transparency-enums (GET /google/ads-transparency/enums).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object adsTransparencyEnums(Map<String, Object> params) {
+        return adsTransparencyEnums(params, null);
+    }
+
+    /**
+     * google-ads-transparency-enums (GET /google/ads-transparency/enums). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object adsTransparencyEnums(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("google-ads-transparency-enums", params);
+        return client.request("google-ads-transparency-enums", params, options);
+    }
+
+    /**
+     * google-ads-transparency-enums (GET /google/ads-transparency/enums). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object adsTransparencyEnums() {
+        return adsTransparencyEnums(Map.of(), null);
+    }
+
+    /**
+     * google-arts-asset (GET /google/arts/asset/{id}).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object artsAsset(Map<String, Object> params) {
+        return artsAsset(params, null);
+    }
+
+    /**
+     * google-arts-asset (GET /google/arts/asset/{id}). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object artsAsset(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("google-arts-asset", params);
+        return client.request("google-arts-asset", params, options);
+    }
+
+    /**
+     * google-arts-search (GET /google/arts/search).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object artsSearch(Map<String, Object> params) {
+        return artsSearch(params, null);
+    }
+
+    /**
+     * google-arts-search (GET /google/arts/search). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object artsSearch(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("google-arts-search", params);
+        return client.request("google-arts-search", params, options);
+    }
+
+    /**
+     * google-arts-story (GET /google/arts/story/{id}).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object artsStory(Map<String, Object> params) {
+        return artsStory(params, null);
+    }
+
+    /**
+     * google-arts-story (GET /google/arts/story/{id}). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object artsStory(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("google-arts-story", params);
+        return client.request("google-arts-story", params, options);
+    }
+
+    /**
+     * google-books-search (POST /google/books/search).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object booksSearch(Map<String, Object> params) {
+        return booksSearch(params, null);
+    }
+
+    /**
+     * google-books-search (POST /google/books/search). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object booksSearch(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("google-books-search", params);
+        return client.request("google-books-search", params, options);
+    }
+
+    /**
+     * google-books-volume (GET /google/books/volume/{id}).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object booksVolume(Map<String, Object> params) {
+        return booksVolume(params, null);
+    }
+
+    /**
+     * google-books-volume (GET /google/books/volume/{id}). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object booksVolume(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("google-books-volume", params);
+        return client.request("google-books-volume", params, options);
+    }
+
+    /**
+     * google-discussions (POST /google/discussions).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object discussions(Map<String, Object> params) {
+        return discussions(params, null);
+    }
+
+    /**
+     * google-discussions (POST /google/discussions). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object discussions(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("google-discussions", params);
+        return client.request("google-discussions", params, options);
+    }
+
+    /**
      * google-finance-analyst-articles (GET /google/finance/analyst-articles/{quote}).
      *
      * @param params operation parameters
@@ -522,6 +782,138 @@ public final class GoogleGroup {
     }
 
     /**
+     * google-flights-search (GET /google/flights/search).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object flightsSearch(Map<String, Object> params) {
+        return flightsSearch(params, null);
+    }
+
+    /**
+     * google-flights-search (GET /google/flights/search). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object flightsSearch(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("google-flights-search", params);
+        return client.request("google-flights-search", params, options);
+    }
+
+    /**
+     * google-hotels (POST /google/hotels).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object hotels(Map<String, Object> params) {
+        return hotels(params, null);
+    }
+
+    /**
+     * google-hotels (POST /google/hotels). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object hotels(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("google-hotels", params);
+        return client.request("google-hotels", params, options);
+    }
+
+    /**
+     * google-hotels-entity (GET /google/hotels/entity/{id}).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object hotelsEntity(Map<String, Object> params) {
+        return hotelsEntity(params, null);
+    }
+
+    /**
+     * google-hotels-entity (GET /google/hotels/entity/{id}). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object hotelsEntity(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("google-hotels-entity", params);
+        return client.request("google-hotels-entity", params, options);
+    }
+
+    /**
+     * google-hotels-reviews (GET /google/hotels/entity/{id}/reviews).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object hotelsReviews(Map<String, Object> params) {
+        return hotelsReviews(params, null);
+    }
+
+    /**
+     * google-hotels-reviews (GET /google/hotels/entity/{id}/reviews). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object hotelsReviews(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("google-hotels-reviews", params);
+        return client.request("google-hotels-reviews", params, options);
+    }
+
+    /**
+     * google-image (POST /google/image).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object image(Map<String, Object> params) {
+        return image(params, null);
+    }
+
+    /**
+     * google-image (POST /google/image). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object image(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("google-image", params);
+        return client.request("google-image", params, options);
+    }
+
+    /**
+     * google-images-about (GET /google/images/about).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object imagesAbout(Map<String, Object> params) {
+        return imagesAbout(params, null);
+    }
+
+    /**
+     * google-images-about (GET /google/images/about). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object imagesAbout(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("google-images-about", params);
+        return client.request("google-images-about", params, options);
+    }
+
+    /**
      * google-jobs (POST /google/jobs).
      *
      * @param params operation parameters
@@ -541,6 +933,147 @@ public final class GoogleGroup {
     public Object jobs(Map<String, Object> params, RequestOptions options) {
         OperationGroup.checkParams("google-jobs", params);
         return client.request("google-jobs", params, options);
+    }
+
+    /**
+     * google-lens-ai-mode (GET /google/lens/ai-mode).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object lensAiMode(Map<String, Object> params) {
+        return lensAiMode(params, null);
+    }
+
+    /**
+     * google-lens-ai-mode (GET /google/lens/ai-mode). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object lensAiMode(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("google-lens-ai-mode", params);
+        return client.request("google-lens-ai-mode", params, options);
+    }
+
+    /**
+     * google-lens-exact (GET /google/lens/exact).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object lensExact(Map<String, Object> params) {
+        return lensExact(params, null);
+    }
+
+    /**
+     * google-lens-exact (GET /google/lens/exact). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object lensExact(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("google-lens-exact", params);
+        return client.request("google-lens-exact", params, options);
+    }
+
+    /**
+     * google-lens-languages (GET /google/lens/languages).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object lensLanguages(Map<String, Object> params) {
+        return lensLanguages(params, null);
+    }
+
+    /**
+     * google-lens-languages (GET /google/lens/languages). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object lensLanguages(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("google-lens-languages", params);
+        return client.request("google-lens-languages", params, options);
+    }
+
+    /**
+     * google-lens-languages (GET /google/lens/languages). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object lensLanguages() {
+        return lensLanguages(Map.of(), null);
+    }
+
+    /**
+     * google-lens-ocr (GET /google/lens/ocr).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object lensOcr(Map<String, Object> params) {
+        return lensOcr(params, null);
+    }
+
+    /**
+     * google-lens-ocr (GET /google/lens/ocr). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object lensOcr(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("google-lens-ocr", params);
+        return client.request("google-lens-ocr", params, options);
+    }
+
+    /**
+     * google-lens-translate (GET /google/lens/translate).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object lensTranslate(Map<String, Object> params) {
+        return lensTranslate(params, null);
+    }
+
+    /**
+     * google-lens-translate (GET /google/lens/translate). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object lensTranslate(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("google-lens-translate", params);
+        return client.request("google-lens-translate", params, options);
+    }
+
+    /**
+     * google-lens-visual (GET /google/lens/visual).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object lensVisual(Map<String, Object> params) {
+        return lensVisual(params, null);
+    }
+
+    /**
+     * google-lens-visual (GET /google/lens/visual). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object lensVisual(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("google-lens-visual", params);
+        return client.request("google-lens-visual", params, options);
     }
 
     /**
@@ -676,6 +1209,209 @@ public final class GoogleGroup {
     }
 
     /**
+     * google-news-topic (GET /google/news/topic/{id}).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object newsTopic(Map<String, Object> params) {
+        return newsTopic(params, null);
+    }
+
+    /**
+     * google-news-topic (GET /google/news/topic/{id}). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object newsTopic(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("google-news-topic", params);
+        return client.request("google-news-topic", params, options);
+    }
+
+    /**
+     * google-news-topics (GET /google/news/topics).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object newsTopics(Map<String, Object> params) {
+        return newsTopics(params, null);
+    }
+
+    /**
+     * google-news-topics (GET /google/news/topics). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object newsTopics(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("google-news-topics", params);
+        return client.request("google-news-topics", params, options);
+    }
+
+    /**
+     * google-news-topics (GET /google/news/topics). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object newsTopics() {
+        return newsTopics(Map.of(), null);
+    }
+
+    /**
+     * google-ngrams (GET /google/ngrams).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object ngrams(Map<String, Object> params) {
+        return ngrams(params, null);
+    }
+
+    /**
+     * google-ngrams (GET /google/ngrams). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object ngrams(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("google-ngrams", params);
+        return client.request("google-ngrams", params, options);
+    }
+
+    /**
+     * google-ngrams-corpora (GET /google/ngrams/corpora).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object ngramsCorpora(Map<String, Object> params) {
+        return ngramsCorpora(params, null);
+    }
+
+    /**
+     * google-ngrams-corpora (GET /google/ngrams/corpora). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object ngramsCorpora(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("google-ngrams-corpora", params);
+        return client.request("google-ngrams-corpora", params, options);
+    }
+
+    /**
+     * google-ngrams-corpora (GET /google/ngrams/corpora). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object ngramsCorpora() {
+        return ngramsCorpora(Map.of(), null);
+    }
+
+    /**
+     * google-scholar-author (GET /google/scholar/author/{id}).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object scholarAuthor(Map<String, Object> params) {
+        return scholarAuthor(params, null);
+    }
+
+    /**
+     * google-scholar-author (GET /google/scholar/author/{id}). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object scholarAuthor(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("google-scholar-author", params);
+        return client.request("google-scholar-author", params, options);
+    }
+
+    /**
+     * google-scholar-search (GET /google/scholar/search).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object scholarSearch(Map<String, Object> params) {
+        return scholarSearch(params, null);
+    }
+
+    /**
+     * google-scholar-search (GET /google/scholar/search). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object scholarSearch(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("google-scholar-search", params);
+        return client.request("google-scholar-search", params, options);
+    }
+
+    /**
+     * google-scholar-search (GET /google/scholar/search). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object scholarSearch() {
+        return scholarSearch(Map.of(), null);
+    }
+
+    /**
+     * google-search (POST /google/search).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object search(Map<String, Object> params) {
+        return search(params, null);
+    }
+
+    /**
+     * google-search (POST /google/search). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object search(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("google-search", params);
+        return client.request("google-search", params, options);
+    }
+
+    /**
+     * google-shopping-product (GET /google/shopping/product).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object shoppingProduct(Map<String, Object> params) {
+        return shoppingProduct(params, null);
+    }
+
+    /**
+     * google-shopping-product (GET /google/shopping/product). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object shoppingProduct(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("google-shopping-product", params);
+        return client.request("google-shopping-product", params, options);
+    }
+
+    /**
      * google-suggest (GET /google/suggest).
      *
      * @param params operation parameters
@@ -695,6 +1431,103 @@ public final class GoogleGroup {
     public Object suggest(Map<String, Object> params, RequestOptions options) {
         OperationGroup.checkParams("google-suggest", params);
         return client.request("google-suggest", params, options);
+    }
+
+    /**
+     * google-translate (POST /google/translate).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object translate(Map<String, Object> params) {
+        return translate(params, null);
+    }
+
+    /**
+     * google-translate (POST /google/translate). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object translate(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("google-translate", params);
+        return client.request("google-translate", params, options);
+    }
+
+    /**
+     * google-translate-batch (POST /google/translate/batch).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object translateBatch(Map<String, Object> params) {
+        return translateBatch(params, null);
+    }
+
+    /**
+     * google-translate-batch (POST /google/translate/batch). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object translateBatch(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("google-translate-batch", params);
+        return client.request("google-translate-batch", params, options);
+    }
+
+    /**
+     * google-translate-languages (GET /google/translate/languages).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object translateLanguages(Map<String, Object> params) {
+        return translateLanguages(params, null);
+    }
+
+    /**
+     * google-translate-languages (GET /google/translate/languages). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object translateLanguages(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("google-translate-languages", params);
+        return client.request("google-translate-languages", params, options);
+    }
+
+    /**
+     * google-translate-languages (GET /google/translate/languages). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object translateLanguages() {
+        return translateLanguages(Map.of(), null);
+    }
+
+    /**
+     * google-translate-tts (GET /google/translate/tts).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object translateTts(Map<String, Object> params) {
+        return translateTts(params, null);
+    }
+
+    /**
+     * google-translate-tts (GET /google/translate/tts). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object translateTts(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("google-translate-tts", params);
+        return client.request("google-translate-tts", params, options);
     }
 
     /**

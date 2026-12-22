@@ -138,6 +138,28 @@ public final class ZomatoGroup {
     }
 
     /**
+     * zomato-restaurant-reviews (GET /zomato/restaurant/reviews).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object restaurantReviews(Map<String, Object> params) {
+        return restaurantReviews(params, null);
+    }
+
+    /**
+     * zomato-restaurant-reviews (GET /zomato/restaurant/reviews). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object restaurantReviews(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("zomato-restaurant-reviews", params);
+        return client.request("zomato-restaurant-reviews", params, options);
+    }
+
+    /**
      * zomato-search (GET /zomato/search).
      *
      * @param params operation parameters

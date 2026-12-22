@@ -160,6 +160,28 @@ public final class KickGroup {
     }
 
     /**
+     * kick-channel-gift-leaderboard (GET /kick/channel-gift-leaderboard).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object channelGiftLeaderboard(Map<String, Object> params) {
+        return channelGiftLeaderboard(params, null);
+    }
+
+    /**
+     * kick-channel-gift-leaderboard (GET /kick/channel-gift-leaderboard). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object channelGiftLeaderboard(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("kick-channel-gift-leaderboard", params);
+        return client.request("kick-channel-gift-leaderboard", params, options);
+    }
+
+    /**
      * kick-channel-links (GET /kick/channel-links).
      *
      * @param params operation parameters

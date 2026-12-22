@@ -63,6 +63,72 @@ public final class SteamGroup {
     }
 
     /**
+     * steam-app-dlc (GET /steam/app/dlc).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object appDlc(Map<String, Object> params) {
+        return appDlc(params, null);
+    }
+
+    /**
+     * steam-app-dlc (GET /steam/app/dlc). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object appDlc(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("steam-app-dlc", params);
+        return client.request("steam-app-dlc", params, options);
+    }
+
+    /**
+     * steam-app-media (GET /steam/apps/{appid}/media).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object appMedia(Map<String, Object> params) {
+        return appMedia(params, null);
+    }
+
+    /**
+     * steam-app-media (GET /steam/apps/{appid}/media). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object appMedia(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("steam-app-media", params);
+        return client.request("steam-app-media", params, options);
+    }
+
+    /**
+     * steam-app-media-discovery (GET /steam/apps/{appid}/media/discovery).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object appMediaDiscovery(Map<String, Object> params) {
+        return appMediaDiscovery(params, null);
+    }
+
+    /**
+     * steam-app-media-discovery (GET /steam/apps/{appid}/media/discovery). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object appMediaDiscovery(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("steam-app-media-discovery", params);
+        return client.request("steam-app-media-discovery", params, options);
+    }
+
+    /**
      * steam-category (GET /steam/category/{slug}).
      *
      * @param params operation parameters
@@ -82,6 +148,37 @@ public final class SteamGroup {
     public Object category(Map<String, Object> params, RequestOptions options) {
         OperationGroup.checkParams("steam-category", params);
         return client.request("steam-category", params, options);
+    }
+
+    /**
+     * steam-charts-best-of-year (GET /steam/charts/best-of-year).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object chartsBestOfYear(Map<String, Object> params) {
+        return chartsBestOfYear(params, null);
+    }
+
+    /**
+     * steam-charts-best-of-year (GET /steam/charts/best-of-year). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object chartsBestOfYear(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("steam-charts-best-of-year", params);
+        return client.request("steam-charts-best-of-year", params, options);
+    }
+
+    /**
+     * steam-charts-best-of-year (GET /steam/charts/best-of-year). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object chartsBestOfYear() {
+        return chartsBestOfYear(Map.of(), null);
     }
 
     /**
@@ -116,6 +213,37 @@ public final class SteamGroup {
     }
 
     /**
+     * steam-charts-monthly-top-releases (GET /steam/charts/monthly-top-releases).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object chartsMonthlyTopReleases(Map<String, Object> params) {
+        return chartsMonthlyTopReleases(params, null);
+    }
+
+    /**
+     * steam-charts-monthly-top-releases (GET /steam/charts/monthly-top-releases). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object chartsMonthlyTopReleases(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("steam-charts-monthly-top-releases", params);
+        return client.request("steam-charts-monthly-top-releases", params, options);
+    }
+
+    /**
+     * steam-charts-monthly-top-releases (GET /steam/charts/monthly-top-releases). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object chartsMonthlyTopReleases() {
+        return chartsMonthlyTopReleases(Map.of(), null);
+    }
+
+    /**
      * steam-charts-most-played (GET /steam/charts/most-played).
      *
      * @param params operation parameters
@@ -144,6 +272,37 @@ public final class SteamGroup {
      */
     public Object chartsMostPlayed() {
         return chartsMostPlayed(Map.of(), null);
+    }
+
+    /**
+     * steam-charts-steam-deck (GET /steam/charts/steam-deck).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object chartsSteamDeck(Map<String, Object> params) {
+        return chartsSteamDeck(params, null);
+    }
+
+    /**
+     * steam-charts-steam-deck (GET /steam/charts/steam-deck). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object chartsSteamDeck(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("steam-charts-steam-deck", params);
+        return client.request("steam-charts-steam-deck", params, options);
+    }
+
+    /**
+     * steam-charts-steam-deck (GET /steam/charts/steam-deck). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object chartsSteamDeck() {
+        return chartsSteamDeck(Map.of(), null);
     }
 
     /**
@@ -178,6 +337,37 @@ public final class SteamGroup {
     }
 
     /**
+     * steam-charts-yearly-top-releases (GET /steam/charts/yearly-top-releases).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object chartsYearlyTopReleases(Map<String, Object> params) {
+        return chartsYearlyTopReleases(params, null);
+    }
+
+    /**
+     * steam-charts-yearly-top-releases (GET /steam/charts/yearly-top-releases). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object chartsYearlyTopReleases(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("steam-charts-yearly-top-releases", params);
+        return client.request("steam-charts-yearly-top-releases", params, options);
+    }
+
+    /**
+     * steam-charts-yearly-top-releases (GET /steam/charts/yearly-top-releases). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object chartsYearlyTopReleases() {
+        return chartsYearlyTopReleases(Map.of(), null);
+    }
+
+    /**
      * steam-community-recommendations (GET /steam/community-recommendations).
      *
      * @param params operation parameters
@@ -206,6 +396,204 @@ public final class SteamGroup {
      */
     public Object communityRecommendations() {
         return communityRecommendations(Map.of(), null);
+    }
+
+    /**
+     * steam-creator-profile (GET /steam/creators/{profile}).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object creatorProfile(Map<String, Object> params) {
+        return creatorProfile(params, null);
+    }
+
+    /**
+     * steam-creator-profile (GET /steam/creators/{profile}). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object creatorProfile(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("steam-creator-profile", params);
+        return client.request("steam-creator-profile", params, options);
+    }
+
+    /**
+     * steam-creator-media (GET /steam/creators/{profile}/media).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object creatorMedia(Map<String, Object> params) {
+        return creatorMedia(params, null);
+    }
+
+    /**
+     * steam-creator-media (GET /steam/creators/{profile}/media). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object creatorMedia(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("steam-creator-media", params);
+        return client.request("steam-creator-media", params, options);
+    }
+
+    /**
+     * steam-creator-media-discovery (GET /steam/creators/{profile}/media/discovery).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object creatorMediaDiscovery(Map<String, Object> params) {
+        return creatorMediaDiscovery(params, null);
+    }
+
+    /**
+     * steam-creator-media-discovery (GET /steam/creators/{profile}/media/discovery). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object creatorMediaDiscovery(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("steam-creator-media-discovery", params);
+        return client.request("steam-creator-media-discovery", params, options);
+    }
+
+    /**
+     * steam-creator-workshop (GET /steam/creators/{profile}/workshop).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object creatorWorkshop(Map<String, Object> params) {
+        return creatorWorkshop(params, null);
+    }
+
+    /**
+     * steam-creator-workshop (GET /steam/creators/{profile}/workshop). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object creatorWorkshop(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("steam-creator-workshop", params);
+        return client.request("steam-creator-workshop", params, options);
+    }
+
+    /**
+     * steam-creator-workshop-discovery (GET /steam/creators/{profile}/workshop/discovery).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object creatorWorkshopDiscovery(Map<String, Object> params) {
+        return creatorWorkshopDiscovery(params, null);
+    }
+
+    /**
+     * steam-creator-workshop-discovery (GET /steam/creators/{profile}/workshop/discovery). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object creatorWorkshopDiscovery(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("steam-creator-workshop-discovery", params);
+        return client.request("steam-creator-workshop-discovery", params, options);
+    }
+
+    /**
+     * steam-discussion-boards (GET /steam/discussions/boards).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object discussionBoards(Map<String, Object> params) {
+        return discussionBoards(params, null);
+    }
+
+    /**
+     * steam-discussion-boards (GET /steam/discussions/boards). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object discussionBoards(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("steam-discussion-boards", params);
+        return client.request("steam-discussion-boards", params, options);
+    }
+
+    /**
+     * steam-discussion-board-topics (GET /steam/discussions/boards/{forum_id}/topics).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object discussionBoardTopics(Map<String, Object> params) {
+        return discussionBoardTopics(params, null);
+    }
+
+    /**
+     * steam-discussion-board-topics (GET /steam/discussions/boards/{forum_id}/topics). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object discussionBoardTopics(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("steam-discussion-board-topics", params);
+        return client.request("steam-discussion-board-topics", params, options);
+    }
+
+    /**
+     * steam-discussion-search (GET /steam/discussions/search).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object discussionSearch(Map<String, Object> params) {
+        return discussionSearch(params, null);
+    }
+
+    /**
+     * steam-discussion-search (GET /steam/discussions/search). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object discussionSearch(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("steam-discussion-search", params);
+        return client.request("steam-discussion-search", params, options);
+    }
+
+    /**
+     * steam-discussion-thread (GET /steam/discussions/threads/{id}).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object discussionThread(Map<String, Object> params) {
+        return discussionThread(params, null);
+    }
+
+    /**
+     * steam-discussion-thread (GET /steam/discussions/threads/{id}). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object discussionThread(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("steam-discussion-thread", params);
+        return client.request("steam-discussion-thread", params, options);
     }
 
     /**
@@ -434,6 +822,37 @@ public final class SteamGroup {
     }
 
     /**
+     * steam-hardware-survey (GET /steam/hardware-survey).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object hardwareSurvey(Map<String, Object> params) {
+        return hardwareSurvey(params, null);
+    }
+
+    /**
+     * steam-hardware-survey (GET /steam/hardware-survey). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object hardwareSurvey(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("steam-hardware-survey", params);
+        return client.request("steam-hardware-survey", params, options);
+    }
+
+    /**
+     * steam-hardware-survey (GET /steam/hardware-survey). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object hardwareSurvey() {
+        return hardwareSurvey(Map.of(), null);
+    }
+
+    /**
      * steam-items (GET /steam/items).
      *
      * @param params operation parameters
@@ -453,6 +872,81 @@ public final class SteamGroup {
     public Object items(Map<String, Object> params, RequestOptions options) {
         OperationGroup.checkParams("steam-items", params);
         return client.request("steam-items", params, options);
+    }
+
+    /**
+     * steam-market-listing (GET /steam/market/listing).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object marketListing(Map<String, Object> params) {
+        return marketListing(params, null);
+    }
+
+    /**
+     * steam-market-listing (GET /steam/market/listing). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object marketListing(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("steam-market-listing", params);
+        return client.request("steam-market-listing", params, options);
+    }
+
+    /**
+     * steam-market-price (GET /steam/market/price).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object marketPrice(Map<String, Object> params) {
+        return marketPrice(params, null);
+    }
+
+    /**
+     * steam-market-price (GET /steam/market/price). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object marketPrice(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("steam-market-price", params);
+        return client.request("steam-market-price", params, options);
+    }
+
+    /**
+     * steam-market-search (GET /steam/market/search).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object marketSearch(Map<String, Object> params) {
+        return marketSearch(params, null);
+    }
+
+    /**
+     * steam-market-search (GET /steam/market/search). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object marketSearch(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("steam-market-search", params);
+        return client.request("steam-market-search", params, options);
+    }
+
+    /**
+     * steam-market-search (GET /steam/market/search). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object marketSearch() {
+        return marketSearch(Map.of(), null);
     }
 
     /**
@@ -722,6 +1216,125 @@ public final class SteamGroup {
      */
     public Object topSellers() {
         return topSellers(Map.of(), null);
+    }
+
+    /**
+     * steam-top-sellers-countries (GET /steam/top-sellers/countries).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object topSellersCountries(Map<String, Object> params) {
+        return topSellersCountries(params, null);
+    }
+
+    /**
+     * steam-top-sellers-countries (GET /steam/top-sellers/countries). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object topSellersCountries(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("steam-top-sellers-countries", params);
+        return client.request("steam-top-sellers-countries", params, options);
+    }
+
+    /**
+     * steam-top-sellers-countries (GET /steam/top-sellers/countries). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object topSellersCountries() {
+        return topSellersCountries(Map.of(), null);
+    }
+
+    /**
+     * steam-workshop (GET /steam/workshop).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object workshop(Map<String, Object> params) {
+        return workshop(params, null);
+    }
+
+    /**
+     * steam-workshop (GET /steam/workshop). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object workshop(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("steam-workshop", params);
+        return client.request("steam-workshop", params, options);
+    }
+
+    /**
+     * steam-workshop-discovery (GET /steam/workshop/discovery).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object workshopDiscovery(Map<String, Object> params) {
+        return workshopDiscovery(params, null);
+    }
+
+    /**
+     * steam-workshop-discovery (GET /steam/workshop/discovery). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object workshopDiscovery(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("steam-workshop-discovery", params);
+        return client.request("steam-workshop-discovery", params, options);
+    }
+
+    /**
+     * steam-workshop-item (GET /steam/workshop/items/{id}).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object workshopItem(Map<String, Object> params) {
+        return workshopItem(params, null);
+    }
+
+    /**
+     * steam-workshop-item (GET /steam/workshop/items/{id}). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object workshopItem(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("steam-workshop-item", params);
+        return client.request("steam-workshop-item", params, options);
+    }
+
+    /**
+     * steam-workshop-comments (GET /steam/workshop/items/{id}/comments).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object workshopComments(Map<String, Object> params) {
+        return workshopComments(params, null);
+    }
+
+    /**
+     * steam-workshop-comments (GET /steam/workshop/items/{id}/comments). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object workshopComments(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("steam-workshop-comments", params);
+        return client.request("steam-workshop-comments", params, options);
     }
 
 }

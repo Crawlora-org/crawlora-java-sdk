@@ -19,6 +19,28 @@ public final class GtabaseGroup {
     }
 
     /**
+     * gtabase-comparison-options (GET /gtabase/comparison-options).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object comparisonOptions(Map<String, Object> params) {
+        return comparisonOptions(params, null);
+    }
+
+    /**
+     * gtabase-comparison-options (GET /gtabase/comparison-options). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object comparisonOptions(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("gtabase-comparison-options", params);
+        return client.request("gtabase-comparison-options", params, options);
+    }
+
+    /**
      * gtabase-database (GET /gtabase/database).
      *
      * @param params operation parameters
@@ -38,6 +60,90 @@ public final class GtabaseGroup {
     public Object database(Map<String, Object> params, RequestOptions options) {
         OperationGroup.checkParams("gtabase-database", params);
         return client.request("gtabase-database", params, options);
+    }
+
+    /**
+     * gtabase-gallery (GET /gtabase/gallery).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object gallery(Map<String, Object> params) {
+        return gallery(params, null);
+    }
+
+    /**
+     * gtabase-gallery (GET /gtabase/gallery). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object gallery(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("gtabase-gallery", params);
+        return client.request("gtabase-gallery", params, options);
+    }
+
+    /**
+     * gtabase-gallery (GET /gtabase/gallery). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object gallery() {
+        return gallery(Map.of(), null);
+    }
+
+    /**
+     * gtabase-game (GET /gtabase/game).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object game(Map<String, Object> params) {
+        return game(params, null);
+    }
+
+    /**
+     * gtabase-game (GET /gtabase/game). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object game(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("gtabase-game", params);
+        return client.request("gtabase-game", params, options);
+    }
+
+    /**
+     * gtabase-games (GET /gtabase/games).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object games(Map<String, Object> params) {
+        return games(params, null);
+    }
+
+    /**
+     * gtabase-games (GET /gtabase/games). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object games(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("gtabase-games", params);
+        return client.request("gtabase-games", params, options);
+    }
+
+    /**
+     * gtabase-games (GET /gtabase/games). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object games() {
+        return games(Map.of(), null);
     }
 
     /**
@@ -160,6 +266,81 @@ public final class GtabaseGroup {
     }
 
     /**
+     * gtabase-media (GET /gtabase/media).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object media(Map<String, Object> params) {
+        return media(params, null);
+    }
+
+    /**
+     * gtabase-media (GET /gtabase/media). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object media(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("gtabase-media", params);
+        return client.request("gtabase-media", params, options);
+    }
+
+    /**
+     * gtabase-mybase-ranking (GET /gtabase/mybase-ranking).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object mybaseRanking(Map<String, Object> params) {
+        return mybaseRanking(params, null);
+    }
+
+    /**
+     * gtabase-mybase-ranking (GET /gtabase/mybase-ranking). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object mybaseRanking(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("gtabase-mybase-ranking", params);
+        return client.request("gtabase-mybase-ranking", params, options);
+    }
+
+    /**
+     * gtabase-news (GET /gtabase/news).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object news(Map<String, Object> params) {
+        return news(params, null);
+    }
+
+    /**
+     * gtabase-news (GET /gtabase/news). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object news(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("gtabase-news", params);
+        return client.request("gtabase-news", params, options);
+    }
+
+    /**
+     * gtabase-news (GET /gtabase/news). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object news() {
+        return news(Map.of(), null);
+    }
+
+    /**
      * gtabase-sections (GET /gtabase/sections).
      *
      * @param params operation parameters
@@ -179,6 +360,112 @@ public final class GtabaseGroup {
     public Object sections(Map<String, Object> params, RequestOptions options) {
         OperationGroup.checkParams("gtabase-sections", params);
         return client.request("gtabase-sections", params, options);
+    }
+
+    /**
+     * gtabase-sitemap (GET /gtabase/sitemap).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object sitemap(Map<String, Object> params) {
+        return sitemap(params, null);
+    }
+
+    /**
+     * gtabase-sitemap (GET /gtabase/sitemap). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object sitemap(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("gtabase-sitemap", params);
+        return client.request("gtabase-sitemap", params, options);
+    }
+
+    /**
+     * gtabase-sitemap (GET /gtabase/sitemap). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object sitemap() {
+        return sitemap(Map.of(), null);
+    }
+
+    /**
+     * gtabase-tags (GET /gtabase/tags).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object tags(Map<String, Object> params) {
+        return tags(params, null);
+    }
+
+    /**
+     * gtabase-tags (GET /gtabase/tags). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object tags(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("gtabase-tags", params);
+        return client.request("gtabase-tags", params, options);
+    }
+
+    /**
+     * gtabase-team (GET /gtabase/team).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object team(Map<String, Object> params) {
+        return team(params, null);
+    }
+
+    /**
+     * gtabase-team (GET /gtabase/team). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object team(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("gtabase-team", params);
+        return client.request("gtabase-team", params, options);
+    }
+
+    /**
+     * gtabase-team (GET /gtabase/team). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object team() {
+        return team(Map.of(), null);
+    }
+
+    /**
+     * gtabase-team-member (GET /gtabase/team/member).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object teamMember(Map<String, Object> params) {
+        return teamMember(params, null);
+    }
+
+    /**
+     * gtabase-team-member (GET /gtabase/team/member). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object teamMember(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("gtabase-team-member", params);
+        return client.request("gtabase-team-member", params, options);
     }
 
 }

@@ -94,6 +94,59 @@ public final class KnowYourMemeGroup {
     }
 
     /**
+     * knowyourmeme-comment (GET /knowyourmeme/comment/{id}).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object knowyourmemeComment(Map<String, Object> params) {
+        return knowyourmemeComment(params, null);
+    }
+
+    /**
+     * knowyourmeme-comment (GET /knowyourmeme/comment/{id}). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object knowyourmemeComment(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("knowyourmeme-comment", params);
+        return client.request("knowyourmeme-comment", params, options);
+    }
+
+    /**
+     * knowyourmeme-comments (GET /knowyourmeme/comments).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object knowyourmemeComments(Map<String, Object> params) {
+        return knowyourmemeComments(params, null);
+    }
+
+    /**
+     * knowyourmeme-comments (GET /knowyourmeme/comments). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object knowyourmemeComments(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("knowyourmeme-comments", params);
+        return client.request("knowyourmeme-comments", params, options);
+    }
+
+    /**
+     * knowyourmeme-comments (GET /knowyourmeme/comments). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object knowyourmemeComments() {
+        return knowyourmemeComments(Map.of(), null);
+    }
+
+    /**
      * knowyourmeme-entries (GET /knowyourmeme/entries).
      *
      * @param params operation parameters
@@ -369,6 +422,94 @@ public final class KnowYourMemeGroup {
     public Object knowyourmemeType(Map<String, Object> params, RequestOptions options) {
         OperationGroup.checkParams("knowyourmeme-type", params);
         return client.request("knowyourmeme-type", params, options);
+    }
+
+    /**
+     * knowyourmeme-user (GET /knowyourmeme/user/{username}).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object knowyourmemeUser(Map<String, Object> params) {
+        return knowyourmemeUser(params, null);
+    }
+
+    /**
+     * knowyourmeme-user (GET /knowyourmeme/user/{username}). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object knowyourmemeUser(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("knowyourmeme-user", params);
+        return client.request("knowyourmeme-user", params, options);
+    }
+
+    /**
+     * knowyourmeme-user-activity (GET /knowyourmeme/user/{username}/activity).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object knowyourmemeUserActivity(Map<String, Object> params) {
+        return knowyourmemeUserActivity(params, null);
+    }
+
+    /**
+     * knowyourmeme-user-activity (GET /knowyourmeme/user/{username}/activity). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object knowyourmemeUserActivity(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("knowyourmeme-user-activity", params);
+        return client.request("knowyourmeme-user-activity", params, options);
+    }
+
+    /**
+     * knowyourmeme-user-comments (GET /knowyourmeme/user/{username}/comments).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object knowyourmemeUserComments(Map<String, Object> params) {
+        return knowyourmemeUserComments(params, null);
+    }
+
+    /**
+     * knowyourmeme-user-comments (GET /knowyourmeme/user/{username}/comments). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object knowyourmemeUserComments(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("knowyourmeme-user-comments", params);
+        return client.request("knowyourmeme-user-comments", params, options);
+    }
+
+    /**
+     * knowyourmeme-user-editorships (GET /knowyourmeme/user/{username}/editorships).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object knowyourmemeUserEditorships(Map<String, Object> params) {
+        return knowyourmemeUserEditorships(params, null);
+    }
+
+    /**
+     * knowyourmeme-user-editorships (GET /knowyourmeme/user/{username}/editorships). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object knowyourmemeUserEditorships(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("knowyourmeme-user-editorships", params);
+        return client.request("knowyourmeme-user-editorships", params, options);
     }
 
     /**

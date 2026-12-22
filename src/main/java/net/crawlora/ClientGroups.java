@@ -259,6 +259,14 @@ public abstract class ClientGroups {
     }
 
     /**
+     * Typed accessor for the "arenaClub" operation group.
+     * @return a new {@link ArenaClubGroup} bound to this client
+     */
+    public ArenaClubGroup arenaClub() {
+        return new ArenaClubGroup((CrawloraClient) this);
+    }
+
+    /**
      * Typed accessor for the "arsTechnica" operation group.
      * @return a new {@link ArsTechnicaGroup} bound to this client
      */
@@ -307,6 +315,14 @@ public abstract class ClientGroups {
     }
 
     /**
+     * Typed accessor for the "backMarket" operation group.
+     * @return a new {@link BackMarketGroup} bound to this client
+     */
+    public BackMarketGroup backMarket() {
+        return new BackMarketGroup((CrawloraClient) this);
+    }
+
+    /**
      * Typed accessor for the "baidu" operation group.
      * @return a new {@link BaiduGroup} bound to this client
      */
@@ -352,6 +368,14 @@ public abstract class ClientGroups {
      */
     public BbcGroup bbc() {
         return new BbcGroup((CrawloraClient) this);
+    }
+
+    /**
+     * Typed accessor for the "beckett" operation group.
+     * @return a new {@link BeckettGroup} bound to this client
+     */
+    public BeckettGroup beckett() {
+        return new BeckettGroup((CrawloraClient) this);
     }
 
     /**
@@ -555,6 +579,14 @@ public abstract class ClientGroups {
     }
 
     /**
+     * Typed accessor for the "bunjang" operation group.
+     * @return a new {@link BunjangGroup} bound to this client
+     */
+    public BunjangGroup bunjang() {
+        return new BunjangGroup((CrawloraClient) this);
+    }
+
+    /**
      * Typed accessor for the "burberry" operation group.
      * @return a new {@link BurberryGroup} bound to this client
      */
@@ -608,6 +640,14 @@ public abstract class ClientGroups {
      */
     public CardmarketGroup cardmarket() {
         return new CardmarketGroup((CrawloraClient) this);
+    }
+
+    /**
+     * Typed accessor for the "cardTrader" operation group.
+     * @return a new {@link CardTraderGroup} bound to this client
+     */
+    public CardTraderGroup cardTrader() {
+        return new CardTraderGroup((CrawloraClient) this);
     }
 
     /**
@@ -792,6 +832,14 @@ public abstract class ClientGroups {
      */
     public ColeHaanGroup coleHaan() {
         return new ColeHaanGroup((CrawloraClient) this);
+    }
+
+    /**
+     * Typed accessor for the "collectr" operation group.
+     * @return a new {@link CollectrGroup} bound to this client
+     */
+    public CollectrGroup collectr() {
+        return new CollectrGroup((CrawloraClient) this);
     }
 
     /**
@@ -1072,6 +1120,14 @@ public abstract class ClientGroups {
      */
     public DiscordGroup discord() {
         return new DiscordGroup((CrawloraClient) this);
+    }
+
+    /**
+     * Typed accessor for the "dlsite" operation group.
+     * @return a new {@link DlsiteGroup} bound to this client
+     */
+    public DlsiteGroup dlsite() {
+        return new DlsiteGroup((CrawloraClient) this);
     }
 
     /**
@@ -2384,6 +2440,14 @@ public abstract class ClientGroups {
      */
     public KotakuGroup kotaku() {
         return new KotakuGroup((CrawloraClient) this);
+    }
+
+    /**
+     * Typed accessor for the "kream" operation group.
+     * @return a new {@link KreamGroup} bound to this client
+     */
+    public KreamGroup kream() {
+        return new KreamGroup((CrawloraClient) this);
     }
 
     /**
@@ -4715,6 +4779,14 @@ public abstract class ClientGroups {
     }
 
     /**
+     * Typed accessor for the "vividSeats" operation group.
+     * @return a new {@link VividSeatsGroup} bound to this client
+     */
+    public VividSeatsGroup vividSeats() {
+        return new VividSeatsGroup((CrawloraClient) this);
+    }
+
+    /**
      * Typed accessor for the "vk" operation group.
      * @return a new {@link VkGroup} bound to this client
      */
@@ -5035,6 +5107,22 @@ public abstract class ClientGroups {
     }
 
     /**
+     * Typed accessor for the "yahooAuctions" operation group.
+     * @return a new {@link YahooAuctionsGroup} bound to this client
+     */
+    public YahooAuctionsGroup yahooAuctions() {
+        return new YahooAuctionsGroup((CrawloraClient) this);
+    }
+
+    /**
+     * Typed accessor for the "yahooFlea" operation group.
+     * @return a new {@link YahooFleaGroup} bound to this client
+     */
+    public YahooFleaGroup yahooFlea() {
+        return new YahooFleaGroup((CrawloraClient) this);
+    }
+
+    /**
      * Typed accessor for the "yandex" operation group.
      * @return a new {@link YandexGroup} bound to this client
      */
@@ -5072,6 +5160,14 @@ public abstract class ClientGroups {
      */
     public YoutubeGroup youtube() {
         return new YoutubeGroup((CrawloraClient) this);
+    }
+
+    /**
+     * Typed accessor for the "yuyuTei" operation group.
+     * @return a new {@link YuyuTeiGroup} bound to this client
+     */
+    public YuyuTeiGroup yuyuTei() {
+        return new YuyuTeiGroup((CrawloraClient) this);
     }
 
     /**
