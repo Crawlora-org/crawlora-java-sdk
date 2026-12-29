@@ -147,6 +147,15 @@ public final class WallapopGroup {
     }
 
     /**
+     * wallapop-search (GET /wallapop/search). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object search() {
+        return search(Map.of(), null);
+    }
+
+    /**
      * wallapop-seller (GET /wallapop/seller).
      *
      * @param params operation parameters

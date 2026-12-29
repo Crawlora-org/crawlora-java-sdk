@@ -15,7 +15,7 @@ public final class Operations {
     private Operations() {}
 
     /** Total number of operations in the contract. */
-    public static final int OPERATION_COUNT = 6666;
+    public static final int OPERATION_COUNT = 6889;
 
     /** Immutable map of operation id to its runtime metadata. */
     public static final Map<String, Operation> OPERATIONS = buildOperations();
@@ -137,6 +137,9 @@ public final class Operations {
         OperationChunk109.populate(m);
         OperationChunk110.populate(m);
         OperationChunk111.populate(m);
+        OperationChunk112.populate(m);
+        OperationChunk113.populate(m);
+        OperationChunk114.populate(m);
         return Map.copyOf(m);
     }
 
@@ -165,6 +168,7 @@ public final class Operations {
         putGroups19(g);
         putGroups20(g);
         putGroups21(g);
+        putGroups22(g);
         return Map.copyOf(g);
     }
 
@@ -328,14 +332,17 @@ public final class Operations {
         {
             Map<String, String> group = new LinkedHashMap<>();
             group.put("asset", "alt-asset");
+            group.put("auctionBids", "alt-auction-bids");
             group.put("auctions", "alt-auctions");
             group.put("cardSearch", "alt-card-search");
             group.put("categories", "alt-categories");
+            group.put("cert", "alt-cert");
             group.put("listing", "alt-listing");
             group.put("marketTrends", "alt-market-trends");
             group.put("search", "alt-search");
             group.put("soldListings", "alt-sold-listings");
             group.put("topMovers", "alt-top-movers");
+            group.put("valueHistory", "alt-value-history");
             g.put("alt", Map.copyOf(group));
         }
         {
@@ -349,8 +356,14 @@ public final class Operations {
             Map<String, String> group = new LinkedHashMap<>();
             group.put("charts", "amazon-charts");
             group.put("chartsCategories", "amazon-charts-categories");
+            group.put("deals", "amazon-deals");
             group.put("product", "amazon-product");
+            group.put("productOffers", "amazon-product-offers");
             group.put("search", "amazon-search");
+            group.put("searchDepartments", "amazon-search-departments");
+            group.put("searchFilters", "amazon-search-filters");
+            group.put("seller", "amazon-seller");
+            group.put("sellerFeedback", "amazon-seller-feedback");
             group.put("suggest", "amazon-suggest");
             g.put("amazon", Map.copyOf(group));
         }
@@ -689,13 +702,6 @@ public final class Operations {
         }
         {
             Map<String, String> group = new LinkedHashMap<>();
-            group.put("popReportCard", "beckett-pop-report-card");
-            group.put("popReportCards", "beckett-pop-report-cards");
-            group.put("popReportSearch", "beckett-pop-report-search");
-            g.put("beckett", Map.copyOf(group));
-        }
-        {
-            Map<String, String> group = new LinkedHashMap<>();
             group.put("article", "benzinga-article");
             group.put("headlines", "benzinga-headlines");
             group.put("news", "benzinga-news");
@@ -728,14 +734,66 @@ public final class Operations {
         {
             Map<String, String> group = new LinkedHashMap<>();
             group.put("animeHome", "bilibili-anime-home");
+            group.put("article", "bilibili-article");
+            group.put("articleCategories", "bilibili-article-categories");
+            group.put("articleRanking", "bilibili-article-ranking");
+            group.put("articles", "bilibili-articles");
             group.put("autocomplete", "bilibili-autocomplete");
+            group.put("categories", "bilibili-categories");
+            group.put("categoryRanking", "bilibili-category-ranking");
+            group.put("categoryTags", "bilibili-category-tags");
+            group.put("categoryVideos", "bilibili-category-videos");
+            group.put("comicRanking", "bilibili-comic-ranking");
+            group.put("commentReplies", "bilibili-comment-replies");
+            group.put("comments", "bilibili-comments");
             group.put("creator", "bilibili-creator");
+            group.put("creatorArticles", "bilibili-creator-articles");
+            group.put("creatorCollectionVideos", "bilibili-creator-collection-videos");
+            group.put("creatorCollections", "bilibili-creator-collections");
+            group.put("creatorStats", "bilibili-creator-stats");
             group.put("creatorTopVideo", "bilibili-creator-top-video");
+            group.put("creatorVideos", "bilibili-creator-videos");
+            group.put("esportsFilters", "bilibili-esports-filters");
+            group.put("esportsMatches", "bilibili-esports-matches");
+            group.put("eventCities", "bilibili-event-cities");
+            group.put("events", "bilibili-events");
             group.put("guochuangHome", "bilibili-guochuang-home");
+            group.put("liveAreas", "bilibili-live-areas");
+            group.put("liveRoom", "bilibili-live-room");
+            group.put("liveRooms", "bilibili-live-rooms");
+            group.put("liveStatus", "bilibili-live-status");
+            group.put("liveSupporters", "bilibili-live-supporters");
+            group.put("mediaFilters", "bilibili-media-filters");
+            group.put("mediaIndex", "bilibili-media-index");
+            group.put("mediaRanking", "bilibili-media-ranking");
+            group.put("mediaRecommendations", "bilibili-media-recommendations");
+            group.put("mediaReviews", "bilibili-media-reviews");
+            group.put("mediaSchedule", "bilibili-media-schedule");
+            group.put("mediaSeason", "bilibili-media-season");
+            group.put("musicChart", "bilibili-music-chart");
+            group.put("musicCharts", "bilibili-music-charts");
+            group.put("musicTrack", "bilibili-music-track");
+            group.put("musicVideos", "bilibili-music-videos");
             group.put("mustWatch", "bilibili-must-watch");
             group.put("popular", "bilibili-popular");
             group.put("ranking", "bilibili-ranking");
+            group.put("relatedVideos", "bilibili-related-videos");
+            group.put("searchArticles", "bilibili-search-articles");
+            group.put("searchCreators", "bilibili-search-creators");
+            group.put("searchLive", "bilibili-search-live");
+            group.put("searchMedia", "bilibili-search-media");
+            group.put("searchTopics", "bilibili-search-topics");
+            group.put("searchVideos", "bilibili-search-videos");
+            group.put("tag", "bilibili-tag");
+            group.put("tagVideos", "bilibili-tag-videos");
+            group.put("topic", "bilibili-topic");
+            group.put("topicPosts", "bilibili-topic-posts");
+            group.put("trendingSearches", "bilibili-trending-searches");
             group.put("verticalHome", "bilibili-vertical-home");
+            group.put("videoDanmaku", "bilibili-video-danmaku");
+            group.put("videoParts", "bilibili-video-parts");
+            group.put("videoTags", "bilibili-video-tags");
+            group.put("videos", "bilibili-videos");
             group.put("weekly", "bilibili-weekly");
             g.put("bilibili", Map.copyOf(group));
         }
@@ -885,9 +943,6 @@ public final class Operations {
             group.put("lotDetail", "bonhams-lot-detail");
             g.put("bonhams", Map.copyOf(group));
         }
-    }
-
-    private static void putGroups2(Map<String, Map<String, String>> g) {
         {
             Map<String, String> group = new LinkedHashMap<>();
             group.put("attractionsDetail", "booking-attractions-detail");
@@ -900,6 +955,9 @@ public final class Operations {
             group.put("search", "booking-search");
             g.put("booking", Map.copyOf(group));
         }
+    }
+
+    private static void putGroups2(Map<String, Map<String, String>> g) {
         {
             Map<String, String> group = new LinkedHashMap<>();
             group.put("business", "booksy-business");
@@ -1227,9 +1285,6 @@ public final class Operations {
             group.put("menuTaxonomy", "chick-fil-a-menu-taxonomy");
             g.put("chickFilA", Map.copyOf(group));
         }
-    }
-
-    private static void putGroups3(Map<String, Map<String, String>> g) {
         {
             Map<String, String> group = new LinkedHashMap<>();
             group.put("ingredients", "chipotle-ingredients");
@@ -1242,6 +1297,9 @@ public final class Operations {
             group.put("restaurants", "chipotle-restaurants");
             g.put("chipotle", Map.copyOf(group));
         }
+    }
+
+    private static void putGroups3(Map<String, Map<String, String>> g) {
         {
             Map<String, String> group = new LinkedHashMap<>();
             group.put("artist", "christies-artist");
@@ -1619,6 +1677,17 @@ public final class Operations {
         }
         {
             Map<String, String> group = new LinkedHashMap<>();
+            group.put("acquisition", "crunchbase-acquisition");
+            group.put("event", "crunchbase-event");
+            group.put("filters", "crunchbase-filters");
+            group.put("fundingRound", "crunchbase-funding-round");
+            group.put("hub", "crunchbase-hub");
+            group.put("organization", "crunchbase-organization");
+            group.put("person", "crunchbase-person");
+            g.put("crunchbase", Map.copyOf(group));
+        }
+        {
+            Map<String, String> group = new LinkedHashMap<>();
             group.put("browse", "crunchyroll-browse");
             group.put("browseIndex", "crunchyroll-browse-index");
             group.put("categories", "crunchyroll-categories");
@@ -1765,6 +1834,10 @@ public final class Operations {
             group.put("airbnbMarketsItem", "datasets-airbnb-markets-item");
             group.put("airbnbMarketsNearby", "datasets-airbnb-markets-nearby");
             group.put("airbnbMarketsSearch", "datasets-airbnb-markets-search");
+            group.put("altCardSalesFacets", "datasets-alt-card-sales-facets");
+            group.put("altCardSalesHistory", "datasets-alt-card-sales-history");
+            group.put("altCardSalesItem", "datasets-alt-card-sales-item");
+            group.put("altCardSalesSearch", "datasets-alt-card-sales-search");
             group.put("antibotDomainsFacets", "datasets-antibot-domains-facets");
             group.put("antibotDomainsItem", "datasets-antibot-domains-item");
             group.put("antibotDomainsSearch", "datasets-antibot-domains-search");
@@ -1782,12 +1855,18 @@ public final class Operations {
             group.put("appsChartsFacets", "datasets-apps-charts-facets");
             group.put("appsChartsItem", "datasets-apps-charts-item");
             group.put("appsChartsSearch", "datasets-apps-charts-search");
+            group.put("appsEditorialFacets", "datasets-apps-editorial-facets");
+            group.put("appsEditorialItem", "datasets-apps-editorial-item");
+            group.put("appsEditorialSearch", "datasets-apps-editorial-search");
             group.put("appsReviewsFacets", "datasets-apps-reviews-facets");
             group.put("appsReviewsItem", "datasets-apps-reviews-item");
             group.put("appsReviewsSearch", "datasets-apps-reviews-search");
             group.put("appsFacets", "datasets-apps-facets");
             group.put("appsItem", "datasets-apps-item");
             group.put("appsSearch", "datasets-apps-search");
+            group.put("audibleAudiobooksFacets", "datasets-audible-audiobooks-facets");
+            group.put("audibleAudiobooksItem", "datasets-audible-audiobooks-item");
+            group.put("audibleAudiobooksSearch", "datasets-audible-audiobooks-search");
             group.put("bbbBusinessesFacets", "datasets-bbb-businesses-facets");
             group.put("bbbBusinessesItem", "datasets-bbb-businesses-item");
             group.put("bbbBusinessesSearch", "datasets-bbb-businesses-search");
@@ -1797,6 +1876,9 @@ public final class Operations {
             group.put("bilibiliCreatorsFacets", "datasets-bilibili-creators-facets");
             group.put("bilibiliCreatorsItem", "datasets-bilibili-creators-item");
             group.put("bilibiliCreatorsSearch", "datasets-bilibili-creators-search");
+            group.put("boxofficemojoWeekendsFacets", "datasets-boxofficemojo-weekends-facets");
+            group.put("boxofficemojoWeekendsItem", "datasets-boxofficemojo-weekends-item");
+            group.put("boxofficemojoWeekendsSearch", "datasets-boxofficemojo-weekends-search");
             group.put("boxofficemojoFacets", "datasets-boxofficemojo-facets");
             group.put("boxofficemojoItem", "datasets-boxofficemojo-item");
             group.put("boxofficemojoSearch", "datasets-boxofficemojo-search");
@@ -1818,12 +1900,33 @@ public final class Operations {
             group.put("creatorsFacets", "datasets-creators-facets");
             group.put("creatorsItem", "datasets-creators-item");
             group.put("creatorsSearch", "datasets-creators-search");
+            group.put("crunchbaseAcquisitionsFacets", "datasets-crunchbase-acquisitions-facets");
+            group.put("crunchbaseAcquisitionsItem", "datasets-crunchbase-acquisitions-item");
+            group.put("crunchbaseAcquisitionsSearch", "datasets-crunchbase-acquisitions-search");
+            group.put("crunchbaseChangesFacets", "datasets-crunchbase-changes-facets");
+            group.put("crunchbaseChangesItem", "datasets-crunchbase-changes-item");
+            group.put("crunchbaseChangesSearch", "datasets-crunchbase-changes-search");
+            group.put("crunchbaseEventsFacets", "datasets-crunchbase-events-facets");
+            group.put("crunchbaseEventsItem", "datasets-crunchbase-events-item");
+            group.put("crunchbaseEventsSearch", "datasets-crunchbase-events-search");
+            group.put("crunchbaseFundingRoundsFacets", "datasets-crunchbase-funding-rounds-facets");
+            group.put("crunchbaseFundingRoundsItem", "datasets-crunchbase-funding-rounds-item");
+            group.put("crunchbaseFundingRoundsSearch", "datasets-crunchbase-funding-rounds-search");
+            group.put("crunchbaseHubsFacets", "datasets-crunchbase-hubs-facets");
+            group.put("crunchbaseHubsItem", "datasets-crunchbase-hubs-item");
+            group.put("crunchbaseHubsSearch", "datasets-crunchbase-hubs-search");
+            group.put("crunchbaseNewsFacets", "datasets-crunchbase-news-facets");
+            group.put("crunchbaseNewsItem", "datasets-crunchbase-news-item");
+            group.put("crunchbaseNewsSearch", "datasets-crunchbase-news-search");
             group.put("crunchbaseOrganizationsFacets", "datasets-crunchbase-organizations-facets");
             group.put("crunchbaseOrganizationsItem", "datasets-crunchbase-organizations-item");
             group.put("crunchbaseOrganizationsSearch", "datasets-crunchbase-organizations-search");
             group.put("crunchbasePeopleFacets", "datasets-crunchbase-people-facets");
             group.put("crunchbasePeopleItem", "datasets-crunchbase-people-item");
             group.put("crunchbasePeopleSearch", "datasets-crunchbase-people-search");
+            group.put("crunchbaseUnicornsFacets", "datasets-crunchbase-unicorns-facets");
+            group.put("crunchbaseUnicornsItem", "datasets-crunchbase-unicorns-item");
+            group.put("crunchbaseUnicornsSearch", "datasets-crunchbase-unicorns-search");
             group.put("deadwebDomainsFacets", "datasets-deadweb-domains-facets");
             group.put("deadwebDomainsItem", "datasets-deadweb-domains-item");
             group.put("deadwebDomainsSearch", "datasets-deadweb-domains-search");
@@ -1835,6 +1938,9 @@ public final class Operations {
             group.put("facebookPagesFacets", "datasets-facebook-pages-facets");
             group.put("facebookPagesItem", "datasets-facebook-pages-item");
             group.put("facebookPagesSearch", "datasets-facebook-pages-search");
+            group.put("fanaticscollectCardSalesFacets", "datasets-fanaticscollect-card-sales-facets");
+            group.put("fanaticscollectCardSalesItem", "datasets-fanaticscollect-card-sales-item");
+            group.put("fanaticscollectCardSalesSearch", "datasets-fanaticscollect-card-sales-search");
             group.put("gabAccountsFacets", "datasets-gab-accounts-facets");
             group.put("gabAccountsItem", "datasets-gab-accounts-item");
             group.put("gabAccountsSearch", "datasets-gab-accounts-search");
@@ -1855,6 +1961,9 @@ public final class Operations {
             group.put("googleMapBusinessesItem", "datasets-google-map-businesses-item");
             group.put("googleMapBusinessesNearby", "datasets-google-map-businesses-nearby");
             group.put("googleMapBusinessesSearch", "datasets-google-map-businesses-search");
+            group.put("h1BSponsorsFacets", "datasets-h1b-sponsors-facets");
+            group.put("h1BSponsorsItem", "datasets-h1b-sponsors-item");
+            group.put("h1BSponsorsSearch", "datasets-h1b-sponsors-search");
             group.put("housingMarketsFacets", "datasets-housing-markets-facets");
             group.put("housingMarketsItem", "datasets-housing-markets-item");
             group.put("housingMarketsSearch", "datasets-housing-markets-search");
@@ -1870,6 +1979,9 @@ public final class Operations {
             group.put("journalistsFacets", "datasets-journalists-facets");
             group.put("journalistsItem", "datasets-journalists-item");
             group.put("journalistsSearch", "datasets-journalists-search");
+            group.put("justwatchTitlesFacets", "datasets-justwatch-titles-facets");
+            group.put("justwatchTitlesItem", "datasets-justwatch-titles-item");
+            group.put("justwatchTitlesSearch", "datasets-justwatch-titles-search");
             group.put("linkedinCompaniesFacets", "datasets-linkedin-companies-facets");
             group.put("linkedinCompaniesItem", "datasets-linkedin-companies-item");
             group.put("linkedinCompaniesSearch", "datasets-linkedin-companies-search");
@@ -1924,8 +2036,18 @@ public final class Operations {
             group.put("secCompaniesInsider", "datasets-sec-companies-insider");
             group.put("secCompaniesItem", "datasets-sec-companies-item");
             group.put("secCompaniesSearch", "datasets-sec-companies-search");
+            group.put("secInsiderTradesFacets", "datasets-sec-insider-trades-facets");
+            group.put("secInsiderTradesItem", "datasets-sec-insider-trades-item");
+            group.put("secInsiderTradesSearch", "datasets-sec-insider-trades-search");
             group.put("secInstitutionalPositionsFacets", "datasets-sec-institutional-positions-facets");
             group.put("secInstitutionalPositionsSearch", "datasets-sec-institutional-positions-search");
+            group.put("snkrdunkCardSalesFacets", "datasets-snkrdunk-card-sales-facets");
+            group.put("snkrdunkCardSalesHistory", "datasets-snkrdunk-card-sales-history");
+            group.put("snkrdunkCardSalesItem", "datasets-snkrdunk-card-sales-item");
+            group.put("snkrdunkCardSalesSearch", "datasets-snkrdunk-card-sales-search");
+            group.put("sofascoreMatchesFacets", "datasets-sofascore-matches-facets");
+            group.put("sofascoreMatchesItem", "datasets-sofascore-matches-item");
+            group.put("sofascoreMatchesSearch", "datasets-sofascore-matches-search");
             group.put("starbucksStoresFacets", "datasets-starbucks-stores-facets");
             group.put("starbucksStoresItem", "datasets-starbucks-stores-item");
             group.put("starbucksStoresNearby", "datasets-starbucks-stores-nearby");
@@ -1960,6 +2082,9 @@ public final class Operations {
             group.put("threadsUsersFacets", "datasets-threads-users-facets");
             group.put("threadsUsersItem", "datasets-threads-users-item");
             group.put("threadsUsersSearch", "datasets-threads-users-search");
+            group.put("tmdbTitlesFacets", "datasets-tmdb-titles-facets");
+            group.put("tmdbTitlesItem", "datasets-tmdb-titles-item");
+            group.put("tmdbTitlesSearch", "datasets-tmdb-titles-search");
             group.put("trustmrrFacets", "datasets-trustmrr-facets");
             group.put("trustmrrHistory", "datasets-trustmrr-history");
             group.put("trustmrrItem", "datasets-trustmrr-item");
@@ -1983,6 +2108,11 @@ public final class Operations {
             group.put("xboxGamesFacets", "datasets-xbox-games-facets");
             group.put("xboxGamesItem", "datasets-xbox-games-item");
             group.put("xboxGamesSearch", "datasets-xbox-games-search");
+            group.put("yelpBusinessesCategories", "datasets-yelp-businesses-categories");
+            group.put("yelpBusinessesFacets", "datasets-yelp-businesses-facets");
+            group.put("yelpBusinessesItem", "datasets-yelp-businesses-item");
+            group.put("yelpBusinessesNearby", "datasets-yelp-businesses-nearby");
+            group.put("yelpBusinessesSearch", "datasets-yelp-businesses-search");
             group.put("youtubeCreatorsFacets", "datasets-youtube-creators-facets");
             group.put("youtubeCreatorsItem", "datasets-youtube-creators-item");
             group.put("youtubeCreatorsSearch", "datasets-youtube-creators-search");
@@ -2330,6 +2460,12 @@ public final class Operations {
         }
         {
             Map<String, String> group = new LinkedHashMap<>();
+            group.put("ebayAppDeals", "ebay-app-deals");
+            group.put("ebayAppItemMedia", "ebay-app-item-media");
+            group.put("ebayAppSearch", "ebay-app-search");
+            group.put("ebayAppStatus", "ebay-app-status");
+            group.put("ebayAppTaxonomy", "ebay-app-taxonomy");
+            group.put("ebayAutosuggest", "ebay-autosuggest");
             group.put("ebayItem", "ebay-item");
             group.put("ebayLiveStreams", "ebay-live-streams");
             group.put("ebayLiveStreamsBatch", "ebay-live-streams-batch");
@@ -2558,7 +2694,10 @@ public final class Operations {
         }
         {
             Map<String, String> group = new LinkedHashMap<>();
+            group.put("fanaticscollectAuctionCalendar", "fanaticscollect-auction-calendar");
             group.put("fanaticscollectAuctions", "fanaticscollect-auctions");
+            group.put("fanaticscollectCardCatalogItem", "fanaticscollect-card-catalog-item");
+            group.put("fanaticscollectCardCatalogSearch", "fanaticscollect-card-catalog-search");
             group.put("fanaticscollectCategories", "fanaticscollect-categories");
             group.put("fanaticscollectInstantPackRelease", "fanaticscollect-instant-pack-release");
             group.put("fanaticscollectInstantPackReleases", "fanaticscollect-instant-pack-releases");
@@ -2571,6 +2710,7 @@ public final class Operations {
             group.put("fanaticscollectNewsroom", "fanaticscollect-newsroom");
             group.put("fanaticscollectNewsroomFilters", "fanaticscollect-newsroom-filters");
             group.put("fanaticscollectSearch", "fanaticscollect-search");
+            group.put("fanaticscollectSearchSuggestions", "fanaticscollect-search-suggestions");
             group.put("fanaticscollectSoldItems", "fanaticscollect-sold-items");
             group.put("fanaticscollectTrendingSearches", "fanaticscollect-trending-searches");
             g.put("fanaticsCollect", Map.copyOf(group));
@@ -3259,14 +3399,10 @@ public final class Operations {
             group.put("search", "gdelt-search");
             group.put("timeline", "gdelt-timeline");
             group.put("tonechart", "gdelt-tonechart");
-            group.put("tvConceptEntities", "gdelt-tv-concept-entities");
             group.put("tvSearch", "gdelt-tv-search");
-            group.put("tvShowchart", "gdelt-tv-showchart");
             group.put("tvStationchart", "gdelt-tv-stationchart");
             group.put("tvStationdetails", "gdelt-tv-stationdetails");
             group.put("tvTimeline", "gdelt-tv-timeline");
-            group.put("tvVisualEntities", "gdelt-tv-visual-entities");
-            group.put("tvWordcloud", "gdelt-tv-wordcloud");
             g.put("gdelt", Map.copyOf(group));
         }
         {
@@ -3510,6 +3646,7 @@ public final class Operations {
             group.put("lensOcr", "google-lens-ocr");
             group.put("lensTranslate", "google-lens-translate");
             group.put("lensVisual", "google-lens-visual");
+            group.put("mapAutocomplete", "google-map-autocomplete");
             group.put("mapPlace", "google-map-place");
             group.put("mapPlacePhotos", "google-map-place-photos");
             group.put("mapPlaceReviews", "google-map-place-reviews");
@@ -3748,6 +3885,18 @@ public final class Operations {
             group.put("sitemaps", "gymshark-sitemaps");
             group.put("store", "gymshark-store");
             g.put("gymshark", Map.copyOf(group));
+        }
+        {
+            Map<String, String> group = new LinkedHashMap<>();
+            group.put("hackernewsItem", "hackernews-item");
+            group.put("hackernewsItemTree", "hackernews-item-tree");
+            group.put("hackernewsMaxitem", "hackernews-maxitem");
+            group.put("hackernewsSearch", "hackernews-search");
+            group.put("hackernewsSearchByDate", "hackernews-search-by-date");
+            group.put("hackernewsStories", "hackernews-stories");
+            group.put("hackernewsUpdates", "hackernews-updates");
+            group.put("hackernewsUser", "hackernews-user");
+            g.put("hackerNews", Map.copyOf(group));
         }
         {
             Map<String, String> group = new LinkedHashMap<>();
@@ -4052,6 +4201,9 @@ public final class Operations {
             group.put("indianexpressSections", "indianexpress-sections");
             g.put("theIndianExpress", Map.copyOf(group));
         }
+    }
+
+    private static void putGroups9(Map<String, Map<String, String>> g) {
         {
             Map<String, String> group = new LinkedHashMap<>();
             group.put("indiatodayArticle", "indiatoday-article");
@@ -4061,9 +4213,6 @@ public final class Operations {
             group.put("indiatodaySections", "indiatoday-sections");
             g.put("indiaToday", Map.copyOf(group));
         }
-    }
-
-    private static void putGroups9(Map<String, Map<String, String>> g) {
         {
             Map<String, String> group = new LinkedHashMap<>();
             group.put("indiewireArticle", "indiewire-article");
@@ -4430,6 +4579,9 @@ public final class Operations {
             group.put("video", "kick-video");
             g.put("kick", Map.copyOf(group));
         }
+    }
+
+    private static void putGroups10(Map<String, Map<String, String>> g) {
         {
             Map<String, String> group = new LinkedHashMap<>();
             group.put("comments", "kickstarter-comments");
@@ -4438,9 +4590,6 @@ public final class Operations {
             group.put("updates", "kickstarter-updates");
             g.put("kickstarter", Map.copyOf(group));
         }
-    }
-
-    private static void putGroups10(Map<String, Map<String, String>> g) {
         {
             Map<String, String> group = new LinkedHashMap<>();
             group.put("activity", "klook-activity");
@@ -4537,6 +4686,15 @@ public final class Operations {
             group.put("store", "kroger-store");
             group.put("suggest", "kroger-suggest");
             g.put("kroger", Map.copyOf(group));
+        }
+        {
+            Map<String, String> group = new LinkedHashMap<>();
+            group.put("radio", "kworb-radio");
+            group.put("spotifyChart", "kworb-spotify-chart");
+            group.put("spotifyCountries", "kworb-spotify-countries");
+            group.put("spotifyTotals", "kworb-spotify-totals");
+            group.put("spotifyTrack", "kworb-spotify-track");
+            g.put("kworb", Map.copyOf(group));
         }
         {
             Map<String, String> group = new LinkedHashMap<>();
@@ -4733,6 +4891,11 @@ public final class Operations {
         }
         {
             Map<String, String> group = new LinkedHashMap<>();
+            group.put("page", "linkme-page");
+            g.put("linkme", Map.copyOf(group));
+        }
+        {
+            Map<String, String> group = new LinkedHashMap<>();
             group.put("allPages", "liquipedia-all-pages");
             group.put("backlinks", "liquipedia-backlinks");
             group.put("categories", "liquipedia-categories");
@@ -4872,6 +5035,9 @@ public final class Operations {
             group.put("malaymailSections", "malaymail-sections");
             g.put("malayMail", Map.copyOf(group));
         }
+    }
+
+    private static void putGroups11(Map<String, Map<String, String>> g) {
         {
             Map<String, String> group = new LinkedHashMap<>();
             group.put("rankings", "manga-rankings");
@@ -4905,9 +5071,6 @@ public final class Operations {
             group.put("marketwatchSections", "marketwatch-sections");
             g.put("marketWatch", Map.copyOf(group));
         }
-    }
-
-    private static void putGroups11(Map<String, Map<String, String>> g) {
         {
             Map<String, String> group = new LinkedHashMap<>();
             group.put("article", "mashable-article");
@@ -5360,6 +5523,9 @@ public final class Operations {
             group.put("mycareersfutureSkillsSuggest", "mycareersfuture-skills-suggest");
             g.put("myCareersFuture", Map.copyOf(group));
         }
+    }
+
+    private static void putGroups12(Map<String, Map<String, String>> g) {
         {
             Map<String, String> group = new LinkedHashMap<>();
             group.put("mymsdFilters", "mymsd-filters");
@@ -5399,9 +5565,6 @@ public final class Operations {
             group.put("nationafricaSections", "nationafrica-sections");
             g.put("nationAfrica", Map.copyOf(group));
         }
-    }
-
-    private static void putGroups12(Map<String, Map<String, String>> g) {
         {
             Map<String, String> group = new LinkedHashMap<>();
             group.put("nationalArticle", "national-article");
@@ -5772,6 +5935,9 @@ public final class Operations {
             group.put("nzheraldSections", "nzherald-sections");
             g.put("nzHerald", Map.copyOf(group));
         }
+    }
+
+    private static void putGroups13(Map<String, Map<String, String>> g) {
         {
             Map<String, String> group = new LinkedHashMap<>();
             group.put("ohpollyCollections", "ohpolly-collections");
@@ -5852,9 +6018,6 @@ public final class Operations {
             group.put("opendotaTopPlayers", "opendota-top-players");
             g.put("openDota", Map.copyOf(group));
         }
-    }
-
-    private static void putGroups13(Map<String, Map<String, String>> g) {
         {
             Map<String, String> group = new LinkedHashMap<>();
             group.put("openf1CarData", "openf1-car-data");
@@ -6171,6 +6334,11 @@ public final class Operations {
         }
         {
             Map<String, String> group = new LinkedHashMap<>();
+            group.put("page", "pillar-page");
+            g.put("pillar", Map.copyOf(group));
+        }
+        {
+            Map<String, String> group = new LinkedHashMap<>();
             group.put("pinedramaBrowse", "pinedrama-browse");
             group.put("pinedramaDrama", "pinedrama-drama");
             group.put("pinedramaFilters", "pinedrama-filters");
@@ -6206,6 +6374,9 @@ public final class Operations {
             group.put("pitchbookLimitedPartner", "pitchbook-limited-partner");
             g.put("pitchBook", Map.copyOf(group));
         }
+    }
+
+    private static void putGroups14(Map<String, Map<String, String>> g) {
         {
             Map<String, String> group = new LinkedHashMap<>();
             group.put("pizzahutBundleChoices", "pizzahut-bundle-choices");
@@ -6260,9 +6431,6 @@ public final class Operations {
             group.put("poketraceSets", "poketrace-sets");
             g.put("pokeTrace", Map.copyOf(group));
         }
-    }
-
-    private static void putGroups14(Map<String, Map<String, String>> g) {
         {
             Map<String, String> group = new LinkedHashMap<>();
             group.put("article", "politico-article");
@@ -6646,6 +6814,9 @@ public final class Operations {
             group.put("similar", "redfin-similar");
             g.put("redfin", Map.copyOf(group));
         }
+    }
+
+    private static void putGroups15(Map<String, Map<String, String>> g) {
         {
             Map<String, String> group = new LinkedHashMap<>();
             group.put("explore", "rednote-explore");
@@ -6685,9 +6856,6 @@ public final class Operations {
             group.put("researchResults", "research-results");
             g.put("researchJobs", Map.copyOf(group));
         }
-    }
-
-    private static void putGroups15(Map<String, Map<String, String>> g) {
         {
             Map<String, String> group = new LinkedHashMap<>();
             group.put("inspectPaper", "research-inspect-paper");
@@ -7028,6 +7196,9 @@ public final class Operations {
             group.put("sections", "sevennewsau-sections");
             g.put("sevenNewsAustralia", Map.copyOf(group));
         }
+    }
+
+    private static void putGroups16(Map<String, Map<String, String>> g) {
         {
             Map<String, String> group = new LinkedHashMap<>();
             group.put("sfchronicleArchive", "sfchronicle-archive");
@@ -7079,9 +7250,6 @@ public final class Operations {
             group.put("trendingFilters", "shein-trending-filters");
             g.put("shein", Map.copyOf(group));
         }
-    }
-
-    private static void putGroups16(Map<String, Map<String, String>> g) {
         {
             Map<String, String> group = new LinkedHashMap<>();
             group.put("analysis", "shop-app-analysis");
@@ -7275,6 +7443,7 @@ public final class Operations {
             group.put("sofascoreCategories", "sofascore-categories");
             group.put("sofascoreCategoryTournaments", "sofascore-category-tournaments");
             group.put("sofascoreDailyCategories", "sofascore-daily-categories");
+            group.put("sofascoreDayMatches", "sofascore-day-matches");
             group.put("sofascoreDefaultTournaments", "sofascore-default-tournaments");
             group.put("sofascoreDraft", "sofascore-draft");
             group.put("sofascoreDraftPicks", "sofascore-draft-picks");
@@ -7344,6 +7513,7 @@ public final class Operations {
             group.put("sofascoreSearch", "sofascore-search");
             group.put("sofascoreSearchTyped", "sofascore-search-typed");
             group.put("sofascoreSeasonEvents", "sofascore-season-events");
+            group.put("sofascoreSeasonMatches", "sofascore-season-matches");
             group.put("sofascoreSports", "sofascore-sports");
             group.put("sofascoreStage", "sofascore-stage");
             group.put("sofascoreStageCategories", "sofascore-stage-categories");
@@ -7641,6 +7811,14 @@ public final class Operations {
             group.put("tracksSearch", "spotify-tracks-search");
             g.put("spotify", Map.copyOf(group));
         }
+    }
+
+    private static void putGroups17(Map<String, Map<String, String>> g) {
+        {
+            Map<String, String> group = new LinkedHashMap<>();
+            group.put("page", "stan-page");
+            g.put("stan", Map.copyOf(group));
+        }
         {
             Map<String, String> group = new LinkedHashMap<>();
             group.put("standardArticle", "standard-article");
@@ -7670,9 +7848,6 @@ public final class Operations {
             group.put("suggest", "startpage-suggest");
             g.put("startpage", Map.copyOf(group));
         }
-    }
-
-    private static void putGroups17(Map<String, Map<String, String>> g) {
         {
             Map<String, String> group = new LinkedHashMap<>();
             group.put("startribuneNews", "startribune-news");
@@ -7682,10 +7857,19 @@ public final class Operations {
             Map<String, String> group = new LinkedHashMap<>();
             group.put("achievements", "steam-achievements");
             group.put("app", "steam-app");
+            group.put("appDepots", "steam-app-depots");
             group.put("appDlc", "steam-app-dlc");
+            group.put("appEvents", "steam-app-events");
+            group.put("appFollowers", "steam-app-followers");
+            group.put("appInfo", "steam-app-info");
+            group.put("appUpdates", "steam-app-updates");
             group.put("appMedia", "steam-app-media");
             group.put("appMediaDiscovery", "steam-app-media-discovery");
+            group.put("bundle", "steam-bundle");
+            group.put("catalog", "steam-catalog");
+            group.put("categories", "steam-categories");
             group.put("category", "steam-category");
+            group.put("changes", "steam-changes");
             group.put("chartsBestOfYear", "steam-charts-best-of-year");
             group.put("chartsConcurrent", "steam-charts-concurrent");
             group.put("chartsMonthlyTopReleases", "steam-charts-monthly-top-releases");
@@ -7699,6 +7883,10 @@ public final class Operations {
             group.put("creatorMediaDiscovery", "steam-creator-media-discovery");
             group.put("creatorWorkshop", "steam-creator-workshop");
             group.put("creatorWorkshopDiscovery", "steam-creator-workshop-discovery");
+            group.put("curator", "steam-curator");
+            group.put("curatorLists", "steam-curator-lists");
+            group.put("curatorReviews", "steam-curator-reviews");
+            group.put("curators", "steam-curators");
             group.put("discussionBoards", "steam-discussion-boards");
             group.put("discussionBoardTopics", "steam-discussion-board-topics");
             group.put("discussionSearch", "steam-discussion-search");
@@ -7719,11 +7907,20 @@ public final class Operations {
             group.put("marketSearch", "steam-market-search");
             group.put("news", "steam-news");
             group.put("package_", "steam-package");
+            group.put("packageContents", "steam-package-contents");
             group.put("players", "steam-players");
+            group.put("pointsShopApps", "steam-points-shop-apps");
+            group.put("pointsShopItems", "steam-points-shop-items");
+            group.put("promotions", "steam-promotions");
             group.put("reviews", "steam-reviews");
             group.put("reviewsHistogram", "steam-reviews-histogram");
             group.put("search", "steam-search");
+            group.put("searchFilters", "steam-search-filters");
             group.put("searchResults", "steam-search-results");
+            group.put("statsBandwidth", "steam-stats-bandwidth");
+            group.put("statsDownloads", "steam-stats-downloads");
+            group.put("statsDownloadsNetworks", "steam-stats-downloads-networks");
+            group.put("statsUsers", "steam-stats-users");
             group.put("steamspy", "steam-steamspy");
             group.put("tags", "steam-tags");
             group.put("tagsList", "steam-tags-list");
@@ -7734,6 +7931,15 @@ public final class Operations {
             group.put("workshopItem", "steam-workshop-item");
             group.put("workshopComments", "steam-workshop-comments");
             g.put("steam", Map.copyOf(group));
+        }
+        {
+            Map<String, String> group = new LinkedHashMap<>();
+            group.put("steamchartsApp", "steamcharts-app");
+            group.put("steamchartsAppHistory", "steamcharts-app-history");
+            group.put("steamchartsSearch", "steamcharts-search");
+            group.put("steamchartsTop", "steamcharts-top");
+            group.put("steamchartsTrending", "steamcharts-trending");
+            g.put("steamCharts", Map.copyOf(group));
         }
         {
             Map<String, String> group = new LinkedHashMap<>();
@@ -7909,6 +8115,11 @@ public final class Operations {
         }
         {
             Map<String, String> group = new LinkedHashMap<>();
+            group.put("page", "taplink-page");
+            g.put("taplink", Map.copyOf(group));
+        }
+        {
+            Map<String, String> group = new LinkedHashMap<>();
             group.put("taptapApp", "taptap-app");
             group.put("taptapAppReviews", "taptap-app-reviews");
             group.put("taptapGenres", "taptap-genres");
@@ -7929,6 +8140,46 @@ public final class Operations {
             group.put("search", "target-search");
             group.put("stores", "target-stores");
             g.put("target", Map.copyOf(group));
+        }
+        {
+            Map<String, String> group = new LinkedHashMap<>();
+            group.put("birthdays", "tcdb-birthdays");
+            group.put("card", "tcdb-card");
+            group.put("cardOfTheDay", "tcdb-card-of-the-day");
+            group.put("cardRankings", "tcdb-card-rankings");
+            group.put("cardSearch", "tcdb-card-search");
+            group.put("cardShow", "tcdb-card-show");
+            group.put("cardShows", "tcdb-card-shows");
+            group.put("cardPrices", "tcdb-card-prices");
+            group.put("companies", "tcdb-companies");
+            group.put("filterOptions", "tcdb-filter-options");
+            group.put("glossary", "tcdb-glossary");
+            group.put("hallOfFame", "tcdb-hall-of-fame");
+            group.put("inMemoriam", "tcdb-in-memoriam");
+            group.put("names", "tcdb-names");
+            group.put("person", "tcdb-person");
+            group.put("publication", "tcdb-publication");
+            group.put("publications", "tcdb-publications");
+            group.put("releases", "tcdb-releases");
+            group.put("search", "tcdb-search");
+            group.put("set", "tcdb-set");
+            group.put("setIndex", "tcdb-set-index");
+            group.put("setTypes", "tcdb-set-types");
+            group.put("setChecklist", "tcdb-set-checklist");
+            group.put("setFilters", "tcdb-set-filters");
+            group.put("setImages", "tcdb-set-images");
+            group.put("setInserts", "tcdb-set-inserts");
+            group.put("setPrices", "tcdb-set-prices");
+            group.put("sets", "tcdb-sets");
+            group.put("tagged", "tcdb-tagged");
+            group.put("tags", "tcdb-tags");
+            group.put("team", "tcdb-team");
+            group.put("teamPeople", "tcdb-team-people");
+            group.put("teams", "tcdb-teams");
+            group.put("topCollectors", "tcdb-top-collectors");
+            group.put("topSearches", "tcdb-top-searches");
+            group.put("topSets", "tcdb-top-sets");
+            g.put("tcdb", Map.copyOf(group));
         }
         {
             Map<String, String> group = new LinkedHashMap<>();
@@ -7961,6 +8212,9 @@ public final class Operations {
             group.put("techradarSections", "techradar-sections");
             g.put("techRadar", Map.copyOf(group));
         }
+    }
+
+    private static void putGroups18(Map<String, Map<String, String>> g) {
         {
             Map<String, String> group = new LinkedHashMap<>();
             group.put("bot", "telegram-bot");
@@ -8038,9 +8292,6 @@ public final class Operations {
             group.put("thebodyshopStore", "thebodyshop-store");
             g.put("theBodyShop", Map.copyOf(group));
         }
-    }
-
-    private static void putGroups18(Map<String, Map<String, String>> g) {
         {
             Map<String, String> group = new LinkedHashMap<>();
             group.put("thedailybeastArticle", "thedailybeast-article");
@@ -8225,6 +8476,8 @@ public final class Operations {
             group.put("explore", "tiktok-explore");
             group.put("challenge", "tiktok-challenge");
             group.put("challengeList", "tiktok-challenge-list");
+            group.put("liveCategories", "tiktok-live-categories");
+            group.put("liveFeed", "tiktok-live-feed");
             group.put("mobileAnchorList", "tiktok-mobile-anchor-list");
             group.put("mobileCollectionDetail", "tiktok-mobile-collection-detail");
             group.put("mobileCollectionList", "tiktok-mobile-collection-list");
@@ -8295,6 +8548,12 @@ public final class Operations {
             group.put("search", "tiktok-search");
             group.put("searchHashtag", "tiktok-search-hashtag");
             group.put("searchUser", "tiktok-search-user");
+            group.put("shortdramaCategories", "tiktok-shortdrama-categories");
+            group.put("shortdramaCreator", "tiktok-shortdrama-creator");
+            group.put("shortdramaDetail", "tiktok-shortdrama-detail");
+            group.put("shortdramaEpisodes", "tiktok-shortdrama-episodes");
+            group.put("shortdramaList", "tiktok-shortdrama-list");
+            group.put("shortdramaRecommendations", "tiktok-shortdrama-recommendations");
             group.put("topAdsAnalysis", "tiktok-top-ads-analysis");
             group.put("topAdsDetail", "tiktok-top-ads-detail");
             group.put("topAdsFilters", "tiktok-top-ads-filters");
@@ -8365,6 +8624,9 @@ public final class Operations {
             group.put("sections", "tmz-sections");
             g.put("tmz", Map.copyOf(group));
         }
+    }
+
+    private static void putGroups19(Map<String, Map<String, String>> g) {
         {
             Map<String, String> group = new LinkedHashMap<>();
             group.put("autocomplete", "tokopedia-autocomplete");
@@ -8478,9 +8740,6 @@ public final class Operations {
             group.put("tripadvisorSearch", "tripadvisor-search");
             g.put("tripAdvisor", Map.copyOf(group));
         }
-    }
-
-    private static void putGroups19(Map<String, Map<String, String>> g) {
         {
             Map<String, String> group = new LinkedHashMap<>();
             group.put("tripcomHotelsSearch", "tripcom-hotels-search");
@@ -8709,6 +8968,9 @@ public final class Operations {
             group.put("sections", "variety-sections");
             g.put("variety", Map.copyOf(group));
         }
+    }
+
+    private static void putGroups20(Map<String, Map<String, String>> g) {
         {
             Map<String, String> group = new LinkedHashMap<>();
             group.put("brands", "vestiaire-brands");
@@ -8859,9 +9121,6 @@ public final class Operations {
             group.put("sections", "vox-sections");
             g.put("vox", Map.copyOf(group));
         }
-    }
-
-    private static void putGroups20(Map<String, Map<String, String>> g) {
         {
             Map<String, String> group = new LinkedHashMap<>();
             group.put("locationSuggestions", "vrbo-location-suggestions");
@@ -9108,6 +9367,9 @@ public final class Operations {
             group.put("tournamentStandings", "wta-tournament-standings");
             g.put("wta", Map.copyOf(group));
         }
+    }
+
+    private static void putGroups21(Map<String, Map<String, String>> g) {
         {
             Map<String, String> group = new LinkedHashMap<>();
             group.put("brands", "wyndham-brands");
@@ -9214,9 +9476,6 @@ public final class Operations {
             group.put("trending", "yahoo-finance-trending");
             g.put("yahooFinance", Map.copyOf(group));
         }
-    }
-
-    private static void putGroups21(Map<String, Map<String, String>> g) {
         {
             Map<String, String> group = new LinkedHashMap<>();
             group.put("article", "yahoo-health-article");
@@ -9499,6 +9758,9 @@ public final class Operations {
             group.put("search", "zillow-search");
             g.put("zillow", Map.copyOf(group));
         }
+    }
+
+    private static void putGroups22(Map<String, Map<String, String>> g) {
         {
             Map<String, String> group = new LinkedHashMap<>();
             group.put("cities", "zomato-cities");

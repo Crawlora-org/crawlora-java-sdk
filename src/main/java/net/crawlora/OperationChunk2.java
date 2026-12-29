@@ -9,6 +9,143 @@ final class OperationChunk2 {
     private OperationChunk2() {}
 
     static void populate(Map<String, Operation> m) {
+        m.put("amazon-search", new Operation(
+            "amazon-search",
+            "GET",
+            "/amazon/search",
+            List.of(),
+            List.of(
+            new QueryParam("k", false, "string", List.of()),
+            new QueryParam("department", false, "string", List.of()),
+            new QueryParam("node", false, "string", List.of()),
+            new QueryParam("refinements", false, "string", List.of()),
+            new QueryParam("min_price", false, "number", List.of()),
+            new QueryParam("max_price", false, "number", List.of()),
+            new QueryParam("seller_id", false, "string", List.of()),
+            new QueryParam("s", false, "string", List.of("relevanceblender", "relevancerank", "featured-rank", "price-asc-rank", "price-desc-rank", "review-rank", "date-desc-rank", "exact-aware-popularity-rank")),
+            new QueryParam("page", false, "integer", List.of()),
+            new QueryParam("marketplace", false, "string", List.of("us", "ca", "mx", "br", "uk", "ie", "de", "fr", "it", "es", "nl", "be", "se", "pl", "tr", "ae", "sa", "eg", "in", "jp", "sg", "au", "za"))),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
+            List.of()));
+        m.put("amazon-search-departments", new Operation(
+            "amazon-search-departments",
+            "GET",
+            "/amazon/search/departments",
+            List.of(),
+            List.of(
+            new QueryParam("marketplace", false, "string", List.of("us", "ca", "mx", "br", "uk", "ie", "de", "fr", "it", "es", "nl", "be", "se", "pl", "tr", "ae", "sa", "eg", "in", "jp", "sg", "au", "za"))),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("amazon-search-filters", new Operation(
+            "amazon-search-filters",
+            "GET",
+            "/amazon/search/filters",
+            List.of(),
+            List.of(
+            new QueryParam("k", false, "string", List.of()),
+            new QueryParam("department", false, "string", List.of()),
+            new QueryParam("node", false, "string", List.of()),
+            new QueryParam("refinements", false, "string", List.of()),
+            new QueryParam("min_price", false, "number", List.of()),
+            new QueryParam("max_price", false, "number", List.of()),
+            new QueryParam("seller_id", false, "string", List.of()),
+            new QueryParam("s", false, "string", List.of("relevanceblender", "relevancerank", "featured-rank", "price-asc-rank", "price-desc-rank", "review-rank", "date-desc-rank", "exact-aware-popularity-rank")),
+            new QueryParam("marketplace", false, "string", List.of("us", "ca", "mx", "br", "uk", "ie", "de", "fr", "it", "es", "nl", "be", "se", "pl", "tr", "ae", "sa", "eg", "in", "jp", "sg", "au", "za"))),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("amazon-seller", new Operation(
+            "amazon-seller",
+            "GET",
+            "/amazon/seller/{seller_id}",
+            List.of("seller_id"),
+            List.of(
+            new QueryParam("marketplace", false, "string", List.of("us", "ca", "mx", "br", "uk", "ie", "de", "fr", "it", "es", "nl", "be", "se", "pl", "tr", "ae", "sa", "eg", "in", "jp", "sg", "au", "za"))),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("amazon-seller-feedback", new Operation(
+            "amazon-seller-feedback",
+            "GET",
+            "/amazon/seller/{seller_id}/feedback",
+            List.of("seller_id"),
+            List.of(
+            new QueryParam("rating", false, "string", List.of("all", "5", "4", "3", "2", "1", "positive", "critical")),
+            new QueryParam("period", false, "string", List.of("lifetime", "365d", "90d", "30d")),
+            new QueryParam("page", false, "integer", List.of()),
+            new QueryParam("marketplace", false, "string", List.of("us", "ca", "mx", "br", "uk", "ie", "de", "fr", "it", "es", "nl", "be", "se", "pl", "tr", "ae", "sa", "eg", "in", "jp", "sg", "au", "za"))),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
+            List.of()));
+        m.put("amazon-suggest", new Operation(
+            "amazon-suggest",
+            "GET",
+            "/amazon/suggest/{keyword}",
+            List.of("keyword"),
+            List.of(
+            new QueryParam("department", false, "string", List.of()),
+            new QueryParam("marketplace", false, "string", List.of("us", "ca", "mx", "br", "uk", "ie", "de", "fr", "it", "es", "nl", "be", "se", "pl", "tr", "ae", "sa", "eg", "in", "jp", "sg", "au", "za"))),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("androidauthority-article", new Operation(
+            "androidauthority-article",
+            "GET",
+            "/androidauthority/article",
+            List.of(),
+            List.of(
+            new QueryParam("url", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("androidauthority-headlines", new Operation(
+            "androidauthority-headlines",
+            "GET",
+            "/androidauthority/headlines",
+            List.of(),
+            List.of(
+            new QueryParam("section", true, "string", List.of("news", "reviews", "best", "how-to", "features", "deals", "authority-insights", "audio", "computers-pc", "gaming", "technology", "mobile", "smart-home", "streaming-entertainment", "wearables", "earbuds-headphones", "chromebook", "mac", "pc-windows", "emulation", "handhelds", "mobile-games", "nintendo", "playstation", "xbox", "smart-devices", "smart-speakers", "virtual-assistants", "streaming-hardware", "ai", "mobility", "privacy-security", "vr-ar", "fitness-trackers", "smartwatches", "android-apps", "android-os", "android-phones", "android-tablets", "carriers-plans", "ios-apps", "iphone-ipad", "accessories", "mobile-technology"))),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("androidauthority-news", new Operation(
+            "androidauthority-news",
+            "GET",
+            "/androidauthority/news",
+            List.of(),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
         m.put("androidauthority-sections", new Operation(
             "androidauthority-sections",
             "GET",
@@ -737,145 +874,6 @@ final class OperationChunk2 {
             "/apple-maps/guides/cities",
             List.of(),
             List.of(
-            new QueryParam("lang", false, "string", List.of()),
-            new QueryParam("country", false, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("apple-maps-guide", new Operation(
-            "apple-maps-guide",
-            "GET",
-            "/apple-maps/guides/guide",
-            List.of(),
-            List.of(
-            new QueryParam("guide_id", true, "string", List.of()),
-            new QueryParam("lang", false, "string", List.of()),
-            new QueryParam("country", false, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("apple-maps-guides-lookup", new Operation(
-            "apple-maps-guides-lookup",
-            "GET",
-            "/apple-maps/guides/lookup",
-            List.of(),
-            List.of(
-            new QueryParam("guide_ids", true, "string", List.of()),
-            new QueryParam("lang", false, "string", List.of()),
-            new QueryParam("country", false, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("apple-maps-guides-nearby", new Operation(
-            "apple-maps-guides-nearby",
-            "GET",
-            "/apple-maps/guides/nearby",
-            List.of(),
-            List.of(
-            new QueryParam("latitude", true, "number", List.of()),
-            new QueryParam("longitude", true, "number", List.of()),
-            new QueryParam("span", false, "number", List.of()),
-            new QueryParam("lang", false, "string", List.of()),
-            new QueryParam("country", false, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("apple-maps-guides-publisher", new Operation(
-            "apple-maps-guides-publisher",
-            "GET",
-            "/apple-maps/guides/publisher",
-            List.of(),
-            List.of(
-            new QueryParam("publisher_id", true, "string", List.of()),
-            new QueryParam("city_id", false, "string", List.of()),
-            new QueryParam("lang", false, "string", List.of()),
-            new QueryParam("country", false, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("apple-maps-guides-publishers", new Operation(
-            "apple-maps-guides-publishers",
-            "GET",
-            "/apple-maps/guides/publishers",
-            List.of(),
-            List.of(
-            new QueryParam("city_id", false, "string", List.of()),
-            new QueryParam("lang", false, "string", List.of()),
-            new QueryParam("country", false, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("apple-maps-place", new Operation(
-            "apple-maps-place",
-            "GET",
-            "/apple-maps/place",
-            List.of(),
-            List.of(
-            new QueryParam("place_id", true, "string", List.of()),
-            new QueryParam("lang", false, "string", List.of()),
-            new QueryParam("country", false, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("apple-maps-place-photos", new Operation(
-            "apple-maps-place-photos",
-            "GET",
-            "/apple-maps/place/photos",
-            List.of(),
-            List.of(
-            new QueryParam("place_id", true, "string", List.of()),
-            new QueryParam("lang", false, "string", List.of()),
-            new QueryParam("country", false, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("apple-maps-places", new Operation(
-            "apple-maps-places",
-            "GET",
-            "/apple-maps/places",
-            List.of(),
-            List.of(
-            new QueryParam("place_ids", true, "string", List.of()),
-            new QueryParam("lang", false, "string", List.of()),
-            new QueryParam("country", false, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("apple-maps-reverse-geocode", new Operation(
-            "apple-maps-reverse-geocode",
-            "GET",
-            "/apple-maps/reverse-geocode",
-            List.of(),
-            List.of(
-            new QueryParam("latitude", true, "number", List.of()),
-            new QueryParam("longitude", true, "number", List.of()),
             new QueryParam("lang", false, "string", List.of()),
             new QueryParam("country", false, "string", List.of())),
             List.of(),

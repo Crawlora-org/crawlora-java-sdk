@@ -9,27 +9,485 @@ final class OperationChunk87 {
     private OperationChunk87() {}
 
     static void populate(Map<String, Operation> m) {
-        m.put("sonic-item", new Operation(
-            "sonic-item",
+        m.put("sofascore-categories", new Operation(
+            "sofascore-categories",
             "GET",
-            "/sonic/item",
+            "/sofascore/categories",
             List.of(),
             List.of(
-            new QueryParam("path", true, "string", List.of())),
+            new QueryParam("sport", true, "string", List.of("american-football", "aussie-rules", "badminton", "bandy", "baseball", "basketball", "beach-volley", "cricket", "darts", "esports", "floorball", "football", "futsal", "handball", "ice-hockey", "mma", "minifootball", "padel", "rugby", "snooker", "table-tennis", "tennis", "volleyball", "waterpolo"))),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("sonic-location-suggest", new Operation(
-            "sonic-location-suggest",
+        m.put("sofascore-category-tournaments", new Operation(
+            "sofascore-category-tournaments",
             "GET",
-            "/sonic/location-suggest",
+            "/sofascore/category-tournaments",
             List.of(),
             List.of(
-            new QueryParam("query", true, "string", List.of()),
-            new QueryParam("limit", false, "integer", List.of()),
+            new QueryParam("id", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("sofascore-daily-categories", new Operation(
+            "sofascore-daily-categories",
+            "GET",
+            "/sofascore/daily-categories",
+            List.of(),
+            List.of(
+            new QueryParam("sport", true, "string", List.of()),
+            new QueryParam("date", true, "string", List.of()),
+            new QueryParam("timezone_offset", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("sofascore-day-matches", new Operation(
+            "sofascore-day-matches",
+            "GET",
+            "/sofascore/day-matches",
+            List.of(),
+            List.of(
+            new QueryParam("category_id", true, "string", List.of()),
+            new QueryParam("date", true, "string", List.of()),
+            new QueryParam("parts", false, "string", List.of()),
+            new QueryParam("cursor", false, "string", List.of()),
+            new QueryParam("page_size", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
+            List.of("cursor")));
+        m.put("sofascore-default-tournaments", new Operation(
+            "sofascore-default-tournaments",
+            "GET",
+            "/sofascore/default-tournaments",
+            List.of(),
+            List.of(
+            new QueryParam("country", true, "string", List.of()),
+            new QueryParam("sport", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("sofascore-draft", new Operation(
+            "sofascore-draft",
+            "GET",
+            "/sofascore/draft",
+            List.of(),
+            List.of(
+            new QueryParam("league", true, "string", List.of("nba", "nfl")),
+            new QueryParam("season", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("sofascore-draft-picks", new Operation(
+            "sofascore-draft-picks",
+            "GET",
+            "/sofascore/draft-picks",
+            List.of(),
+            List.of(
+            new QueryParam("league", true, "string", List.of("nba", "nfl")),
+            new QueryParam("year", true, "string", List.of()),
+            new QueryParam("round", true, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("sofascore-esports-game", new Operation(
+            "sofascore-esports-game",
+            "GET",
+            "/sofascore/esports-game",
+            List.of(),
+            List.of(
+            new QueryParam("id", true, "string", List.of()),
+            new QueryParam("part", true, "string", List.of("statistics", "lineups", "bans", "rounds"))),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("sofascore-event", new Operation(
+            "sofascore-event",
+            "GET",
+            "/sofascore/event",
+            List.of(),
+            List.of(
+            new QueryParam("id", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("sofascore-event-at-bat-pitches", new Operation(
+            "sofascore-event-at-bat-pitches",
+            "GET",
+            "/sofascore/event-at-bat-pitches",
+            List.of(),
+            List.of(
+            new QueryParam("id", true, "string", List.of()),
+            new QueryParam("at_bat_id", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("sofascore-event-at-bats", new Operation(
+            "sofascore-event-at-bats",
+            "GET",
+            "/sofascore/event-at-bats",
+            List.of(),
+            List.of(
+            new QueryParam("id", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("sofascore-event-average-positions", new Operation(
+            "sofascore-event-average-positions",
+            "GET",
+            "/sofascore/event-average-positions",
+            List.of(),
+            List.of(
+            new QueryParam("id", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("sofascore-event-baseball-top-performers", new Operation(
+            "sofascore-event-baseball-top-performers",
+            "GET",
+            "/sofascore/event-baseball-top-performers",
+            List.of(),
+            List.of(
+            new QueryParam("id", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("sofascore-event-best-players", new Operation(
+            "sofascore-event-best-players",
+            "GET",
+            "/sofascore/event-best-players",
+            List.of(),
+            List.of(
+            new QueryParam("id", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("sofascore-event-comments", new Operation(
+            "sofascore-event-comments",
+            "GET",
+            "/sofascore/event-comments",
+            List.of(),
+            List.of(
+            new QueryParam("id", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("sofascore-event-esports-games", new Operation(
+            "sofascore-event-esports-games",
+            "GET",
+            "/sofascore/event-esports-games",
+            List.of(),
+            List.of(
+            new QueryParam("id", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("sofascore-event-graph", new Operation(
+            "sofascore-event-graph",
+            "GET",
+            "/sofascore/event-graph",
+            List.of(),
+            List.of(
+            new QueryParam("id", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("sofascore-event-h2h", new Operation(
+            "sofascore-event-h2h",
+            "GET",
+            "/sofascore/event-h2h",
+            List.of(),
+            List.of(
+            new QueryParam("id", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("sofascore-event-highlights", new Operation(
+            "sofascore-event-highlights",
+            "GET",
+            "/sofascore/event-highlights",
+            List.of(),
+            List.of(
+            new QueryParam("id", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("sofascore-event-incidents", new Operation(
+            "sofascore-event-incidents",
+            "GET",
+            "/sofascore/event-incidents",
+            List.of(),
+            List.of(
+            new QueryParam("id", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("sofascore-event-innings", new Operation(
+            "sofascore-event-innings",
+            "GET",
+            "/sofascore/event-innings",
+            List.of(),
+            List.of(
+            new QueryParam("id", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("sofascore-event-lineups", new Operation(
+            "sofascore-event-lineups",
+            "GET",
+            "/sofascore/event-lineups",
+            List.of(),
+            List.of(
+            new QueryParam("id", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("sofascore-event-managers", new Operation(
+            "sofascore-event-managers",
+            "GET",
+            "/sofascore/event-managers",
+            List.of(),
+            List.of(
+            new QueryParam("id", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("sofascore-event-odds", new Operation(
+            "sofascore-event-odds",
+            "GET",
+            "/sofascore/event-odds",
+            List.of(),
+            List.of(
+            new QueryParam("id", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("sofascore-event-player-actions", new Operation(
+            "sofascore-event-player-actions",
+            "GET",
+            "/sofascore/event-player-actions",
+            List.of(),
+            List.of(
+            new QueryParam("id", true, "string", List.of()),
+            new QueryParam("player_id", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("sofascore-event-player-heatmap", new Operation(
+            "sofascore-event-player-heatmap",
+            "GET",
+            "/sofascore/event-player-heatmap",
+            List.of(),
+            List.of(
+            new QueryParam("id", true, "string", List.of()),
+            new QueryParam("player_id", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("sofascore-event-player-statistics", new Operation(
+            "sofascore-event-player-statistics",
+            "GET",
+            "/sofascore/event-player-statistics",
+            List.of(),
+            List.of(
+            new QueryParam("id", true, "string", List.of()),
+            new QueryParam("player_id", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("sofascore-event-point-by-point", new Operation(
+            "sofascore-event-point-by-point",
+            "GET",
+            "/sofascore/event-point-by-point",
+            List.of(),
+            List.of(
+            new QueryParam("id", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("sofascore-event-pregame-form", new Operation(
+            "sofascore-event-pregame-form",
+            "GET",
+            "/sofascore/event-pregame-form",
+            List.of(),
+            List.of(
+            new QueryParam("id", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("sofascore-event-shotmap", new Operation(
+            "sofascore-event-shotmap",
+            "GET",
+            "/sofascore/event-shotmap",
+            List.of(),
+            List.of(
+            new QueryParam("id", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("sofascore-event-statistics", new Operation(
+            "sofascore-event-statistics",
+            "GET",
+            "/sofascore/event-statistics",
+            List.of(),
+            List.of(
+            new QueryParam("id", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("sofascore-event-team-heatmap", new Operation(
+            "sofascore-event-team-heatmap",
+            "GET",
+            "/sofascore/event-team-heatmap",
+            List.of(),
+            List.of(
+            new QueryParam("id", true, "string", List.of()),
+            new QueryParam("team_id", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("sofascore-event-team-shotmap", new Operation(
+            "sofascore-event-team-shotmap",
+            "GET",
+            "/sofascore/event-team-shotmap",
+            List.of(),
+            List.of(
+            new QueryParam("id", true, "string", List.of()),
+            new QueryParam("team_id", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("sofascore-event-team-streaks", new Operation(
+            "sofascore-event-team-streaks",
+            "GET",
+            "/sofascore/event-team-streaks",
+            List.of(),
+            List.of(
+            new QueryParam("id", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("sofascore-event-tennis-power", new Operation(
+            "sofascore-event-tennis-power",
+            "GET",
+            "/sofascore/event-tennis-power",
+            List.of(),
+            List.of(
+            new QueryParam("id", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("sofascore-event-tv-channels", new Operation(
+            "sofascore-event-tv-channels",
+            "GET",
+            "/sofascore/event-tv-channels",
+            List.of(),
+            List.of(
+            new QueryParam("id", true, "string", List.of()),
             new QueryParam("country", false, "string", List.of())),
             List.of(),
             null,
@@ -37,45 +495,52 @@ final class OperationChunk87 {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("sonic-locations", new Operation(
-            "sonic-locations",
+        m.put("sofascore-event-votes", new Operation(
+            "sofascore-event-votes",
             "GET",
-            "/sonic/locations",
+            "/sofascore/event-votes",
             List.of(),
             List.of(
-            new QueryParam("state", false, "string", List.of()),
-            new QueryParam("city", false, "string", List.of()),
-            new QueryParam("page", false, "integer", List.of()),
-            new QueryParam("page_size", false, "integer", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            true,
-            List.of()));
-        m.put("sonic-menu", new Operation(
-            "sonic-menu",
-            "GET",
-            "/sonic/menu",
-            List.of(),
-            List.of(
-            new QueryParam("category", true, "string", List.of())),
+            new QueryParam("id", true, "string", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("sonic-nearby", new Operation(
-            "sonic-nearby",
+        m.put("sofascore-live-events", new Operation(
+            "sofascore-live-events",
             "GET",
-            "/sonic/nearby",
+            "/sofascore/live-events",
             List.of(),
             List.of(
-            new QueryParam("latitude", true, "number", List.of()),
-            new QueryParam("longitude", true, "number", List.of()),
-            new QueryParam("radius", false, "integer", List.of()),
-            new QueryParam("limit", false, "integer", List.of()),
+            new QueryParam("sport", true, "string", List.of("american-football", "aussie-rules", "badminton", "bandy", "baseball", "basketball", "beach-volley", "cricket", "darts", "esports", "floorball", "football", "futsal", "handball", "ice-hockey", "mma", "minifootball", "padel", "rugby", "snooker", "table-tennis", "tennis", "volleyball", "waterpolo"))),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("sofascore-manager", new Operation(
+            "sofascore-manager",
+            "GET",
+            "/sofascore/manager",
+            List.of(),
+            List.of(
+            new QueryParam("id", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("sofascore-manager-events", new Operation(
+            "sofascore-manager-events",
+            "GET",
+            "/sofascore/manager-events",
+            List.of(),
+            List.of(
+            new QueryParam("id", true, "string", List.of()),
             new QueryParam("page", false, "integer", List.of())),
             List.of(),
             null,
@@ -83,849 +548,284 @@ final class OperationChunk87 {
             List.of("ApiKeyAuth"),
             true,
             List.of()));
-        m.put("sonic-nutrition-documents", new Operation(
-            "sonic-nutrition-documents",
+        m.put("sofascore-media", new Operation(
+            "sofascore-media",
             "GET",
-            "/sonic/nutrition-documents",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("sonic-sitemap", new Operation(
-            "sonic-sitemap",
-            "GET",
-            "/sonic/sitemap",
+            "/sofascore/media",
             List.of(),
             List.of(
-            new QueryParam("section", true, "string", List.of("menu", "locations")),
-            new QueryParam("kind", false, "string", List.of("index", "category", "subcategory", "item", "state", "city", "store")),
-            new QueryParam("page", false, "integer", List.of()),
-            new QueryParam("page_size", false, "integer", List.of())),
+            new QueryParam("entity", true, "string", List.of("player", "team", "event")),
+            new QueryParam("id", true, "string", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
-            true,
+            false,
             List.of()));
-        m.put("sonic-store", new Operation(
-            "sonic-store",
+        m.put("sofascore-mma-card", new Operation(
+            "sofascore-mma-card",
             "GET",
-            "/sonic/store",
+            "/sofascore/mma-card",
             List.of(),
             List.of(
-            new QueryParam("path", true, "string", List.of())),
+            new QueryParam("org_id", true, "string", List.of()),
+            new QueryParam("card_id", true, "string", List.of()),
+            new QueryParam("part", true, "string", List.of("all", "maincard", "prelims", "earlyprelims"))),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("soundcloud-playlist", new Operation(
-            "soundcloud-playlist",
+        m.put("sofascore-mma-schedule", new Operation(
+            "sofascore-mma-schedule",
             "GET",
-            "/soundcloud/playlist",
+            "/sofascore/mma-schedule",
             List.of(),
             List.of(
-            new QueryParam("url", true, "string", List.of())),
+            new QueryParam("org_id", true, "string", List.of()),
+            new QueryParam("month", true, "string", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("soundcloud-profile", new Operation(
-            "soundcloud-profile",
+        m.put("sofascore-newly-added-events", new Operation(
+            "sofascore-newly-added-events",
             "GET",
-            "/soundcloud/profile",
+            "/sofascore/newly-added-events",
+            List.of(),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("sofascore-news-posts", new Operation(
+            "sofascore-news-posts",
+            "GET",
+            "/sofascore/news-posts",
             List.of(),
             List.of(
-            new QueryParam("url", true, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("soundcloud-search", new Operation(
-            "soundcloud-search",
-            "GET",
-            "/soundcloud/search",
-            List.of(),
-            List.of(
-            new QueryParam("query", true, "string", List.of()),
-            new QueryParam("limit", false, "integer", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("soundcloud-track", new Operation(
-            "soundcloud-track",
-            "GET",
-            "/soundcloud/track",
-            List.of(),
-            List.of(
-            new QueryParam("url", true, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("soundcloud-user-tracks", new Operation(
-            "soundcloud-user-tracks",
-            "GET",
-            "/soundcloud/user-tracks",
-            List.of(),
-            List.of(
-            new QueryParam("url", true, "string", List.of()),
-            new QueryParam("limit", false, "integer", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("space-article", new Operation(
-            "space-article",
-            "GET",
-            "/space/article",
-            List.of(),
-            List.of(
-            new QueryParam("url", true, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("space-author", new Operation(
-            "space-author",
-            "GET",
-            "/space/author",
-            List.of(),
-            List.of(
-            new QueryParam("slug", false, "string", List.of()),
-            new QueryParam("url", false, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("space-headlines", new Operation(
-            "space-headlines",
-            "GET",
-            "/space/headlines",
-            List.of(),
-            List.of(
-            new QueryParam("section", true, "string", List.of("astronomy", "astronomy-black-holes", "astronomy-dark-universe", "astronomy-exoplanets", "astronomy-galaxies", "astronomy-hubble-space-telescope", "astronomy-james-webb-space-telescope", "astronomy-solar-system", "astronomy-solar-system-asteroids", "astronomy-solar-system-comets", "astronomy-solar-system-dwarf-planets", "astronomy-solar-system-earth", "astronomy-solar-system-jupiter", "astronomy-solar-system-mars", "astronomy-solar-system-mercury", "astronomy-solar-system-moon", "astronomy-solar-system-neptune", "astronomy-solar-system-pluto", "astronomy-solar-system-saturn", "astronomy-solar-system-sun", "astronomy-solar-system-uranus", "astronomy-solar-system-venus", "astronomy-stars", "entertainment", "entertainment-space-books", "entertainment-space-games", "entertainment-space-movies-shows", "entertainment-space-toys-lego", "science", "science-astrophysics", "science-climate-change", "science-particle-physics", "science-weather", "space-exploration", "space-exploration-human-spaceflight", "space-exploration-launches-spacecraft", "space-exploration-missions", "space-exploration-missions-apollo", "space-exploration-missions-artemis", "space-exploration-missions-asteroid-comet-missions", "space-exploration-missions-international-space-station", "space-exploration-missions-mars-rovers", "space-exploration-missions-new-horizons", "space-exploration-missions-parker-solar-probe", "space-exploration-missions-space-shuttle", "space-exploration-missions-voyager", "space-exploration-private-spaceflight", "space-exploration-satellites", "space-exploration-search-for-life", "stargazing", "stargazing-astrophotography", "stargazing-auroras", "stargazing-constellations", "stargazing-eclipses", "stargazing-eclipses-lunar-eclipses", "stargazing-eclipses-solar-eclipses", "stargazing-meteor-showers", "stargazing-skywatching-kit", "technology", "technology-aerospace", "technology-drones"))),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("space-news", new Operation(
-            "space-news",
-            "GET",
-            "/space/news",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("space-sections", new Operation(
-            "space-sections",
-            "GET",
-            "/space/sections",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("sparkfun-categories", new Operation(
-            "sparkfun-categories",
-            "GET",
-            "/sparkfun/categories",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("sparkfun-category", new Operation(
-            "sparkfun-category",
-            "GET",
-            "/sparkfun/category",
-            List.of(),
-            List.of(
-            new QueryParam("url_key", true, "string", List.of()),
             new QueryParam("page", false, "integer", List.of()),
             new QueryParam("per_page", false, "integer", List.of()),
-            new QueryParam("filter", false, "array", List.of())),
+            new QueryParam("category", false, "string", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             true,
             List.of()));
-        m.put("sparkfun-product", new Operation(
-            "sparkfun-product",
+        m.put("sofascore-odds-dropping", new Operation(
+            "sofascore-odds-dropping",
             "GET",
-            "/sparkfun/product",
+            "/sofascore/odds-dropping",
             List.of(),
             List.of(
-            new QueryParam("sku", true, "string", List.of())),
+            new QueryParam("sport", false, "string", List.of("all", "american-football", "aussie-rules", "badminton", "bandy", "baseball", "basketball", "beach-volley", "cricket", "darts", "esports", "floorball", "football", "futsal", "handball", "ice-hockey", "mma", "minifootball", "padel", "rugby", "snooker", "table-tennis", "tennis", "volleyball", "waterpolo"))),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("sparkfun-search", new Operation(
-            "sparkfun-search",
+        m.put("sofascore-odds-winning", new Operation(
+            "sofascore-odds-winning",
             "GET",
-            "/sparkfun/search",
+            "/sofascore/odds-winning",
             List.of(),
             List.of(
-            new QueryParam("q", true, "string", List.of()),
-            new QueryParam("page", false, "integer", List.of()),
-            new QueryParam("per_page", false, "integer", List.of()),
-            new QueryParam("filter", false, "array", List.of())),
+            new QueryParam("sport", false, "string", List.of("all", "american-football", "aussie-rules", "badminton", "bandy", "baseball", "basketball", "beach-volley", "cricket", "darts", "esports", "floorball", "football", "futsal", "handball", "ice-hockey", "mma", "minifootball", "padel", "rugby", "snooker", "table-tennis", "tennis", "volleyball", "waterpolo"))),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("sofascore-player", new Operation(
+            "sofascore-player",
+            "GET",
+            "/sofascore/player",
+            List.of(),
+            List.of(
+            new QueryParam("id", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("sofascore-player-attributes", new Operation(
+            "sofascore-player-attributes",
+            "GET",
+            "/sofascore/player-attributes",
+            List.of(),
+            List.of(
+            new QueryParam("id", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("sofascore-player-events", new Operation(
+            "sofascore-player-events",
+            "GET",
+            "/sofascore/player-events",
+            List.of(),
+            List.of(
+            new QueryParam("id", true, "string", List.of()),
+            new QueryParam("page", false, "integer", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             true,
             List.of()));
-        m.put("speedrun-catalog", new Operation(
-            "speedrun-catalog",
+        m.put("sofascore-player-last-year-summary", new Operation(
+            "sofascore-player-last-year-summary",
             "GET",
-            "/speedrun/catalogs/{kind}",
-            List.of("kind"),
+            "/sofascore/player-last-year-summary",
+            List.of(),
             List.of(
-            new QueryParam("max", false, "integer", List.of()),
-            new QueryParam("offset", false, "integer", List.of())),
+            new QueryParam("id", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("sofascore-player-national-team-statistics", new Operation(
+            "sofascore-player-national-team-statistics",
+            "GET",
+            "/sofascore/player-national-team-statistics",
+            List.of(),
+            List.of(
+            new QueryParam("id", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("sofascore-player-penalty-history", new Operation(
+            "sofascore-player-penalty-history",
+            "GET",
+            "/sofascore/player-penalty-history",
+            List.of(),
+            List.of(
+            new QueryParam("id", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("sofascore-player-ratings", new Operation(
+            "sofascore-player-ratings",
+            "GET",
+            "/sofascore/player-ratings",
+            List.of(),
+            List.of(
+            new QueryParam("id", true, "string", List.of()),
+            new QueryParam("tournament_id", true, "string", List.of()),
+            new QueryParam("season", true, "string", List.of()),
+            new QueryParam("type", false, "string", List.of("overall", "home", "away", "regular_season", "playoffs"))),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("sofascore-player-season-heatmap", new Operation(
+            "sofascore-player-season-heatmap",
+            "GET",
+            "/sofascore/player-season-heatmap",
+            List.of(),
+            List.of(
+            new QueryParam("id", true, "string", List.of()),
+            new QueryParam("tournament_id", true, "string", List.of()),
+            new QueryParam("season", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("sofascore-player-season-statistics", new Operation(
+            "sofascore-player-season-statistics",
+            "GET",
+            "/sofascore/player-season-statistics",
+            List.of(),
+            List.of(
+            new QueryParam("id", true, "string", List.of()),
+            new QueryParam("tournament_id", true, "string", List.of()),
+            new QueryParam("season", true, "string", List.of()),
+            new QueryParam("type", false, "string", List.of("overall", "home", "away", "regular_season", "playoffs"))),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("sofascore-player-statistical-rankings", new Operation(
+            "sofascore-player-statistical-rankings",
+            "GET",
+            "/sofascore/player-statistical-rankings",
+            List.of(),
+            List.of(
+            new QueryParam("id", true, "string", List.of()),
+            new QueryParam("season", true, "string", List.of()),
+            new QueryParam("type", false, "string", List.of("overall"))),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("sofascore-player-statistics", new Operation(
+            "sofascore-player-statistics",
+            "GET",
+            "/sofascore/player-statistics",
+            List.of(),
+            List.of(
+            new QueryParam("id", true, "string", List.of()),
+            new QueryParam("match_type", false, "string", List.of("overall", "home", "away"))),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("sofascore-player-statistics-seasons", new Operation(
+            "sofascore-player-statistics-seasons",
+            "GET",
+            "/sofascore/player-statistics-seasons",
+            List.of(),
+            List.of(
+            new QueryParam("id", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("sofascore-player-tournament-events", new Operation(
+            "sofascore-player-tournament-events",
+            "GET",
+            "/sofascore/player-tournament-events",
+            List.of(),
+            List.of(
+            new QueryParam("id", true, "string", List.of()),
+            new QueryParam("tournament_id", true, "string", List.of()),
+            new QueryParam("page", false, "integer", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             true,
-            List.of()));
-        m.put("speedrun-category-detail", new Operation(
-            "speedrun-category-detail",
-            "GET",
-            "/speedrun/categories/{id}",
-            List.of("id"),
-            List.of(
-            new QueryParam("embed", false, "array", List.of("game", "variables"))),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("speedrun-category-records", new Operation(
-            "speedrun-category-records",
-            "GET",
-            "/speedrun/categories/{id}/records",
-            List.of("id"),
-            List.of(
-            new QueryParam("embed", false, "array", List.of("game", "category", "level", "platforms", "regions", "variables")),
-            new QueryParam("top", false, "integer", List.of()),
-            new QueryParam("skip_empty", false, "boolean", List.of()),
-            new QueryParam("max", false, "integer", List.of()),
-            new QueryParam("offset", false, "integer", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            true,
-            List.of()));
-        m.put("speedrun-category-variables", new Operation(
-            "speedrun-category-variables",
-            "GET",
-            "/speedrun/categories/{id}/variables",
-            List.of("id"),
-            List.of(
-            new QueryParam("embed", false, "array", List.of("game")),
-            new QueryParam("orderby", false, "string", List.of("name", "mandatory", "user-defined", "pos")),
-            new QueryParam("direction", false, "string", List.of("asc", "desc"))),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("speedrun-games", new Operation(
-            "speedrun-games",
-            "GET",
-            "/speedrun/games",
-            List.of(),
-            List.of(
-            new QueryParam("name", false, "string", List.of()),
-            new QueryParam("platform", false, "string", List.of()),
-            new QueryParam("region", false, "string", List.of()),
-            new QueryParam("gametype", false, "string", List.of()),
-            new QueryParam("max", false, "integer", List.of()),
-            new QueryParam("offset", false, "integer", List.of()),
-            new QueryParam("abbreviation", false, "string", List.of()),
-            new QueryParam("released", false, "integer", List.of()),
-            new QueryParam("genre", false, "string", List.of()),
-            new QueryParam("engine", false, "string", List.of()),
-            new QueryParam("developer", false, "string", List.of()),
-            new QueryParam("publisher", false, "string", List.of()),
-            new QueryParam("orderby", false, "string", List.of("name.int", "name.jap", "abbreviation", "released", "created", "similarity")),
-            new QueryParam("direction", false, "string", List.of("asc", "desc")),
-            new QueryParam("_bulk", false, "boolean", List.of()),
-            new QueryParam("romhack", false, "boolean", List.of()),
-            new QueryParam("embed", false, "array", List.of("categories", "levels", "variables", "platforms", "regions", "gametypes", "genres", "engines", "developers", "publishers"))),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            true,
-            List.of()));
-        m.put("speedrun-game-detail", new Operation(
-            "speedrun-game-detail",
-            "GET",
-            "/speedrun/games/{id}",
-            List.of("id"),
-            List.of(
-            new QueryParam("embed", false, "array", List.of("categories", "levels", "variables", "platforms", "regions", "gametypes", "genres", "engines", "developers", "publishers"))),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("speedrun-categories", new Operation(
-            "speedrun-categories",
-            "GET",
-            "/speedrun/games/{id}/categories",
-            List.of("id"),
-            List.of(
-            new QueryParam("miscellaneous", false, "boolean", List.of()),
-            new QueryParam("orderby", false, "string", List.of("name", "miscellaneous", "pos")),
-            new QueryParam("direction", false, "string", List.of("asc", "desc")),
-            new QueryParam("embed", false, "array", List.of("game", "variables"))),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("speedrun-derived-games", new Operation(
-            "speedrun-derived-games",
-            "GET",
-            "/speedrun/games/{id}/derived-games",
-            List.of("id"),
-            List.of(
-            new QueryParam("name", false, "string", List.of()),
-            new QueryParam("abbreviation", false, "string", List.of()),
-            new QueryParam("released", false, "integer", List.of()),
-            new QueryParam("platform", false, "string", List.of()),
-            new QueryParam("region", false, "string", List.of()),
-            new QueryParam("gametype", false, "string", List.of()),
-            new QueryParam("genre", false, "string", List.of()),
-            new QueryParam("engine", false, "string", List.of()),
-            new QueryParam("developer", false, "string", List.of()),
-            new QueryParam("publisher", false, "string", List.of()),
-            new QueryParam("orderby", false, "string", List.of("name.int", "name.jap", "abbreviation", "released", "created", "similarity")),
-            new QueryParam("direction", false, "string", List.of("asc", "desc")),
-            new QueryParam("_bulk", false, "boolean", List.of()),
-            new QueryParam("romhack", false, "boolean", List.of()),
-            new QueryParam("embed", false, "array", List.of("categories", "levels", "variables", "platforms", "regions", "gametypes", "genres", "engines", "developers", "publishers")),
-            new QueryParam("max", false, "integer", List.of()),
-            new QueryParam("offset", false, "integer", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            true,
-            List.of()));
-        m.put("speedrun-levels", new Operation(
-            "speedrun-levels",
-            "GET",
-            "/speedrun/games/{id}/levels",
-            List.of("id"),
-            List.of(
-            new QueryParam("orderby", false, "string", List.of("name", "pos")),
-            new QueryParam("direction", false, "string", List.of("asc", "desc")),
-            new QueryParam("embed", false, "array", List.of("categories", "variables"))),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("speedrun-records", new Operation(
-            "speedrun-records",
-            "GET",
-            "/speedrun/games/{id}/records",
-            List.of("id"),
-            List.of(
-            new QueryParam("max", false, "integer", List.of()),
-            new QueryParam("offset", false, "integer", List.of()),
-            new QueryParam("top", false, "integer", List.of()),
-            new QueryParam("skip_empty", false, "boolean", List.of()),
-            new QueryParam("embed", false, "array", List.of("game", "category", "level", "platforms", "regions", "variables"))),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            true,
-            List.of()));
-        m.put("speedrun-game-summary", new Operation(
-            "speedrun-game-summary",
-            "GET",
-            "/speedrun/games/{id}/summary",
-            List.of("id"),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("speedrun-variables", new Operation(
-            "speedrun-variables",
-            "GET",
-            "/speedrun/games/{id}/variables",
-            List.of("id"),
-            List.of(
-            new QueryParam("orderby", false, "string", List.of("name", "mandatory", "user-defined", "pos")),
-            new QueryParam("direction", false, "string", List.of("asc", "desc")),
-            new QueryParam("embed", false, "array", List.of("game"))),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("speedrun-game-leaderboard", new Operation(
-            "speedrun-game-leaderboard",
-            "GET",
-            "/speedrun/leaderboards/{game}/category/{category}",
-            List.of("game", "category"),
-            List.of(
-            new QueryParam("embed", false, "array", List.of("game", "category", "level", "platforms", "regions", "variables")),
-            new QueryParam("top", false, "integer", List.of()),
-            new QueryParam("platform", false, "string", List.of()),
-            new QueryParam("region", false, "string", List.of()),
-            new QueryParam("emulators", false, "boolean", List.of()),
-            new QueryParam("video_only", false, "boolean", List.of()),
-            new QueryParam("timing", false, "string", List.of("realtime", "realtime_noloads", "ingame")),
-            new QueryParam("date", false, "string", List.of()),
-            new QueryParam("variables", false, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("speedrun-level-leaderboard", new Operation(
-            "speedrun-level-leaderboard",
-            "GET",
-            "/speedrun/leaderboards/{game}/level/{level}/{category}",
-            List.of("game", "category", "level"),
-            List.of(
-            new QueryParam("embed", false, "array", List.of("game", "category", "level", "platforms", "regions", "variables")),
-            new QueryParam("top", false, "integer", List.of()),
-            new QueryParam("platform", false, "string", List.of()),
-            new QueryParam("region", false, "string", List.of()),
-            new QueryParam("emulators", false, "boolean", List.of()),
-            new QueryParam("video_only", false, "boolean", List.of()),
-            new QueryParam("timing", false, "string", List.of("realtime", "realtime_noloads", "ingame")),
-            new QueryParam("date", false, "string", List.of()),
-            new QueryParam("variables", false, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("speedrun-level-detail", new Operation(
-            "speedrun-level-detail",
-            "GET",
-            "/speedrun/levels/{id}",
-            List.of("id"),
-            List.of(
-            new QueryParam("embed", false, "array", List.of("categories", "variables"))),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("speedrun-level-categories", new Operation(
-            "speedrun-level-categories",
-            "GET",
-            "/speedrun/levels/{id}/categories",
-            List.of("id"),
-            List.of(
-            new QueryParam("embed", false, "array", List.of("game", "variables")),
-            new QueryParam("orderby", false, "string", List.of("name", "miscellaneous", "pos")),
-            new QueryParam("direction", false, "string", List.of("asc", "desc")),
-            new QueryParam("miscellaneous", false, "boolean", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("speedrun-level-records", new Operation(
-            "speedrun-level-records",
-            "GET",
-            "/speedrun/levels/{id}/records",
-            List.of("id"),
-            List.of(
-            new QueryParam("embed", false, "array", List.of("game", "category", "level", "platforms", "regions", "variables")),
-            new QueryParam("top", false, "integer", List.of()),
-            new QueryParam("skip_empty", false, "boolean", List.of()),
-            new QueryParam("max", false, "integer", List.of()),
-            new QueryParam("offset", false, "integer", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            true,
-            List.of()));
-        m.put("speedrun-level-variables", new Operation(
-            "speedrun-level-variables",
-            "GET",
-            "/speedrun/levels/{id}/variables",
-            List.of("id"),
-            List.of(
-            new QueryParam("embed", false, "array", List.of("game")),
-            new QueryParam("orderby", false, "string", List.of("name", "mandatory", "user-defined", "pos")),
-            new QueryParam("direction", false, "string", List.of("asc", "desc"))),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("speedrun-resource-options", new Operation(
-            "speedrun-resource-options",
-            "GET",
-            "/speedrun/options",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("speedrun-runs", new Operation(
-            "speedrun-runs",
-            "GET",
-            "/speedrun/runs",
-            List.of(),
-            List.of(
-            new QueryParam("game", false, "string", List.of()),
-            new QueryParam("category", false, "string", List.of()),
-            new QueryParam("level", false, "string", List.of()),
-            new QueryParam("platform", false, "string", List.of()),
-            new QueryParam("region", false, "string", List.of()),
-            new QueryParam("emulated", false, "boolean", List.of()),
-            new QueryParam("status", false, "string", List.of("new", "verified", "rejected")),
-            new QueryParam("orderby", false, "string", List.of("game", "category", "level", "platform", "region", "emulated", "date", "submitted", "status", "verify-date")),
-            new QueryParam("direction", false, "string", List.of("asc", "desc")),
-            new QueryParam("max", false, "integer", List.of()),
-            new QueryParam("offset", false, "integer", List.of()),
-            new QueryParam("embed", false, "array", List.of("game", "category", "level", "platform", "region"))),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            true,
-            List.of()));
-        m.put("speedrun-runs-options", new Operation(
-            "speedrun-runs-options",
-            "GET",
-            "/speedrun/runs/options",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("speedrun-run", new Operation(
-            "speedrun-run",
-            "GET",
-            "/speedrun/runs/{id}",
-            List.of("id"),
-            List.of(
-            new QueryParam("embed", false, "array", List.of("game", "category", "level", "platform", "region"))),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("speedrun-series", new Operation(
-            "speedrun-series",
-            "GET",
-            "/speedrun/series",
-            List.of(),
-            List.of(
-            new QueryParam("name", false, "string", List.of()),
-            new QueryParam("abbreviation", false, "string", List.of()),
-            new QueryParam("orderby", false, "string", List.of("name.int", "name.jap", "abbreviation", "created")),
-            new QueryParam("direction", false, "string", List.of("asc", "desc")),
-            new QueryParam("max", false, "integer", List.of()),
-            new QueryParam("offset", false, "integer", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            true,
-            List.of()));
-        m.put("speedrun-series-detail", new Operation(
-            "speedrun-series-detail",
-            "GET",
-            "/speedrun/series/{id}",
-            List.of("id"),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("speedrun-series-games", new Operation(
-            "speedrun-series-games",
-            "GET",
-            "/speedrun/series/{id}/games",
-            List.of("id"),
-            List.of(
-            new QueryParam("name", false, "string", List.of()),
-            new QueryParam("abbreviation", false, "string", List.of()),
-            new QueryParam("released", false, "integer", List.of()),
-            new QueryParam("platform", false, "string", List.of()),
-            new QueryParam("region", false, "string", List.of()),
-            new QueryParam("gametype", false, "string", List.of()),
-            new QueryParam("genre", false, "string", List.of()),
-            new QueryParam("engine", false, "string", List.of()),
-            new QueryParam("developer", false, "string", List.of()),
-            new QueryParam("publisher", false, "string", List.of()),
-            new QueryParam("orderby", false, "string", List.of("name.int", "name.jap", "abbreviation", "released", "created", "similarity")),
-            new QueryParam("direction", false, "string", List.of("asc", "desc")),
-            new QueryParam("_bulk", false, "boolean", List.of()),
-            new QueryParam("romhack", false, "boolean", List.of()),
-            new QueryParam("embed", false, "array", List.of("categories", "levels", "variables", "platforms", "regions", "gametypes", "genres", "engines", "developers", "publishers")),
-            new QueryParam("max", false, "integer", List.of()),
-            new QueryParam("offset", false, "integer", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            true,
-            List.of()));
-        m.put("sportingnews-article", new Operation(
-            "sportingnews-article",
-            "GET",
-            "/sportingnews/article",
-            List.of(),
-            List.of(
-            new QueryParam("url", true, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("sportingnews-author", new Operation(
-            "sportingnews-author",
-            "GET",
-            "/sportingnews/author",
-            List.of(),
-            List.of(
-            new QueryParam("slug", false, "string", List.of()),
-            new QueryParam("url", false, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("sportingnews-headlines", new Operation(
-            "sportingnews-headlines",
-            "GET",
-            "/sportingnews/headlines",
-            List.of(),
-            List.of(
-            new QueryParam("section", true, "string", List.of("baseball", "basketball", "boxing", "bundesliga", "champions-league", "club-world-cup", "college", "cricket", "culture", "darts", "fantasy", "football", "formula-1", "golf", "high-school", "horse-racing", "la-liga", "liga-mx", "mlb", "mls", "mma", "nascar", "nba", "nba-draft", "ncaa", "ncaa-basketball", "ncaa-football", "nfl", "nfl-draft", "nhl", "olympics", "premier-league", "sec", "serie-a", "soccer", "softball", "tennis", "tickets", "tsn", "ufc", "watch", "wnba", "womens-college-basketball", "wwe"))),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("sportingnews-news", new Operation(
-            "sportingnews-news",
-            "GET",
-            "/sportingnews/news",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("sportingnews-sections", new Operation(
-            "sportingnews-sections",
-            "GET",
-            "/sportingnews/sections",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("sportscardspro-brand", new Operation(
-            "sportscardspro-brand",
-            "GET",
-            "/sportscardspro/brand",
-            List.of(),
-            List.of(
-            new QueryParam("category", true, "string", List.of("baseball-cards", "basketball-cards", "football-cards", "hockey-cards", "racing-cards", "soccer-cards", "ufc-cards", "wrestling-cards", "tennis-cards", "golf-cards", "boxing-cards")),
-            new QueryParam("brand", true, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("sportscardspro-categories", new Operation(
-            "sportscardspro-categories",
-            "GET",
-            "/sportscardspro/categories",
-            List.of(),
-            List.of(
-            new QueryParam("category", false, "string", List.of("baseball-cards", "basketball-cards", "football-cards", "hockey-cards", "racing-cards", "soccer-cards", "ufc-cards", "wrestling-cards", "tennis-cards", "golf-cards", "boxing-cards"))),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("sportscardspro-price-history", new Operation(
-            "sportscardspro-price-history",
-            "GET",
-            "/sportscardspro/price-history",
-            List.of(),
-            List.of(
-            new QueryParam("id", false, "integer", List.of()),
-            new QueryParam("url", false, "string", List.of()),
-            new QueryParam("set", false, "string", List.of()),
-            new QueryParam("slug", false, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("sportscardspro-product", new Operation(
-            "sportscardspro-product",
-            "GET",
-            "/sportscardspro/product",
-            List.of(),
-            List.of(
-            new QueryParam("id", false, "integer", List.of()),
-            new QueryParam("set", false, "string", List.of()),
-            new QueryParam("slug", false, "string", List.of()),
-            new QueryParam("url", false, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("sportscardspro-search", new Operation(
-            "sportscardspro-search",
-            "GET",
-            "/sportscardspro/search",
-            List.of(),
-            List.of(
-            new QueryParam("q", true, "string", List.of()),
-            new QueryParam("set_uid", false, "string", List.of()),
-            new QueryParam("category", false, "string", List.of("baseball-cards", "basketball-cards", "football-cards", "hockey-cards", "racing-cards", "soccer-cards", "ufc-cards", "wrestling-cards", "tennis-cards", "golf-cards", "boxing-cards")),
-            new QueryParam("exclude_variants", false, "boolean", List.of()),
-            new QueryParam("sort", false, "string", List.of("popularity", "highest-price", "name"))),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("sportscardspro-set", new Operation(
-            "sportscardspro-set",
-            "GET",
-            "/sportscardspro/set",
-            List.of(),
-            List.of(
-            new QueryParam("set", true, "string", List.of()),
-            new QueryParam("sort", false, "string", List.of("popularity", "name", "card-number", "highest-price", "lowest-price")),
-            new QueryParam("rookies_only", false, "boolean", List.of()),
-            new QueryParam("exclude_variants", false, "boolean", List.of()),
-            new QueryParam("sealed", false, "string", List.of("include", "exclude", "only")),
-            new QueryParam("card_number", false, "string", List.of()),
-            new QueryParam("cursor", false, "integer", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            true,
-            List.of("cursor")));
-        m.put("sportskeeda-article", new Operation(
-            "sportskeeda-article",
-            "GET",
-            "/sportskeeda/article",
-            List.of(),
-            List.of(
-            new QueryParam("slug", false, "string", List.of()),
-            new QueryParam("url", false, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("sportskeeda-author", new Operation(
-            "sportskeeda-author",
-            "GET",
-            "/sportskeeda/author",
-            List.of(),
-            List.of(
-            new QueryParam("slug", false, "string", List.of()),
-            new QueryParam("url", false, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
             List.of()));
     }
 }

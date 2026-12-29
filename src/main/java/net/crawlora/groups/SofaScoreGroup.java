@@ -85,6 +85,28 @@ public final class SofaScoreGroup {
     }
 
     /**
+     * sofascore-day-matches (GET /sofascore/day-matches).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object sofascoreDayMatches(Map<String, Object> params) {
+        return sofascoreDayMatches(params, null);
+    }
+
+    /**
+     * sofascore-day-matches (GET /sofascore/day-matches). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object sofascoreDayMatches(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("sofascore-day-matches", params);
+        return client.request("sofascore-day-matches", params, options);
+    }
+
+    /**
      * sofascore-default-tournaments (GET /sofascore/default-tournaments).
      *
      * @param params operation parameters
@@ -1645,6 +1667,28 @@ public final class SofaScoreGroup {
     public Object sofascoreSeasonEvents(Map<String, Object> params, RequestOptions options) {
         OperationGroup.checkParams("sofascore-season-events", params);
         return client.request("sofascore-season-events", params, options);
+    }
+
+    /**
+     * sofascore-season-matches (GET /sofascore/season-matches).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object sofascoreSeasonMatches(Map<String, Object> params) {
+        return sofascoreSeasonMatches(params, null);
+    }
+
+    /**
+     * sofascore-season-matches (GET /sofascore/season-matches). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object sofascoreSeasonMatches(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("sofascore-season-matches", params);
+        return client.request("sofascore-season-matches", params, options);
     }
 
     /**

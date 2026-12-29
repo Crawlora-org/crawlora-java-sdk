@@ -9,671 +9,10 @@ final class OperationChunk33 {
     private OperationChunk33() {}
 
     static void populate(Map<String, Operation> m) {
-        m.put("formula1-json-meetings", new Operation(
-            "formula1-json-meetings",
+        m.put("flashscore-match-box-score", new Operation(
+            "flashscore-match-box-score",
             "GET",
-            "/formula1/json/meetings",
-            List.of(),
-            List.of(
-            new QueryParam("season", true, "integer", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("formula1-json-race-assembly", new Operation(
-            "formula1-json-race-assembly",
-            "GET",
-            "/formula1/json/race-assembly",
-            List.of(),
-            List.of(
-            new QueryParam("meeting", false, "integer", List.of()),
-            new QueryParam("season", false, "integer", List.of()),
-            new QueryParam("identifier", false, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("formula1-json-results", new Operation(
-            "formula1-json-results",
-            "GET",
-            "/formula1/json/results",
-            List.of(),
-            List.of(
-            new QueryParam("meeting", true, "integer", List.of()),
-            new QueryParam("dataset", true, "string", List.of("race", "qualifying", "starting-grid", "pitstops", "fastestlaps", "sprint", "sprint-grid", "sprint-shootout", "practice")),
-            new QueryParam("session", false, "integer", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("formula1-json-season-award", new Operation(
-            "formula1-json-season-award",
-            "GET",
-            "/formula1/json/season-award",
-            List.of(),
-            List.of(
-            new QueryParam("season", true, "integer", List.of()),
-            new QueryParam("award", true, "string", List.of("fastest-laps", "pole-positions", "fastest-pit-stops", "driver-of-the-day"))),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("formula1-json-team-assembly", new Operation(
-            "formula1-json-team-assembly",
-            "GET",
-            "/formula1/json/team-assembly",
-            List.of(),
-            List.of(
-            new QueryParam("key", false, "string", List.of()),
-            new QueryParam("identifier", false, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("formula1-meetings", new Operation(
-            "formula1-meetings",
-            "GET",
-            "/formula1/meetings",
-            List.of(),
-            List.of(
-            new QueryParam("season", false, "integer", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("formula1-race-calendar", new Operation(
-            "formula1-race-calendar",
-            "GET",
-            "/formula1/race-calendar",
-            List.of(),
-            List.of(
-            new QueryParam("season", false, "integer", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("formula1-race-hub", new Operation(
-            "formula1-race-hub",
-            "GET",
-            "/formula1/race-hub",
-            List.of(),
-            List.of(
-            new QueryParam("event_slug", true, "string", List.of()),
-            new QueryParam("season", false, "integer", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("formula1-season-awards", new Operation(
-            "formula1-season-awards",
-            "GET",
-            "/formula1/season-awards",
-            List.of(),
-            List.of(
-            new QueryParam("season", false, "integer", List.of()),
-            new QueryParam("award", true, "string", List.of("fastest-laps", "pole-positions", "fastest-pit-stops", "driver-of-the-day"))),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("formula1-season-results", new Operation(
-            "formula1-season-results",
-            "GET",
-            "/formula1/season-results",
-            List.of(),
-            List.of(
-            new QueryParam("season", false, "integer", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("formula1-seasons", new Operation(
-            "formula1-seasons",
-            "GET",
-            "/formula1/seasons",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("formula1-session-results", new Operation(
-            "formula1-session-results",
-            "GET",
-            "/formula1/session-results",
-            List.of(),
-            List.of(
-            new QueryParam("meeting_id", true, "integer", List.of()),
-            new QueryParam("session", true, "string", List.of("race-result", "qualifying", "starting-grid", "practice-1", "practice-2", "practice-3", "pit-stop-summary", "fastest-laps", "sprint-results", "sprint-grid", "sprint-qualifying")),
-            new QueryParam("season", false, "integer", List.of()),
-            new QueryParam("meeting_slug", false, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("formula1-team", new Operation(
-            "formula1-team",
-            "GET",
-            "/formula1/team",
-            List.of(),
-            List.of(
-            new QueryParam("team_slug", true, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("formula1-team-grid", new Operation(
-            "formula1-team-grid",
-            "GET",
-            "/formula1/team-grid",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("formula1-team-season-results", new Operation(
-            "formula1-team-season-results",
-            "GET",
-            "/formula1/team-season-results",
-            List.of(),
-            List.of(
-            new QueryParam("team", true, "string", List.of()),
-            new QueryParam("season", false, "integer", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("formula1-team-standings", new Operation(
-            "formula1-team-standings",
-            "GET",
-            "/formula1/team-standings",
-            List.of(),
-            List.of(
-            new QueryParam("season", false, "integer", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("fortnite-ecosystem-metric", new Operation(
-            "fortnite-ecosystem-metric",
-            "GET",
-            "/fortnite/ecosystem-metric",
-            List.of(),
-            List.of(
-            new QueryParam("interval", true, "string", List.of("day", "hour", "minute")),
-            new QueryParam("metric", true, "string", List.of("in-client-peak-ccu", "in-match-peak-ccu")),
-            new QueryParam("from", false, "string", List.of()),
-            new QueryParam("to", false, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("fortnite-ecosystem-metrics", new Operation(
-            "fortnite-ecosystem-metrics",
-            "GET",
-            "/fortnite/ecosystem-metrics",
-            List.of(),
-            List.of(
-            new QueryParam("interval", true, "string", List.of("day", "hour", "minute")),
-            new QueryParam("metrics", false, "array", List.of("inMatchPeakCCU", "inClientPeakCCU")),
-            new QueryParam("from", false, "string", List.of()),
-            new QueryParam("to", false, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("fortnite-emergency-notices", new Operation(
-            "fortnite-emergency-notices",
-            "GET",
-            "/fortnite/emergency-notices",
-            List.of(),
-            List.of(
-            new QueryParam("lang", false, "string", List.of("en", "ar", "de", "es", "es-419", "fr", "id", "it", "ja", "ko", "pl", "pt-BR", "ru", "th", "tr", "vi", "zh-CN", "zh-Hant"))),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("fortnite-enums", new Operation(
-            "fortnite-enums",
-            "GET",
-            "/fortnite/enums",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("fortnite-game-content", new Operation(
-            "fortnite-game-content",
-            "GET",
-            "/fortnite/game-content",
-            List.of(),
-            List.of(
-            new QueryParam("key", true, "string", List.of()),
-            new QueryParam("lang", false, "string", List.of("en", "ar", "de", "es", "es-419", "fr", "id", "it", "ja", "ko", "pl", "pt-BR", "ru", "th", "tr", "vi", "zh-CN", "zh-Hant"))),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("fortnite-game-content-keys", new Operation(
-            "fortnite-game-content-keys",
-            "GET",
-            "/fortnite/game-content-keys",
-            List.of(),
-            List.of(
-            new QueryParam("lang", false, "string", List.of("en", "ar", "de", "es", "es-419", "fr", "id", "it", "ja", "ko", "pl", "pt-BR", "ru", "th", "tr", "vi", "zh-CN", "zh-Hant"))),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("fortnite-genre-rankings", new Operation(
-            "fortnite-genre-rankings",
-            "GET",
-            "/fortnite/genre-rankings",
-            List.of(),
-            List.of(
-            new QueryParam("slug", true, "string", List.of()),
-            new QueryParam("at", false, "string", List.of()),
-            new QueryParam("after", false, "string", List.of()),
-            new QueryParam("before", false, "string", List.of()),
-            new QueryParam("size", false, "integer", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("fortnite-genres", new Operation(
-            "fortnite-genres",
-            "GET",
-            "/fortnite/genres",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("fortnite-island", new Operation(
-            "fortnite-island",
-            "GET",
-            "/fortnite/island",
-            List.of(),
-            List.of(
-            new QueryParam("code", true, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("fortnite-island-metric", new Operation(
-            "fortnite-island-metric",
-            "GET",
-            "/fortnite/island-metric",
-            List.of(),
-            List.of(
-            new QueryParam("code", true, "string", List.of()),
-            new QueryParam("interval", true, "string", List.of("day", "hour", "minute")),
-            new QueryParam("metric", true, "string", List.of("peak-ccu", "favorites", "minutes-played", "average-minutes-per-player", "recommendations", "unique-players", "plays", "retention")),
-            new QueryParam("from", false, "string", List.of()),
-            new QueryParam("to", false, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("fortnite-island-metrics", new Operation(
-            "fortnite-island-metrics",
-            "GET",
-            "/fortnite/island-metrics",
-            List.of(),
-            List.of(
-            new QueryParam("code", true, "string", List.of()),
-            new QueryParam("interval", false, "string", List.of("day", "hour", "minute")),
-            new QueryParam("metrics", false, "array", List.of("averageMinutesPerPlayer", "peakCCU", "favorites", "minutesPlayed", "recommendations", "plays", "uniquePlayers", "retention")),
-            new QueryParam("from", false, "string", List.of()),
-            new QueryParam("to", false, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("fortnite-island-rankings", new Operation(
-            "fortnite-island-rankings",
-            "GET",
-            "/fortnite/island-rankings",
-            List.of(),
-            List.of(
-            new QueryParam("code", true, "string", List.of()),
-            new QueryParam("from", false, "string", List.of()),
-            new QueryParam("to", false, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("fortnite-islands", new Operation(
-            "fortnite-islands",
-            "GET",
-            "/fortnite/islands",
-            List.of(),
-            List.of(
-            new QueryParam("after", false, "string", List.of()),
-            new QueryParam("before", false, "string", List.of()),
-            new QueryParam("size", false, "integer", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("fortnite-news", new Operation(
-            "fortnite-news",
-            "GET",
-            "/fortnite/news",
-            List.of(),
-            List.of(
-            new QueryParam("lang", false, "string", List.of("en", "ar", "de", "es", "es-419", "fr", "id", "it", "ja", "ko", "pl", "pt-BR", "ru", "th", "tr", "vi", "zh-CN", "zh-Hant")),
-            new QueryParam("section", false, "string", List.of("battleroyalenewsv2", "battleroyalenews", "creativenewsv2", "creativenews", "savetheworldnews"))),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("fortnite-playlist-info", new Operation(
-            "fortnite-playlist-info",
-            "GET",
-            "/fortnite/playlist-info",
-            List.of(),
-            List.of(
-            new QueryParam("lang", false, "string", List.of("en", "ar", "de", "es", "es-419", "fr", "id", "it", "ja", "ko", "pl", "pt-BR", "ru", "th", "tr", "vi", "zh-CN", "zh-Hant"))),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("fortnite-shop-sections", new Operation(
-            "fortnite-shop-sections",
-            "GET",
-            "/fortnite/shop-sections",
-            List.of(),
-            List.of(
-            new QueryParam("lang", false, "string", List.of("en", "ar", "de", "es", "es-419", "fr", "id", "it", "ja", "ko", "pl", "pt-BR", "ru", "th", "tr", "vi", "zh-CN", "zh-Hant"))),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("fortnite-tournament-info", new Operation(
-            "fortnite-tournament-info",
-            "GET",
-            "/fortnite/tournament-info",
-            List.of(),
-            List.of(
-            new QueryParam("lang", false, "string", List.of("en", "ar", "de", "es", "es-419", "fr", "id", "it", "ja", "ko", "pl", "pt-BR", "ru", "th", "tr", "vi", "zh-CN", "zh-Hant"))),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("fortune-article", new Operation(
-            "fortune-article",
-            "GET",
-            "/fortune/article",
-            List.of(),
-            List.of(
-            new QueryParam("url", true, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("fortune-author", new Operation(
-            "fortune-author",
-            "GET",
-            "/fortune/author",
-            List.of(),
-            List.of(
-            new QueryParam("slug", false, "string", List.of()),
-            new QueryParam("url", false, "string", List.of()),
-            new QueryParam("page", false, "integer", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            true,
-            List.of()));
-        m.put("fortune-companies", new Operation(
-            "fortune-companies",
-            "GET",
-            "/fortune/companies",
-            List.of(),
-            List.of(
-            new QueryParam("search", false, "string", List.of()),
-            new QueryParam("country", false, "string", List.of()),
-            new QueryParam("industry", false, "string", List.of()),
-            new QueryParam("ranking", false, "string", List.of()),
-            new QueryParam("year", false, "string", List.of()),
-            new QueryParam("min_revenue", false, "integer", List.of()),
-            new QueryParam("max_revenue", false, "integer", List.of()),
-            new QueryParam("min_employees", false, "integer", List.of()),
-            new QueryParam("max_employees", false, "integer", List.of()),
-            new QueryParam("page", false, "integer", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            true,
-            List.of()));
-        m.put("fortune-company-filters", new Operation(
-            "fortune-company-filters",
-            "GET",
-            "/fortune/companies/filters",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("fortune-company", new Operation(
-            "fortune-company",
-            "GET",
-            "/fortune/company",
-            List.of(),
-            List.of(
-            new QueryParam("slug", false, "string", List.of()),
-            new QueryParam("url", false, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("fortune-headlines", new Operation(
-            "fortune-headlines",
-            "GET",
-            "/fortune/headlines",
-            List.of(),
-            List.of(
-            new QueryParam("section", true, "string", List.of("latest", "fortune-500", "finance", "tech", "leadership", "lifestyle", "economy", "newsletters", "success", "magazine", "real-estate", "investing", "asia", "politics", "artificial-intelligence", "workplace-culture", "personal-finance", "middle-east", "big-tech", "travel-and-leisure", "c-suite", "crypto", "health", "commentary", "retail", "mpw", "features", "conferences", "europe", "environment", "arts-and-entertainment", "cybersecurity", "global", "innovation", "news", "north-america"))),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("fortune-news", new Operation(
-            "fortune-news",
-            "GET",
-            "/fortune/news",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("fortune-ranking", new Operation(
-            "fortune-ranking",
-            "GET",
-            "/fortune/ranking",
-            List.of(),
-            List.of(
-            new QueryParam("list", false, "string", List.of()),
-            new QueryParam("year", false, "string", List.of()),
-            new QueryParam("search", false, "string", List.of()),
-            new QueryParam("filter", false, "array", List.of()),
-            new QueryParam("sector", false, "string", List.of()),
-            new QueryParam("industry", false, "string", List.of()),
-            new QueryParam("state", false, "string", List.of()),
-            new QueryParam("profitable", false, "string", List.of()),
-            new QueryParam("sort_by", false, "string", List.of()),
-            new QueryParam("sort_order", false, "string", List.of("asc", "desc")),
-            new QueryParam("offset", false, "integer", List.of()),
-            new QueryParam("limit", false, "integer", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            true,
-            List.of()));
-        m.put("fortune-ranking-filters", new Operation(
-            "fortune-ranking-filters",
-            "GET",
-            "/fortune/ranking/filters",
-            List.of(),
-            List.of(
-            new QueryParam("list", false, "string", List.of()),
-            new QueryParam("year", false, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("fortune-ranking-lists", new Operation(
-            "fortune-ranking-lists",
-            "GET",
-            "/fortune/ranking/lists",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("fortune-ranking-years", new Operation(
-            "fortune-ranking-years",
-            "GET",
-            "/fortune/ranking/years",
-            List.of(),
-            List.of(
-            new QueryParam("list", false, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("fortune-sections", new Operation(
-            "fortune-sections",
-            "GET",
-            "/fortune/sections",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("fotmob-audio-coverage", new Operation(
-            "fotmob-audio-coverage",
-            "GET",
-            "/fotmob/audio-coverage",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("fotmob-audio-matches", new Operation(
-            "fotmob-audio-matches",
-            "GET",
-            "/fotmob/audio-matches",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("fotmob-commentary", new Operation(
-            "fotmob-commentary",
-            "GET",
-            "/fotmob/commentary",
+            "/flashscore/match-box-score",
             List.of(),
             List.of(
             new QueryParam("id", true, "string", List.of())),
@@ -683,161 +22,806 @@ final class OperationChunk33 {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("fotmob-fifa-ranking-periods", new Operation(
-            "fotmob-fifa-ranking-periods",
+        m.put("flashscore-match-commentary", new Operation(
+            "flashscore-match-commentary",
             "GET",
-            "/fotmob/fifa-ranking-periods",
+            "/flashscore/match-commentary",
             List.of(),
             List.of(
-            new QueryParam("gender", true, "string", List.of("men", "women"))),
+            new QueryParam("id", true, "string", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("fotmob-fifa-rankings", new Operation(
-            "fotmob-fifa-rankings",
+        m.put("flashscore-match-darts", new Operation(
+            "flashscore-match-darts",
             "GET",
-            "/fotmob/fifa-rankings",
+            "/flashscore/match-darts",
             List.of(),
             List.of(
-            new QueryParam("gender", true, "string", List.of("men", "women")),
-            new QueryParam("period_id", true, "string", List.of())),
+            new QueryParam("id", true, "string", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("fotmob-fifa-rankings-current", new Operation(
-            "fotmob-fifa-rankings-current",
+        m.put("flashscore-match-h2h", new Operation(
+            "flashscore-match-h2h",
             "GET",
-            "/fotmob/fifa-rankings-current",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("fotmob-fixture-difficulty", new Operation(
-            "fotmob-fixture-difficulty",
-            "GET",
-            "/fotmob/fixture-difficulty",
+            "/flashscore/match-h2h",
             List.of(),
             List.of(
-            new QueryParam("league_id", true, "string", List.of())),
+            new QueryParam("id", true, "string", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("fotmob-head-to-head", new Operation(
-            "fotmob-head-to-head",
+        m.put("flashscore-match-highlights", new Operation(
+            "flashscore-match-highlights",
             "GET",
-            "/fotmob/head-to-head",
+            "/flashscore/match-highlights",
             List.of(),
             List.of(
-            new QueryParam("home_id", true, "string", List.of()),
-            new QueryParam("away_id", true, "string", List.of())),
+            new QueryParam("id", true, "string", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("fotmob-latest-news", new Operation(
-            "fotmob-latest-news",
+        m.put("flashscore-match-incidents", new Operation(
+            "flashscore-match-incidents",
             "GET",
-            "/fotmob/latest-news",
+            "/flashscore/match-incidents",
             List.of(),
             List.of(
-            new QueryParam("start_index", false, "integer", List.of())),
+            new QueryParam("id", true, "string", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("fotmob-league-fixtures", new Operation(
-            "fotmob-league-fixtures",
+        m.put("flashscore-match-info", new Operation(
+            "flashscore-match-info",
             "GET",
-            "/fotmob/league-fixtures",
+            "/flashscore/match-info",
             List.of(),
             List.of(
-            new QueryParam("league_id", true, "string", List.of())),
+            new QueryParam("id", true, "string", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("fotmob-league-profile", new Operation(
-            "fotmob-league-profile",
+        m.put("flashscore-match-lineups", new Operation(
+            "flashscore-match-lineups",
             "GET",
-            "/fotmob/league-profile",
+            "/flashscore/match-lineups",
             List.of(),
             List.of(
-            new QueryParam("league_id", true, "string", List.of())),
+            new QueryParam("id", true, "string", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("fotmob-league-table", new Operation(
-            "fotmob-league-table",
+        m.put("flashscore-match-missing-players", new Operation(
+            "flashscore-match-missing-players",
             "GET",
-            "/fotmob/league-table",
+            "/flashscore/match-missing-players",
             List.of(),
             List.of(
-            new QueryParam("league_id", true, "string", List.of())),
+            new QueryParam("id", true, "string", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("fotmob-league-top-stats", new Operation(
-            "fotmob-league-top-stats",
+        m.put("flashscore-match-momentum", new Operation(
+            "flashscore-match-momentum",
             "GET",
-            "/fotmob/league-top-stats",
+            "/flashscore/match-momentum",
             List.of(),
             List.of(
-            new QueryParam("league_id", true, "string", List.of())),
+            new QueryParam("id", true, "string", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("fotmob-leagues", new Operation(
-            "fotmob-leagues",
+        m.put("flashscore-match-news", new Operation(
+            "flashscore-match-news",
             "GET",
-            "/fotmob/leagues",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("fotmob-lineup-builder-players", new Operation(
-            "fotmob-lineup-builder-players",
-            "GET",
-            "/fotmob/lineup-builder-players",
+            "/flashscore/match-news",
             List.of(),
             List.of(
-            new QueryParam("player_ids", true, "string", List.of())),
+            new QueryParam("id", true, "string", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
+            List.of()));
+        m.put("flashscore-match-odds", new Operation(
+            "flashscore-match-odds",
+            "GET",
+            "/flashscore/match-odds",
+            List.of(),
+            List.of(
+            new QueryParam("id", true, "string", List.of()),
+            new QueryParam("geo", false, "string", List.of("AE", "AL", "AM", "AO", "AR", "AT", "AU", "AZ", "BA", "BD", "BE", "BG", "BO", "BR", "BY", "CA", "CH", "CI", "CL", "CM", "CN", "CO", "CR", "CY", "CZ", "DE", "DK", "DO", "DZ", "EC", "EE", "EG", "ES", "ET", "FI", "FR", "GB", "GE", "GH", "GR", "GT", "HK", "HN", "HR", "HU", "ID", "IE", "IL", "IN", "IQ", "IR", "IS", "IT", "JO", "JP", "KE", "KG", "KH", "KR", "KW", "KZ", "LA", "LB", "LK", "LT", "LU", "LV", "LY", "MA", "MD", "ME", "MK", "MM", "MN", "MT", "MX", "MY", "NG", "NI", "NL", "NO", "NP", "NZ", "PA", "PE", "PH", "PK", "PL", "PT", "PY", "QA", "RO", "RS", "RU", "SA", "SD", "SE", "SG", "SI", "SK", "SN", "SV", "TH", "TN", "TR", "TW", "TZ", "UA", "UG", "US", "UY", "UZ", "VE", "VN", "XK", "ZA", "ZM", "ZW")),
+            new QueryParam("subdivision", false, "string", List.of("AB", "AK", "AL", "AR", "AZ", "BC", "CA", "CO", "CT", "DC", "DE", "FL", "GA", "HI", "IA", "ID", "IL", "IN", "KS", "KY", "LA", "MA", "MB", "MD", "ME", "MI", "MN", "MO", "MS", "MT", "NB", "NC", "ND", "NE", "NH", "NJ", "NL", "NM", "NS", "NT", "NU", "NV", "NY", "OH", "OK", "ON", "OR", "PA", "PE", "QC", "RI", "SC", "SD", "SK", "TN", "TX", "UT", "VA", "VT", "WA", "WI", "WV", "WY", "YT")),
+            new QueryParam("betting_type", false, "string", List.of("HOME_DRAW_AWAY", "HOME_AWAY", "DRAW_NO_BET", "DOUBLE_CHANCE", "ASIAN_HANDICAP", "EUROPEAN_HANDICAP", "OVER_UNDER", "BOTH_TEAMS_TO_SCORE", "CORRECT_SCORE", "HALF_FULL_TIME", "ODD_OR_EVEN", "TO_QUALIFY", "NEXT_GOAL", "TOP_POSITION_MERGED", "TO_WIN_AND_TOP_POSITION", "WIN_EACH_WAY")),
+            new QueryParam("scope", false, "string", List.of("FULL_TIME", "FULL_TIME_OVER_TIME", "FIRST_HALF", "SECOND_HALF", "FIRST_PERIOD", "FIRST_QUARTER", "FIRST_SET", "SECOND_SET"))),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("flashscore-match-player-stats", new Operation(
+            "flashscore-match-player-stats",
+            "GET",
+            "/flashscore/match-player-stats",
+            List.of(),
+            List.of(
+            new QueryParam("id", true, "string", List.of()),
+            new QueryParam("player_id", false, "string", List.of()),
+            new QueryParam("group", false, "string", List.of("top_stats", "shots", "attack", "passes", "defense", "goalkeeping", "general"))),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("flashscore-match-point-by-point", new Operation(
+            "flashscore-match-point-by-point",
+            "GET",
+            "/flashscore/match-point-by-point",
+            List.of(),
+            List.of(
+            new QueryParam("id", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("flashscore-match-predicted-lineups", new Operation(
+            "flashscore-match-predicted-lineups",
+            "GET",
+            "/flashscore/match-predicted-lineups",
+            List.of(),
+            List.of(
+            new QueryParam("id", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("flashscore-match-prematch-scorers", new Operation(
+            "flashscore-match-prematch-scorers",
+            "GET",
+            "/flashscore/match-prematch-scorers",
+            List.of(),
+            List.of(
+            new QueryParam("id", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("flashscore-match-report", new Operation(
+            "flashscore-match-report",
+            "GET",
+            "/flashscore/match-report",
+            List.of(),
+            List.of(
+            new QueryParam("id", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("flashscore-match-standings", new Operation(
+            "flashscore-match-standings",
+            "GET",
+            "/flashscore/match-standings",
+            List.of(),
+            List.of(
+            new QueryParam("id", true, "string", List.of()),
+            new QueryParam("view", false, "string", List.of("overall", "home", "away", "form_overall", "overunder_overall", "form_home", "form_away", "top_scorers", "htft_overall", "htft_home", "htft_away", "live_overall", "overunder_home", "overunder_away"))),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("flashscore-match-stats", new Operation(
+            "flashscore-match-stats",
+            "GET",
+            "/flashscore/match-stats",
+            List.of(),
+            List.of(
+            new QueryParam("id", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("flashscore-match-tv", new Operation(
+            "flashscore-match-tv",
+            "GET",
+            "/flashscore/match-tv",
+            List.of(),
+            List.of(
+            new QueryParam("id", true, "string", List.of()),
+            new QueryParam("geo", false, "string", List.of("AE", "AL", "AM", "AO", "AR", "AT", "AU", "AZ", "BA", "BD", "BE", "BG", "BO", "BR", "BY", "CA", "CH", "CI", "CL", "CM", "CN", "CO", "CR", "CY", "CZ", "DE", "DK", "DO", "DZ", "EC", "EE", "EG", "ES", "ET", "FI", "FR", "GB", "GE", "GH", "GR", "GT", "HK", "HN", "HR", "HU", "ID", "IE", "IL", "IN", "IQ", "IR", "IS", "IT", "JO", "JP", "KE", "KG", "KH", "KR", "KW", "KZ", "LA", "LB", "LK", "LT", "LU", "LV", "LY", "MA", "MD", "ME", "MK", "MM", "MN", "MT", "MX", "MY", "NG", "NI", "NL", "NO", "NP", "NZ", "PA", "PE", "PH", "PK", "PL", "PT", "PY", "QA", "RO", "RS", "RU", "SA", "SD", "SE", "SG", "SI", "SK", "SN", "SV", "TH", "TN", "TR", "TW", "TZ", "UA", "UG", "US", "UY", "UZ", "VE", "VN", "XK", "ZA", "ZM", "ZW"))),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("flashscore-navigation", new Operation(
+            "flashscore-navigation",
+            "GET",
+            "/flashscore/navigation",
+            List.of(),
+            List.of(
+            new QueryParam("path", false, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("flashscore-news", new Operation(
+            "flashscore-news",
+            "GET",
+            "/flashscore/news",
+            List.of(),
+            List.of(
+            new QueryParam("category", false, "string", List.of("all", "football", "uefa-nations-league", "tennis", "features", "premier-league", "nfl", "mlb", "nba", "nhl", "formula-1", "champions-league", "europa-league", "conference-league", "darts", "snooker", "golf", "road-cycling", "laliga", "bundesliga", "serie-a", "ligue-1", "badminton", "handball", "hockey", "basketball", "cricket", "rugby-union", "athletics", "baseball", "fifa", "rugby-league", "motorsport", "aussie-rules", "flashscore-ratings", "american-sports", "african-football", "combat-sports", "winter-sports", "transfer-news")),
+            new QueryParam("page", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
+            List.of()));
+        m.put("flashscore-news-article", new Operation(
+            "flashscore-news-article",
+            "GET",
+            "/flashscore/news-article",
+            List.of(),
+            List.of(
+            new QueryParam("id", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("flashscore-news-article-body", new Operation(
+            "flashscore-news-article-body",
+            "GET",
+            "/flashscore/news-article-body",
+            List.of(),
+            List.of(
+            new QueryParam("id", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("flashscore-news-categories", new Operation(
+            "flashscore-news-categories",
+            "GET",
+            "/flashscore/news-categories",
+            List.of(),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("flashscore-news-most-read", new Operation(
+            "flashscore-news-most-read",
+            "GET",
+            "/flashscore/news-most-read",
+            List.of(),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("flashscore-odds-geos", new Operation(
+            "flashscore-odds-geos",
+            "GET",
+            "/flashscore/odds-geos",
+            List.of(),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("flashscore-player", new Operation(
+            "flashscore-player",
+            "GET",
+            "/flashscore/player",
+            List.of(),
+            List.of(
+            new QueryParam("id", true, "string", List.of()),
+            new QueryParam("slug", false, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("flashscore-player-fixtures", new Operation(
+            "flashscore-player-fixtures",
+            "GET",
+            "/flashscore/player-fixtures",
+            List.of(),
+            List.of(
+            new QueryParam("id", true, "string", List.of()),
+            new QueryParam("page", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
+            List.of()));
+        m.put("flashscore-player-injuries", new Operation(
+            "flashscore-player-injuries",
+            "GET",
+            "/flashscore/player-injuries",
+            List.of(),
+            List.of(
+            new QueryParam("id", true, "string", List.of()),
+            new QueryParam("slug", false, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("flashscore-player-match-log", new Operation(
+            "flashscore-player-match-log",
+            "GET",
+            "/flashscore/player-match-log",
+            List.of(),
+            List.of(
+            new QueryParam("id", true, "string", List.of()),
+            new QueryParam("page", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
+            List.of()));
+        m.put("flashscore-player-news", new Operation(
+            "flashscore-player-news",
+            "GET",
+            "/flashscore/player-news",
+            List.of(),
+            List.of(
+            new QueryParam("id", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("flashscore-player-results", new Operation(
+            "flashscore-player-results",
+            "GET",
+            "/flashscore/player-results",
+            List.of(),
+            List.of(
+            new QueryParam("id", true, "string", List.of()),
+            new QueryParam("page", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
+            List.of()));
+        m.put("flashscore-player-transfers", new Operation(
+            "flashscore-player-transfers",
+            "GET",
+            "/flashscore/player-transfers",
+            List.of(),
+            List.of(
+            new QueryParam("id", true, "string", List.of()),
+            new QueryParam("slug", false, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("flashscore-ranking-categories", new Operation(
+            "flashscore-ranking-categories",
+            "GET",
+            "/flashscore/ranking-categories",
+            List.of(),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("flashscore-rankings", new Operation(
+            "flashscore-rankings",
+            "GET",
+            "/flashscore/rankings",
+            List.of(),
+            List.of(
+            new QueryParam("category", true, "string", List.of("fifa", "tennis-atp", "tennis-wta", "tennis-atp-race", "tennis-wta-race", "tennis-atp-doubles", "tennis-wta-doubles", "tennis-atp-doubles-race", "tennis-wta-doubles-race", "badminton-bwf-singles-men", "badminton-bwf-singles-women", "badminton-bwf-doubles-men", "badminton-bwf-doubles-women", "badminton-bwf-mixed-doubles", "golf-owgr", "golf-wwgr", "golf-pga-fedexcup", "golf-pga-money", "golf-dp-world-tour", "golf-lpga", "golf-asian-tour", "golf-japan-tour", "golf-sunshine-tour", "golf-korn-ferry", "golf-champions-tour", "darts-world-ranking", "snooker-world-ranking", "tennis-atp-live", "tennis-wta-live", "tennis-atp-race-live", "tennis-wta-race-live", "tennis-atp-doubles-live", "tennis-wta-doubles-live", "tennis-atp-doubles-race-live", "tennis-wta-doubles-race-live"))),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("flashscore-scores", new Operation(
+            "flashscore-scores",
+            "GET",
+            "/flashscore/scores",
+            List.of(),
+            List.of(
+            new QueryParam("sport", true, "string", List.of("football", "tennis", "basketball", "hockey", "golf", "formula-1", "baseball", "snooker", "american-football", "aussie-rules", "badminton", "bandy", "beach-soccer", "beach-volleyball", "boxing", "cricket", "cycling", "darts", "esports", "field-hockey", "floorball", "futsal", "handball", "horse-racing", "kabaddi", "mma", "motorsport", "netball", "pesapallo", "rugby-league", "rugby-union", "table-tennis", "volleyball", "water-polo", "winter-sports", "moto-racing", "ski-jumping", "alpine-skiing", "cross-country-skiing", "biathlon")),
+            new QueryParam("day_offset", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("flashscore-search", new Operation(
+            "flashscore-search",
+            "GET",
+            "/flashscore/search",
+            List.of(),
+            List.of(
+            new QueryParam("q", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("flashscore-sports", new Operation(
+            "flashscore-sports",
+            "GET",
+            "/flashscore/sports",
+            List.of(),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("flashscore-team", new Operation(
+            "flashscore-team",
+            "GET",
+            "/flashscore/team",
+            List.of(),
+            List.of(
+            new QueryParam("id", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("flashscore-team-fixtures", new Operation(
+            "flashscore-team-fixtures",
+            "GET",
+            "/flashscore/team-fixtures",
+            List.of(),
+            List.of(
+            new QueryParam("id", true, "string", List.of()),
+            new QueryParam("page", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
+            List.of()));
+        m.put("flashscore-team-news", new Operation(
+            "flashscore-team-news",
+            "GET",
+            "/flashscore/team-news",
+            List.of(),
+            List.of(
+            new QueryParam("id", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("flashscore-team-outright-odds", new Operation(
+            "flashscore-team-outright-odds",
+            "GET",
+            "/flashscore/team-outright-odds",
+            List.of(),
+            List.of(
+            new QueryParam("id", true, "string", List.of()),
+            new QueryParam("geo", false, "string", List.of("AE", "AL", "AM", "AO", "AR", "AT", "AU", "AZ", "BA", "BD", "BE", "BG", "BO", "BR", "BY", "CA", "CH", "CI", "CL", "CM", "CN", "CO", "CR", "CY", "CZ", "DE", "DK", "DO", "DZ", "EC", "EE", "EG", "ES", "ET", "FI", "FR", "GB", "GE", "GH", "GR", "GT", "HK", "HN", "HR", "HU", "ID", "IE", "IL", "IN", "IQ", "IR", "IS", "IT", "JO", "JP", "KE", "KG", "KH", "KR", "KW", "KZ", "LA", "LB", "LK", "LT", "LU", "LV", "LY", "MA", "MD", "ME", "MK", "MM", "MN", "MT", "MX", "MY", "NG", "NI", "NL", "NO", "NP", "NZ", "PA", "PE", "PH", "PK", "PL", "PT", "PY", "QA", "RO", "RS", "RU", "SA", "SD", "SE", "SG", "SI", "SK", "SN", "SV", "TH", "TN", "TR", "TW", "TZ", "UA", "UG", "US", "UY", "UZ", "VE", "VN", "XK", "ZA", "ZM", "ZW")),
+            new QueryParam("subdivision", false, "string", List.of("AB", "AK", "AL", "AR", "AZ", "BC", "CA", "CO", "CT", "DC", "DE", "FL", "GA", "HI", "IA", "ID", "IL", "IN", "KS", "KY", "LA", "MA", "MB", "MD", "ME", "MI", "MN", "MO", "MS", "MT", "NB", "NC", "ND", "NE", "NH", "NJ", "NL", "NM", "NS", "NT", "NU", "NV", "NY", "OH", "OK", "ON", "OR", "PA", "PE", "QC", "RI", "SC", "SD", "SK", "TN", "TX", "UT", "VA", "VT", "WA", "WI", "WV", "WY", "YT"))),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("flashscore-team-results", new Operation(
+            "flashscore-team-results",
+            "GET",
+            "/flashscore/team-results",
+            List.of(),
+            List.of(
+            new QueryParam("id", true, "string", List.of()),
+            new QueryParam("page", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
+            List.of()));
+        m.put("flashscore-team-squad", new Operation(
+            "flashscore-team-squad",
+            "GET",
+            "/flashscore/team-squad",
+            List.of(),
+            List.of(
+            new QueryParam("id", true, "string", List.of()),
+            new QueryParam("slug", false, "string", List.of()),
+            new QueryParam("scope", false, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("flashscore-team-transfers", new Operation(
+            "flashscore-team-transfers",
+            "GET",
+            "/flashscore/team-transfers",
+            List.of(),
+            List.of(
+            new QueryParam("id", true, "string", List.of()),
+            new QueryParam("type", false, "string", List.of("all", "arrivals", "departures")),
+            new QueryParam("page", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
+            List.of()));
+        m.put("flashscore-top-search", new Operation(
+            "flashscore-top-search",
+            "GET",
+            "/flashscore/top-search",
+            List.of(),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("flashscore-tournament-archive-seasons", new Operation(
+            "flashscore-tournament-archive-seasons",
+            "GET",
+            "/flashscore/tournament-archive-seasons",
+            List.of(),
+            List.of(
+            new QueryParam("stage_id", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("flashscore-tournament-draw", new Operation(
+            "flashscore-tournament-draw",
+            "GET",
+            "/flashscore/tournament-draw",
+            List.of(),
+            List.of(
+            new QueryParam("tournament_id", true, "string", List.of()),
+            new QueryParam("stage_id", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("flashscore-tournament-events", new Operation(
+            "flashscore-tournament-events",
+            "GET",
+            "/flashscore/tournament-events",
+            List.of(),
+            List.of(
+            new QueryParam("path", true, "string", List.of()),
+            new QueryParam("page", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
+            List.of()));
+        m.put("flashscore-tournament-outright-odds", new Operation(
+            "flashscore-tournament-outright-odds",
+            "GET",
+            "/flashscore/tournament-outright-odds",
+            List.of(),
+            List.of(
+            new QueryParam("tournament_id", true, "string", List.of()),
+            new QueryParam("geo", false, "string", List.of("AE", "AL", "AM", "AO", "AR", "AT", "AU", "AZ", "BA", "BD", "BE", "BG", "BO", "BR", "BY", "CA", "CH", "CI", "CL", "CM", "CN", "CO", "CR", "CY", "CZ", "DE", "DK", "DO", "DZ", "EC", "EE", "EG", "ES", "ET", "FI", "FR", "GB", "GE", "GH", "GR", "GT", "HK", "HN", "HR", "HU", "ID", "IE", "IL", "IN", "IQ", "IR", "IS", "IT", "JO", "JP", "KE", "KG", "KH", "KR", "KW", "KZ", "LA", "LB", "LK", "LT", "LU", "LV", "LY", "MA", "MD", "ME", "MK", "MM", "MN", "MT", "MX", "MY", "NG", "NI", "NL", "NO", "NP", "NZ", "PA", "PE", "PH", "PK", "PL", "PT", "PY", "QA", "RO", "RS", "RU", "SA", "SD", "SE", "SG", "SI", "SK", "SN", "SV", "TH", "TN", "TR", "TW", "TZ", "UA", "UG", "US", "UY", "UZ", "VE", "VN", "XK", "ZA", "ZM", "ZW")),
+            new QueryParam("subdivision", false, "string", List.of("AB", "AK", "AL", "AR", "AZ", "BC", "CA", "CO", "CT", "DC", "DE", "FL", "GA", "HI", "IA", "ID", "IL", "IN", "KS", "KY", "LA", "MA", "MB", "MD", "ME", "MI", "MN", "MO", "MS", "MT", "NB", "NC", "ND", "NE", "NH", "NJ", "NL", "NM", "NS", "NT", "NU", "NV", "NY", "OH", "OK", "ON", "OR", "PA", "PE", "QC", "RI", "SC", "SD", "SK", "TN", "TX", "UT", "VA", "VT", "WA", "WI", "WV", "WY", "YT"))),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("flashscore-tournament-seasons", new Operation(
+            "flashscore-tournament-seasons",
+            "GET",
+            "/flashscore/tournament-seasons",
+            List.of(),
+            List.of(
+            new QueryParam("path", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("flashscore-tournament-standings", new Operation(
+            "flashscore-tournament-standings",
+            "GET",
+            "/flashscore/tournament-standings",
+            List.of(),
+            List.of(
+            new QueryParam("path", true, "string", List.of()),
+            new QueryParam("view", false, "string", List.of("overall", "home", "away", "form_overall", "form_home", "form_away", "overunder_overall", "overunder_home", "overunder_away", "htft_overall", "htft_home", "htft_away", "top_scorers"))),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("flashscore-tournament-standings-views", new Operation(
+            "flashscore-tournament-standings-views",
+            "GET",
+            "/flashscore/tournament-standings-views",
+            List.of(),
+            List.of(
+            new QueryParam("path", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("flickreels-classify", new Operation(
+            "flickreels-classify",
+            "GET",
+            "/flickreels/classify",
+            List.of(),
+            List.of(
+            new QueryParam("tag_id", true, "integer", List.of()),
+            new QueryParam("slug", true, "string", List.of()),
+            new QueryParam("page", false, "integer", List.of()),
+            new QueryParam("language", false, "string", List.of("en", "ja", "ko", "tc", "es", "id", "th", "de", "pt", "fr"))),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
+            List.of()));
+        m.put("flickreels-genres", new Operation(
+            "flickreels-genres",
+            "GET",
+            "/flickreels/genres",
+            List.of(),
+            List.of(
+            new QueryParam("language", false, "string", List.of("en", "ja", "ko", "tc", "es", "id", "th", "de", "pt", "fr"))),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("flickreels-home", new Operation(
+            "flickreels-home",
+            "GET",
+            "/flickreels/home",
+            List.of(),
+            List.of(
+            new QueryParam("language", false, "string", List.of("en", "ja", "ko", "tc", "es", "id", "th", "de", "pt", "fr"))),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("flickreels-movie", new Operation(
+            "flickreels-movie",
+            "GET",
+            "/flickreels/movie",
+            List.of(),
+            List.of(
+            new QueryParam("title_id", true, "integer", List.of()),
+            new QueryParam("slug", true, "string", List.of()),
+            new QueryParam("language", false, "string", List.of("en", "ja", "ko", "tc", "es", "id", "th", "de", "pt", "fr"))),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("flickreels-shelf", new Operation(
+            "flickreels-shelf",
+            "GET",
+            "/flickreels/shelf",
+            List.of(),
+            List.of(
+            new QueryParam("shelf_id", true, "integer", List.of()),
+            new QueryParam("slug", false, "string", List.of()),
+            new QueryParam("page", false, "integer", List.of()),
+            new QueryParam("language", false, "string", List.of("en", "ja", "ko", "tc", "es", "id", "th", "de", "pt", "fr"))),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
+            List.of()));
+        m.put("flightaware-aircraft-flights", new Operation(
+            "flightaware-aircraft-flights",
+            "GET",
+            "/flightaware/aircraft-flights",
+            List.of(),
+            List.of(
+            new QueryParam("aircraft_type", true, "string", List.of()),
+            new QueryParam("offset", false, "string", List.of()),
+            new QueryParam("order", false, "string", List.of("ident", "aircrafttype", "origin", "destination", "actualdeparturetime", "estimatedarrivaltime", "filed_ete")),
+            new QueryParam("sort", false, "string", List.of("ASC", "DESC"))),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
             List.of()));
     }
 }

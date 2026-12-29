@@ -9,122 +9,59 @@ final class OperationChunk84 {
     private OperationChunk84() {}
 
     static void populate(Map<String, Operation> m) {
-        m.put("slickdeals-deal", new Operation(
-            "slickdeals-deal",
+        m.put("serebii-pokemongo-event-detail-ticket", new Operation(
+            "serebii-pokemongo-event-detail-ticket",
             "GET",
-            "/slickdeals/deal",
+            "/serebii/pokemongo/ticketevents/{filename}",
+            List.of("filename"),
             List.of(),
-            List.of(
-            new QueryParam("url", false, "string", List.of()),
-            new QueryParam("thread_id", false, "integer", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("slickdeals-deal-types", new Operation(
-            "slickdeals-deal-types",
+        m.put("serebii-pokemongo-unown-events", new Operation(
+            "serebii-pokemongo-unown-events",
             "GET",
-            "/slickdeals/deal-types",
+            "/serebii/pokemongo/unown-events",
             List.of(),
-            List.of(
-            new QueryParam("q", false, "string", List.of())),
+            List.of(),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("slickdeals-forums", new Operation(
-            "slickdeals-forums",
+        m.put("serebii-scarletviolet-tera-raid-events", new Operation(
+            "serebii-scarletviolet-tera-raid-events",
             "GET",
-            "/slickdeals/forums",
+            "/serebii/scarletviolet/tera-raid-events",
             List.of(),
-            List.of(
-            new QueryParam("q", false, "string", List.of())),
+            List.of(),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("slickdeals-frontpage", new Operation(
-            "slickdeals-frontpage",
+        m.put("serebii-serial-codes", new Operation(
+            "serebii-serial-codes",
             "GET",
-            "/slickdeals/frontpage",
+            "/serebii/serial-codes",
             List.of(),
             List.of(
-            new QueryParam("page", false, "integer", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            true,
-            List.of()));
-        m.put("slickdeals-primary-categories", new Operation(
-            "slickdeals-primary-categories",
-            "GET",
-            "/slickdeals/primary-categories",
-            List.of(),
-            List.of(
-            new QueryParam("q", false, "string", List.of())),
+            new QueryParam("game", true, "string", List.of("scarletviolet", "legendsz-a", "pokemonchampions", "pokemonpokopia", "swordshield", "brilliantdiamondshiningpearl", "legendsarceus", "letsgopikachueevee", "ultrasunultramoon", "sunmoon", "xy"))),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("slickdeals-primary-category", new Operation(
-            "slickdeals-primary-category",
+        m.put("sevennewsau-article", new Operation(
+            "sevennewsau-article",
             "GET",
-            "/slickdeals/primary-category",
-            List.of(),
-            List.of(
-            new QueryParam("slug", true, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("slickdeals-search", new Operation(
-            "slickdeals-search",
-            "GET",
-            "/slickdeals/search",
-            List.of(),
-            List.of(
-            new QueryParam("q", true, "string", List.of()),
-            new QueryParam("forum_id", false, "integer", List.of()),
-            new QueryParam("deal_type_id", false, "integer", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("slickdeals-search-advanced", new Operation(
-            "slickdeals-search-advanced",
-            "GET",
-            "/slickdeals/search/advanced",
-            List.of(),
-            List.of(
-            new QueryParam("q", true, "string", List.of()),
-            new QueryParam("page", false, "integer", List.of()),
-            new QueryParam("sort", false, "string", List.of()),
-            new QueryParam("category_id", false, "integer", List.of()),
-            new QueryParam("brand_id", false, "integer", List.of()),
-            new QueryParam("store_id", false, "integer", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            true,
-            List.of()));
-        m.put("sloanreview-article", new Operation(
-            "sloanreview-article",
-            "GET",
-            "/sloanreview/article",
+            "/sevennewsau/article",
             List.of(),
             List.of(
             new QueryParam("url", true, "string", List.of())),
@@ -134,10 +71,215 @@ final class OperationChunk84 {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("sloanreview-articles", new Operation(
-            "sloanreview-articles",
+        m.put("sevennewsau-author", new Operation(
+            "sevennewsau-author",
             "GET",
-            "/sloanreview/articles",
+            "/sevennewsau/author",
+            List.of(),
+            List.of(
+            new QueryParam("slug", false, "string", List.of()),
+            new QueryParam("url", false, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("sevennewsau-headlines", new Operation(
+            "sevennewsau-headlines",
+            "GET",
+            "/sevennewsau/headlines",
+            List.of(),
+            List.of(
+            new QueryParam("section", true, "string", List.of("7you", "7you-beauty", "7you-books", "7you-fashion", "7you-health-fitness", "7you-home", "7you-tech", "7you-travel", "business", "business-economy", "business-energy", "business-property", "business-retail", "entertainment", "entertainment-australian-idol", "entertainment-celebrity", "entertainment-farmer-wants-a-wife", "entertainment-home-and-away", "entertainment-movies", "entertainment-music", "entertainment-my-kitchen-rules", "entertainment-the-voice-australia", "entertainment-tv", "lifestyle", "lifestyle-fashion", "lifestyle-food", "lifestyle-health-wellbeing", "lifestyle-parenting", "lifestyle-personal-finance", "lifestyle-pets", "lifestyle-real-estate", "lifestyle-recipes", "lifestyle-relationships", "lifestyle-shopping", "lifestyle-sponsored", "motoring", "news", "news-act", "news-adelaide", "news-asia", "news-australia", "news-brisbane", "news-canberra", "news-conflict", "news-crime", "news-darwin", "news-disaster-and-emergency", "news-education", "news-europe", "news-gold-coast", "news-hobart", "news-israel", "news-melbourne", "news-middle-east", "news-missing-person", "news-new-zealand", "news-newcastle", "news-nsw", "news-nsw-police", "news-nt", "news-perth", "news-protest", "news-qld", "news-russia", "news-sa", "news-sydney", "news-ukraine", "news-united-states", "news-vic", "news-wa", "news-weather", "news-world", "opinion", "politics", "politics-federal-politics", "politics-state-politics", "sport", "sport-afl", "sport-aflw", "sport-baseball", "sport-basketball", "sport-boxing", "sport-cricket", "sport-cycling", "sport-f1", "sport-golf", "sport-horse-racing", "sport-mixed-martial-arts", "sport-motorsport", "sport-netball", "sport-nfl", "sport-olympics", "sport-rugby-league", "sport-rugby-union", "sport-soccer", "sport-supercars", "sport-tennis", "sport-ufc", "spotlight", "sunrise", "sunrise-cooking", "sunrise-cooking-with-coles", "sunrise-entertainment", "technology", "technology-gaming", "the-morning-show", "travel", "travel-jetstar", "travel-qantas"))),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("sevennewsau-news", new Operation(
+            "sevennewsau-news",
+            "GET",
+            "/sevennewsau/news",
+            List.of(),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("sevennewsau-sections", new Operation(
+            "sevennewsau-sections",
+            "GET",
+            "/sevennewsau/sections",
+            List.of(),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("sfchronicle-archive", new Operation(
+            "sfchronicle-archive",
+            "GET",
+            "/sfchronicle/archive",
+            List.of(),
+            List.of(
+            new QueryParam("date", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("sfchronicle-article", new Operation(
+            "sfchronicle-article",
+            "GET",
+            "/sfchronicle/article",
+            List.of(),
+            List.of(
+            new QueryParam("url", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("sfchronicle-author", new Operation(
+            "sfchronicle-author",
+            "GET",
+            "/sfchronicle/author",
+            List.of(),
+            List.of(
+            new QueryParam("url", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("sfchronicle-headlines", new Operation(
+            "sfchronicle-headlines",
+            "GET",
+            "/sfchronicle/headlines",
+            List.of(),
+            List.of(
+            new QueryParam("section", true, "string", List.of("bayarea", "sf", "transit", "crime", "opioid-epidemic", "goldengatepark", "health-coronavirus", "health", "data", "pge", "bayareahousingcrisis", "totalsf", "graying-bay-area", "weather", "weather-forecast", "climate", "drought", "california-wildfires", "food", "food-restaurants", "bay-area-restaurant-closures", "food-wine", "sports", "sports-giants", "sports-warriors", "sports-49ers", "sports-athletics", "sports-high-school", "bay-fc", "womens-sports", "sports-college", "valkyries", "politics", "election", "opinion", "opinion-editorials", "opinion-letterstotheeditor", "home-insurance", "realestate", "commercial-real-estate", "california", "tahoe", "tech", "entertainment", "entertainment-events", "entertainment-movies-tv", "entertainment-music", "entertainment-theater", "entertainment-dance", "entertainment-arts-exhibits", "entertainment-classical", "entertainment-books", "us-world", "travel", "outdoors", "oursf", "in-depth-projects-2025", "season-of-sharing"))),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("sfchronicle-news", new Operation(
+            "sfchronicle-news",
+            "GET",
+            "/sfchronicle/news",
+            List.of(),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("sfchronicle-news-sitemap", new Operation(
+            "sfchronicle-news-sitemap",
+            "GET",
+            "/sfchronicle/news-sitemap",
+            List.of(),
+            List.of(
+            new QueryParam("shard", true, "string", List.of("local", "ap")),
+            new QueryParam("limit", false, "integer", List.of()),
+            new QueryParam("offset", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
+            List.of()));
+        m.put("sfchronicle-sections", new Operation(
+            "sfchronicle-sections",
+            "GET",
+            "/sfchronicle/sections",
+            List.of(),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("sfgate-article", new Operation(
+            "sfgate-article",
+            "GET",
+            "/sfgate/article",
+            List.of(),
+            List.of(
+            new QueryParam("url", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("sfgate-author", new Operation(
+            "sfgate-author",
+            "GET",
+            "/sfgate/author",
+            List.of(),
+            List.of(
+            new QueryParam("url", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("sfgate-headlines", new Operation(
+            "sfgate-headlines",
+            "GET",
+            "/sfgate/headlines",
+            List.of(),
+            List.of(
+            new QueryParam("section", true, "string", List.of("top-news", "bay-area", "business-technology", "entertainment", "celebrity", "food-dining", "travel", "routes", "top-sports", "giants", "49ers", "warriors"))),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("sfgate-news", new Operation(
+            "sfgate-news",
+            "GET",
+            "/sfgate/news",
+            List.of(),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("sfgate-sections", new Operation(
+            "sfgate-sections",
+            "GET",
+            "/sfgate/sections",
+            List.of(),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("shakeshack-locations", new Operation(
+            "shakeshack-locations",
+            "GET",
+            "/shakeshack/locations",
             List.of(),
             List.of(
             new QueryParam("page", false, "integer", List.of()),
@@ -148,272 +290,28 @@ final class OperationChunk84 {
             List.of("ApiKeyAuth"),
             true,
             List.of()));
-        m.put("sloanreview-categories", new Operation(
-            "sloanreview-categories",
+        m.put("shakeshack-menu", new Operation(
+            "shakeshack-menu",
             "GET",
-            "/sloanreview/categories",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("sloanreview-headlines", new Operation(
-            "sloanreview-headlines",
-            "GET",
-            "/sloanreview/headlines",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("sloanreview-topic", new Operation(
-            "sloanreview-topic",
-            "GET",
-            "/sloanreview/topic",
+            "/shakeshack/menu",
             List.of(),
             List.of(
-            new QueryParam("topic", true, "string", List.of("ai-machine-learning", "analytics-business-intelligence", "automation", "boards-corporate-governance", "business-models-strategy", "climate-change", "collaboration", "corporate-social-responsibility-sustainability", "crisis-management", "culture", "customers", "data-ai-machine-learning", "data-culture", "developing-strategy", "digital-marketing", "disruption", "diversity-inclusion", "equality", "ethics", "executing-strategy", "financial-management-risk", "global-strategy", "innovation-3", "innovation-strategy", "it-governance-leadership", "leadership", "leadership-skills", "leading-change", "managing-technology", "managing-your-career", "marketing", "marketing-strategy", "new-product-development", "operations", "organizational-behavior", "organizational-structure", "organizational-transformation", "performance-management", "platforms-ecosystems", "project-management", "quality-service", "remote-work", "security-privacy", "skills-learning", "social-media", "social-responsibility", "strategy", "supply-chains-logistics", "sustainability-social-responsibility", "talent-management", "technology-implementation", "technology-innovation-strategy", "work-life-balance", "workplace-teams-culture"))),
+            new QueryParam("location_id", true, "integer", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("smh-article", new Operation(
-            "smh-article",
+        m.put("shakeshack-nearby", new Operation(
+            "shakeshack-nearby",
             "GET",
-            "/smh/article",
+            "/shakeshack/nearby",
             List.of(),
             List.of(
-            new QueryParam("url", true, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("smh-author", new Operation(
-            "smh-author",
-            "GET",
-            "/smh/author",
-            List.of(),
-            List.of(
-            new QueryParam("url", true, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("smh-headlines", new Operation(
-            "smh-headlines",
-            "GET",
-            "/smh/headlines",
-            List.of(),
-            List.of(
-            new QueryParam("section", true, "string", List.of("sydney-news", "national/nsw", "politics", "politics/federal", "politics/nsw", "politics/victoria", "politics/queensland", "politics/western-australia", "business", "business/companies", "business/markets", "business/bullsnbears", "business/the-economy", "business/banking-and-finance", "business/small-business", "business/workplace", "world", "world/north-america", "world/europe", "world/asia", "world/middle-east", "world/south-america", "world/africa", "national", "national/victoria", "national/queensland", "national/western-australia", "opinion", "property", "property/news", "property/living", "sport", "sport/nrl", "sport/rugby-union", "sport/cricket", "sport/soccer", "sport/afl", "sport/racing", "sport/tennis", "sport/netball", "sport/basketball", "sport/motorsport", "sport/cycling", "sport/golf", "sport/nfl", "sport/athletics", "sport/swimming", "sport/boxing", "goodfood", "goodfood/sydney-eating-out", "goodfood/recipes", "goodfood/tips-and-advice", "goodfood/drinks", "culture", "culture/movies", "culture/tv-and-radio", "culture/music", "culture/celebrity", "culture/books", "culture/comedy", "culture/dance", "culture/musicals", "culture/opera", "culture/theatre", "culture/art-and-design", "culture/live-reviews", "lifestyle", "lifestyle/health-and-wellness", "lifestyle/fashion", "lifestyle/life-and-relationships", "lifestyle/beauty", "traveller", "traveller/inspiration/destination-guides", "traveller/inspiration", "traveller/reviews-and-advice", "traveller/travel-news", "good-weekend", "sunday-life", "money", "money/super-and-retirement", "money/investing", "money/banking", "money/borrowing", "money/saving", "money/tax", "money/planning-and-budgeting", "education", "healthcare", "environment", "environment/conservation", "environment/climate-change", "environment/sustainability", "environment/weather", "technology", "technology/video-games", "australia-higher-education"))),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("smh-news", new Operation(
-            "smh-news",
-            "GET",
-            "/smh/news",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("smh-sections", new Operation(
-            "smh-sections",
-            "GET",
-            "/smh/sections",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("snkrdunk-brands", new Operation(
-            "snkrdunk-brands",
-            "GET",
-            "/snkrdunk/brands",
-            List.of(),
-            List.of(
-            new QueryParam("q", false, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("snkrdunk-categories", new Operation(
-            "snkrdunk-categories",
-            "GET",
-            "/snkrdunk/categories",
-            List.of(),
-            List.of(
-            new QueryParam("q", false, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("snkrdunk-filters", new Operation(
-            "snkrdunk-filters",
-            "GET",
-            "/snkrdunk/filters",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("snkrdunk-market", new Operation(
-            "snkrdunk-market",
-            "GET",
-            "/snkrdunk/market",
-            List.of(),
-            List.of(
-            new QueryParam("department", false, "string", List.of("sneakers", "streetwear", "trading-cards")),
-            new QueryParam("type", false, "string", List.of("hottest", "underRetail", "newDrop", "priceDown", "releaseCalendar", "all")),
-            new QueryParam("currency", false, "string", List.of("USD", "JPY", "SGD", "AUD", "NZD", "HKD", "KRW", "THB", "CAD")),
-            new QueryParam("country", false, "string", List.of()),
-            new QueryParam("page", false, "integer", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            true,
-            List.of()));
-        m.put("snkrdunk-product", new Operation(
-            "snkrdunk-product",
-            "GET",
-            "/snkrdunk/product",
-            List.of(),
-            List.of(
-            new QueryParam("code", true, "string", List.of()),
-            new QueryParam("market", false, "string", List.of("global", "jp"))),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("snkrdunk-product-listings", new Operation(
-            "snkrdunk-product-listings",
-            "GET",
-            "/snkrdunk/product/listings",
-            List.of(),
-            List.of(
-            new QueryParam("code", true, "string", List.of()),
-            new QueryParam("type", false, "string", List.of("used", "new")),
-            new QueryParam("condition", false, "string", List.of("like_new", "minor_scratches", "moderate_scratches", "significant_damage", "psa_10", "psa_9", "psa_8_below", "bgs_10_black", "bgs_10_gold", "bgs_9_5", "bgs_9_below", "ars_10_plus", "ars_10", "ars_9", "ars_8_below", "other_grading_company")),
-            new QueryParam("size_id", false, "string", List.of()),
-            new QueryParam("sort", false, "string", List.of("latest", "price_asc")),
-            new QueryParam("on_sale_only", false, "boolean", List.of()),
-            new QueryParam("page", false, "integer", List.of()),
-            new QueryParam("per_page", false, "integer", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            true,
-            List.of()));
-        m.put("snkrdunk-price-chart", new Operation(
-            "snkrdunk-price-chart",
-            "GET",
-            "/snkrdunk/product/price-chart",
-            List.of(),
-            List.of(
-            new QueryParam("code", true, "string", List.of()),
-            new QueryParam("market", false, "string", List.of("used", "new")),
-            new QueryParam("range", false, "string", List.of("all", "oneWeek", "oneMonth", "threeMonths")),
-            new QueryParam("condition", false, "string", List.of("like_new", "minor_scratches", "moderate_scratches", "significant_damage", "psa_10", "psa_9", "psa_8_below", "bgs_10_black", "bgs_10_gold", "bgs_9_5", "bgs_9_below", "ars_10_plus", "ars_10", "ars_9", "ars_8_below", "other_grading_company", "general_not_worn", "general_nearly_unused", "general_no_noticeable_scratches_or_stains", "general_slightly_scratched_or_stains", "general_some_scratches_and_stains", "general_poor_overall_condition")),
-            new QueryParam("size_id", false, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("snkrdunk-product-related", new Operation(
-            "snkrdunk-product-related",
-            "GET",
-            "/snkrdunk/product/related",
-            List.of(),
-            List.of(
-            new QueryParam("code", true, "string", List.of()),
-            new QueryParam("type", false, "string", List.of("single", "box")),
-            new QueryParam("page", false, "integer", List.of()),
-            new QueryParam("per_page", false, "integer", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            true,
-            List.of()));
-        m.put("snkrdunk-sales-history", new Operation(
-            "snkrdunk-sales-history",
-            "GET",
-            "/snkrdunk/product/sales-history",
-            List.of(),
-            List.of(
-            new QueryParam("code", true, "string", List.of()),
-            new QueryParam("condition", false, "string", List.of("like_new", "minor_scratches", "moderate_scratches", "significant_damage", "psa_10", "psa_9", "psa_8_below", "bgs_10_black", "bgs_10_gold", "bgs_9_5", "bgs_9_below", "ars_10_plus", "ars_10", "ars_9", "ars_8_below", "other_grading_company", "new_unused", "general_not_worn", "general_nearly_unused", "general_no_noticeable_scratches_or_stains", "general_slightly_scratched_or_stains", "general_some_scratches_and_stains", "general_poor_overall_condition")),
-            new QueryParam("size_id", false, "string", List.of()),
-            new QueryParam("page", false, "integer", List.of()),
-            new QueryParam("per_page", false, "integer", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            true,
-            List.of()));
-        m.put("snkrdunk-search", new Operation(
-            "snkrdunk-search",
-            "GET",
-            "/snkrdunk/search",
-            List.of(),
-            List.of(
-            new QueryParam("q", false, "string", List.of()),
-            new QueryParam("brand_ids", false, "string", List.of()),
-            new QueryParam("category_ids", false, "string", List.of()),
-            new QueryParam("conditions", false, "string", List.of()),
-            new QueryParam("stock", false, "string", List.of("any", "in_stock")),
-            new QueryParam("sort", false, "string", List.of("default", "conversion", "registered_at", "launched_at", "favorite_count")),
-            new QueryParam("page", false, "integer", List.of()),
-            new QueryParam("per_page", false, "integer", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            true,
-            List.of()));
-        m.put("snkrdunk-suggest", new Operation(
-            "snkrdunk-suggest",
-            "GET",
-            "/snkrdunk/suggest",
-            List.of(),
-            List.of(
-            new QueryParam("q", true, "string", List.of()),
+            new QueryParam("latitude", true, "number", List.of()),
+            new QueryParam("longitude", true, "number", List.of()),
+            new QueryParam("radius", false, "integer", List.of()),
             new QueryParam("limit", false, "integer", List.of())),
             List.of(),
             null,
@@ -421,424 +319,496 @@ final class OperationChunk84 {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("snkrdunk-trading-cards", new Operation(
-            "snkrdunk-trading-cards",
+        m.put("shakeshack-store", new Operation(
+            "shakeshack-store",
             "GET",
-            "/snkrdunk/trading-cards",
+            "/shakeshack/store",
             List.of(),
             List.of(
-            new QueryParam("brand_id", true, "string", List.of()),
-            new QueryParam("category_id", false, "string", List.of("0", "14", "25")),
-            new QueryParam("order", false, "string", List.of("popular", "release")),
+            new QueryParam("path", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("shein-brands", new Operation(
+            "shein-brands",
+            "GET",
+            "/shein/brands",
+            List.of(),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("shein-categories", new Operation(
+            "shein-categories",
+            "GET",
+            "/shein/categories",
+            List.of(),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("shein-category-filters", new Operation(
+            "shein-category-filters",
+            "GET",
+            "/shein/category/filters",
+            List.of(),
+            List.of(
+            new QueryParam("cat_id", true, "string", List.of()),
+            new QueryParam("country", false, "string", List.of("AD", "AE", "AL", "AM", "AO", "AR", "AT", "AU", "BA", "BE", "BG", "BH", "BR", "BY", "CA", "CH", "CL", "CO", "CR", "CY", "CZ", "DE", "DK", "DO", "DZ", "EC", "EE", "EG", "ES", "FI", "FR", "GB", "GE", "GH", "GR", "GT", "GY", "HK", "HR", "HU", "ID", "IE", "IL", "IS", "IT", "JO", "JP", "KR", "KW", "KZ", "LB", "LI", "LT", "LU", "LV", "MA", "MC", "MD", "ME", "MK", "MN", "MT", "MX", "MY", "NG", "NL", "NO", "NZ", "OM", "PE", "PH", "PK", "PL", "PR", "PT", "QA", "RO", "RS", "RU", "SA", "SE", "SG", "SI", "SK", "SM", "TH", "TR", "TT", "TW", "UA", "US", "UY", "VA", "VN", "ZA", "ZM"))),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("shein-category-goods", new Operation(
+            "shein-category-goods",
+            "GET",
+            "/shein/category/goods",
+            List.of(),
+            List.of(
+            new QueryParam("cat_id", true, "string", List.of()),
             new QueryParam("page", false, "integer", List.of()),
-            new QueryParam("per_page", false, "integer", List.of())),
+            new QueryParam("page_size", false, "integer", List.of()),
+            new QueryParam("sort", false, "string", List.of()),
+            new QueryParam("country", false, "string", List.of("AD", "AE", "AL", "AM", "AO", "AR", "AT", "AU", "BA", "BE", "BG", "BH", "BR", "BY", "CA", "CH", "CL", "CO", "CR", "CY", "CZ", "DE", "DK", "DO", "DZ", "EC", "EE", "EG", "ES", "FI", "FR", "GB", "GE", "GH", "GR", "GT", "GY", "HK", "HR", "HU", "ID", "IE", "IL", "IS", "IT", "JO", "JP", "KR", "KW", "KZ", "LB", "LI", "LT", "LU", "LV", "MA", "MC", "MD", "ME", "MK", "MN", "MT", "MX", "MY", "NG", "NL", "NO", "NZ", "OM", "PE", "PH", "PK", "PL", "PR", "PT", "QA", "RO", "RS", "RU", "SA", "SE", "SG", "SI", "SK", "SM", "TH", "TR", "TT", "TW", "UA", "US", "UY", "VA", "VN", "ZA", "ZM"))),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             true,
             List.of()));
-        m.put("snkrdunk-trading-cards-used", new Operation(
-            "snkrdunk-trading-cards-used",
+        m.put("shein-category-nav", new Operation(
+            "shein-category-nav",
             "GET",
-            "/snkrdunk/trading-cards/used",
+            "/shein/category/nav",
             List.of(),
             List.of(
-            new QueryParam("brand_id", true, "string", List.of()),
-            new QueryParam("category_id", false, "string", List.of("0", "14", "25")),
-            new QueryParam("sort", false, "string", List.of("latest", "price_asc")),
-            new QueryParam("on_sale_only", false, "boolean", List.of()),
+            new QueryParam("cat_id", true, "string", List.of()),
+            new QueryParam("country", false, "string", List.of("AD", "AE", "AL", "AM", "AO", "AR", "AT", "AU", "BA", "BE", "BG", "BH", "BR", "BY", "CA", "CH", "CL", "CO", "CR", "CY", "CZ", "DE", "DK", "DO", "DZ", "EC", "EE", "EG", "ES", "FI", "FR", "GB", "GE", "GH", "GR", "GT", "GY", "HK", "HR", "HU", "ID", "IE", "IL", "IS", "IT", "JO", "JP", "KR", "KW", "KZ", "LB", "LI", "LT", "LU", "LV", "MA", "MC", "MD", "ME", "MK", "MN", "MT", "MX", "MY", "NG", "NL", "NO", "NZ", "OM", "PE", "PH", "PK", "PL", "PR", "PT", "QA", "RO", "RS", "RU", "SA", "SE", "SG", "SI", "SK", "SM", "TH", "TR", "TT", "TW", "UA", "US", "UY", "VA", "VN", "ZA", "ZM"))),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("shein-countries", new Operation(
+            "shein-countries",
+            "GET",
+            "/shein/countries",
+            List.of(),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("shein-deals-categories", new Operation(
+            "shein-deals-categories",
+            "GET",
+            "/shein/deals/categories",
+            List.of(),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("shein-deals-products", new Operation(
+            "shein-deals-products",
+            "GET",
+            "/shein/deals/products",
+            List.of(),
+            List.of(
             new QueryParam("page", false, "integer", List.of()),
-            new QueryParam("per_page", false, "integer", List.of())),
+            new QueryParam("page_size", false, "integer", List.of()),
+            new QueryParam("country", false, "string", List.of("AD", "AE", "AL", "AM", "AO", "AR", "AT", "AU", "BA", "BE", "BG", "BH", "BR", "BY", "CA", "CH", "CL", "CO", "CR", "CY", "CZ", "DE", "DK", "DO", "DZ", "EC", "EE", "EG", "ES", "FI", "FR", "GB", "GE", "GH", "GR", "GT", "GY", "HK", "HR", "HU", "ID", "IE", "IL", "IS", "IT", "JO", "JP", "KR", "KW", "KZ", "LB", "LI", "LT", "LU", "LV", "MA", "MC", "MD", "ME", "MK", "MN", "MT", "MX", "MY", "NG", "NL", "NO", "NZ", "OM", "PE", "PH", "PK", "PL", "PR", "PT", "QA", "RO", "RS", "RU", "SA", "SE", "SG", "SI", "SK", "SM", "TH", "TR", "TT", "TW", "UA", "US", "UY", "VA", "VN", "ZA", "ZM"))),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             true,
             List.of()));
-        m.put("snkrdunk-used-listing", new Operation(
-            "snkrdunk-used-listing",
+        m.put("shein-deals-tabs", new Operation(
+            "shein-deals-tabs",
             "GET",
-            "/snkrdunk/used-listing",
+            "/shein/deals/tabs",
             List.of(),
-            List.of(
-            new QueryParam("listing_id", false, "string", List.of()),
-            new QueryParam("url", false, "string", List.of())),
+            List.of(),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("sofascore-categories", new Operation(
-            "sofascore-categories",
+        m.put("shein-home-channels", new Operation(
+            "shein-home-channels",
             "GET",
-            "/sofascore/categories",
+            "/shein/home/channels",
             List.of(),
-            List.of(
-            new QueryParam("sport", true, "string", List.of("american-football", "aussie-rules", "badminton", "bandy", "baseball", "basketball", "beach-volley", "cricket", "darts", "esports", "floorball", "football", "futsal", "handball", "ice-hockey", "mma", "minifootball", "padel", "rugby", "snooker", "table-tennis", "tennis", "volleyball", "waterpolo"))),
+            List.of(),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("sofascore-category-tournaments", new Operation(
-            "sofascore-category-tournaments",
-            "GET",
-            "/sofascore/category-tournaments",
+        m.put("shein-products-aggregation-filters", new Operation(
+            "shein-products-aggregation-filters",
+            "POST",
+            "/shein/products/aggregation-filters",
             List.of(),
             List.of(
-            new QueryParam("id", true, "string", List.of())),
+            new QueryParam("keyword", true, "string", List.of()),
+            new QueryParam("cat_id", false, "string", List.of()),
+            new QueryParam("country", false, "string", List.of("AD", "AE", "AL", "AM", "AO", "AR", "AT", "AU", "BA", "BE", "BG", "BH", "BR", "BY", "CA", "CH", "CL", "CO", "CR", "CY", "CZ", "DE", "DK", "DO", "DZ", "EC", "EE", "EG", "ES", "FI", "FR", "GB", "GE", "GH", "GR", "GT", "GY", "HK", "HR", "HU", "ID", "IE", "IL", "IS", "IT", "JO", "JP", "KR", "KW", "KZ", "LB", "LI", "LT", "LU", "LV", "MA", "MC", "MD", "ME", "MK", "MN", "MT", "MX", "MY", "NG", "NL", "NO", "NZ", "OM", "PE", "PH", "PK", "PL", "PR", "PT", "QA", "RO", "RS", "RU", "SA", "SE", "SG", "SI", "SK", "SM", "TH", "TR", "TT", "TW", "UA", "US", "UY", "VA", "VN", "ZA", "ZM"))),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("sofascore-daily-categories", new Operation(
-            "sofascore-daily-categories",
+        m.put("shein-products-detail", new Operation(
+            "shein-products-detail",
             "GET",
-            "/sofascore/daily-categories",
+            "/shein/products/detail",
             List.of(),
             List.of(
-            new QueryParam("sport", true, "string", List.of()),
-            new QueryParam("date", true, "string", List.of()),
-            new QueryParam("timezone_offset", false, "integer", List.of())),
+            new QueryParam("goods_id", true, "string", List.of()),
+            new QueryParam("goods_sn", false, "string", List.of()),
+            new QueryParam("country", false, "string", List.of("AD", "AE", "AL", "AM", "AO", "AR", "AT", "AU", "BA", "BE", "BG", "BH", "BR", "BY", "CA", "CH", "CL", "CO", "CR", "CY", "CZ", "DE", "DK", "DO", "DZ", "EC", "EE", "EG", "ES", "FI", "FR", "GB", "GE", "GH", "GR", "GT", "GY", "HK", "HR", "HU", "ID", "IE", "IL", "IS", "IT", "JO", "JP", "KR", "KW", "KZ", "LB", "LI", "LT", "LU", "LV", "MA", "MC", "MD", "ME", "MK", "MN", "MT", "MX", "MY", "NG", "NL", "NO", "NZ", "OM", "PE", "PH", "PK", "PL", "PR", "PT", "QA", "RO", "RS", "RU", "SA", "SE", "SG", "SI", "SK", "SM", "TH", "TR", "TT", "TW", "UA", "US", "UY", "VA", "VN", "ZA", "ZM"))),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("sofascore-default-tournaments", new Operation(
-            "sofascore-default-tournaments",
-            "GET",
-            "/sofascore/default-tournaments",
+        m.put("shein-products-search", new Operation(
+            "shein-products-search",
+            "POST",
+            "/shein/products/search",
             List.of(),
             List.of(
-            new QueryParam("country", true, "string", List.of()),
-            new QueryParam("sport", true, "string", List.of())),
+            new QueryParam("keyword", true, "string", List.of()),
+            new QueryParam("page", false, "integer", List.of()),
+            new QueryParam("page_size", false, "integer", List.of()),
+            new QueryParam("sort", false, "string", List.of()),
+            new QueryParam("country", false, "string", List.of("AD", "AE", "AL", "AM", "AO", "AR", "AT", "AU", "BA", "BE", "BG", "BH", "BR", "BY", "CA", "CH", "CL", "CO", "CR", "CY", "CZ", "DE", "DK", "DO", "DZ", "EC", "EE", "EG", "ES", "FI", "FR", "GB", "GE", "GH", "GR", "GT", "GY", "HK", "HR", "HU", "ID", "IE", "IL", "IS", "IT", "JO", "JP", "KR", "KW", "KZ", "LB", "LI", "LT", "LU", "LV", "MA", "MC", "MD", "ME", "MK", "MN", "MT", "MX", "MY", "NG", "NL", "NO", "NZ", "OM", "PE", "PH", "PK", "PL", "PR", "PT", "QA", "RO", "RS", "RU", "SA", "SE", "SG", "SI", "SK", "SM", "TH", "TR", "TT", "TW", "UA", "US", "UY", "VA", "VN", "ZA", "ZM"))),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
+            List.of()));
+        m.put("shein-search-autocomplete", new Operation(
+            "shein-search-autocomplete",
+            "POST",
+            "/shein/search/autocomplete",
+            List.of(),
+            List.of(
+            new QueryParam("word", true, "string", List.of()),
+            new QueryParam("country", false, "string", List.of("AD", "AE", "AL", "AM", "AO", "AR", "AT", "AU", "BA", "BE", "BG", "BH", "BR", "BY", "CA", "CH", "CL", "CO", "CR", "CY", "CZ", "DE", "DK", "DO", "DZ", "EC", "EE", "EG", "ES", "FI", "FR", "GB", "GE", "GH", "GR", "GT", "GY", "HK", "HR", "HU", "ID", "IE", "IL", "IS", "IT", "JO", "JP", "KR", "KW", "KZ", "LB", "LI", "LT", "LU", "LV", "MA", "MC", "MD", "ME", "MK", "MN", "MT", "MX", "MY", "NG", "NL", "NO", "NZ", "OM", "PE", "PH", "PK", "PL", "PR", "PT", "QA", "RO", "RS", "RU", "SA", "SE", "SG", "SI", "SK", "SM", "TH", "TR", "TT", "TW", "UA", "US", "UY", "VA", "VN", "ZA", "ZM"))),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("sofascore-draft", new Operation(
-            "sofascore-draft",
-            "GET",
-            "/sofascore/draft",
+        m.put("shein-search-keywords", new Operation(
+            "shein-search-keywords",
+            "POST",
+            "/shein/search/keywords",
             List.of(),
             List.of(
-            new QueryParam("league", true, "string", List.of("nba", "nfl")),
-            new QueryParam("season", true, "string", List.of())),
+            new QueryParam("scene", false, "string", List.of()),
+            new QueryParam("word_type", false, "string", List.of()),
+            new QueryParam("country", false, "string", List.of("AD", "AE", "AL", "AM", "AO", "AR", "AT", "AU", "BA", "BE", "BG", "BH", "BR", "BY", "CA", "CH", "CL", "CO", "CR", "CY", "CZ", "DE", "DK", "DO", "DZ", "EC", "EE", "EG", "ES", "FI", "FR", "GB", "GE", "GH", "GR", "GT", "GY", "HK", "HR", "HU", "ID", "IE", "IL", "IS", "IT", "JO", "JP", "KR", "KW", "KZ", "LB", "LI", "LT", "LU", "LV", "MA", "MC", "MD", "ME", "MK", "MN", "MT", "MX", "MY", "NG", "NL", "NO", "NZ", "OM", "PE", "PH", "PK", "PL", "PR", "PT", "QA", "RO", "RS", "RU", "SA", "SE", "SG", "SI", "SK", "SM", "TH", "TR", "TT", "TW", "UA", "US", "UY", "VA", "VN", "ZA", "ZM"))),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("sofascore-draft-picks", new Operation(
-            "sofascore-draft-picks",
+        m.put("shein-store", new Operation(
+            "shein-store",
             "GET",
-            "/sofascore/draft-picks",
+            "/shein/store",
             List.of(),
             List.of(
-            new QueryParam("league", true, "string", List.of("nba", "nfl")),
-            new QueryParam("year", true, "string", List.of()),
-            new QueryParam("round", true, "integer", List.of())),
+            new QueryParam("store_code", true, "string", List.of()),
+            new QueryParam("country", false, "string", List.of("AD", "AE", "AL", "AM", "AO", "AR", "AT", "AU", "BA", "BE", "BG", "BH", "BR", "BY", "CA", "CH", "CL", "CO", "CR", "CY", "CZ", "DE", "DK", "DO", "DZ", "EC", "EE", "EG", "ES", "FI", "FR", "GB", "GE", "GH", "GR", "GT", "GY", "HK", "HR", "HU", "ID", "IE", "IL", "IS", "IT", "JO", "JP", "KR", "KW", "KZ", "LB", "LI", "LT", "LU", "LV", "MA", "MC", "MD", "ME", "MK", "MN", "MT", "MX", "MY", "NG", "NL", "NO", "NZ", "OM", "PE", "PH", "PK", "PL", "PR", "PT", "QA", "RO", "RS", "RU", "SA", "SE", "SG", "SI", "SK", "SM", "TH", "TR", "TT", "TW", "UA", "US", "UY", "VA", "VN", "ZA", "ZM"))),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("sofascore-esports-game", new Operation(
-            "sofascore-esports-game",
+        m.put("shein-store-products", new Operation(
+            "shein-store-products",
             "GET",
-            "/sofascore/esports-game",
+            "/shein/store/products",
             List.of(),
             List.of(
-            new QueryParam("id", true, "string", List.of()),
-            new QueryParam("part", true, "string", List.of("statistics", "lineups", "bans", "rounds"))),
+            new QueryParam("store_code", true, "string", List.of()),
+            new QueryParam("category_id", true, "string", List.of()),
+            new QueryParam("page", false, "integer", List.of()),
+            new QueryParam("page_size", false, "integer", List.of()),
+            new QueryParam("country", false, "string", List.of("AD", "AE", "AL", "AM", "AO", "AR", "AT", "AU", "BA", "BE", "BG", "BH", "BR", "BY", "CA", "CH", "CL", "CO", "CR", "CY", "CZ", "DE", "DK", "DO", "DZ", "EC", "EE", "EG", "ES", "FI", "FR", "GB", "GE", "GH", "GR", "GT", "GY", "HK", "HR", "HU", "ID", "IE", "IL", "IS", "IT", "JO", "JP", "KR", "KW", "KZ", "LB", "LI", "LT", "LU", "LV", "MA", "MC", "MD", "ME", "MK", "MN", "MT", "MX", "MY", "NG", "NL", "NO", "NZ", "OM", "PE", "PH", "PK", "PL", "PR", "PT", "QA", "RO", "RS", "RU", "SA", "SE", "SG", "SI", "SK", "SM", "TH", "TR", "TT", "TW", "UA", "US", "UY", "VA", "VN", "ZA", "ZM"))),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
+            List.of()));
+        m.put("shein-trending-categories", new Operation(
+            "shein-trending-categories",
+            "GET",
+            "/shein/trending/categories",
+            List.of(),
+            List.of(),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("sofascore-event", new Operation(
-            "sofascore-event",
+        m.put("shein-trending-filters", new Operation(
+            "shein-trending-filters",
             "GET",
-            "/sofascore/event",
+            "/shein/trending/filters",
             List.of(),
-            List.of(
-            new QueryParam("id", true, "string", List.of())),
+            List.of(),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("sofascore-event-at-bat-pitches", new Operation(
-            "sofascore-event-at-bat-pitches",
+        m.put("shop-app-analysis", new Operation(
+            "shop-app-analysis",
             "GET",
-            "/sofascore/event-at-bat-pitches",
+            "/shop-app/analysis",
             List.of(),
             List.of(
-            new QueryParam("id", true, "string", List.of()),
-            new QueryParam("at_bat_id", true, "string", List.of())),
+            new QueryParam("query", true, "string", List.of()),
+            new QueryParam("limit", false, "integer", List.of()),
+            new QueryParam("in_stock", false, "boolean", List.of()),
+            new QueryParam("on_sale", false, "boolean", List.of()),
+            new QueryParam("deep_search", false, "boolean", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("sofascore-event-at-bats", new Operation(
-            "sofascore-event-at-bats",
+        m.put("shop-app-categories", new Operation(
+            "shop-app-categories",
             "GET",
-            "/sofascore/event-at-bats",
+            "/shop-app/categories",
             List.of(),
-            List.of(
-            new QueryParam("id", true, "string", List.of())),
+            List.of(),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("sofascore-event-average-positions", new Operation(
-            "sofascore-event-average-positions",
+        m.put("shop-app-product", new Operation(
+            "shop-app-product",
             "GET",
-            "/sofascore/event-average-positions",
-            List.of(),
+            "/shop-app/products/{id}",
+            List.of("id"),
             List.of(
-            new QueryParam("id", true, "string", List.of())),
+            new QueryParam("variant_id", false, "string", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("sofascore-event-baseball-top-performers", new Operation(
-            "sofascore-event-baseball-top-performers",
+        m.put("shop-app-product-related", new Operation(
+            "shop-app-product-related",
             "GET",
-            "/sofascore/event-baseball-top-performers",
-            List.of(),
+            "/shop-app/products/{id}/related",
+            List.of("id"),
             List.of(
-            new QueryParam("id", true, "string", List.of())),
+            new QueryParam("limit", false, "integer", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("sofascore-event-best-players", new Operation(
-            "sofascore-event-best-players",
+        m.put("shop-app-product-reviews", new Operation(
+            "shop-app-product-reviews",
             "GET",
-            "/sofascore/event-best-players",
-            List.of(),
+            "/shop-app/products/{id}/reviews",
+            List.of("id"),
             List.of(
-            new QueryParam("id", true, "string", List.of())),
+            new QueryParam("limit", false, "integer", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("sofascore-event-comments", new Operation(
-            "sofascore-event-comments",
+        m.put("shop-app-product-shop", new Operation(
+            "shop-app-product-shop",
             "GET",
-            "/sofascore/event-comments",
+            "/shop-app/products/{id}/shop",
+            List.of("id"),
             List.of(),
-            List.of(
-            new QueryParam("id", true, "string", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("sofascore-event-esports-games", new Operation(
-            "sofascore-event-esports-games",
+        m.put("shop-app-product-variant", new Operation(
+            "shop-app-product-variant",
             "GET",
-            "/sofascore/event-esports-games",
-            List.of(),
+            "/shop-app/products/{id}/variant",
+            List.of("id"),
             List.of(
-            new QueryParam("id", true, "string", List.of())),
+            new QueryParam("selected_options", false, "string", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("sofascore-event-graph", new Operation(
-            "sofascore-event-graph",
+        m.put("shop-app-product-variants", new Operation(
+            "shop-app-product-variants",
             "GET",
-            "/sofascore/event-graph",
-            List.of(),
+            "/shop-app/products/{id}/variants",
+            List.of("id"),
             List.of(
-            new QueryParam("id", true, "string", List.of())),
+            new QueryParam("selected_options", false, "string", List.of()),
+            new QueryParam("limit", false, "integer", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("sofascore-event-h2h", new Operation(
-            "sofascore-event-h2h",
+        m.put("shop-app-search", new Operation(
+            "shop-app-search",
             "GET",
-            "/sofascore/event-h2h",
+            "/shop-app/search",
             List.of(),
             List.of(
-            new QueryParam("id", true, "string", List.of())),
+            new QueryParam("query", true, "string", List.of()),
+            new QueryParam("limit", false, "integer", List.of()),
+            new QueryParam("in_stock", false, "boolean", List.of()),
+            new QueryParam("on_sale", false, "boolean", List.of()),
+            new QueryParam("deep_search", false, "boolean", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("sofascore-event-highlights", new Operation(
-            "sofascore-event-highlights",
+        m.put("shop-app-shop", new Operation(
+            "shop-app-shop",
             "GET",
-            "/sofascore/event-highlights",
+            "/shop-app/shops/{handle}",
+            List.of("handle"),
             List.of(),
-            List.of(
-            new QueryParam("id", true, "string", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("sofascore-event-incidents", new Operation(
-            "sofascore-event-incidents",
+        m.put("shop-app-collection-products", new Operation(
+            "shop-app-collection-products",
             "GET",
-            "/sofascore/event-incidents",
-            List.of(),
+            "/shop-app/shops/{handle}/collections/{collection_id}/products",
+            List.of("handle", "collection_id"),
             List.of(
-            new QueryParam("id", true, "string", List.of())),
+            new QueryParam("limit", false, "integer", List.of()),
+            new QueryParam("sort_by", false, "string", List.of("MOST_SALES", "PRICE_LOW_TO_HIGH", "PRICE_HIGH_TO_LOW", "RELEVANCE")),
+            new QueryParam("in_stock", false, "boolean", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("sofascore-event-innings", new Operation(
-            "sofascore-event-innings",
+        m.put("shop-app-shop-locations", new Operation(
+            "shop-app-shop-locations",
             "GET",
-            "/sofascore/event-innings",
-            List.of(),
+            "/shop-app/shops/{handle}/locations",
+            List.of("handle"),
             List.of(
-            new QueryParam("id", true, "string", List.of())),
+            new QueryParam("limit", false, "integer", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("sofascore-event-lineups", new Operation(
-            "sofascore-event-lineups",
+        m.put("shop-app-shop-products", new Operation(
+            "shop-app-shop-products",
             "GET",
-            "/sofascore/event-lineups",
-            List.of(),
+            "/shop-app/shops/{handle}/products",
+            List.of("handle"),
             List.of(
-            new QueryParam("id", true, "string", List.of())),
+            new QueryParam("limit", false, "integer", List.of()),
+            new QueryParam("sort_by", false, "string", List.of("MOST_SALES", "PRICE_LOW_TO_HIGH", "PRICE_HIGH_TO_LOW", "RELEVANCE")),
+            new QueryParam("in_stock", false, "boolean", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("sofascore-event-managers", new Operation(
-            "sofascore-event-managers",
+        m.put("shop-app-shop-reviews", new Operation(
+            "shop-app-shop-reviews",
             "GET",
-            "/sofascore/event-managers",
-            List.of(),
+            "/shop-app/shops/{handle}/reviews",
+            List.of("handle"),
             List.of(
-            new QueryParam("id", true, "string", List.of())),
+            new QueryParam("limit", false, "integer", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("sofascore-event-odds", new Operation(
-            "sofascore-event-odds",
+        m.put("shop-app-shop-typeahead", new Operation(
+            "shop-app-shop-typeahead",
             "GET",
-            "/sofascore/event-odds",
-            List.of(),
+            "/shop-app/shops/{handle}/typeahead",
+            List.of("handle"),
             List.of(
-            new QueryParam("id", true, "string", List.of())),
+            new QueryParam("query", true, "string", List.of()),
+            new QueryParam("limit", false, "integer", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("sofascore-event-player-actions", new Operation(
-            "sofascore-event-player-actions",
+        m.put("shop-app-suggestions", new Operation(
+            "shop-app-suggestions",
             "GET",
-            "/sofascore/event-player-actions",
+            "/shop-app/suggestions",
             List.of(),
             List.of(
-            new QueryParam("id", true, "string", List.of()),
-            new QueryParam("player_id", true, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("sofascore-event-player-heatmap", new Operation(
-            "sofascore-event-player-heatmap",
-            "GET",
-            "/sofascore/event-player-heatmap",
-            List.of(),
-            List.of(
-            new QueryParam("id", true, "string", List.of()),
-            new QueryParam("player_id", true, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("sofascore-event-player-statistics", new Operation(
-            "sofascore-event-player-statistics",
-            "GET",
-            "/sofascore/event-player-statistics",
-            List.of(),
-            List.of(
-            new QueryParam("id", true, "string", List.of()),
-            new QueryParam("player_id", true, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("sofascore-event-point-by-point", new Operation(
-            "sofascore-event-point-by-point",
-            "GET",
-            "/sofascore/event-point-by-point",
-            List.of(),
-            List.of(
-            new QueryParam("id", true, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("sofascore-event-pregame-form", new Operation(
-            "sofascore-event-pregame-form",
-            "GET",
-            "/sofascore/event-pregame-form",
-            List.of(),
-            List.of(
-            new QueryParam("id", true, "string", List.of())),
+            new QueryParam("query", true, "string", List.of()),
+            new QueryParam("limit", false, "integer", List.of())),
             List.of(),
             null,
             false,

@@ -9,6 +9,825 @@ final class OperationChunk16 {
     private OperationChunk16() {}
 
     static void populate(Map<String, Operation> m) {
+        m.put("craigslist-suggest", new Operation(
+            "craigslist-suggest",
+            "GET",
+            "/craigslist/suggest",
+            List.of(),
+            List.of(
+            new QueryParam("type", true, "string", List.of("search", "makemodel", "location")),
+            new QueryParam("q", true, "string", List.of()),
+            new QueryParam("area", false, "string", List.of()),
+            new QueryParam("category", false, "string", List.of()),
+            new QueryParam("lat", false, "number", List.of()),
+            new QueryParam("lon", false, "number", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("cricbuzz-archives", new Operation(
+            "cricbuzz-archives",
+            "GET",
+            "/cricbuzz/archives",
+            List.of(),
+            List.of(
+            new QueryParam("year", false, "integer", List.of()),
+            new QueryParam("category", false, "string", List.of("international", "league", "domestic", "women")),
+            new QueryParam("q", false, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("cricbuzz-auction-info", new Operation(
+            "cricbuzz-auction-info",
+            "GET",
+            "/cricbuzz/auction/info",
+            List.of(),
+            List.of(
+            new QueryParam("tournament", false, "string", List.of()),
+            new QueryParam("year", false, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("cricbuzz-auction-live", new Operation(
+            "cricbuzz-auction-live",
+            "GET",
+            "/cricbuzz/auction/live",
+            List.of(),
+            List.of(
+            new QueryParam("tournament", true, "string", List.of()),
+            new QueryParam("year", true, "string", List.of()),
+            new QueryParam("currency", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("cricbuzz-auction-live-blog", new Operation(
+            "cricbuzz-auction-live-blog",
+            "GET",
+            "/cricbuzz/auction/live-blog",
+            List.of(),
+            List.of(
+            new QueryParam("tournament", true, "string", List.of()),
+            new QueryParam("year", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("cricbuzz-auction-news", new Operation(
+            "cricbuzz-auction-news",
+            "GET",
+            "/cricbuzz/auction/news",
+            List.of(),
+            List.of(
+            new QueryParam("tournament", true, "string", List.of()),
+            new QueryParam("year", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("cricbuzz-auction-options", new Operation(
+            "cricbuzz-auction-options",
+            "GET",
+            "/cricbuzz/auction/options",
+            List.of(),
+            List.of(
+            new QueryParam("tournament", false, "string", List.of()),
+            new QueryParam("year", false, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("cricbuzz-auction-player-detail", new Operation(
+            "cricbuzz-auction-player-detail",
+            "GET",
+            "/cricbuzz/auction/player",
+            List.of(),
+            List.of(
+            new QueryParam("tournament", true, "string", List.of()),
+            new QueryParam("year", true, "string", List.of()),
+            new QueryParam("currency", true, "string", List.of()),
+            new QueryParam("player_id", true, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("cricbuzz-auction-player-search", new Operation(
+            "cricbuzz-auction-player-search",
+            "GET",
+            "/cricbuzz/auction/player-search",
+            List.of(),
+            List.of(
+            new QueryParam("tournament", true, "string", List.of()),
+            new QueryParam("year", true, "string", List.of()),
+            new QueryParam("q", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("cricbuzz-auction-results", new Operation(
+            "cricbuzz-auction-results",
+            "GET",
+            "/cricbuzz/auction/results",
+            List.of(),
+            List.of(
+            new QueryParam("tournament", true, "string", List.of()),
+            new QueryParam("year", true, "string", List.of()),
+            new QueryParam("currency", true, "string", List.of()),
+            new QueryParam("page", false, "integer", List.of()),
+            new QueryParam("country_ids", false, "string", List.of()),
+            new QueryParam("statuses", false, "string", List.of()),
+            new QueryParam("team_id", false, "string", List.of()),
+            new QueryParam("role", false, "string", List.of()),
+            new QueryParam("cap", false, "string", List.of()),
+            new QueryParam("sort", false, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
+            List.of()));
+        m.put("cricbuzz-auction-seasons", new Operation(
+            "cricbuzz-auction-seasons",
+            "GET",
+            "/cricbuzz/auction/seasons",
+            List.of(),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("cricbuzz-auction-team-detail", new Operation(
+            "cricbuzz-auction-team-detail",
+            "GET",
+            "/cricbuzz/auction/team",
+            List.of(),
+            List.of(
+            new QueryParam("tournament", true, "string", List.of()),
+            new QueryParam("year", true, "string", List.of()),
+            new QueryParam("currency", true, "string", List.of()),
+            new QueryParam("team_id", true, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("cricbuzz-auction-team-bids", new Operation(
+            "cricbuzz-auction-team-bids",
+            "GET",
+            "/cricbuzz/auction/team-bids",
+            List.of(),
+            List.of(
+            new QueryParam("tournament", true, "string", List.of()),
+            new QueryParam("year", true, "string", List.of()),
+            new QueryParam("currency", true, "string", List.of()),
+            new QueryParam("team_id", true, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("cricbuzz-auction-teams", new Operation(
+            "cricbuzz-auction-teams",
+            "GET",
+            "/cricbuzz/auction/teams",
+            List.of(),
+            List.of(
+            new QueryParam("tournament", true, "string", List.of()),
+            new QueryParam("year", true, "string", List.of()),
+            new QueryParam("currency", true, "string", List.of()),
+            new QueryParam("sort", false, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("cricbuzz-auction-teams-options", new Operation(
+            "cricbuzz-auction-teams-options",
+            "GET",
+            "/cricbuzz/auction/teams/options",
+            List.of(),
+            List.of(
+            new QueryParam("tournament", false, "string", List.of()),
+            new QueryParam("year", false, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("cricbuzz-auction-upcoming", new Operation(
+            "cricbuzz-auction-upcoming",
+            "GET",
+            "/cricbuzz/auction/upcoming",
+            List.of(),
+            List.of(
+            new QueryParam("tournament", true, "string", List.of()),
+            new QueryParam("year", true, "string", List.of()),
+            new QueryParam("currency", true, "string", List.of()),
+            new QueryParam("page", false, "integer", List.of()),
+            new QueryParam("country_ids", false, "string", List.of()),
+            new QueryParam("role", false, "string", List.of()),
+            new QueryParam("cap", false, "string", List.of()),
+            new QueryParam("sort", false, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
+            List.of()));
+        m.put("cricbuzz-auction-upcoming-options", new Operation(
+            "cricbuzz-auction-upcoming-options",
+            "GET",
+            "/cricbuzz/auction/upcoming/options",
+            List.of(),
+            List.of(
+            new QueryParam("tournament", false, "string", List.of()),
+            new QueryParam("year", false, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("cricbuzz-auction-videos", new Operation(
+            "cricbuzz-auction-videos",
+            "GET",
+            "/cricbuzz/auction/videos",
+            List.of(),
+            List.of(
+            new QueryParam("tournament", true, "string", List.of()),
+            new QueryParam("year", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("cricbuzz-balls-map", new Operation(
+            "cricbuzz-balls-map",
+            "GET",
+            "/cricbuzz/balls-map",
+            List.of(),
+            List.of(
+            new QueryParam("match_url", true, "string", List.of()),
+            new QueryParam("innings_id", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("cricbuzz-commentary", new Operation(
+            "cricbuzz-commentary",
+            "GET",
+            "/cricbuzz/commentary",
+            List.of(),
+            List.of(
+            new QueryParam("match_url", true, "string", List.of()),
+            new QueryParam("innings_id", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("cricbuzz-match-facts", new Operation(
+            "cricbuzz-match-facts",
+            "GET",
+            "/cricbuzz/match-facts",
+            List.of(),
+            List.of(
+            new QueryParam("match_url", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("cricbuzz-match-graphs", new Operation(
+            "cricbuzz-match-graphs",
+            "GET",
+            "/cricbuzz/match-graphs",
+            List.of(),
+            List.of(
+            new QueryParam("match_url", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("cricbuzz-match-overs", new Operation(
+            "cricbuzz-match-overs",
+            "GET",
+            "/cricbuzz/match-overs",
+            List.of(),
+            List.of(
+            new QueryParam("match_url", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("cricbuzz-matches", new Operation(
+            "cricbuzz-matches",
+            "GET",
+            "/cricbuzz/matches",
+            List.of(),
+            List.of(
+            new QueryParam("status", false, "string", List.of("live", "recent", "upcoming")),
+            new QueryParam("category", false, "string", List.of("all", "international", "league", "domestic", "women"))),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("cricbuzz-navigation", new Operation(
+            "cricbuzz-navigation",
+            "GET",
+            "/cricbuzz/navigation",
+            List.of(),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("cricbuzz-news-story", new Operation(
+            "cricbuzz-news-story",
+            "GET",
+            "/cricbuzz/news/story",
+            List.of(),
+            List.of(
+            new QueryParam("url", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("cricbuzz-news-topics", new Operation(
+            "cricbuzz-news-topics",
+            "GET",
+            "/cricbuzz/news/topics",
+            List.of(),
+            List.of(
+            new QueryParam("q", false, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("cricbuzz-photos", new Operation(
+            "cricbuzz-photos",
+            "GET",
+            "/cricbuzz/photos",
+            List.of(),
+            List.of(
+            new QueryParam("published_before", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("cricbuzz-player", new Operation(
+            "cricbuzz-player",
+            "GET",
+            "/cricbuzz/player",
+            List.of(),
+            List.of(
+            new QueryParam("player_url", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("cricbuzz-rankings", new Operation(
+            "cricbuzz-rankings",
+            "GET",
+            "/cricbuzz/rankings",
+            List.of(),
+            List.of(
+            new QueryParam("gender", false, "string", List.of("men", "women")),
+            new QueryParam("type", false, "string", List.of("batting", "bowling", "all-rounder", "teams")),
+            new QueryParam("format", false, "string", List.of("test", "odi", "t20"))),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("cricbuzz-records", new Operation(
+            "cricbuzz-records",
+            "GET",
+            "/cricbuzz/records",
+            List.of(),
+            List.of(
+            new QueryParam("stat", false, "string", List.of("mostRuns", "highestScore", "highestAvg", "highestSr", "mostHundreds", "mostFifties", "mostFours", "mostSixes", "mostNineties", "mostWickets", "lowestAvg", "bestBowlingInnings", "mostFiveWickets", "lowestEcon", "lowestSr")),
+            new QueryParam("format", false, "string", List.of("test", "odi", "t20")),
+            new QueryParam("year", false, "string", List.of()),
+            new QueryParam("team", false, "string", List.of()),
+            new QueryParam("opponent", false, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("cricbuzz-schedule", new Operation(
+            "cricbuzz-schedule",
+            "GET",
+            "/cricbuzz/schedule",
+            List.of(),
+            List.of(
+            new QueryParam("category", false, "string", List.of("all", "international", "league", "domestic", "women")),
+            new QueryParam("q", false, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("cricbuzz-scorecard", new Operation(
+            "cricbuzz-scorecard",
+            "GET",
+            "/cricbuzz/scorecard",
+            List.of(),
+            List.of(
+            new QueryParam("match_url", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("cricbuzz-series", new Operation(
+            "cricbuzz-series",
+            "GET",
+            "/cricbuzz/series",
+            List.of(),
+            List.of(
+            new QueryParam("category", false, "string", List.of("all", "international", "domestic", "league", "women")),
+            new QueryParam("live_stream", false, "boolean", List.of()),
+            new QueryParam("q", false, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("cricbuzz-series-squads", new Operation(
+            "cricbuzz-series-squads",
+            "GET",
+            "/cricbuzz/series/squads",
+            List.of(),
+            List.of(
+            new QueryParam("series_url", true, "string", List.of()),
+            new QueryParam("squad_id", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("cricbuzz-series-stats", new Operation(
+            "cricbuzz-series-stats",
+            "GET",
+            "/cricbuzz/series/stats",
+            List.of(),
+            List.of(
+            new QueryParam("series_url", true, "string", List.of()),
+            new QueryParam("stat", false, "string", List.of("mostRuns", "highestScore", "highestAvg", "highestSr", "mostHundreds", "mostFifties", "mostFours", "mostSixes", "mostNineties", "mostWickets", "lowestAvg", "bestBowlingInnings", "mostFiveWickets", "lowestEcon", "lowestSr")),
+            new QueryParam("format", false, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("cricbuzz-team-players", new Operation(
+            "cricbuzz-team-players",
+            "GET",
+            "/cricbuzz/team/players",
+            List.of(),
+            List.of(
+            new QueryParam("category", true, "string", List.of("international", "domestic", "league", "women")),
+            new QueryParam("team_id", true, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("cricbuzz-team-stats", new Operation(
+            "cricbuzz-team-stats",
+            "GET",
+            "/cricbuzz/team/stats",
+            List.of(),
+            List.of(
+            new QueryParam("category", true, "string", List.of("international", "domestic", "league", "women")),
+            new QueryParam("team_id", true, "integer", List.of()),
+            new QueryParam("stat", true, "string", List.of()),
+            new QueryParam("format_id", true, "string", List.of()),
+            new QueryParam("year", true, "string", List.of()),
+            new QueryParam("opponent_id", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("cricbuzz-team-stats-options", new Operation(
+            "cricbuzz-team-stats-options",
+            "GET",
+            "/cricbuzz/team/stats/options",
+            List.of(),
+            List.of(
+            new QueryParam("category", true, "string", List.of("international", "domestic", "league", "women")),
+            new QueryParam("team_id", true, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("cricbuzz-teams", new Operation(
+            "cricbuzz-teams",
+            "GET",
+            "/cricbuzz/teams",
+            List.of(),
+            List.of(
+            new QueryParam("category", false, "string", List.of("international", "domestic", "league", "women")),
+            new QueryParam("q", false, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("cricbuzz-video-categories", new Operation(
+            "cricbuzz-video-categories",
+            "GET",
+            "/cricbuzz/videos/categories",
+            List.of(),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("cricbuzz-video-playlists", new Operation(
+            "cricbuzz-video-playlists",
+            "GET",
+            "/cricbuzz/videos/playlists",
+            List.of(),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("cricbuzz-wtc", new Operation(
+            "cricbuzz-wtc",
+            "GET",
+            "/cricbuzz/wtc",
+            List.of(),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("cricinfo-ball-by-ball", new Operation(
+            "cricinfo-ball-by-ball",
+            "GET",
+            "/cricinfo/ball-by-ball",
+            List.of(),
+            List.of(
+            new QueryParam("url", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("cricinfo-calendar", new Operation(
+            "cricinfo-calendar",
+            "GET",
+            "/cricinfo/calendar",
+            List.of(),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("cricinfo-commentary", new Operation(
+            "cricinfo-commentary",
+            "GET",
+            "/cricinfo/commentary",
+            List.of(),
+            List.of(
+            new QueryParam("url", true, "string", List.of()),
+            new QueryParam("limit", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("cricinfo-grounds", new Operation(
+            "cricinfo-grounds",
+            "GET",
+            "/cricinfo/grounds",
+            List.of(),
+            List.of(
+            new QueryParam("limit", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("cricinfo-live-matches", new Operation(
+            "cricinfo-live-matches",
+            "GET",
+            "/cricinfo/live",
+            List.of(),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("cricinfo-match", new Operation(
+            "cricinfo-match",
+            "GET",
+            "/cricinfo/match",
+            List.of(),
+            List.of(
+            new QueryParam("url", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("cricinfo-match-impact-player", new Operation(
+            "cricinfo-match-impact-player",
+            "GET",
+            "/cricinfo/match-impact-player",
+            List.of(),
+            List.of(
+            new QueryParam("url", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("cricinfo-match-statistics", new Operation(
+            "cricinfo-match-statistics",
+            "GET",
+            "/cricinfo/match-statistics",
+            List.of(),
+            List.of(
+            new QueryParam("url", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("cricinfo-news", new Operation(
+            "cricinfo-news",
+            "GET",
+            "/cricinfo/news",
+            List.of(),
+            List.of(
+            new QueryParam("limit", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("cricinfo-photos", new Operation(
+            "cricinfo-photos",
+            "GET",
+            "/cricinfo/photos",
+            List.of(),
+            List.of(
+            new QueryParam("limit", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("cricinfo-rankings", new Operation(
+            "cricinfo-rankings",
+            "GET",
+            "/cricinfo/rankings",
+            List.of(),
+            List.of(
+            new QueryParam("url", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("cricinfo-records", new Operation(
+            "cricinfo-records",
+            "GET",
+            "/cricinfo/records",
+            List.of(),
+            List.of(
+            new QueryParam("record", true, "string", List.of()),
+            new QueryParam("class", true, "integer", List.of("1", "2", "3", "4", "5", "6", "8", "9", "10", "11", "12", "20", "21", "22", "23")),
+            new QueryParam("id", true, "string", List.of()),
+            new QueryParam("type", true, "string", List.of()),
+            new QueryParam("current", false, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("cricinfo-records-index", new Operation(
+            "cricinfo-records-index",
+            "GET",
+            "/cricinfo/records/index",
+            List.of(),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("cricinfo-rss", new Operation(
+            "cricinfo-rss",
+            "GET",
+            "/cricinfo/rss",
+            List.of(),
+            List.of(
+            new QueryParam("url", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("cricinfo-scores", new Operation(
+            "cricinfo-scores",
+            "GET",
+            "/cricinfo/scores",
+            List.of(),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
         m.put("cricinfo-series", new Operation(
             "cricinfo-series",
             "GET",
@@ -26,849 +845,6 @@ final class OperationChunk16 {
             "cricinfo-squads",
             "GET",
             "/cricinfo/squads",
-            List.of(),
-            List.of(
-            new QueryParam("url", true, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("cricinfo-stats", new Operation(
-            "cricinfo-stats",
-            "GET",
-            "/cricinfo/stats",
-            List.of(),
-            List.of(
-            new QueryParam("class", true, "integer", List.of("1", "2", "3", "4", "5", "6", "8", "9", "10", "11", "12", "20", "21", "22", "23")),
-            new QueryParam("type", true, "string", List.of("batting", "bowling", "fielding", "allround", "fow", "team", "official", "aggregate")),
-            new QueryParam("player", false, "string", List.of()),
-            new QueryParam("team", false, "string", List.of()),
-            new QueryParam("opposition", false, "string", List.of()),
-            new QueryParam("host", false, "string", List.of()),
-            new QueryParam("ground", false, "string", List.of()),
-            new QueryParam("season", false, "string", List.of()),
-            new QueryParam("span_min", false, "string", List.of()),
-            new QueryParam("span_max", false, "string", List.of()),
-            new QueryParam("view", false, "string", List.of("innings", "match", "series", "ground", "host", "opposition", "year", "season")),
-            new QueryParam("orderby", false, "string", List.of()),
-            new QueryParam("orderby_desc", false, "boolean", List.of()),
-            new QueryParam("limit", false, "integer", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("cricinfo-story", new Operation(
-            "cricinfo-story",
-            "GET",
-            "/cricinfo/story",
-            List.of(),
-            List.of(
-            new QueryParam("url", true, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("cricinfo-team", new Operation(
-            "cricinfo-team",
-            "GET",
-            "/cricinfo/team",
-            List.of(),
-            List.of(
-            new QueryParam("url", true, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("cricinfo-team-schedule", new Operation(
-            "cricinfo-team-schedule",
-            "GET",
-            "/cricinfo/team/schedule",
-            List.of(),
-            List.of(
-            new QueryParam("url", true, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("cricinfo-teams", new Operation(
-            "cricinfo-teams",
-            "GET",
-            "/cricinfo/teams",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("cricinfo-venue", new Operation(
-            "cricinfo-venue",
-            "GET",
-            "/cricinfo/venue",
-            List.of(),
-            List.of(
-            new QueryParam("url", true, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("cricinfo-venue-matches", new Operation(
-            "cricinfo-venue-matches",
-            "GET",
-            "/cricinfo/venue/matches",
-            List.of(),
-            List.of(
-            new QueryParam("url", true, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("cricinfo-videos", new Operation(
-            "cricinfo-videos",
-            "GET",
-            "/cricinfo/videos",
-            List.of(),
-            List.of(
-            new QueryParam("limit", false, "integer", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("crunchyroll-browse", new Operation(
-            "crunchyroll-browse",
-            "GET",
-            "/crunchyroll/browse",
-            List.of(),
-            List.of(
-            new QueryParam("sort_by", false, "string", List.of("popularity", "newly_added", "alphabetical")),
-            new QueryParam("type", false, "string", List.of("series", "movie_listing", "episode")),
-            new QueryParam("categories", false, "string", List.of()),
-            new QueryParam("seasonal_tag", false, "string", List.of()),
-            new QueryParam("is_subbed", false, "string", List.of("true", "false")),
-            new QueryParam("is_dubbed", false, "string", List.of("true", "false")),
-            new QueryParam("filtered_audio_locale", false, "string", List.of()),
-            new QueryParam("filtered_text_locale", false, "string", List.of()),
-            new QueryParam("q", false, "string", List.of()),
-            new QueryParam("n", false, "integer", List.of()),
-            new QueryParam("start", false, "integer", List.of()),
-            new QueryParam("locale", false, "string", List.of("en-US", "id-ID", "de-DE", "es-419", "es-ES", "fr-FR", "it-IT", "ko-KR", "pl-PL", "pt-BR", "pt-PT", "ru-RU", "ar-SA", "hi-IN", "th-TH", "zh-TW")),
-            new QueryParam("country", false, "string", List.of("US", "GB"))),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            true,
-            List.of("start")));
-        m.put("crunchyroll-browse-index", new Operation(
-            "crunchyroll-browse-index",
-            "GET",
-            "/crunchyroll/browse-index",
-            List.of(),
-            List.of(
-            new QueryParam("type", false, "string", List.of("series", "movie_listing", "episode")),
-            new QueryParam("categories", false, "string", List.of()),
-            new QueryParam("is_subbed", false, "string", List.of("true", "false")),
-            new QueryParam("is_dubbed", false, "string", List.of("true", "false")),
-            new QueryParam("locale", false, "string", List.of("en-US", "id-ID", "de-DE", "es-419", "es-ES", "fr-FR", "it-IT", "ko-KR", "pl-PL", "pt-BR", "pt-PT", "ru-RU", "ar-SA", "hi-IN", "th-TH", "zh-TW")),
-            new QueryParam("country", false, "string", List.of("US", "GB"))),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("crunchyroll-categories", new Operation(
-            "crunchyroll-categories",
-            "GET",
-            "/crunchyroll/categories",
-            List.of(),
-            List.of(
-            new QueryParam("locale", false, "string", List.of("en-US", "id-ID", "de-DE", "es-419", "es-ES", "fr-FR", "it-IT", "ko-KR", "pl-PL", "pt-BR", "pt-PT", "ru-RU", "ar-SA", "hi-IN", "th-TH", "zh-TW")),
-            new QueryParam("country", false, "string", List.of("US", "GB"))),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("crunchyroll-collection", new Operation(
-            "crunchyroll-collection",
-            "GET",
-            "/crunchyroll/collection",
-            List.of(),
-            List.of(
-            new QueryParam("collection_id", true, "string", List.of()),
-            new QueryParam("locale", false, "string", List.of("en-US", "id-ID", "de-DE", "es-419", "es-ES", "fr-FR", "it-IT", "ko-KR", "pl-PL", "pt-BR", "pt-PT", "ru-RU", "ar-SA", "hi-IN", "th-TH", "zh-TW")),
-            new QueryParam("country", false, "string", List.of("US", "GB"))),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("crunchyroll-episode", new Operation(
-            "crunchyroll-episode",
-            "GET",
-            "/crunchyroll/episode",
-            List.of(),
-            List.of(
-            new QueryParam("id", true, "string", List.of()),
-            new QueryParam("locale", false, "string", List.of("en-US", "id-ID", "de-DE", "es-419", "es-ES", "fr-FR", "it-IT", "ko-KR", "pl-PL", "pt-BR", "pt-PT", "ru-RU", "ar-SA", "hi-IN", "th-TH", "zh-TW")),
-            new QueryParam("country", false, "string", List.of("US", "GB"))),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("crunchyroll-episodes", new Operation(
-            "crunchyroll-episodes",
-            "GET",
-            "/crunchyroll/episodes",
-            List.of(),
-            List.of(
-            new QueryParam("season_id", true, "string", List.of()),
-            new QueryParam("filtered_audio_locale", false, "string", List.of()),
-            new QueryParam("filtered_text_locale", false, "string", List.of()),
-            new QueryParam("locale", false, "string", List.of("en-US", "id-ID", "de-DE", "es-419", "es-ES", "fr-FR", "it-IT", "ko-KR", "pl-PL", "pt-BR", "pt-PT", "ru-RU", "ar-SA", "hi-IN", "th-TH", "zh-TW")),
-            new QueryParam("country", false, "string", List.of("US", "GB"))),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("crunchyroll-home-feed", new Operation(
-            "crunchyroll-home-feed",
-            "GET",
-            "/crunchyroll/home-feed",
-            List.of(),
-            List.of(
-            new QueryParam("locale", false, "string", List.of("en-US", "id-ID", "de-DE", "es-419", "es-ES", "fr-FR", "it-IT", "ko-KR", "pl-PL", "pt-BR", "pt-PT", "ru-RU", "ar-SA", "hi-IN", "th-TH", "zh-TW")),
-            new QueryParam("country", false, "string", List.of("US", "GB"))),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("crunchyroll-languages", new Operation(
-            "crunchyroll-languages",
-            "GET",
-            "/crunchyroll/languages",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("crunchyroll-music-artist-concerts", new Operation(
-            "crunchyroll-music-artist-concerts",
-            "GET",
-            "/crunchyroll/music/artist-concerts",
-            List.of(),
-            List.of(
-            new QueryParam("id", true, "string", List.of()),
-            new QueryParam("locale", false, "string", List.of("en-US", "id-ID", "de-DE", "es-419", "es-ES", "fr-FR", "it-IT", "ko-KR", "pl-PL", "pt-BR", "pt-PT", "ru-RU", "ar-SA", "hi-IN", "th-TH", "zh-TW")),
-            new QueryParam("country", false, "string", List.of("US", "GB"))),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("crunchyroll-music-artist-videos", new Operation(
-            "crunchyroll-music-artist-videos",
-            "GET",
-            "/crunchyroll/music/artist-videos",
-            List.of(),
-            List.of(
-            new QueryParam("id", true, "string", List.of()),
-            new QueryParam("locale", false, "string", List.of("en-US", "id-ID", "de-DE", "es-419", "es-ES", "fr-FR", "it-IT", "ko-KR", "pl-PL", "pt-BR", "pt-PT", "ru-RU", "ar-SA", "hi-IN", "th-TH", "zh-TW")),
-            new QueryParam("country", false, "string", List.of("US", "GB"))),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("crunchyroll-music-artists", new Operation(
-            "crunchyroll-music-artists",
-            "GET",
-            "/crunchyroll/music/artists",
-            List.of(),
-            List.of(
-            new QueryParam("ids", true, "string", List.of()),
-            new QueryParam("locale", false, "string", List.of("en-US", "id-ID", "de-DE", "es-419", "es-ES", "fr-FR", "it-IT", "ko-KR", "pl-PL", "pt-BR", "pt-PT", "ru-RU", "ar-SA", "hi-IN", "th-TH", "zh-TW")),
-            new QueryParam("country", false, "string", List.of("US", "GB"))),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("crunchyroll-music-concerts", new Operation(
-            "crunchyroll-music-concerts",
-            "GET",
-            "/crunchyroll/music/concerts",
-            List.of(),
-            List.of(
-            new QueryParam("ids", true, "string", List.of()),
-            new QueryParam("locale", false, "string", List.of("en-US", "id-ID", "de-DE", "es-419", "es-ES", "fr-FR", "it-IT", "ko-KR", "pl-PL", "pt-BR", "pt-PT", "ru-RU", "ar-SA", "hi-IN", "th-TH", "zh-TW")),
-            new QueryParam("country", false, "string", List.of("US", "GB"))),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("crunchyroll-music-featured", new Operation(
-            "crunchyroll-music-featured",
-            "GET",
-            "/crunchyroll/music/featured",
-            List.of(),
-            List.of(
-            new QueryParam("series_id", true, "string", List.of()),
-            new QueryParam("locale", false, "string", List.of("en-US", "id-ID", "de-DE", "es-419", "es-ES", "fr-FR", "it-IT", "ko-KR", "pl-PL", "pt-BR", "pt-PT", "ru-RU", "ar-SA", "hi-IN", "th-TH", "zh-TW")),
-            new QueryParam("country", false, "string", List.of("US", "GB"))),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("crunchyroll-music-feed", new Operation(
-            "crunchyroll-music-feed",
-            "GET",
-            "/crunchyroll/music/feed",
-            List.of(),
-            List.of(
-            new QueryParam("locale", false, "string", List.of("en-US", "id-ID", "de-DE", "es-419", "es-ES", "fr-FR", "it-IT", "ko-KR", "pl-PL", "pt-BR", "pt-PT", "ru-RU", "ar-SA", "hi-IN", "th-TH", "zh-TW")),
-            new QueryParam("country", false, "string", List.of("US", "GB"))),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("crunchyroll-music-videos", new Operation(
-            "crunchyroll-music-videos",
-            "GET",
-            "/crunchyroll/music/videos",
-            List.of(),
-            List.of(
-            new QueryParam("ids", true, "string", List.of()),
-            new QueryParam("locale", false, "string", List.of("en-US", "id-ID", "de-DE", "es-419", "es-ES", "fr-FR", "it-IT", "ko-KR", "pl-PL", "pt-BR", "pt-PT", "ru-RU", "ar-SA", "hi-IN", "th-TH", "zh-TW")),
-            new QueryParam("country", false, "string", List.of("US", "GB"))),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("crunchyroll-news", new Operation(
-            "crunchyroll-news",
-            "GET",
-            "/crunchyroll/news",
-            List.of(),
-            List.of(
-            new QueryParam("top_n", false, "integer", List.of()),
-            new QueryParam("latest_n", false, "integer", List.of()),
-            new QueryParam("locale", false, "string", List.of("en-US", "id-ID", "de-DE", "es-419", "es-ES", "fr-FR", "it-IT", "ko-KR", "pl-PL", "pt-BR", "pt-PT", "ru-RU", "ar-SA", "hi-IN", "th-TH", "zh-TW"))),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("crunchyroll-objects", new Operation(
-            "crunchyroll-objects",
-            "GET",
-            "/crunchyroll/objects",
-            List.of(),
-            List.of(
-            new QueryParam("ids", true, "string", List.of()),
-            new QueryParam("preferred_audio_language", false, "string", List.of()),
-            new QueryParam("locale", false, "string", List.of("en-US", "id-ID", "de-DE", "es-419", "es-ES", "fr-FR", "it-IT", "ko-KR", "pl-PL", "pt-BR", "pt-PT", "ru-RU", "ar-SA", "hi-IN", "th-TH", "zh-TW")),
-            new QueryParam("country", false, "string", List.of("US", "GB"))),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("crunchyroll-previous-episode", new Operation(
-            "crunchyroll-previous-episode",
-            "GET",
-            "/crunchyroll/previous-episode",
-            List.of(),
-            List.of(
-            new QueryParam("id", true, "string", List.of()),
-            new QueryParam("preferred_audio_language", false, "string", List.of()),
-            new QueryParam("locale", false, "string", List.of("en-US", "id-ID", "de-DE", "es-419", "es-ES", "fr-FR", "it-IT", "ko-KR", "pl-PL", "pt-BR", "pt-PT", "ru-RU", "ar-SA", "hi-IN", "th-TH", "zh-TW")),
-            new QueryParam("country", false, "string", List.of("US", "GB"))),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("crunchyroll-rating", new Operation(
-            "crunchyroll-rating",
-            "GET",
-            "/crunchyroll/rating",
-            List.of(),
-            List.of(
-            new QueryParam("id", true, "string", List.of()),
-            new QueryParam("type", false, "string", List.of("series", "movie_listing", "episode"))),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("crunchyroll-release-calendar", new Operation(
-            "crunchyroll-release-calendar",
-            "GET",
-            "/crunchyroll/release-calendar",
-            List.of(),
-            List.of(
-            new QueryParam("from_date", true, "string", List.of()),
-            new QueryParam("to_date", false, "string", List.of()),
-            new QueryParam("sort_by", false, "string", List.of("newly_added", "popularity", "alphabetical")),
-            new QueryParam("filtered_audio_locale", false, "string", List.of()),
-            new QueryParam("start", false, "integer", List.of()),
-            new QueryParam("locale", false, "string", List.of("en-US", "id-ID", "de-DE", "es-419", "es-ES", "fr-FR", "it-IT", "ko-KR", "pl-PL", "pt-BR", "pt-PT", "ru-RU", "ar-SA", "hi-IN", "th-TH", "zh-TW")),
-            new QueryParam("country", false, "string", List.of("US", "GB"))),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            true,
-            List.of("start")));
-        m.put("crunchyroll-search", new Operation(
-            "crunchyroll-search",
-            "GET",
-            "/crunchyroll/search",
-            List.of(),
-            List.of(
-            new QueryParam("q", true, "string", List.of()),
-            new QueryParam("type", false, "string", List.of()),
-            new QueryParam("n", false, "integer", List.of()),
-            new QueryParam("start", false, "integer", List.of()),
-            new QueryParam("preferred_audio_language", false, "string", List.of()),
-            new QueryParam("locale", false, "string", List.of("en-US", "id-ID", "de-DE", "es-419", "es-ES", "fr-FR", "it-IT", "ko-KR", "pl-PL", "pt-BR", "pt-PT", "ru-RU", "ar-SA", "hi-IN", "th-TH", "zh-TW")),
-            new QueryParam("country", false, "string", List.of("US", "GB"))),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            true,
-            List.of("start")));
-        m.put("crunchyroll-seasonal-tags", new Operation(
-            "crunchyroll-seasonal-tags",
-            "GET",
-            "/crunchyroll/seasonal-tags",
-            List.of(),
-            List.of(
-            new QueryParam("locale", false, "string", List.of("en-US", "id-ID", "de-DE", "es-419", "es-ES", "fr-FR", "it-IT", "ko-KR", "pl-PL", "pt-BR", "pt-PT", "ru-RU", "ar-SA", "hi-IN", "th-TH", "zh-TW")),
-            new QueryParam("country", false, "string", List.of("US", "GB"))),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("crunchyroll-seasons", new Operation(
-            "crunchyroll-seasons",
-            "GET",
-            "/crunchyroll/seasons",
-            List.of(),
-            List.of(
-            new QueryParam("series_id", true, "string", List.of()),
-            new QueryParam("force_locale", false, "string", List.of()),
-            new QueryParam("locale", false, "string", List.of("en-US", "id-ID", "de-DE", "es-419", "es-ES", "fr-FR", "it-IT", "ko-KR", "pl-PL", "pt-BR", "pt-PT", "ru-RU", "ar-SA", "hi-IN", "th-TH", "zh-TW")),
-            new QueryParam("country", false, "string", List.of("US", "GB"))),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("crunchyroll-series", new Operation(
-            "crunchyroll-series",
-            "GET",
-            "/crunchyroll/series",
-            List.of(),
-            List.of(
-            new QueryParam("id", true, "string", List.of()),
-            new QueryParam("locale", false, "string", List.of("en-US", "id-ID", "de-DE", "es-419", "es-ES", "fr-FR", "it-IT", "ko-KR", "pl-PL", "pt-BR", "pt-PT", "ru-RU", "ar-SA", "hi-IN", "th-TH", "zh-TW")),
-            new QueryParam("country", false, "string", List.of("US", "GB"))),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("crunchyroll-series-mapping", new Operation(
-            "crunchyroll-series-mapping",
-            "GET",
-            "/crunchyroll/series-mapping",
-            List.of(),
-            List.of(
-            new QueryParam("series_id", true, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("crunchyroll-similar", new Operation(
-            "crunchyroll-similar",
-            "GET",
-            "/crunchyroll/similar",
-            List.of(),
-            List.of(
-            new QueryParam("id", true, "string", List.of()),
-            new QueryParam("n", false, "integer", List.of()),
-            new QueryParam("start", false, "integer", List.of()),
-            new QueryParam("locale", false, "string", List.of("en-US", "id-ID", "de-DE", "es-419", "es-ES", "fr-FR", "it-IT", "ko-KR", "pl-PL", "pt-BR", "pt-PT", "ru-RU", "ar-SA", "hi-IN", "th-TH", "zh-TW")),
-            new QueryParam("country", false, "string", List.of("US", "GB"))),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            true,
-            List.of("start")));
-        m.put("crunchyroll-sitemap-urls", new Operation(
-            "crunchyroll-sitemap-urls",
-            "GET",
-            "/crunchyroll/sitemap-urls",
-            List.of(),
-            List.of(
-            new QueryParam("url", true, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("crunchyroll-sitemaps", new Operation(
-            "crunchyroll-sitemaps",
-            "GET",
-            "/crunchyroll/sitemaps",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("crunchyroll-sub-categories", new Operation(
-            "crunchyroll-sub-categories",
-            "GET",
-            "/crunchyroll/sub-categories",
-            List.of(),
-            List.of(
-            new QueryParam("category", true, "string", List.of()),
-            new QueryParam("locale", false, "string", List.of("en-US", "id-ID", "de-DE", "es-419", "es-ES", "fr-FR", "it-IT", "ko-KR", "pl-PL", "pt-BR", "pt-PT", "ru-RU", "ar-SA", "hi-IN", "th-TH", "zh-TW")),
-            new QueryParam("country", false, "string", List.of("US", "GB"))),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("crunchyroll-up-next", new Operation(
-            "crunchyroll-up-next",
-            "GET",
-            "/crunchyroll/up-next",
-            List.of(),
-            List.of(
-            new QueryParam("id", true, "string", List.of()),
-            new QueryParam("preferred_audio_language", false, "string", List.of()),
-            new QueryParam("locale", false, "string", List.of("en-US", "id-ID", "de-DE", "es-419", "es-ES", "fr-FR", "it-IT", "ko-KR", "pl-PL", "pt-BR", "pt-PT", "ru-RU", "ar-SA", "hi-IN", "th-TH", "zh-TW")),
-            new QueryParam("country", false, "string", List.of("US", "GB"))),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("ctvnews-article", new Operation(
-            "ctvnews-article",
-            "GET",
-            "/ctvnews/article",
-            List.of(),
-            List.of(
-            new QueryParam("url", true, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("ctvnews-author", new Operation(
-            "ctvnews-author",
-            "GET",
-            "/ctvnews/author",
-            List.of(),
-            List.of(
-            new QueryParam("url", true, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("ctvnews-headlines", new Operation(
-            "ctvnews-headlines",
-            "GET",
-            "/ctvnews/headlines",
-            List.of(),
-            List.of(
-            new QueryParam("section", true, "string", List.of("canada", "politics", "world", "business", "health", "entertainment", "lifestyle", "climate-and-environment", "sci-tech", "sports", "opinion", "highly-engaged", "atlantic", "barrie", "calgary", "edmonton", "kitchener", "london", "montreal", "northern-ontario", "ottawa", "regina", "saskatoon", "toronto", "vancouver", "windsor", "winnipeg"))),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("ctvnews-news", new Operation(
-            "ctvnews-news",
-            "GET",
-            "/ctvnews/news",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("ctvnews-sections", new Operation(
-            "ctvnews-sections",
-            "GET",
-            "/ctvnews/sections",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("culvers-calendar", new Operation(
-            "culvers-calendar",
-            "GET",
-            "/culvers/calendar",
-            List.of(),
-            List.of(
-            new QueryParam("slug", true, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("culvers-categories", new Operation(
-            "culvers-categories",
-            "GET",
-            "/culvers/categories",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("culvers-directory", new Operation(
-            "culvers-directory",
-            "GET",
-            "/culvers/directory",
-            List.of(),
-            List.of(
-            new QueryParam("page", false, "integer", List.of()),
-            new QueryParam("page_size", false, "integer", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            true,
-            List.of()));
-        m.put("culvers-flavor", new Operation(
-            "culvers-flavor",
-            "GET",
-            "/culvers/flavor",
-            List.of(),
-            List.of(
-            new QueryParam("slug", true, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("culvers-item", new Operation(
-            "culvers-item",
-            "GET",
-            "/culvers/item",
-            List.of(),
-            List.of(
-            new QueryParam("category", true, "string", List.of()),
-            new QueryParam("item", true, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("culvers-menu", new Operation(
-            "culvers-menu",
-            "GET",
-            "/culvers/menu",
-            List.of(),
-            List.of(
-            new QueryParam("category", true, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("culvers-store", new Operation(
-            "culvers-store",
-            "GET",
-            "/culvers/store",
-            List.of(),
-            List.of(
-            new QueryParam("slug", true, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("cvs-brands", new Operation(
-            "cvs-brands",
-            "GET",
-            "/cvs/brands",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("cvs-categories", new Operation(
-            "cvs-categories",
-            "GET",
-            "/cvs/categories",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("cvs-category", new Operation(
-            "cvs-category",
-            "GET",
-            "/cvs/category",
-            List.of(),
-            List.of(
-            new QueryParam("path", true, "string", List.of()),
-            new QueryParam("page", false, "integer", List.of()),
-            new QueryParam("sort", false, "string", List.of("pa", "pd", "tr", "rc", "az", "za"))),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            true,
-            List.of()));
-        m.put("cvs-product-ingredients", new Operation(
-            "cvs-product-ingredients",
-            "GET",
-            "/cvs/product-ingredients/{slug}",
-            List.of("slug"),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("cvs-product", new Operation(
-            "cvs-product",
-            "GET",
-            "/cvs/product/{slug}",
-            List.of("slug"),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("cvs-search", new Operation(
-            "cvs-search",
-            "GET",
-            "/cvs/search",
-            List.of(),
-            List.of(
-            new QueryParam("q", true, "string", List.of()),
-            new QueryParam("page", false, "integer", List.of()),
-            new QueryParam("sort", false, "string", List.of("pa", "pd", "tr", "rc", "az", "za"))),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            true,
-            List.of()));
-        m.put("cvs-store-locator", new Operation(
-            "cvs-store-locator",
-            "GET",
-            "/cvs/store-locator",
-            List.of(),
-            List.of(
-            new QueryParam("zip", false, "string", List.of()),
-            new QueryParam("address", false, "string", List.of()),
-            new QueryParam("latitude", false, "number", List.of()),
-            new QueryParam("longitude", false, "number", List.of()),
-            new QueryParam("service", false, "string", List.of("HH_HealthHub_Ind", "MC_MinuteClinic_Ind", "HS_OakStreetHealth_Ind", "IM_Immunization_Ind", "RX_OTCH_Ind", "IM_Covax_Ind", "CL_CovidTest_Ind", "RX_24Hours_Ind", "RX_DriveThru_Ind", "RX_Pharmacy_Ind", "RX_DrugDisposal_Ind", "RS_24Hours_Ind", "PH_Photo_Ind", "RS_AcceptsWic_Ind", "RS_AcceptsSnap_Ind", "GN_UPSAccessPoint_Ind", "RS_BOPIS_Ind", "GN_YMas_Ind", "BT_BeautyIRL_Ind", "GN_SmileDirectClub_Ind"))),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("dailycaller-article", new Operation(
-            "dailycaller-article",
-            "GET",
-            "/dailycaller/article",
             List.of(),
             List.of(
             new QueryParam("url", true, "string", List.of())),

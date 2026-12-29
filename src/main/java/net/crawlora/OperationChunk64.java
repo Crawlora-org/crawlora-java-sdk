@@ -9,10 +9,10 @@ final class OperationChunk64 {
     private OperationChunk64() {}
 
     static void populate(Map<String, Operation> m) {
-        m.put("nbc-news", new Operation(
-            "nbc-news",
+        m.put("mpsv-regions", new Operation(
+            "mpsv-regions",
             "GET",
-            "/nbc/news",
+            "/mpsv/regions",
             List.of(),
             List.of(),
             List.of(),
@@ -21,49 +21,42 @@ final class OperationChunk64 {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("nbc-sections", new Operation(
-            "nbc-sections",
+        m.put("mpsv-search", new Operation(
+            "mpsv-search",
             "GET",
-            "/nbc/sections",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("ncs-filters", new Operation(
-            "ncs-filters",
-            "GET",
-            "/ncs/filters",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("ncs-functional-areas", new Operation(
-            "ncs-functional-areas",
-            "GET",
-            "/ncs/functional-areas",
+            "/mpsv/search",
             List.of(),
             List.of(
-            new QueryParam("area_id", false, "integer", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("ncs-international", new Operation(
-            "ncs-international",
-            "GET",
-            "/ncs/international",
-            List.of(),
-            List.of(
+            new QueryParam("profession", false, "string", List.of()),
+            new QueryParam("employer", false, "string", List.of()),
+            new QueryParam("ico", false, "string", List.of()),
+            new QueryParam("reference_number", false, "string", List.of()),
+            new QueryParam("region_id", false, "integer", List.of()),
+            new QueryParam("district_ids", false, "string", List.of()),
+            new QueryParam("municipality_code", false, "string", List.of()),
+            new QueryParam("include_unspecified_address", false, "boolean", List.of()),
+            new QueryParam("field_id", false, "integer", List.of()),
+            new QueryParam("cz_isco_ids", false, "string", List.of()),
+            new QueryParam("language_id", false, "integer", List.of()),
+            new QueryParam("language_level_id", false, "integer", List.of()),
+            new QueryParam("education_ids", false, "string", List.of()),
+            new QueryParam("min_wage", false, "integer", List.of()),
+            new QueryParam("wage_type_id", false, "integer", List.of()),
+            new QueryParam("employment_relation_ids", false, "string", List.of()),
+            new QueryParam("shift_ids", false, "string", List.of()),
+            new QueryParam("suitable_for_ids", false, "string", List.of()),
+            new QueryParam("low_vision_suitability_ids", false, "string", List.of()),
+            new QueryParam("blind_suitability_ids", false, "string", List.of()),
+            new QueryParam("benefit_ids", false, "string", List.of()),
+            new QueryParam("changed_within_days", false, "integer", List.of()),
+            new QueryParam("long_term_unfilled", false, "boolean", List.of()),
+            new QueryParam("non_eu_foreigners", false, "boolean", List.of()),
+            new QueryParam("employee_card", false, "boolean", List.of()),
+            new QueryParam("blue_card", false, "boolean", List.of()),
+            new QueryParam("asylum", false, "boolean", List.of()),
+            new QueryParam("qualified_employee", false, "boolean", List.of()),
+            new QueryParam("extraordinary_visa", false, "boolean", List.of()),
+            new QueryParam("sort", false, "string", List.of("newest", "profession", "education")),
             new QueryParam("page", false, "integer", List.of()),
             new QueryParam("page_size", false, "integer", List.of())),
             List.of(),
@@ -72,64 +65,25 @@ final class OperationChunk64 {
             List.of("ApiKeyAuth"),
             true,
             List.of()));
-        m.put("ncs-job", new Operation(
-            "ncs-job",
+        m.put("mtggoldfish-archetype", new Operation(
+            "mtggoldfish-archetype",
             "GET",
-            "/ncs/job",
+            "/mtggoldfish/archetype",
             List.of(),
             List.of(
-            new QueryParam("id", true, "string", List.of())),
+            new QueryParam("archetype", true, "string", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("ncs-search", new Operation(
-            "ncs-search",
+        m.put("mtggoldfish-autocomplete", new Operation(
+            "mtggoldfish-autocomplete",
             "GET",
-            "/ncs/search",
+            "/mtggoldfish/autocomplete",
             List.of(),
             List.of(
-            new QueryParam("q", false, "string", List.of()),
-            new QueryParam("states", false, "array", List.of()),
-            new QueryParam("cities", false, "array", List.of()),
-            new QueryParam("job_types", false, "array", List.of("full_time", "part_time", "contract", "internship", "freelance")),
-            new QueryParam("functional_areas", false, "array", List.of()),
-            new QueryParam("functional_roles", false, "array", List.of()),
-            new QueryParam("skills", false, "array", List.of()),
-            new QueryParam("education", false, "array", List.of()),
-            new QueryParam("organizations", false, "array", List.of()),
-            new QueryParam("job_titles", false, "array", List.of()),
-            new QueryParam("categories", false, "array", List.of()),
-            new QueryParam("gender", false, "string", List.of("male", "female", "any", "transgender")),
-            new QueryParam("min_experience", false, "integer", List.of()),
-            new QueryParam("max_experience", false, "integer", List.of()),
-            new QueryParam("min_salary", false, "integer", List.of()),
-            new QueryParam("max_salary", false, "integer", List.of()),
-            new QueryParam("posted_within_days", false, "integer", List.of()),
-            new QueryParam("government_only", false, "boolean", List.of()),
-            new QueryParam("ex_serviceman", false, "boolean", List.of()),
-            new QueryParam("pwd_welcome", false, "boolean", List.of()),
-            new QueryParam("latitude", false, "number", List.of()),
-            new QueryParam("longitude", false, "number", List.of()),
-            new QueryParam("radius_km", false, "integer", List.of()),
-            new QueryParam("sort", false, "string", List.of("relevance", "newest", "salary_high_to_low", "salary_low_to_high")),
-            new QueryParam("page", false, "integer", List.of()),
-            new QueryParam("page_size", false, "integer", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            true,
-            List.of()));
-        m.put("ncs-suggest", new Operation(
-            "ncs-suggest",
-            "GET",
-            "/ncs/suggest",
-            List.of(),
-            List.of(
-            new QueryParam("type", true, "string", List.of("job_titles", "locations")),
             new QueryParam("q", true, "string", List.of())),
             List.of(),
             null,
@@ -137,26 +91,66 @@ final class OperationChunk64 {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("ndtv-article", new Operation(
-            "ndtv-article",
+        m.put("mtggoldfish-card", new Operation(
+            "mtggoldfish-card",
             "GET",
-            "/ndtv/article",
+            "/mtggoldfish/card",
             List.of(),
             List.of(
-            new QueryParam("url", true, "string", List.of())),
+            new QueryParam("path", true, "string", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("ndtv-author", new Operation(
-            "ndtv-author",
+        m.put("mtggoldfish-card-decks", new Operation(
+            "mtggoldfish-card-decks",
             "GET",
-            "/ndtv/author",
+            "/mtggoldfish/card-decks",
             List.of(),
             List.of(
-            new QueryParam("url", true, "string", List.of()),
+            new QueryParam("card_id", true, "string", List.of()),
+            new QueryParam("formats", false, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("mtggoldfish-deck", new Operation(
+            "mtggoldfish-deck",
+            "GET",
+            "/mtggoldfish/deck",
+            List.of(),
+            List.of(
+            new QueryParam("id", true, "string", List.of()),
+            new QueryParam("type", false, "string", List.of("paper", "online", "arena"))),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("mtggoldfish-deck-search", new Operation(
+            "mtggoldfish-deck-search",
+            "GET",
+            "/mtggoldfish/deck-search",
+            List.of(),
+            List.of(
+            new QueryParam("query", false, "string", List.of()),
+            new QueryParam("name", false, "string", List.of()),
+            new QueryParam("format", false, "string", List.of("standard", "modern", "pioneer", "historic", "explorer", "timeless", "alchemy", "pauper", "legacy", "vintage", "penny_dreadful", "premodern", "duel_commander", "commander", "brawl", "arena_singleton", "gladiator", "artisan_historic", "cascade", "oathbreaker", "canadian_highlander", "old_school", "no_banned_list_modern", "frontier", "tiny_leaders", "limited", "block", "free_form")),
+            new QueryParam("types", false, "string", List.of()),
+            new QueryParam("player", false, "string", List.of()),
+            new QueryParam("date_from", false, "string", List.of()),
+            new QueryParam("date_to", false, "string", List.of()),
+            new QueryParam("card", false, "string", List.of()),
+            new QueryParam("card_quantity", false, "integer", List.of()),
+            new QueryParam("card_board", false, "string", List.of("maindeck", "sideboard", "commander")),
+            new QueryParam("card2", false, "string", List.of()),
+            new QueryParam("card2_quantity", false, "integer", List.of()),
+            new QueryParam("card2_board", false, "string", List.of("maindeck", "sideboard", "commander")),
             new QueryParam("page", false, "integer", List.of())),
             List.of(),
             null,
@@ -164,25 +158,25 @@ final class OperationChunk64 {
             List.of("ApiKeyAuth"),
             true,
             List.of()));
-        m.put("ndtv-headlines", new Operation(
-            "ndtv-headlines",
+        m.put("mtggoldfish-filters", new Operation(
+            "mtggoldfish-filters",
             "GET",
-            "/ndtv/headlines",
+            "/mtggoldfish/filters",
             List.of(),
-            List.of(
-            new QueryParam("section", true, "string", List.of("latest", "india", "world", "world-india-global", "world-diaspora", "opinion", "spotlight", "business-news", "south", "cities", "bangalore-news", "chennai-news", "delhi-news", "mumbai-news", "others-news", "ahmedabad-news", "allahabad-news", "amritsar-news", "bhopal-news", "bhubaneshwar-news", "chandigarh-news", "ghaziabad-news", "goa-news", "gurgaon-news", "guwahati-news", "hyderabad-news", "jaipur-news", "kanpur-news", "kolkata-news", "lucknow-news", "noida-news", "patna-news", "pune-news", "srinagar-news", "thiruvananthapuram-news", "andhra-pradesh-news", "karnataka-news", "kerala-news", "tamil-nadu-news", "telangana-news", "education", "education-exams-news", "education-school-news", "education-campus-news", "education-study-abroad", "education-latest", "health", "entertainment", "lifestyle", "food", "travel", "auto", "science", "offbeat", "trends", "feature"))),
+            List.of(),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("ndtv-latest-videos", new Operation(
-            "ndtv-latest-videos",
+        m.put("mtggoldfish-metagame", new Operation(
+            "mtggoldfish-metagame",
             "GET",
-            "/ndtv/latest-videos",
+            "/mtggoldfish/metagame",
             List.of(),
             List.of(
+            new QueryParam("format", true, "string", List.of("standard", "modern", "pioneer", "historic", "explorer", "timeless", "alchemy", "pauper", "legacy", "vintage", "penny_dreadful", "premodern", "duel_commander", "commander", "brawl")),
             new QueryParam("page", false, "integer", List.of())),
             List.of(),
             null,
@@ -190,51 +184,75 @@ final class OperationChunk64 {
             List.of("ApiKeyAuth"),
             true,
             List.of()));
-        m.put("ndtv-live-blog", new Operation(
-            "ndtv-live-blog",
+        m.put("mtggoldfish-movers", new Operation(
+            "mtggoldfish-movers",
             "GET",
-            "/ndtv/live-blog",
+            "/mtggoldfish/movers",
             List.of(),
             List.of(
-            new QueryParam("url", true, "string", List.of())),
+            new QueryParam("type", false, "string", List.of("paper", "online")),
+            new QueryParam("scope", false, "string", List.of()),
+            new QueryParam("direction", false, "string", List.of("winners", "losers")),
+            new QueryParam("period", false, "string", List.of("dod", "wow"))),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("ndtv-live-blogs", new Operation(
-            "ndtv-live-blogs",
+        m.put("mtggoldfish-price-history", new Operation(
+            "mtggoldfish-price-history",
             "GET",
-            "/ndtv/live-blogs",
+            "/mtggoldfish/price-history",
             List.of(),
             List.of(
-            new QueryParam("page", false, "integer", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            true,
-            List.of()));
-        m.put("ndtv-news", new Operation(
-            "ndtv-news",
-            "GET",
-            "/ndtv/news",
-            List.of(),
-            List.of(),
+            new QueryParam("id", true, "string", List.of()),
+            new QueryParam("kind", false, "string", List.of("card", "set")),
+            new QueryParam("type", false, "string", List.of("paper", "online"))),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("ndtv-search", new Operation(
-            "ndtv-search",
+        m.put("mtggoldfish-price-index", new Operation(
+            "mtggoldfish-price-index",
             "GET",
-            "/ndtv/search",
+            "/mtggoldfish/price-index",
+            List.of(),
+            List.of(
+            new QueryParam("index", true, "string", List.of("WOE_EOE", "pioneer", "modern", "legacy", "vintage", "PAUPER", "RESERVED_LIST")),
+            new QueryParam("type", false, "string", List.of("paper", "online"))),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("mtggoldfish-price-list", new Operation(
+            "mtggoldfish-price-list",
+            "GET",
+            "/mtggoldfish/price-list",
+            List.of(),
+            List.of(
+            new QueryParam("list", true, "string", List.of("standard", "pioneer", "modern_one", "modern_two", "legacy_one", "legacy_two", "special", "boosters")),
+            new QueryParam("type", false, "string", List.of("paper", "online"))),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("mtggoldfish-search", new Operation(
+            "mtggoldfish-search",
+            "GET",
+            "/mtggoldfish/search",
             List.of(),
             List.of(
             new QueryParam("query", true, "string", List.of()),
+            new QueryParam("mode", false, "string", List.of("cards", "printings", "decks", "tournaments")),
+            new QueryParam("sort_by", false, "string", List.of("name", "set", "rarity")),
+            new QueryParam("sort_direction", false, "string", List.of("asc", "desc")),
             new QueryParam("page", false, "integer", List.of())),
             List.of(),
             null,
@@ -242,35 +260,24 @@ final class OperationChunk64 {
             List.of("ApiKeyAuth"),
             true,
             List.of()));
-        m.put("ndtv-sections", new Operation(
-            "ndtv-sections",
+        m.put("mtggoldfish-set", new Operation(
+            "mtggoldfish-set",
             "GET",
-            "/ndtv/sections",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("ndtv-video", new Operation(
-            "ndtv-video",
-            "GET",
-            "/ndtv/video",
+            "/mtggoldfish/set",
             List.of(),
             List.of(
-            new QueryParam("url", true, "string", List.of())),
+            new QueryParam("set", true, "string", List.of()),
+            new QueryParam("subset", false, "string", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("ndtv-video-categories", new Operation(
-            "ndtv-video-categories",
+        m.put("mtggoldfish-sets", new Operation(
+            "mtggoldfish-sets",
             "GET",
-            "/ndtv/video-categories",
+            "/mtggoldfish/sets",
             List.of(),
             List.of(),
             List.of(),
@@ -279,36 +286,24 @@ final class OperationChunk64 {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("ndtv-videos", new Operation(
-            "ndtv-videos",
+        m.put("mtggoldfish-staples", new Operation(
+            "mtggoldfish-staples",
             "GET",
-            "/ndtv/videos",
+            "/mtggoldfish/staples",
             List.of(),
             List.of(
-            new QueryParam("category", true, "string", List.of("news", "business", "entertainment", "auto", "exclusive", "features", "environment", "fashion", "travel", "elections", "comedy", "property", "art", "beauty", "lifestyle", "tech360")),
-            new QueryParam("page", false, "integer", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            true,
-            List.of()));
-        m.put("neaims-filters", new Operation(
-            "neaims-filters",
-            "GET",
-            "/neaims/filters",
-            List.of(),
-            List.of(),
+            new QueryParam("format", true, "string", List.of("standard", "modern", "pioneer", "historic", "explorer", "timeless", "alchemy", "pauper", "legacy", "vintage", "penny_dreadful", "premodern", "duel_commander")),
+            new QueryParam("category", false, "string", List.of("all", "creatures", "spells", "lands"))),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("neaims-job", new Operation(
-            "neaims-job",
+        m.put("mtggoldfish-tournament", new Operation(
+            "mtggoldfish-tournament",
             "GET",
-            "/neaims/job",
+            "/mtggoldfish/tournament",
             List.of(),
             List.of(
             new QueryParam("id", true, "string", List.of())),
@@ -318,33 +313,159 @@ final class OperationChunk64 {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("neaims-search", new Operation(
-            "neaims-search",
+        m.put("mtggoldfish-tournaments", new Operation(
+            "mtggoldfish-tournaments",
             "GET",
-            "/neaims/search",
+            "/mtggoldfish/tournaments",
+            List.of(),
+            List.of(
+            new QueryParam("name", false, "string", List.of()),
+            new QueryParam("format", false, "string", List.of("standard", "modern", "pioneer", "historic", "explorer", "timeless", "alchemy", "pauper", "legacy", "vintage", "penny_dreadful", "premodern")),
+            new QueryParam("date_from", false, "string", List.of()),
+            new QueryParam("date_to", false, "string", List.of()),
+            new QueryParam("page", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
+            List.of()));
+        m.put("mycareersfuture-companies-search", new Operation(
+            "mycareersfuture-companies-search",
+            "GET",
+            "/mycareersfuture/companies/search",
+            List.of(),
+            List.of(
+            new QueryParam("q", true, "string", List.of()),
+            new QueryParam("page", false, "integer", List.of()),
+            new QueryParam("limit", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
+            List.of()));
+        m.put("mycareersfuture-company", new Operation(
+            "mycareersfuture-company",
+            "GET",
+            "/mycareersfuture/company",
+            List.of(),
+            List.of(
+            new QueryParam("uen", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("mycareersfuture-company-jobs", new Operation(
+            "mycareersfuture-company-jobs",
+            "GET",
+            "/mycareersfuture/company/jobs",
+            List.of(),
+            List.of(
+            new QueryParam("uen", true, "string", List.of()),
+            new QueryParam("page", false, "integer", List.of()),
+            new QueryParam("limit", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
+            List.of()));
+        m.put("mycareersfuture-job", new Operation(
+            "mycareersfuture-job",
+            "GET",
+            "/mycareersfuture/job",
+            List.of(),
+            List.of(
+            new QueryParam("uuid", true, "string", List.of()),
+            new QueryParam("lang", false, "string", List.of("zh-Hans", "ms", "ta"))),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("mycareersfuture-job-titles-suggest", new Operation(
+            "mycareersfuture-job-titles-suggest",
+            "GET",
+            "/mycareersfuture/job-titles/suggest",
+            List.of(),
+            List.of(
+            new QueryParam("q", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("mycareersfuture-search", new Operation(
+            "mycareersfuture-search",
+            "GET",
+            "/mycareersfuture/search",
             List.of(),
             List.of(
             new QueryParam("q", false, "string", List.of()),
-            new QueryParam("location", false, "string", List.of("local", "foreign")),
-            new QueryParam("country", false, "string", List.of()),
-            new QueryParam("city", false, "string", List.of()),
-            new QueryParam("job_type", false, "string", List.of()),
-            new QueryParam("experience_level", false, "string", List.of()),
-            new QueryParam("work_style", false, "string", List.of()),
-            new QueryParam("industry", false, "string", List.of()),
-            new QueryParam("currency", false, "string", List.of()),
+            new QueryParam("salary", false, "integer", List.of()),
+            new QueryParam("category", false, "array", List.of()),
+            new QueryParam("employment_type", false, "array", List.of("Permanent", "Full Time", "Part Time", "Contract", "Flexi-work", "Temporary", "Freelance", "Internship/Attachment")),
+            new QueryParam("position_level", false, "array", List.of("Senior Management", "Middle Management", "Manager", "Professional", "Senior Executive", "Executive", "Junior Executive", "Non-executive", "Fresh/entry level")),
+            new QueryParam("district_id", false, "array", List.of()),
+            new QueryParam("scheme_id", false, "array", List.of("1", "2", "3", "4", "5", "6", "7", "8")),
+            new QueryParam("flexible_work_arrangement", false, "array", List.of("1", "2", "3", "4", "5", "6")),
+            new QueryParam("posting_company", false, "array", List.of("direct", "third_party")),
+            new QueryParam("responsive_employer", false, "boolean", List.of()),
+            new QueryParam("sort", false, "string", List.of("relevancy", "date", "salary")),
             new QueryParam("page", false, "integer", List.of()),
-            new QueryParam("per_page", false, "integer", List.of())),
+            new QueryParam("limit", false, "integer", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             true,
             List.of()));
-        m.put("neaims-similar", new Operation(
-            "neaims-similar",
+        m.put("mycareersfuture-search-filters", new Operation(
+            "mycareersfuture-search-filters",
             "GET",
-            "/neaims/similar",
+            "/mycareersfuture/search/filters",
+            List.of(),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("mycareersfuture-skills-suggest", new Operation(
+            "mycareersfuture-skills-suggest",
+            "GET",
+            "/mycareersfuture/skills/suggest",
+            List.of(),
+            List.of(
+            new QueryParam("q", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("mymsd-filters", new Operation(
+            "mymsd-filters",
+            "GET",
+            "/mymsd/filters",
+            List.of(),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("mymsd-job", new Operation(
+            "mymsd-job",
+            "GET",
+            "/mymsd/job",
             List.of(),
             List.of(
             new QueryParam("id", true, "string", List.of())),
@@ -354,188 +475,235 @@ final class OperationChunk64 {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("netshort-browse", new Operation(
-            "netshort-browse",
+        m.put("mymsd-locations", new Operation(
+            "mymsd-locations",
             "GET",
-            "/netshort/browse",
+            "/mymsd/locations",
             List.of(),
             List.of(
-            new QueryParam("language", false, "string", List.of("en", "ar", "cn", "de", "es", "fr", "hi", "id", "it", "ja", "ko", "ms", "pt", "th", "tr", "vi", "zh")),
-            new QueryParam("page", false, "integer", List.of())),
+            new QueryParam("q", true, "string", List.of()),
+            new QueryParam("mode", false, "string", List.of("startswith", "contains")),
+            new QueryParam("limit", false, "integer", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
-            true,
+            false,
             List.of()));
-        m.put("netshort-genres", new Operation(
-            "netshort-genres",
+        m.put("mymsd-search", new Operation(
+            "mymsd-search",
             "GET",
-            "/netshort/genres",
+            "/mymsd/search",
             List.of(),
             List.of(
-            new QueryParam("language", false, "string", List.of("en", "ar", "cn", "de", "es", "fr", "hi", "id", "it", "ja", "ko", "ms", "pt", "th", "tr", "vi", "zh"))),
+            new QueryParam("q", false, "string", List.of()),
+            new QueryParam("occupation_groups", false, "string", List.of()),
+            new QueryParam("regions", false, "string", List.of()),
+            new QueryParam("districts", false, "string", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("netshort-home", new Operation(
-            "netshort-home",
+        m.put("nascar-live-feed", new Operation(
+            "nascar-live-feed",
             "GET",
-            "/netshort/home",
+            "/nascar/live-feed",
+            List.of(),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("nascar-live-points", new Operation(
+            "nascar-live-points",
+            "GET",
+            "/nascar/live-points",
+            List.of(),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("nascar-lap-averages", new Operation(
+            "nascar-lap-averages",
+            "GET",
+            "/nascar/race/{season}/{series}/{race}/lap-averages",
+            List.of("season", "series", "race"),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("nascar-lap-notes", new Operation(
+            "nascar-lap-notes",
+            "GET",
+            "/nascar/race/{season}/{series}/{race}/lap-notes",
+            List.of("season", "series", "race"),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("nascar-lap-times", new Operation(
+            "nascar-lap-times",
+            "GET",
+            "/nascar/race/{season}/{series}/{race}/lap-times",
+            List.of("season", "series", "race"),
+            List.of(
+            new QueryParam("driver_id", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("nascar-race-live-feed", new Operation(
+            "nascar-race-live-feed",
+            "GET",
+            "/nascar/race/{season}/{series}/{race}/live-feed",
+            List.of("season", "series", "race"),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("nascar-loop-data", new Operation(
+            "nascar-loop-data",
+            "GET",
+            "/nascar/race/{season}/{series}/{race}/loop-data",
+            List.of("season", "series", "race"),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("nascar-pit-stops", new Operation(
+            "nascar-pit-stops",
+            "GET",
+            "/nascar/race/{season}/{series}/{race}/pit-stops",
+            List.of("season", "series", "race"),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("nascar-races", new Operation(
+            "nascar-races",
+            "GET",
+            "/nascar/races",
+            List.of(),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("nascar-season-races", new Operation(
+            "nascar-season-races",
+            "GET",
+            "/nascar/races/{season}",
+            List.of("season"),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("nascar-schedule", new Operation(
+            "nascar-schedule",
+            "GET",
+            "/nascar/schedule/{season}/{series}",
+            List.of("season", "series"),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("nascar-series", new Operation(
+            "nascar-series",
+            "GET",
+            "/nascar/series",
             List.of(),
             List.of(
-            new QueryParam("language", false, "string", List.of("en", "ar", "cn", "de", "es", "fr", "hi", "id", "it", "ja", "ko", "ms", "pt", "th", "tr", "vi", "zh"))),
+            new QueryParam("season", false, "integer", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("netshort-hot", new Operation(
-            "netshort-hot",
+        m.put("nascar-driver-standings", new Operation(
+            "nascar-driver-standings",
             "GET",
-            "/netshort/hot",
+            "/nascar/standings/drivers/{series}",
+            List.of("series"),
             List.of(),
-            List.of(
-            new QueryParam("language", false, "string", List.of("en", "ar", "cn", "de", "es", "fr", "hi", "id", "it", "ja", "ko", "ms", "pt", "th", "tr", "vi", "zh")),
-            new QueryParam("page", false, "integer", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            true,
-            List.of()));
-        m.put("netshort-label", new Operation(
-            "netshort-label",
-            "GET",
-            "/netshort/label",
-            List.of(),
-            List.of(
-            new QueryParam("label_id", true, "string", List.of()),
-            new QueryParam("name", true, "string", List.of()),
-            new QueryParam("page", false, "integer", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            true,
-            List.of()));
-        m.put("netshort-plots", new Operation(
-            "netshort-plots",
-            "GET",
-            "/netshort/plots",
-            List.of(),
-            List.of(
-            new QueryParam("language", false, "string", List.of("en", "ar", "cn", "de", "es", "fr", "hi", "id", "it", "ja", "ko", "ms", "pt", "th", "tr", "vi", "zh")),
-            new QueryParam("page", false, "integer", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            true,
-            List.of()));
-        m.put("netshort-popular-labels", new Operation(
-            "netshort-popular-labels",
-            "GET",
-            "/netshort/popular-labels",
-            List.of(),
-            List.of(
-            new QueryParam("language", false, "string", List.of("en_US", "zh_TW", "ja_JP", "ko_KR", "es_ES", "th_TH", "id_ID", "pt_PT", "zh_CN", "it_IT", "de_DE", "fr_FR", "tr_TR", "ms_MY", "ar_AE", "vi_VN", "hi_IN"))),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("netshort-search", new Operation(
-            "netshort-search",
+        m.put("nascar-final-driver-standings", new Operation(
+            "nascar-final-driver-standings",
             "GET",
-            "/netshort/search",
+            "/nascar/standings/final-drivers/{season}/{series}",
+            List.of("season", "series"),
             List.of(),
-            List.of(
-            new QueryParam("query", true, "string", List.of()),
-            new QueryParam("page", false, "integer", List.of()),
-            new QueryParam("page_size", false, "integer", List.of()),
-            new QueryParam("language", false, "string", List.of("en_US", "zh_TW", "ja_JP", "ko_KR", "es_ES", "th_TH", "id_ID", "pt_PT", "zh_CN", "it_IT", "de_DE", "fr_FR", "tr_TR", "ms_MY", "ar_AE", "vi_VN", "hi_IN"))),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            true,
-            List.of()));
-        m.put("netshort-title", new Operation(
-            "netshort-title",
-            "GET",
-            "/netshort/title",
-            List.of(),
-            List.of(
-            new QueryParam("title_id", true, "string", List.of()),
-            new QueryParam("slug", false, "string", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("netshort-toplist", new Operation(
-            "netshort-toplist",
+        m.put("nascar-manufacturer-standings", new Operation(
+            "nascar-manufacturer-standings",
             "GET",
-            "/netshort/toplist",
+            "/nascar/standings/manufacturers/{season}/{series}",
+            List.of("season", "series"),
             List.of(),
-            List.of(
-            new QueryParam("board", true, "string", List.of("trending-short-dramas", "new-short-drama-releases", "recommended-short-dramas", "exclusive-original-short-dramas"))),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("news18-article", new Operation(
-            "news18-article",
+        m.put("nascar-owner-standings", new Operation(
+            "nascar-owner-standings",
             "GET",
-            "/news18/article",
+            "/nascar/standings/owners/{season}/{series}",
+            List.of("season", "series"),
             List.of(),
-            List.of(
-            new QueryParam("url", true, "string", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("news18-author", new Operation(
-            "news18-author",
+        m.put("nascar-tracks", new Operation(
+            "nascar-tracks",
             "GET",
-            "/news18/author",
-            List.of(),
-            List.of(
-            new QueryParam("url", true, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("news18-headlines", new Operation(
-            "news18-headlines",
-            "GET",
-            "/news18/headlines",
-            List.of(),
-            List.of(
-            new QueryParam("section", true, "string", List.of("india", "world", "cricket", "business", "sports", "movies", "lifestyle", "tech", "auto", "opinion", "elections", "politics", "viral", "explainers", "education-career", "astrology", "cities", "breaking-news"))),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("news18-news", new Operation(
-            "news18-news",
-            "GET",
-            "/news18/news",
+            "/nascar/tracks",
             List.of(),
             List.of(),
             List.of(),
@@ -544,11 +712,11 @@ final class OperationChunk64 {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("news18-sections", new Operation(
-            "news18-sections",
+        m.put("nascar-race-weekend", new Operation(
+            "nascar-race-weekend",
             "GET",
-            "/news18/sections",
-            List.of(),
+            "/nascar/weekend/{season}/{series}/{race}",
+            List.of("season", "series", "race"),
             List.of(),
             List.of(),
             null,
@@ -556,60 +724,10 @@ final class OperationChunk64 {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("news24-article", new Operation(
-            "news24-article",
+        m.put("nationafrica-article", new Operation(
+            "nationafrica-article",
             "GET",
-            "/news24/article",
-            List.of(),
-            List.of(
-            new QueryParam("url", true, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("news24-headlines", new Operation(
-            "news24-headlines",
-            "GET",
-            "/news24/headlines",
-            List.of(),
-            List.of(
-            new QueryParam("section", true, "string", List.of("business", "business/climate-future", "business/climate-future/energy", "business/climate-future/environment", "business/climate-future/news", "business/climate-future/solutions", "business/companies", "business/consumer-lookout", "business/economy", "business/markets", "business/money", "business/opinion", "business/tech", "investigations", "investigations/eskomfiles", "investigations/phala-phala", "investigations/silenced", "life", "life/arts-and-entertainment", "life/books", "life/food", "life/lifestyle-trends", "life/motoring", "life/relationships", "life/travel", "life/wellness", "life/wine", "opinions", "opinions/analysis", "opinions/cartoons", "opinions/columnists", "opinions/explainers", "opinions/fridaybriefing/editions", "opinions/letters", "opinions/reader-hub", "politics", "southafrica", "southafrica/crime-and-courts", "southafrica/debunking", "southafrica/education", "southafrica/good-news", "southafrica/good-news/outdoor", "southafrica/health-news", "southafrica/schools-hub", "southafrica/weather", "specialreports", "sport", "sport/columnists", "sport/cricket", "sport/cricket/proteas", "sport/cricket/sa20", "sport/golf", "sport/motorsport", "sport/motorsport/formula-one", "sport/other-sport", "sport/rugby", "sport/rugby/bulls", "sport/rugby/cheetahs", "sport/rugby/lions", "sport/rugby/pnpgoldcup", "sport/rugby/sharks", "sport/rugby/springboks", "sport/rugby/stormers", "sport/rugby/urc", "sport/soccer", "sport/soccer/bafana-bafana-and-banyana-banyana", "sport/soccer/english-premier-league", "sport/soccer/psl", "sport/soccer/worldcup", "sport/tennis", "sunday", "world", "world/africa"))),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("news24-news", new Operation(
-            "news24-news",
-            "GET",
-            "/news24/news",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("news24-sections", new Operation(
-            "news24-sections",
-            "GET",
-            "/news24/sections",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("newscomau-article", new Operation(
-            "newscomau-article",
-            "GET",
-            "/newscomau/article",
+            "/nationafrica/article",
             List.of(),
             List.of(
             new QueryParam("url", true, "string", List.of())),
@@ -619,176 +737,37 @@ final class OperationChunk64 {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("newscomau-author", new Operation(
-            "newscomau-author",
+        m.put("nationafrica-author", new Operation(
+            "nationafrica-author",
             "GET",
-            "/newscomau/author",
-            List.of(),
-            List.of(
-            new QueryParam("url", true, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("newscomau-headlines", new Operation(
-            "newscomau-headlines",
-            "GET",
-            "/newscomau/headlines",
-            List.of(),
-            List.of(
-            new QueryParam("section", true, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("newscomau-news", new Operation(
-            "newscomau-news",
-            "GET",
-            "/newscomau/news",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("newscomau-sections", new Operation(
-            "newscomau-sections",
-            "GET",
-            "/newscomau/sections",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("newsmax-article", new Operation(
-            "newsmax-article",
-            "GET",
-            "/newsmax/article",
-            List.of(),
-            List.of(
-            new QueryParam("url", true, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("newsmax-author", new Operation(
-            "newsmax-author",
-            "GET",
-            "/newsmax/author",
-            List.of(),
-            List.of(
-            new QueryParam("url", true, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("newsmax-headlines", new Operation(
-            "newsmax-headlines",
-            "GET",
-            "/newsmax/headlines",
-            List.of(),
-            List.of(
-            new QueryParam("section", true, "string", List.of("newsfront", "us", "politics", "thewire", "scitech", "health-news", "cancer", "brain-health", "diet-and-fitness", "diabetes", "natural-health", "anti-aging", "finance-headlines", "street-talk", "finance-news", "economy", "companies", "investing-analysis", "global-talk", "insiders"))),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("newsmax-news", new Operation(
-            "newsmax-news",
-            "GET",
-            "/newsmax/news",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("newsmax-sections", new Operation(
-            "newsmax-sections",
-            "GET",
-            "/newsmax/sections",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("newsweek-article", new Operation(
-            "newsweek-article",
-            "GET",
-            "/newsweek/article",
-            List.of(),
-            List.of(
-            new QueryParam("url", true, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("newsweek-author", new Operation(
-            "newsweek-author",
-            "GET",
-            "/newsweek/author",
+            "/nationafrica/author",
             List.of(),
             List.of(
             new QueryParam("slug", false, "string", List.of()),
-            new QueryParam("url", false, "string", List.of()),
-            new QueryParam("page", false, "integer", List.of())),
+            new QueryParam("url", false, "string", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
-            true,
+            false,
             List.of()));
-        m.put("newsweek-headlines", new Operation(
-            "newsweek-headlines",
+        m.put("nationafrica-headlines", new Operation(
+            "nationafrica-headlines",
             "GET",
-            "/newsweek/headlines",
+            "/nationafrica/headlines",
             List.of(),
             List.of(
-            new QueryParam("section", true, "string", List.of("news", "opinion", "politics", "world", "us", "business", "technology", "health", "entertainment", "sports", "fact-check", "better-planet", "life", "travel", "pets", "autos", "relationships", "tech-science", "personal-finance", "better-workplaces", "my-turn"))),
+            new QueryParam("section", true, "string", List.of("news", "politics", "world", "gender", "education", "business", "companies", "enterprise", "finance-and-markets", "seeds-of-gold", "sports", "football", "athletics", "rugby", "motorsports", "other-sports", "talkup", "counties", "coast", "lake-region", "mountain", "nairobi-metro", "northern", "rift-valley", "blogs-opinion", "opinion", "editorials", "letters", "blogs", "cutting-edge", "life-and-style", "wellness", "travel", "relationships", "motoring", "family", "culture", "art-books", "health", "healthy-nation", "elections", "elections-news", "presidential", "governor-race", "constituencies", "explainers", "fact-checks"))),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("newsweek-news", new Operation(
-            "newsweek-news",
+        m.put("nationafrica-news", new Operation(
+            "nationafrica-news",
             "GET",
-            "/newsweek/news",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("newsweek-sections", new Operation(
-            "newsweek-sections",
-            "GET",
-            "/newsweek/sections",
+            "/nationafrica/news",
             List.of(),
             List.of(),
             List.of(),
@@ -797,26 +776,76 @@ final class OperationChunk64 {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("newyorker-article", new Operation(
-            "newyorker-article",
+        m.put("nationafrica-sections", new Operation(
+            "nationafrica-sections",
             "GET",
-            "/newyorker/article",
+            "/nationafrica/sections",
             List.of(),
-            List.of(
-            new QueryParam("url", true, "string", List.of())),
+            List.of(),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("newyorker-author", new Operation(
-            "newyorker-author",
+        m.put("national-article", new Operation(
+            "national-article",
             "GET",
-            "/newyorker/author",
+            "/national/article",
             List.of(),
             List.of(
             new QueryParam("url", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("national-author", new Operation(
+            "national-author",
+            "GET",
+            "/national/author",
+            List.of(),
+            List.of(
+            new QueryParam("slug", false, "string", List.of()),
+            new QueryParam("url", false, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("national-headlines", new Operation(
+            "national-headlines",
+            "GET",
+            "/national/headlines",
+            List.of(),
+            List.of(
+            new QueryParam("section", true, "string", List.of("news", "news/uae", "news/gulf", "news/mena", "mena/arab-showcase", "news/us", "news/uk", "news/europe", "news/asia", "business", "business/aviation", "business/economy", "business/energy", "business/money", "business/property", "business/banking", "business/uk", "business/markets", "in-focus", "opinion", "opinion/comment", "opinion/editorial", "opinion/obituaries", "opinion/cartoon", "opinion/feedback", "future", "future/science", "future/space", "future/technology", "climate", "climate/environment", "climate/road-to-net-zero", "health", "arts-culture", "arts-culture/art-design", "arts-culture/books", "arts-culture/film-tv", "arts-culture/music-stage", "arts-culture/pop-culture", "lifestyle", "travel", "lifestyle/fashion-beauty", "lifestyle/food", "lifestyle/motoring", "magazine", "lifestyle/luxury", "lifestyle/home-garden", "lifestyle/wellbeing", "lifestyle/things-to-do", "sport", "sport/football", "sport/cricket", "sport/f1", "sport/tennis", "sport/combat-sports", "sport/cycling", "weekend"))),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("national-news", new Operation(
+            "national-news",
+            "GET",
+            "/national/news",
+            List.of(),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("national-sections", new Operation(
+            "national-sections",
+            "GET",
+            "/national/sections",
+            List.of(),
+            List.of(),
             List.of(),
             null,
             false,

@@ -41,6 +41,28 @@ public final class AltGroup {
     }
 
     /**
+     * alt-auction-bids (GET /alt/auction-bids).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object auctionBids(Map<String, Object> params) {
+        return auctionBids(params, null);
+    }
+
+    /**
+     * alt-auction-bids (GET /alt/auction-bids). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object auctionBids(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("alt-auction-bids", params);
+        return client.request("alt-auction-bids", params, options);
+    }
+
+    /**
      * alt-auctions (GET /alt/auctions).
      *
      * @param params operation parameters
@@ -131,6 +153,28 @@ public final class AltGroup {
      */
     public Object categories() {
         return categories(Map.of(), null);
+    }
+
+    /**
+     * alt-cert (GET /alt/cert).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object cert(Map<String, Object> params) {
+        return cert(params, null);
+    }
+
+    /**
+     * alt-cert (GET /alt/cert). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object cert(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("alt-cert", params);
+        return client.request("alt-cert", params, options);
     }
 
     /**
@@ -277,6 +321,28 @@ public final class AltGroup {
      */
     public Object topMovers() {
         return topMovers(Map.of(), null);
+    }
+
+    /**
+     * alt-value-history (GET /alt/value-history).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object valueHistory(Map<String, Object> params) {
+        return valueHistory(params, null);
+    }
+
+    /**
+     * alt-value-history (GET /alt/value-history). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object valueHistory(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("alt-value-history", params);
+        return client.request("alt-value-history", params, options);
     }
 
 }

@@ -371,14 +371,6 @@ public abstract class ClientGroups {
     }
 
     /**
-     * Typed accessor for the "beckett" operation group.
-     * @return a new {@link BeckettGroup} bound to this client
-     */
-    public BeckettGroup beckett() {
-        return new BeckettGroup((CrawloraClient) this);
-    }
-
-    /**
      * Typed accessor for the "benzinga" operation group.
      * @return a new {@link BenzingaGroup} bound to this client
      */
@@ -936,6 +928,14 @@ public abstract class ClientGroups {
      */
     public CricinfoGroup cricinfo() {
         return new CricinfoGroup((CrawloraClient) this);
+    }
+
+    /**
+     * Typed accessor for the "crunchbase" operation group.
+     * @return a new {@link CrunchbaseGroup} bound to this client
+     */
+    public CrunchbaseGroup crunchbase() {
+        return new CrunchbaseGroup((CrawloraClient) this);
     }
 
     /**
@@ -1963,6 +1963,14 @@ public abstract class ClientGroups {
     }
 
     /**
+     * Typed accessor for the "hackerNews" operation group.
+     * @return a new {@link HackerNewsGroup} bound to this client
+     */
+    public HackerNewsGroup hackerNews() {
+        return new HackerNewsGroup((CrawloraClient) this);
+    }
+
+    /**
      * Typed accessor for the "harvardBusinessReview" operation group.
      * @return a new {@link HarvardBusinessReviewGroup} bound to this client
      */
@@ -2459,6 +2467,14 @@ public abstract class ClientGroups {
     }
 
     /**
+     * Typed accessor for the "kworb" operation group.
+     * @return a new {@link KworbGroup} bound to this client
+     */
+    public KworbGroup kworb() {
+        return new KworbGroup((CrawloraClient) this);
+    }
+
+    /**
      * Typed accessor for the "kylieCosmetics" operation group.
      * @return a new {@link KylieCosmeticsGroup} bound to this client
      */
@@ -2528,6 +2544,14 @@ public abstract class ClientGroups {
      */
     public LinkedInGroup linkedIn() {
         return new LinkedInGroup((CrawloraClient) this);
+    }
+
+    /**
+     * Typed accessor for the "linkme" operation group.
+     * @return a new {@link LinkmeGroup} bound to this client
+     */
+    public LinkmeGroup linkme() {
+        return new LinkmeGroup((CrawloraClient) this);
     }
 
     /**
@@ -3307,6 +3331,14 @@ public abstract class ClientGroups {
     }
 
     /**
+     * Typed accessor for the "pillar" operation group.
+     * @return a new {@link PillarGroup} bound to this client
+     */
+    public PillarGroup pillar() {
+        return new PillarGroup((CrawloraClient) this);
+    }
+
+    /**
      * Typed accessor for the "pineDrama" operation group.
      * @return a new {@link PineDramaGroup} bound to this client
      */
@@ -4059,6 +4091,14 @@ public abstract class ClientGroups {
     }
 
     /**
+     * Typed accessor for the "stan" operation group.
+     * @return a new {@link StanGroup} bound to this client
+     */
+    public StanGroup stan() {
+        return new StanGroup((CrawloraClient) this);
+    }
+
+    /**
      * Typed accessor for the "eveningStandard" operation group.
      * @return a new {@link EveningStandardGroup} bound to this client
      */
@@ -4104,6 +4144,14 @@ public abstract class ClientGroups {
      */
     public SteamGroup steam() {
         return new SteamGroup((CrawloraClient) this);
+    }
+
+    /**
+     * Typed accessor for the "steamCharts" operation group.
+     * @return a new {@link SteamChartsGroup} bound to this client
+     */
+    public SteamChartsGroup steamCharts() {
+        return new SteamChartsGroup((CrawloraClient) this);
     }
 
     /**
@@ -4227,6 +4275,14 @@ public abstract class ClientGroups {
     }
 
     /**
+     * Typed accessor for the "taplink" operation group.
+     * @return a new {@link TaplinkGroup} bound to this client
+     */
+    public TaplinkGroup taplink() {
+        return new TaplinkGroup((CrawloraClient) this);
+    }
+
+    /**
      * Typed accessor for the "tapTap" operation group.
      * @return a new {@link TapTapGroup} bound to this client
      */
@@ -4240,6 +4296,14 @@ public abstract class ClientGroups {
      */
     public TargetGroup target() {
         return new TargetGroup((CrawloraClient) this);
+    }
+
+    /**
+     * Typed accessor for the "tcdb" operation group.
+     * @return a new {@link TcdbGroup} bound to this client
+     */
+    public TcdbGroup tcdb() {
+        return new TcdbGroup((CrawloraClient) this);
     }
 
     /**

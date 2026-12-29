@@ -9,121 +9,41 @@ final class OperationChunk60 {
     private OperationChunk60() {}
 
     static void populate(Map<String, Operation> m) {
-        m.put("modrinth-metadata-link-platforms", new Operation(
-            "modrinth-metadata-link-platforms",
+        m.put("mcdonalds-restaurant-menu", new Operation(
+            "mcdonalds-restaurant-menu",
             "GET",
-            "/modrinth/metadata/link-platforms",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("modrinth-metadata-loader-fields", new Operation(
-            "modrinth-metadata-loader-fields",
-            "GET",
-            "/modrinth/metadata/loader-fields",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("modrinth-metadata-loader-field-values", new Operation(
-            "modrinth-metadata-loader-field-values",
-            "GET",
-            "/modrinth/metadata/loader-fields/{field}",
-            List.of("field"),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("modrinth-metadata-loaders", new Operation(
-            "modrinth-metadata-loaders",
-            "GET",
-            "/modrinth/metadata/loaders",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("modrinth-news", new Operation(
-            "modrinth-news",
-            "GET",
-            "/modrinth/news",
+            "/mcdonalds/restaurant-menu",
             List.of(),
             List.of(
-            new QueryParam("limit", false, "integer", List.of())),
+            new QueryParam("store_id", true, "string", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("modrinth-organization", new Operation(
-            "modrinth-organization",
+        m.put("mcdonalds-restaurants", new Operation(
+            "mcdonalds-restaurants",
             "GET",
-            "/modrinth/organization/{id}",
-            List.of("id"),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("modrinth-organization-projects", new Operation(
-            "modrinth-organization-projects",
-            "GET",
-            "/modrinth/organization/{id}/projects",
-            List.of("id"),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("modrinth-organizations", new Operation(
-            "modrinth-organizations",
-            "GET",
-            "/modrinth/organizations",
+            "/mcdonalds/restaurants",
             List.of(),
             List.of(
-            new QueryParam("ids", true, "string", List.of())),
+            new QueryParam("latitude", true, "number", List.of()),
+            new QueryParam("longitude", true, "number", List.of()),
+            new QueryParam("radius", false, "integer", List.of()),
+            new QueryParam("max_results", false, "integer", List.of()),
+            new QueryParam("country", false, "string", List.of("us", "gb", "ca", "au", "de", "ie", "nz", "ch", "nl", "se"))),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("modrinth-project", new Operation(
-            "modrinth-project",
+        m.put("mcmaster-categories", new Operation(
+            "mcmaster-categories",
             "GET",
-            "/modrinth/project/{id}",
-            List.of("id"),
+            "/mcmaster/categories",
             List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("modrinth-check-project", new Operation(
-            "modrinth-check-project",
-            "GET",
-            "/modrinth/project/{id}/check",
-            List.of("id"),
             List.of(),
             List.of(),
             null,
@@ -131,129 +51,25 @@ final class OperationChunk60 {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("modrinth-dependencies", new Operation(
-            "modrinth-dependencies",
+        m.put("mcmaster-category", new Operation(
+            "mcmaster-category",
             "GET",
-            "/modrinth/project/{id}/dependencies",
-            List.of("id"),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("modrinth-project-disclosures", new Operation(
-            "modrinth-project-disclosures",
-            "GET",
-            "/modrinth/project/{id}/disclosures",
-            List.of("id"),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("modrinth-project-members", new Operation(
-            "modrinth-project-members",
-            "GET",
-            "/modrinth/project/{id}/members",
-            List.of("id"),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("modrinth-project-organization", new Operation(
-            "modrinth-project-organization",
-            "GET",
-            "/modrinth/project/{id}/organization",
-            List.of("id"),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("modrinth-project-versions", new Operation(
-            "modrinth-project-versions",
-            "GET",
-            "/modrinth/project/{id}/version",
-            List.of("id"),
-            List.of(
-            new QueryParam("loaders", false, "string", List.of()),
-            new QueryParam("game_versions", false, "string", List.of()),
-            new QueryParam("featured", false, "boolean", List.of()),
-            new QueryParam("include_changelog", false, "boolean", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("modrinth-project-version", new Operation(
-            "modrinth-project-version",
-            "GET",
-            "/modrinth/project/{id}/version/{number}",
-            List.of("id", "number"),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("modrinth-projects", new Operation(
-            "modrinth-projects",
-            "GET",
-            "/modrinth/projects",
+            "/mcmaster/category",
             List.of(),
             List.of(
-            new QueryParam("ids", true, "string", List.of())),
+            new QueryParam("path", false, "string", List.of()),
+            new QueryParam("url", false, "string", List.of()),
+            new QueryParam("outline_id", false, "string", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("modrinth-random-projects", new Operation(
-            "modrinth-random-projects",
+        m.put("mcmaster-category-tree", new Operation(
+            "mcmaster-category-tree",
             "GET",
-            "/modrinth/projects_random",
-            List.of(),
-            List.of(
-            new QueryParam("count", true, "integer", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("modrinth-search", new Operation(
-            "modrinth-search",
-            "GET",
-            "/modrinth/search",
-            List.of(),
-            List.of(
-            new QueryParam("query", false, "string", List.of()),
-            new QueryParam("facets", false, "string", List.of()),
-            new QueryParam("index", false, "string", List.of("relevance", "downloads", "follows", "newest", "updated")),
-            new QueryParam("offset", false, "integer", List.of()),
-            new QueryParam("limit", false, "integer", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            true,
-            List.of()));
-        m.put("modrinth-statistics", new Operation(
-            "modrinth-statistics",
-            "GET",
-            "/modrinth/statistics",
+            "/mcmaster/category-tree",
             List.of(),
             List.of(),
             List.of(),
@@ -262,348 +78,10 @@ final class OperationChunk60 {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("modrinth-license", new Operation(
-            "modrinth-license",
+        m.put("mcmaster-search", new Operation(
+            "mcmaster-search",
             "GET",
-            "/modrinth/tag/license/{id}",
-            List.of("id"),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("modrinth-tags", new Operation(
-            "modrinth-tags",
-            "GET",
-            "/modrinth/tag/{type}",
-            List.of("type"),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("modrinth-team-members", new Operation(
-            "modrinth-team-members",
-            "GET",
-            "/modrinth/team/{id}/members",
-            List.of("id"),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("modrinth-teams", new Operation(
-            "modrinth-teams",
-            "GET",
-            "/modrinth/teams",
-            List.of(),
-            List.of(
-            new QueryParam("ids", true, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("modrinth-forge-updates", new Operation(
-            "modrinth-forge-updates",
-            "GET",
-            "/modrinth/updates/{id}/forge_updates.json",
-            List.of("id"),
-            List.of(
-            new QueryParam("neoforge", false, "string", List.of("include", "only"))),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("modrinth-user", new Operation(
-            "modrinth-user",
-            "GET",
-            "/modrinth/user/{id}",
-            List.of("id"),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("modrinth-user-collections", new Operation(
-            "modrinth-user-collections",
-            "GET",
-            "/modrinth/user/{id}/collections",
-            List.of("id"),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("modrinth-user-projects", new Operation(
-            "modrinth-user-projects",
-            "GET",
-            "/modrinth/user/{id}/projects",
-            List.of("id"),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("modrinth-users", new Operation(
-            "modrinth-users",
-            "GET",
-            "/modrinth/users",
-            List.of(),
-            List.of(
-            new QueryParam("ids", true, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("modrinth-search-v3", new Operation(
-            "modrinth-search-v3",
-            "GET",
-            "/modrinth/v3/search",
-            List.of(),
-            List.of(
-            new QueryParam("query", false, "string", List.of()),
-            new QueryParam("index", false, "string", List.of("relevance", "downloads", "follows", "newest", "updated", "date_created", "date_modified", "minecraft_java_server.verified_plays_2w", "minecraft_java_server.ping.data.players_online")),
-            new QueryParam("offset", false, "integer", List.of()),
-            new QueryParam("limit", false, "integer", List.of()),
-            new QueryParam("new_filters", false, "string", List.of()),
-            new QueryParam("facets", false, "string", List.of()),
-            new QueryParam("filters", false, "string", List.of()),
-            new QueryParam("version", false, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            true,
-            List.of()));
-        m.put("modrinth-search-v3-body", new Operation(
-            "modrinth-search-v3-body",
-            "POST",
-            "/modrinth/v3/search",
-            List.of(),
-            List.of(),
-            List.of(),
-            "body",
-            true,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("modrinth-search-v3-options", new Operation(
-            "modrinth-search-v3-options",
-            "GET",
-            "/modrinth/v3/search/options",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("modrinth-version", new Operation(
-            "modrinth-version",
-            "GET",
-            "/modrinth/version/{id}",
-            List.of("id"),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("modrinth-file-projects", new Operation(
-            "modrinth-file-projects",
-            "POST",
-            "/modrinth/version_file/project",
-            List.of(),
-            List.of(),
-            List.of(),
-            "body",
-            true,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("modrinth-file-version", new Operation(
-            "modrinth-file-version",
-            "GET",
-            "/modrinth/version_file/{hash}",
-            List.of("hash"),
-            List.of(
-            new QueryParam("algorithm", false, "string", List.of("sha1", "sha512"))),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("modrinth-file-update", new Operation(
-            "modrinth-file-update",
-            "POST",
-            "/modrinth/version_file/{hash}/update",
-            List.of("hash"),
-            List.of(
-            new QueryParam("algorithm", false, "string", List.of("sha1", "sha512"))),
-            List.of(),
-            "body",
-            true,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("modrinth-file-versions", new Operation(
-            "modrinth-file-versions",
-            "POST",
-            "/modrinth/version_files",
-            List.of(),
-            List.of(),
-            List.of(),
-            "body",
-            true,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("modrinth-files-update", new Operation(
-            "modrinth-files-update",
-            "POST",
-            "/modrinth/version_files/update",
-            List.of(),
-            List.of(),
-            List.of(),
-            "body",
-            true,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("modrinth-files-update-individual", new Operation(
-            "modrinth-files-update-individual",
-            "POST",
-            "/modrinth/version_files/update_individual",
-            List.of(),
-            List.of(),
-            List.of(),
-            "body",
-            true,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("modrinth-files-update-many", new Operation(
-            "modrinth-files-update-many",
-            "POST",
-            "/modrinth/version_files/update_many",
-            List.of(),
-            List.of(),
-            List.of(),
-            "body",
-            true,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("modrinth-versions", new Operation(
-            "modrinth-versions",
-            "GET",
-            "/modrinth/versions",
-            List.of(),
-            List.of(
-            new QueryParam("ids", true, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("moncler-categories", new Operation(
-            "moncler-categories",
-            "GET",
-            "/moncler/categories",
-            List.of(),
-            List.of(
-            new QueryParam("levels", false, "integer", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("moncler-category", new Operation(
-            "moncler-category",
-            "GET",
-            "/moncler/category",
-            List.of(),
-            List.of(
-            new QueryParam("category_id", true, "string", List.of()),
-            new QueryParam("sort", false, "string", List.of("price-high-to-low", "price-low-to-high")),
-            new QueryParam("filter", false, "array", List.of()),
-            new QueryParam("limit", false, "integer", List.of()),
-            new QueryParam("offset", false, "integer", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            true,
-            List.of()));
-        m.put("moncler-product", new Operation(
-            "moncler-product",
-            "GET",
-            "/moncler/product",
-            List.of(),
-            List.of(
-            new QueryParam("product_id", true, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("moncler-search", new Operation(
-            "moncler-search",
-            "GET",
-            "/moncler/search",
-            List.of(),
-            List.of(
-            new QueryParam("q", true, "string", List.of()),
-            new QueryParam("sort", false, "string", List.of("price-high-to-low", "price-low-to-high")),
-            new QueryParam("filter", false, "array", List.of()),
-            new QueryParam("limit", false, "integer", List.of()),
-            new QueryParam("offset", false, "integer", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            true,
-            List.of()));
-        m.put("moncler-stores", new Operation(
-            "moncler-stores",
-            "GET",
-            "/moncler/stores",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("moncler-suggest", new Operation(
-            "moncler-suggest",
-            "GET",
-            "/moncler/suggest",
+            "/mcmaster/search",
             List.of(),
             List.of(
             new QueryParam("q", true, "string", List.of())),
@@ -613,109 +91,258 @@ final class OperationChunk60 {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("moneycontrol-article", new Operation(
-            "moneycontrol-article",
+        m.put("mcmaster-sitemap", new Operation(
+            "mcmaster-sitemap",
             "GET",
-            "/moneycontrol/article",
+            "/mcmaster/sitemap",
             List.of(),
             List.of(
-            new QueryParam("url", true, "string", List.of())),
+            new QueryParam("q", false, "string", List.of()),
+            new QueryParam("prefix", false, "string", List.of()),
+            new QueryParam("depth", false, "integer", List.of()),
+            new QueryParam("limit", false, "integer", List.of()),
+            new QueryParam("offset", false, "integer", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("moneycontrol-author", new Operation(
-            "moneycontrol-author",
-            "GET",
-            "/moneycontrol/author",
-            List.of(),
-            List.of(
-            new QueryParam("url", true, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("moneycontrol-headlines", new Operation(
-            "moneycontrol-headlines",
-            "GET",
-            "/moneycontrol/headlines",
-            List.of(),
-            List.of(
-            new QueryParam("section", true, "string", List.of("business", "markets", "economy", "companies", "personal-finance", "ipo", "startup", "commodities", "earnings", "insurance", "banks", "stocks", "mutual-funds", "real-estate", "funding", "information-technology", "india", "politics", "trends", "interview", "opinion", "currency", "telecom", "world", "city", "banking", "explainers", "technology", "automobile", "sports", "cricket", "football", "entertainment", "bollywood", "hollywood", "ott", "tv", "regional", "music", "lifestyle", "beauty", "parenting", "relationship", "home-garden", "health-and-fitness", "education", "science", "astrology", "religion", "travel", "artificial-intelligence", "books"))),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("moneycontrol-news", new Operation(
-            "moneycontrol-news",
-            "GET",
-            "/moneycontrol/news",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("moneycontrol-sections", new Operation(
-            "moneycontrol-sections",
-            "GET",
-            "/moneycontrol/sections",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("monitors-list", new Operation(
-            "monitors-list",
-            "GET",
-            "/monitors",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("monitors-create", new Operation(
-            "monitors-create",
-            "POST",
-            "/monitors",
-            List.of(),
-            List.of(),
-            List.of(),
-            "request",
             true,
-            List.of("ApiKeyAuth"),
-            false,
             List.of()));
-        m.put("monitors-delete", new Operation(
-            "monitors-delete",
-            "DELETE",
-            "/monitors/{id}",
-            List.of("id"),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("monitors-get", new Operation(
-            "monitors-get",
+        m.put("mcmaster-suggest", new Operation(
+            "mcmaster-suggest",
             "GET",
-            "/monitors/{id}",
+            "/mcmaster/suggest",
+            List.of(),
+            List.of(
+            new QueryParam("q", false, "string", List.of()),
+            new QueryParam("count", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("mediaite-article", new Operation(
+            "mediaite-article",
+            "GET",
+            "/mediaite/article",
+            List.of(),
+            List.of(
+            new QueryParam("url", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("mediaite-author", new Operation(
+            "mediaite-author",
+            "GET",
+            "/mediaite/author",
+            List.of(),
+            List.of(
+            new QueryParam("slug", false, "string", List.of()),
+            new QueryParam("url", false, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("mediaite-headlines", new Operation(
+            "mediaite-headlines",
+            "GET",
+            "/mediaite/headlines",
+            List.of(),
+            List.of(
+            new QueryParam("section", true, "string", List.of("media", "tv", "news", "entertainment", "sports", "podcasts", "tech", "online", "politics", "trump", "election-2020", "opinion", "columnists", "crime", "premium"))),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("mediaite-news", new Operation(
+            "mediaite-news",
+            "GET",
+            "/mediaite/news",
+            List.of(),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("mediaite-sections", new Operation(
+            "mediaite-sections",
+            "GET",
+            "/mediaite/sections",
+            List.of(),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("medicalnewstoday-article", new Operation(
+            "medicalnewstoday-article",
+            "GET",
+            "/medicalnewstoday/article",
+            List.of(),
+            List.of(
+            new QueryParam("url", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("medicalnewstoday-author", new Operation(
+            "medicalnewstoday-author",
+            "GET",
+            "/medicalnewstoday/author",
+            List.of(),
+            List.of(
+            new QueryParam("slug", false, "string", List.of()),
+            new QueryParam("url", false, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("medicalnewstoday-headlines", new Operation(
+            "medicalnewstoday-headlines",
+            "GET",
+            "/medicalnewstoday/headlines",
+            List.of(),
+            List.of(
+            new QueryParam("section", true, "string", List.of("news"))),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("medicalnewstoday-news", new Operation(
+            "medicalnewstoday-news",
+            "GET",
+            "/medicalnewstoday/news",
+            List.of(),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("medicalnewstoday-sections", new Operation(
+            "medicalnewstoday-sections",
+            "GET",
+            "/medicalnewstoday/sections",
+            List.of(),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("men-article", new Operation(
+            "men-article",
+            "GET",
+            "/men/article",
+            List.of(),
+            List.of(
+            new QueryParam("url", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("men-author", new Operation(
+            "men-author",
+            "GET",
+            "/men/author",
+            List.of(),
+            List.of(
+            new QueryParam("slug", false, "string", List.of()),
+            new QueryParam("url", false, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("men-headlines", new Operation(
+            "men-headlines",
+            "GET",
+            "/men/headlines",
+            List.of(),
+            List.of(
+            new QueryParam("section", true, "string", List.of("news", "news/uk-news", "news/greater-manchester-news", "news/local-news", "news/world-news", "news/health", "news/property", "news/cost-of-living", "news/money-saving", "news/parenting", "news/real-life", "news/showbiz-news", "news/tv", "sport", "sport/football", "sport/football/football-news", "sport/football/transfer-news", "sport/boxing", "sport/cricket", "whats-on", "whats-on/whats-on-news", "whats-on/family-kids-news", "whats-on/food-drink-news", "whats-on/music-nightlife-news", "whats-on/theatre-news", "whats-on/shopping", "trips-and-breaks"))),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("men-news", new Operation(
+            "men-news",
+            "GET",
+            "/men/news",
+            List.of(),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("men-sections", new Operation(
+            "men-sections",
+            "GET",
+            "/men/sections",
+            List.of(),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("mercari-autocomplete", new Operation(
+            "mercari-autocomplete",
+            "GET",
+            "/mercari/autocomplete",
+            List.of(),
+            List.of(
+            new QueryParam("query", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("mercari-home", new Operation(
+            "mercari-home",
+            "GET",
+            "/mercari/home",
+            List.of(),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("mercari-item", new Operation(
+            "mercari-item",
+            "GET",
+            "/mercari/item/{id}",
             List.of("id"),
             List.of(),
             List.of(),
@@ -724,22 +351,253 @@ final class OperationChunk60 {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("monitors-update", new Operation(
-            "monitors-update",
-            "PATCH",
-            "/monitors/{id}",
-            List.of("id"),
+        m.put("mercari-master", new Operation(
+            "mercari-master",
+            "GET",
+            "/mercari/master",
             List.of(),
             List.of(),
-            "request",
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("mercari-search", new Operation(
+            "mercari-search",
+            "GET",
+            "/mercari/search",
+            List.of(),
+            List.of(
+            new QueryParam("query", true, "string", List.of()),
+            new QueryParam("category_ids", false, "string", List.of()),
+            new QueryParam("brand_ids", false, "string", List.of()),
+            new QueryParam("max_price_cents", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("meta-jobs-job", new Operation(
+            "meta-jobs-job",
+            "GET",
+            "/meta-jobs/job",
+            List.of(),
+            List.of(
+            new QueryParam("id", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("meta-jobs-list", new Operation(
+            "meta-jobs-list",
+            "GET",
+            "/meta-jobs/list",
+            List.of(),
+            List.of(
+            new QueryParam("page", false, "integer", List.of()),
+            new QueryParam("page_size", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
             true,
+            List.of()));
+        m.put("meta-jobs-search", new Operation(
+            "meta-jobs-search",
+            "GET",
+            "/meta-jobs/search",
+            List.of(),
+            List.of(
+            new QueryParam("q", false, "string", List.of()),
+            new QueryParam("teams", false, "array", List.of()),
+            new QueryParam("roles", false, "array", List.of()),
+            new QueryParam("offices", false, "array", List.of()),
+            new QueryParam("is_remote_only", false, "boolean", List.of()),
+            new QueryParam("sort_by_new", false, "boolean", List.of()),
+            new QueryParam("results_per_page", false, "string", List.of("all", "five", "ten"))),
+            List.of(),
+            null,
+            false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("monitors-checks", new Operation(
-            "monitors-checks",
+        m.put("metacritic-browse", new Operation(
+            "metacritic-browse",
             "GET",
-            "/monitors/{id}/checks",
+            "/metacritic/browse",
+            List.of(),
+            List.of(
+            new QueryParam("type", true, "string", List.of("game", "movie", "tv")),
+            new QueryParam("genre", false, "string", List.of()),
+            new QueryParam("sort", false, "string", List.of("score", "popularity", "release_date", "oldest")),
+            new QueryParam("page", false, "integer", List.of()),
+            new QueryParam("per_page", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
+            List.of()));
+        m.put("metacritic-game", new Operation(
+            "metacritic-game",
+            "GET",
+            "/metacritic/game/{slug}",
+            List.of("slug"),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("metacritic-game-critic-reviews", new Operation(
+            "metacritic-game-critic-reviews",
+            "GET",
+            "/metacritic/game/{slug}/critic-reviews",
+            List.of("slug"),
+            List.of(
+            new QueryParam("page", false, "integer", List.of()),
+            new QueryParam("per_page", false, "integer", List.of()),
+            new QueryParam("sort", false, "string", List.of("date", "score", "publication"))),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
+            List.of()));
+        m.put("metacritic-game-user-reviews", new Operation(
+            "metacritic-game-user-reviews",
+            "GET",
+            "/metacritic/game/{slug}/user-reviews",
+            List.of("slug"),
+            List.of(
+            new QueryParam("page", false, "integer", List.of()),
+            new QueryParam("per_page", false, "integer", List.of()),
+            new QueryParam("sort", false, "string", List.of("date", "score", "helpful"))),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
+            List.of()));
+        m.put("metacritic-movie", new Operation(
+            "metacritic-movie",
+            "GET",
+            "/metacritic/movie/{slug}",
+            List.of("slug"),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("metacritic-movie-critic-reviews", new Operation(
+            "metacritic-movie-critic-reviews",
+            "GET",
+            "/metacritic/movie/{slug}/critic-reviews",
+            List.of("slug"),
+            List.of(
+            new QueryParam("page", false, "integer", List.of()),
+            new QueryParam("per_page", false, "integer", List.of()),
+            new QueryParam("sort", false, "string", List.of("date", "score", "publication"))),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
+            List.of()));
+        m.put("metacritic-movie-user-reviews", new Operation(
+            "metacritic-movie-user-reviews",
+            "GET",
+            "/metacritic/movie/{slug}/user-reviews",
+            List.of("slug"),
+            List.of(
+            new QueryParam("page", false, "integer", List.of()),
+            new QueryParam("per_page", false, "integer", List.of()),
+            new QueryParam("sort", false, "string", List.of("date", "score", "helpful"))),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
+            List.of()));
+        m.put("metacritic-tv", new Operation(
+            "metacritic-tv",
+            "GET",
+            "/metacritic/tv/{slug}",
+            List.of("slug"),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("metacritic-tv-critic-reviews", new Operation(
+            "metacritic-tv-critic-reviews",
+            "GET",
+            "/metacritic/tv/{slug}/critic-reviews",
+            List.of("slug"),
+            List.of(
+            new QueryParam("page", false, "integer", List.of()),
+            new QueryParam("per_page", false, "integer", List.of()),
+            new QueryParam("sort", false, "string", List.of("date", "score", "publication"))),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
+            List.of()));
+        m.put("metacritic-tv-user-reviews", new Operation(
+            "metacritic-tv-user-reviews",
+            "GET",
+            "/metacritic/tv/{slug}/user-reviews",
+            List.of("slug"),
+            List.of(
+            new QueryParam("page", false, "integer", List.of()),
+            new QueryParam("per_page", false, "integer", List.of()),
+            new QueryParam("sort", false, "string", List.of("date", "score", "helpful"))),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
+            List.of()));
+        m.put("metaculus-category-questions", new Operation(
+            "metaculus-category-questions",
+            "GET",
+            "/metaculus/category/{slug}/questions",
+            List.of("slug"),
+            List.of(
+            new QueryParam("limit", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("metaculus-project-questions", new Operation(
+            "metaculus-project-questions",
+            "GET",
+            "/metaculus/project/{slug}/questions",
+            List.of("slug"),
+            List.of(
+            new QueryParam("limit", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("metaculus-question", new Operation(
+            "metaculus-question",
+            "GET",
+            "/metaculus/question/{id}",
             List.of("id"),
             List.of(),
             List.of(),
@@ -748,10 +606,88 @@ final class OperationChunk60 {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("motleyfool-article", new Operation(
-            "motleyfool-article",
+        m.put("metaculus-question-forecast-history", new Operation(
+            "metaculus-question-forecast-history",
             "GET",
-            "/motleyfool/article",
+            "/metaculus/question/{id}/forecast-history",
+            List.of("id"),
+            List.of(
+            new QueryParam("method", false, "string", List.of("recency_weighted", "unweighted", "single_aggregation")),
+            new QueryParam("max_points", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("metaculus-question-forecasts", new Operation(
+            "metaculus-question-forecasts",
+            "GET",
+            "/metaculus/question/{id}/forecasts",
+            List.of("id"),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("metaculus-question-metadata", new Operation(
+            "metaculus-question-metadata",
+            "GET",
+            "/metaculus/question/{id}/metadata",
+            List.of("id"),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("metaculus-question-options", new Operation(
+            "metaculus-question-options",
+            "GET",
+            "/metaculus/question/{id}/options",
+            List.of("id"),
+            List.of(
+            new QueryParam("method", false, "string", List.of("recency_weighted", "unweighted", "single_aggregation"))),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("metaculus-questions", new Operation(
+            "metaculus-questions",
+            "GET",
+            "/metaculus/questions",
+            List.of(),
+            List.of(
+            new QueryParam("limit", false, "integer", List.of()),
+            new QueryParam("topic", false, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("metaculus-tournament-questions", new Operation(
+            "metaculus-tournament-questions",
+            "GET",
+            "/metaculus/tournament/{slug}/questions",
+            List.of("slug"),
+            List.of(
+            new QueryParam("limit", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("metro-article", new Operation(
+            "metro-article",
+            "GET",
+            "/metro/article",
             List.of(),
             List.of(
             new QueryParam("url", true, "string", List.of())),
@@ -761,10 +697,10 @@ final class OperationChunk60 {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("motleyfool-author", new Operation(
-            "motleyfool-author",
+        m.put("metro-author", new Operation(
+            "metro-author",
             "GET",
-            "/motleyfool/author",
+            "/metro/author",
             List.of(),
             List.of(
             new QueryParam("url", true, "string", List.of())),
@@ -773,6 +709,128 @@ final class OperationChunk60 {
             false,
             List.of("ApiKeyAuth"),
             false,
+            List.of()));
+        m.put("metro-headlines", new Operation(
+            "metro-headlines",
+            "GET",
+            "/metro/headlines",
+            List.of(),
+            List.of(
+            new QueryParam("section", true, "string", List.of("home", "news", "uk", "world", "us", "politics", "tech", "weird", "sport", "football", "boxing", "cricket", "f1", "golf", "snooker", "tennis", "entertainment", "showbiz", "tv", "film", "music", "gaming", "tv-soaps", "coronation-street", "eastenders", "emmerdale", "hollyoaks", "casualty", "lifestyle", "health", "food", "travel", "money", "property", "families", "beauty", "sex", "horoscopes", "shopping", "opinion", "letters", "cartoons"))),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("metro-news", new Operation(
+            "metro-news",
+            "GET",
+            "/metro/news",
+            List.of(),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("metro-sections", new Operation(
+            "metro-sections",
+            "GET",
+            "/metro/sections",
+            List.of(),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("microsoftstore-categories", new Operation(
+            "microsoftstore-categories",
+            "GET",
+            "/microsoftstore/categories",
+            List.of(),
+            List.of(
+            new QueryParam("media_type", false, "string", List.of("apps", "games", "devices", "passes", "fonts", "themes", "tencent-android", "tencent-mini"))),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("microsoftstore-category", new Operation(
+            "microsoftstore-category",
+            "GET",
+            "/microsoftstore/category",
+            List.of(),
+            List.of(
+            new QueryParam("category", true, "string", List.of()),
+            new QueryParam("media_type", false, "string", List.of("apps", "games", "devices", "passes", "fonts", "themes", "tencent-android", "tencent-mini")),
+            new QueryParam("cursor", false, "string", List.of()),
+            new QueryParam("country", false, "string", List.of()),
+            new QueryParam("locale", false, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
+            List.of("cursor")));
+        m.put("microsoftstore-charts", new Operation(
+            "microsoftstore-charts",
+            "GET",
+            "/microsoftstore/charts",
+            List.of(),
+            List.of(
+            new QueryParam("list", true, "string", List.of("TopFree", "TopPaid", "TopGrossing", "toptrending", "NewAndRising", "Deal", "GettingStartedApps", "MostPopular")),
+            new QueryParam("media_type", false, "string", List.of("apps", "games")),
+            new QueryParam("category", false, "string", List.of()),
+            new QueryParam("subcategory", false, "string", List.of()),
+            new QueryParam("discount_filter", false, "string", List.of("onsale")),
+            new QueryParam("subscription_filter", false, "string", List.of("gamepass")),
+            new QueryParam("num_players_filter", false, "string", List.of("AllPlayers", "SinglePlayer", "OnlineMultiplayerWithGold", "LocalMultiplayer", "CoopSupportOnline", "CoopSupportLocal")),
+            new QueryParam("page", false, "integer", List.of()),
+            new QueryParam("page_size", false, "integer", List.of()),
+            new QueryParam("country", false, "string", List.of()),
+            new QueryParam("locale", false, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
+            List.of()));
+        m.put("microsoftstore-editorial", new Operation(
+            "microsoftstore-editorial",
+            "GET",
+            "/microsoftstore/editorial",
+            List.of(),
+            List.of(
+            new QueryParam("editorial_id", true, "string", List.of()),
+            new QueryParam("country", false, "string", List.of()),
+            new QueryParam("locale", false, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("microsoftstore-events", new Operation(
+            "microsoftstore-events",
+            "GET",
+            "/microsoftstore/events",
+            List.of(),
+            List.of(
+            new QueryParam("media_type", false, "string", List.of("apps", "games")),
+            new QueryParam("page", false, "integer", List.of()),
+            new QueryParam("page_size", false, "integer", List.of()),
+            new QueryParam("country", false, "string", List.of()),
+            new QueryParam("locale", false, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
             List.of()));
     }
 }

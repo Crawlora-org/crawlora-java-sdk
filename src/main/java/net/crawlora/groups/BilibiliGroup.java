@@ -50,6 +50,121 @@ public final class BilibiliGroup {
     }
 
     /**
+     * bilibili-article (GET /bilibili/article).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object article(Map<String, Object> params) {
+        return article(params, null);
+    }
+
+    /**
+     * bilibili-article (GET /bilibili/article). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object article(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("bilibili-article", params);
+        return client.request("bilibili-article", params, options);
+    }
+
+    /**
+     * bilibili-article-categories (GET /bilibili/article-categories).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object articleCategories(Map<String, Object> params) {
+        return articleCategories(params, null);
+    }
+
+    /**
+     * bilibili-article-categories (GET /bilibili/article-categories). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object articleCategories(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("bilibili-article-categories", params);
+        return client.request("bilibili-article-categories", params, options);
+    }
+
+    /**
+     * bilibili-article-categories (GET /bilibili/article-categories). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object articleCategories() {
+        return articleCategories(Map.of(), null);
+    }
+
+    /**
+     * bilibili-article-ranking (GET /bilibili/article-ranking).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object articleRanking(Map<String, Object> params) {
+        return articleRanking(params, null);
+    }
+
+    /**
+     * bilibili-article-ranking (GET /bilibili/article-ranking). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object articleRanking(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("bilibili-article-ranking", params);
+        return client.request("bilibili-article-ranking", params, options);
+    }
+
+    /**
+     * bilibili-article-ranking (GET /bilibili/article-ranking). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object articleRanking() {
+        return articleRanking(Map.of(), null);
+    }
+
+    /**
+     * bilibili-articles (GET /bilibili/articles).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object articles(Map<String, Object> params) {
+        return articles(params, null);
+    }
+
+    /**
+     * bilibili-articles (GET /bilibili/articles). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object articles(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("bilibili-articles", params);
+        return client.request("bilibili-articles", params, options);
+    }
+
+    /**
+     * bilibili-articles (GET /bilibili/articles). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object articles() {
+        return articles(Map.of(), null);
+    }
+
+    /**
      * bilibili-autocomplete (GET /bilibili/autocomplete).
      *
      * @param params operation parameters
@@ -69,6 +184,187 @@ public final class BilibiliGroup {
     public Object autocomplete(Map<String, Object> params, RequestOptions options) {
         OperationGroup.checkParams("bilibili-autocomplete", params);
         return client.request("bilibili-autocomplete", params, options);
+    }
+
+    /**
+     * bilibili-categories (GET /bilibili/categories).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object categories(Map<String, Object> params) {
+        return categories(params, null);
+    }
+
+    /**
+     * bilibili-categories (GET /bilibili/categories). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object categories(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("bilibili-categories", params);
+        return client.request("bilibili-categories", params, options);
+    }
+
+    /**
+     * bilibili-categories (GET /bilibili/categories). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object categories() {
+        return categories(Map.of(), null);
+    }
+
+    /**
+     * bilibili-category-ranking (GET /bilibili/category-ranking).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object categoryRanking(Map<String, Object> params) {
+        return categoryRanking(params, null);
+    }
+
+    /**
+     * bilibili-category-ranking (GET /bilibili/category-ranking). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object categoryRanking(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("bilibili-category-ranking", params);
+        return client.request("bilibili-category-ranking", params, options);
+    }
+
+    /**
+     * bilibili-category-ranking (GET /bilibili/category-ranking). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object categoryRanking() {
+        return categoryRanking(Map.of(), null);
+    }
+
+    /**
+     * bilibili-category-tags (GET /bilibili/category-tags).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object categoryTags(Map<String, Object> params) {
+        return categoryTags(params, null);
+    }
+
+    /**
+     * bilibili-category-tags (GET /bilibili/category-tags). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object categoryTags(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("bilibili-category-tags", params);
+        return client.request("bilibili-category-tags", params, options);
+    }
+
+    /**
+     * bilibili-category-videos (GET /bilibili/category-videos).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object categoryVideos(Map<String, Object> params) {
+        return categoryVideos(params, null);
+    }
+
+    /**
+     * bilibili-category-videos (GET /bilibili/category-videos). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object categoryVideos(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("bilibili-category-videos", params);
+        return client.request("bilibili-category-videos", params, options);
+    }
+
+    /**
+     * bilibili-comic-ranking (GET /bilibili/comic-ranking).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object comicRanking(Map<String, Object> params) {
+        return comicRanking(params, null);
+    }
+
+    /**
+     * bilibili-comic-ranking (GET /bilibili/comic-ranking). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object comicRanking(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("bilibili-comic-ranking", params);
+        return client.request("bilibili-comic-ranking", params, options);
+    }
+
+    /**
+     * bilibili-comic-ranking (GET /bilibili/comic-ranking). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object comicRanking() {
+        return comicRanking(Map.of(), null);
+    }
+
+    /**
+     * bilibili-comment-replies (GET /bilibili/comment-replies).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object commentReplies(Map<String, Object> params) {
+        return commentReplies(params, null);
+    }
+
+    /**
+     * bilibili-comment-replies (GET /bilibili/comment-replies). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object commentReplies(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("bilibili-comment-replies", params);
+        return client.request("bilibili-comment-replies", params, options);
+    }
+
+    /**
+     * bilibili-comments (GET /bilibili/comments).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object comments(Map<String, Object> params) {
+        return comments(params, null);
+    }
+
+    /**
+     * bilibili-comments (GET /bilibili/comments). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object comments(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("bilibili-comments", params);
+        return client.request("bilibili-comments", params, options);
     }
 
     /**
@@ -94,6 +390,94 @@ public final class BilibiliGroup {
     }
 
     /**
+     * bilibili-creator-articles (GET /bilibili/creator-articles).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object creatorArticles(Map<String, Object> params) {
+        return creatorArticles(params, null);
+    }
+
+    /**
+     * bilibili-creator-articles (GET /bilibili/creator-articles). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object creatorArticles(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("bilibili-creator-articles", params);
+        return client.request("bilibili-creator-articles", params, options);
+    }
+
+    /**
+     * bilibili-creator-collection-videos (GET /bilibili/creator-collection-videos).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object creatorCollectionVideos(Map<String, Object> params) {
+        return creatorCollectionVideos(params, null);
+    }
+
+    /**
+     * bilibili-creator-collection-videos (GET /bilibili/creator-collection-videos). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object creatorCollectionVideos(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("bilibili-creator-collection-videos", params);
+        return client.request("bilibili-creator-collection-videos", params, options);
+    }
+
+    /**
+     * bilibili-creator-collections (GET /bilibili/creator-collections).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object creatorCollections(Map<String, Object> params) {
+        return creatorCollections(params, null);
+    }
+
+    /**
+     * bilibili-creator-collections (GET /bilibili/creator-collections). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object creatorCollections(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("bilibili-creator-collections", params);
+        return client.request("bilibili-creator-collections", params, options);
+    }
+
+    /**
+     * bilibili-creator-stats (GET /bilibili/creator-stats).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object creatorStats(Map<String, Object> params) {
+        return creatorStats(params, null);
+    }
+
+    /**
+     * bilibili-creator-stats (GET /bilibili/creator-stats). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object creatorStats(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("bilibili-creator-stats", params);
+        return client.request("bilibili-creator-stats", params, options);
+    }
+
+    /**
      * bilibili-creator-top-video (GET /bilibili/creator-top-video).
      *
      * @param params operation parameters
@@ -113,6 +497,152 @@ public final class BilibiliGroup {
     public Object creatorTopVideo(Map<String, Object> params, RequestOptions options) {
         OperationGroup.checkParams("bilibili-creator-top-video", params);
         return client.request("bilibili-creator-top-video", params, options);
+    }
+
+    /**
+     * bilibili-creator-videos (GET /bilibili/creator-videos).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object creatorVideos(Map<String, Object> params) {
+        return creatorVideos(params, null);
+    }
+
+    /**
+     * bilibili-creator-videos (GET /bilibili/creator-videos). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object creatorVideos(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("bilibili-creator-videos", params);
+        return client.request("bilibili-creator-videos", params, options);
+    }
+
+    /**
+     * bilibili-esports-filters (GET /bilibili/esports-filters).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object esportsFilters(Map<String, Object> params) {
+        return esportsFilters(params, null);
+    }
+
+    /**
+     * bilibili-esports-filters (GET /bilibili/esports-filters). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object esportsFilters(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("bilibili-esports-filters", params);
+        return client.request("bilibili-esports-filters", params, options);
+    }
+
+    /**
+     * bilibili-esports-filters (GET /bilibili/esports-filters). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object esportsFilters() {
+        return esportsFilters(Map.of(), null);
+    }
+
+    /**
+     * bilibili-esports-matches (GET /bilibili/esports-matches).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object esportsMatches(Map<String, Object> params) {
+        return esportsMatches(params, null);
+    }
+
+    /**
+     * bilibili-esports-matches (GET /bilibili/esports-matches). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object esportsMatches(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("bilibili-esports-matches", params);
+        return client.request("bilibili-esports-matches", params, options);
+    }
+
+    /**
+     * bilibili-esports-matches (GET /bilibili/esports-matches). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object esportsMatches() {
+        return esportsMatches(Map.of(), null);
+    }
+
+    /**
+     * bilibili-event-cities (GET /bilibili/event-cities).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object eventCities(Map<String, Object> params) {
+        return eventCities(params, null);
+    }
+
+    /**
+     * bilibili-event-cities (GET /bilibili/event-cities). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object eventCities(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("bilibili-event-cities", params);
+        return client.request("bilibili-event-cities", params, options);
+    }
+
+    /**
+     * bilibili-event-cities (GET /bilibili/event-cities). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object eventCities() {
+        return eventCities(Map.of(), null);
+    }
+
+    /**
+     * bilibili-events (GET /bilibili/events).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object events(Map<String, Object> params) {
+        return events(params, null);
+    }
+
+    /**
+     * bilibili-events (GET /bilibili/events). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object events(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("bilibili-events", params);
+        return client.request("bilibili-events", params, options);
+    }
+
+    /**
+     * bilibili-events (GET /bilibili/events). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object events() {
+        return events(Map.of(), null);
     }
 
     /**
@@ -144,6 +674,430 @@ public final class BilibiliGroup {
      */
     public Object guochuangHome() {
         return guochuangHome(Map.of(), null);
+    }
+
+    /**
+     * bilibili-live-areas (GET /bilibili/live-areas).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object liveAreas(Map<String, Object> params) {
+        return liveAreas(params, null);
+    }
+
+    /**
+     * bilibili-live-areas (GET /bilibili/live-areas). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object liveAreas(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("bilibili-live-areas", params);
+        return client.request("bilibili-live-areas", params, options);
+    }
+
+    /**
+     * bilibili-live-areas (GET /bilibili/live-areas). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object liveAreas() {
+        return liveAreas(Map.of(), null);
+    }
+
+    /**
+     * bilibili-live-room (GET /bilibili/live-room).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object liveRoom(Map<String, Object> params) {
+        return liveRoom(params, null);
+    }
+
+    /**
+     * bilibili-live-room (GET /bilibili/live-room). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object liveRoom(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("bilibili-live-room", params);
+        return client.request("bilibili-live-room", params, options);
+    }
+
+    /**
+     * bilibili-live-rooms (GET /bilibili/live-rooms).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object liveRooms(Map<String, Object> params) {
+        return liveRooms(params, null);
+    }
+
+    /**
+     * bilibili-live-rooms (GET /bilibili/live-rooms). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object liveRooms(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("bilibili-live-rooms", params);
+        return client.request("bilibili-live-rooms", params, options);
+    }
+
+    /**
+     * bilibili-live-rooms (GET /bilibili/live-rooms). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object liveRooms() {
+        return liveRooms(Map.of(), null);
+    }
+
+    /**
+     * bilibili-live-status (GET /bilibili/live-status).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object liveStatus(Map<String, Object> params) {
+        return liveStatus(params, null);
+    }
+
+    /**
+     * bilibili-live-status (GET /bilibili/live-status). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object liveStatus(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("bilibili-live-status", params);
+        return client.request("bilibili-live-status", params, options);
+    }
+
+    /**
+     * bilibili-live-supporters (GET /bilibili/live-supporters).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object liveSupporters(Map<String, Object> params) {
+        return liveSupporters(params, null);
+    }
+
+    /**
+     * bilibili-live-supporters (GET /bilibili/live-supporters). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object liveSupporters(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("bilibili-live-supporters", params);
+        return client.request("bilibili-live-supporters", params, options);
+    }
+
+    /**
+     * bilibili-media-filters (GET /bilibili/media-filters).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object mediaFilters(Map<String, Object> params) {
+        return mediaFilters(params, null);
+    }
+
+    /**
+     * bilibili-media-filters (GET /bilibili/media-filters). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object mediaFilters(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("bilibili-media-filters", params);
+        return client.request("bilibili-media-filters", params, options);
+    }
+
+    /**
+     * bilibili-media-filters (GET /bilibili/media-filters). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object mediaFilters() {
+        return mediaFilters(Map.of(), null);
+    }
+
+    /**
+     * bilibili-media-index (GET /bilibili/media-index).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object mediaIndex(Map<String, Object> params) {
+        return mediaIndex(params, null);
+    }
+
+    /**
+     * bilibili-media-index (GET /bilibili/media-index). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object mediaIndex(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("bilibili-media-index", params);
+        return client.request("bilibili-media-index", params, options);
+    }
+
+    /**
+     * bilibili-media-index (GET /bilibili/media-index). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object mediaIndex() {
+        return mediaIndex(Map.of(), null);
+    }
+
+    /**
+     * bilibili-media-ranking (GET /bilibili/media-ranking).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object mediaRanking(Map<String, Object> params) {
+        return mediaRanking(params, null);
+    }
+
+    /**
+     * bilibili-media-ranking (GET /bilibili/media-ranking). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object mediaRanking(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("bilibili-media-ranking", params);
+        return client.request("bilibili-media-ranking", params, options);
+    }
+
+    /**
+     * bilibili-media-ranking (GET /bilibili/media-ranking). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object mediaRanking() {
+        return mediaRanking(Map.of(), null);
+    }
+
+    /**
+     * bilibili-media-recommendations (GET /bilibili/media-recommendations).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object mediaRecommendations(Map<String, Object> params) {
+        return mediaRecommendations(params, null);
+    }
+
+    /**
+     * bilibili-media-recommendations (GET /bilibili/media-recommendations). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object mediaRecommendations(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("bilibili-media-recommendations", params);
+        return client.request("bilibili-media-recommendations", params, options);
+    }
+
+    /**
+     * bilibili-media-reviews (GET /bilibili/media-reviews).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object mediaReviews(Map<String, Object> params) {
+        return mediaReviews(params, null);
+    }
+
+    /**
+     * bilibili-media-reviews (GET /bilibili/media-reviews). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object mediaReviews(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("bilibili-media-reviews", params);
+        return client.request("bilibili-media-reviews", params, options);
+    }
+
+    /**
+     * bilibili-media-schedule (GET /bilibili/media-schedule).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object mediaSchedule(Map<String, Object> params) {
+        return mediaSchedule(params, null);
+    }
+
+    /**
+     * bilibili-media-schedule (GET /bilibili/media-schedule). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object mediaSchedule(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("bilibili-media-schedule", params);
+        return client.request("bilibili-media-schedule", params, options);
+    }
+
+    /**
+     * bilibili-media-schedule (GET /bilibili/media-schedule). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object mediaSchedule() {
+        return mediaSchedule(Map.of(), null);
+    }
+
+    /**
+     * bilibili-media-season (GET /bilibili/media-season).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object mediaSeason(Map<String, Object> params) {
+        return mediaSeason(params, null);
+    }
+
+    /**
+     * bilibili-media-season (GET /bilibili/media-season). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object mediaSeason(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("bilibili-media-season", params);
+        return client.request("bilibili-media-season", params, options);
+    }
+
+    /**
+     * bilibili-media-season (GET /bilibili/media-season). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object mediaSeason() {
+        return mediaSeason(Map.of(), null);
+    }
+
+    /**
+     * bilibili-music-chart (GET /bilibili/music-chart).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object musicChart(Map<String, Object> params) {
+        return musicChart(params, null);
+    }
+
+    /**
+     * bilibili-music-chart (GET /bilibili/music-chart). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object musicChart(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("bilibili-music-chart", params);
+        return client.request("bilibili-music-chart", params, options);
+    }
+
+    /**
+     * bilibili-music-charts (GET /bilibili/music-charts).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object musicCharts(Map<String, Object> params) {
+        return musicCharts(params, null);
+    }
+
+    /**
+     * bilibili-music-charts (GET /bilibili/music-charts). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object musicCharts(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("bilibili-music-charts", params);
+        return client.request("bilibili-music-charts", params, options);
+    }
+
+    /**
+     * bilibili-music-charts (GET /bilibili/music-charts). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object musicCharts() {
+        return musicCharts(Map.of(), null);
+    }
+
+    /**
+     * bilibili-music-track (GET /bilibili/music-track).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object musicTrack(Map<String, Object> params) {
+        return musicTrack(params, null);
+    }
+
+    /**
+     * bilibili-music-track (GET /bilibili/music-track). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object musicTrack(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("bilibili-music-track", params);
+        return client.request("bilibili-music-track", params, options);
+    }
+
+    /**
+     * bilibili-music-videos (GET /bilibili/music-videos).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object musicVideos(Map<String, Object> params) {
+        return musicVideos(params, null);
+    }
+
+    /**
+     * bilibili-music-videos (GET /bilibili/music-videos). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object musicVideos(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("bilibili-music-videos", params);
+        return client.request("bilibili-music-videos", params, options);
     }
 
     /**
@@ -240,6 +1194,288 @@ public final class BilibiliGroup {
     }
 
     /**
+     * bilibili-related-videos (GET /bilibili/related-videos).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object relatedVideos(Map<String, Object> params) {
+        return relatedVideos(params, null);
+    }
+
+    /**
+     * bilibili-related-videos (GET /bilibili/related-videos). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object relatedVideos(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("bilibili-related-videos", params);
+        return client.request("bilibili-related-videos", params, options);
+    }
+
+    /**
+     * bilibili-search-articles (GET /bilibili/search-articles).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object searchArticles(Map<String, Object> params) {
+        return searchArticles(params, null);
+    }
+
+    /**
+     * bilibili-search-articles (GET /bilibili/search-articles). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object searchArticles(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("bilibili-search-articles", params);
+        return client.request("bilibili-search-articles", params, options);
+    }
+
+    /**
+     * bilibili-search-creators (GET /bilibili/search-creators).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object searchCreators(Map<String, Object> params) {
+        return searchCreators(params, null);
+    }
+
+    /**
+     * bilibili-search-creators (GET /bilibili/search-creators). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object searchCreators(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("bilibili-search-creators", params);
+        return client.request("bilibili-search-creators", params, options);
+    }
+
+    /**
+     * bilibili-search-live (GET /bilibili/search-live).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object searchLive(Map<String, Object> params) {
+        return searchLive(params, null);
+    }
+
+    /**
+     * bilibili-search-live (GET /bilibili/search-live). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object searchLive(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("bilibili-search-live", params);
+        return client.request("bilibili-search-live", params, options);
+    }
+
+    /**
+     * bilibili-search-media (GET /bilibili/search-media).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object searchMedia(Map<String, Object> params) {
+        return searchMedia(params, null);
+    }
+
+    /**
+     * bilibili-search-media (GET /bilibili/search-media). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object searchMedia(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("bilibili-search-media", params);
+        return client.request("bilibili-search-media", params, options);
+    }
+
+    /**
+     * bilibili-search-topics (GET /bilibili/search-topics).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object searchTopics(Map<String, Object> params) {
+        return searchTopics(params, null);
+    }
+
+    /**
+     * bilibili-search-topics (GET /bilibili/search-topics). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object searchTopics(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("bilibili-search-topics", params);
+        return client.request("bilibili-search-topics", params, options);
+    }
+
+    /**
+     * bilibili-search-videos (GET /bilibili/search-videos).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object searchVideos(Map<String, Object> params) {
+        return searchVideos(params, null);
+    }
+
+    /**
+     * bilibili-search-videos (GET /bilibili/search-videos). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object searchVideos(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("bilibili-search-videos", params);
+        return client.request("bilibili-search-videos", params, options);
+    }
+
+    /**
+     * bilibili-tag (GET /bilibili/tag).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object tag(Map<String, Object> params) {
+        return tag(params, null);
+    }
+
+    /**
+     * bilibili-tag (GET /bilibili/tag). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object tag(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("bilibili-tag", params);
+        return client.request("bilibili-tag", params, options);
+    }
+
+    /**
+     * bilibili-tag (GET /bilibili/tag). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object tag() {
+        return tag(Map.of(), null);
+    }
+
+    /**
+     * bilibili-tag-videos (GET /bilibili/tag-videos).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object tagVideos(Map<String, Object> params) {
+        return tagVideos(params, null);
+    }
+
+    /**
+     * bilibili-tag-videos (GET /bilibili/tag-videos). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object tagVideos(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("bilibili-tag-videos", params);
+        return client.request("bilibili-tag-videos", params, options);
+    }
+
+    /**
+     * bilibili-topic (GET /bilibili/topic).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object topic(Map<String, Object> params) {
+        return topic(params, null);
+    }
+
+    /**
+     * bilibili-topic (GET /bilibili/topic). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object topic(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("bilibili-topic", params);
+        return client.request("bilibili-topic", params, options);
+    }
+
+    /**
+     * bilibili-topic-posts (GET /bilibili/topic-posts).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object topicPosts(Map<String, Object> params) {
+        return topicPosts(params, null);
+    }
+
+    /**
+     * bilibili-topic-posts (GET /bilibili/topic-posts). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object topicPosts(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("bilibili-topic-posts", params);
+        return client.request("bilibili-topic-posts", params, options);
+    }
+
+    /**
+     * bilibili-trending-searches (GET /bilibili/trending-searches).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object trendingSearches(Map<String, Object> params) {
+        return trendingSearches(params, null);
+    }
+
+    /**
+     * bilibili-trending-searches (GET /bilibili/trending-searches). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object trendingSearches(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("bilibili-trending-searches", params);
+        return client.request("bilibili-trending-searches", params, options);
+    }
+
+    /**
+     * bilibili-trending-searches (GET /bilibili/trending-searches). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object trendingSearches() {
+        return trendingSearches(Map.of(), null);
+    }
+
+    /**
      * bilibili-vertical-home (GET /bilibili/vertical-home).
      *
      * @param params operation parameters
@@ -259,6 +1495,94 @@ public final class BilibiliGroup {
     public Object verticalHome(Map<String, Object> params, RequestOptions options) {
         OperationGroup.checkParams("bilibili-vertical-home", params);
         return client.request("bilibili-vertical-home", params, options);
+    }
+
+    /**
+     * bilibili-video-danmaku (GET /bilibili/video-danmaku).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object videoDanmaku(Map<String, Object> params) {
+        return videoDanmaku(params, null);
+    }
+
+    /**
+     * bilibili-video-danmaku (GET /bilibili/video-danmaku). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object videoDanmaku(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("bilibili-video-danmaku", params);
+        return client.request("bilibili-video-danmaku", params, options);
+    }
+
+    /**
+     * bilibili-video-parts (GET /bilibili/video-parts).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object videoParts(Map<String, Object> params) {
+        return videoParts(params, null);
+    }
+
+    /**
+     * bilibili-video-parts (GET /bilibili/video-parts). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object videoParts(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("bilibili-video-parts", params);
+        return client.request("bilibili-video-parts", params, options);
+    }
+
+    /**
+     * bilibili-video-tags (GET /bilibili/video-tags).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object videoTags(Map<String, Object> params) {
+        return videoTags(params, null);
+    }
+
+    /**
+     * bilibili-video-tags (GET /bilibili/video-tags). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object videoTags(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("bilibili-video-tags", params);
+        return client.request("bilibili-video-tags", params, options);
+    }
+
+    /**
+     * bilibili-videos (GET /bilibili/videos).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object videos(Map<String, Object> params) {
+        return videos(params, null);
+    }
+
+    /**
+     * bilibili-videos (GET /bilibili/videos). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object videos(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("bilibili-videos", params);
+        return client.request("bilibili-videos", params, options);
     }
 
     /**

@@ -213,6 +213,68 @@ public final class TiktokGroup {
     }
 
     /**
+     * tiktok-live-categories (GET /tiktok/live/categories).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object liveCategories(Map<String, Object> params) {
+        return liveCategories(params, null);
+    }
+
+    /**
+     * tiktok-live-categories (GET /tiktok/live/categories). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object liveCategories(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("tiktok-live-categories", params);
+        return client.request("tiktok-live-categories", params, options);
+    }
+
+    /**
+     * tiktok-live-categories (GET /tiktok/live/categories). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object liveCategories() {
+        return liveCategories(Map.of(), null);
+    }
+
+    /**
+     * tiktok-live-feed (GET /tiktok/live/feed).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object liveFeed(Map<String, Object> params) {
+        return liveFeed(params, null);
+    }
+
+    /**
+     * tiktok-live-feed (GET /tiktok/live/feed). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object liveFeed(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("tiktok-live-feed", params);
+        return client.request("tiktok-live-feed", params, options);
+    }
+
+    /**
+     * tiktok-live-feed (GET /tiktok/live/feed). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object liveFeed() {
+        return liveFeed(Map.of(), null);
+    }
+
+    /**
      * tiktok-mobile-anchor-list (GET /tiktok/mobile/anchor/list).
      *
      * @param params operation parameters
@@ -1957,6 +2019,156 @@ public final class TiktokGroup {
     public Object searchUser(Map<String, Object> params, RequestOptions options) {
         OperationGroup.checkParams("tiktok-search-user", params);
         return client.request("tiktok-search-user", params, options);
+    }
+
+    /**
+     * tiktok-shortdrama-categories (GET /tiktok/shortdrama/categories).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object shortdramaCategories(Map<String, Object> params) {
+        return shortdramaCategories(params, null);
+    }
+
+    /**
+     * tiktok-shortdrama-categories (GET /tiktok/shortdrama/categories). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object shortdramaCategories(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("tiktok-shortdrama-categories", params);
+        return client.request("tiktok-shortdrama-categories", params, options);
+    }
+
+    /**
+     * tiktok-shortdrama-categories (GET /tiktok/shortdrama/categories). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object shortdramaCategories() {
+        return shortdramaCategories(Map.of(), null);
+    }
+
+    /**
+     * tiktok-shortdrama-creator (GET /tiktok/shortdrama/creator).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object shortdramaCreator(Map<String, Object> params) {
+        return shortdramaCreator(params, null);
+    }
+
+    /**
+     * tiktok-shortdrama-creator (GET /tiktok/shortdrama/creator). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object shortdramaCreator(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("tiktok-shortdrama-creator", params);
+        return client.request("tiktok-shortdrama-creator", params, options);
+    }
+
+    /**
+     * tiktok-shortdrama-detail (GET /tiktok/shortdrama/detail).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object shortdramaDetail(Map<String, Object> params) {
+        return shortdramaDetail(params, null);
+    }
+
+    /**
+     * tiktok-shortdrama-detail (GET /tiktok/shortdrama/detail). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object shortdramaDetail(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("tiktok-shortdrama-detail", params);
+        return client.request("tiktok-shortdrama-detail", params, options);
+    }
+
+    /**
+     * tiktok-shortdrama-episodes (GET /tiktok/shortdrama/episodes).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object shortdramaEpisodes(Map<String, Object> params) {
+        return shortdramaEpisodes(params, null);
+    }
+
+    /**
+     * tiktok-shortdrama-episodes (GET /tiktok/shortdrama/episodes). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object shortdramaEpisodes(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("tiktok-shortdrama-episodes", params);
+        return client.request("tiktok-shortdrama-episodes", params, options);
+    }
+
+    /**
+     * tiktok-shortdrama-list (GET /tiktok/shortdrama/list).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object shortdramaList(Map<String, Object> params) {
+        return shortdramaList(params, null);
+    }
+
+    /**
+     * tiktok-shortdrama-list (GET /tiktok/shortdrama/list). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object shortdramaList(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("tiktok-shortdrama-list", params);
+        return client.request("tiktok-shortdrama-list", params, options);
+    }
+
+    /**
+     * tiktok-shortdrama-list (GET /tiktok/shortdrama/list). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object shortdramaList() {
+        return shortdramaList(Map.of(), null);
+    }
+
+    /**
+     * tiktok-shortdrama-recommendations (GET /tiktok/shortdrama/recommendations).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object shortdramaRecommendations(Map<String, Object> params) {
+        return shortdramaRecommendations(params, null);
+    }
+
+    /**
+     * tiktok-shortdrama-recommendations (GET /tiktok/shortdrama/recommendations). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object shortdramaRecommendations(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("tiktok-shortdrama-recommendations", params);
+        return client.request("tiktok-shortdrama-recommendations", params, options);
     }
 
     /**

@@ -9,112 +9,99 @@ final class OperationChunk101 {
     private OperationChunk101() {}
 
     static void populate(Map<String, Operation> m) {
-        m.put("upwork-job", new Operation(
-            "upwork-job",
+        m.put("tiktok-shortdrama-detail", new Operation(
+            "tiktok-shortdrama-detail",
             "GET",
-            "/upwork/job/{id}",
-            List.of("id"),
+            "/tiktok/shortdrama/detail",
             List.of(),
+            List.of(
+            new QueryParam("drama_id", true, "string", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("upwork-search", new Operation(
-            "upwork-search",
+        m.put("tiktok-shortdrama-episodes", new Operation(
+            "tiktok-shortdrama-episodes",
             "GET",
-            "/upwork/search",
+            "/tiktok/shortdrama/episodes",
             List.of(),
             List.of(
-            new QueryParam("q", true, "string", List.of()),
-            new QueryParam("page", false, "integer", List.of())),
+            new QueryParam("drama_id", true, "string", List.of()),
+            new QueryParam("cursor", false, "string", List.of()),
+            new QueryParam("count", false, "integer", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             true,
-            List.of()));
-        m.put("usage-me-endpoints", new Operation(
-            "usage-me-endpoints",
+            List.of("cursor")));
+        m.put("tiktok-shortdrama-list", new Operation(
+            "tiktok-shortdrama-list",
             "GET",
-            "/usage/me/endpoints",
+            "/tiktok/shortdrama/list",
             List.of(),
             List.of(
-            new QueryParam("range", false, "string", List.of("period", "day", "week", "month", "custom")),
-            new QueryParam("limit", false, "integer", List.of()),
-            new QueryParam("from", false, "string", List.of()),
-            new QueryParam("to", false, "string", List.of())),
+            new QueryParam("tab", false, "string", List.of("all", "trending", "new", "latest")),
+            new QueryParam("genre", false, "string", List.of()),
+            new QueryParam("character", false, "string", List.of()),
+            new QueryParam("story", false, "string", List.of()),
+            new QueryParam("released", false, "integer", List.of("7", "30")),
+            new QueryParam("cursor", false, "string", List.of()),
+            new QueryParam("count", false, "integer", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("usage-me-overview", new Operation(
-            "usage-me-overview",
+            true,
+            List.of("cursor")));
+        m.put("tiktok-shortdrama-recommendations", new Operation(
+            "tiktok-shortdrama-recommendations",
             "GET",
-            "/usage/me/overview",
+            "/tiktok/shortdrama/recommendations",
             List.of(),
             List.of(
-            new QueryParam("range", false, "string", List.of("period", "day", "week", "month", "custom")),
-            new QueryParam("from", false, "string", List.of()),
-            new QueryParam("to", false, "string", List.of())),
+            new QueryParam("drama_id", true, "string", List.of()),
+            new QueryParam("author_uid", true, "string", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("usage-me-recent-ips", new Operation(
-            "usage-me-recent-ips",
+        m.put("tiktok-top-ads-analysis", new Operation(
+            "tiktok-top-ads-analysis",
             "GET",
-            "/usage/me/recent-ips",
+            "/tiktok/top-ads/analysis",
             List.of(),
             List.of(
-            new QueryParam("range", false, "string", List.of("period", "day", "week", "month", "custom")),
-            new QueryParam("limit", false, "integer", List.of()),
-            new QueryParam("from", false, "string", List.of()),
-            new QueryParam("to", false, "string", List.of())),
+            new QueryParam("material_id", true, "string", List.of()),
+            new QueryParam("metric", false, "string", List.of("retain_ctr", "retain_cvr", "click_cnt", "convert_cnt", "play_retain_cnt")),
+            new QueryParam("period_type", false, "integer", List.of("7", "30", "180"))),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("usage-me-timeseries", new Operation(
-            "usage-me-timeseries",
+        m.put("tiktok-top-ads-detail", new Operation(
+            "tiktok-top-ads-detail",
             "GET",
-            "/usage/me/timeseries",
+            "/tiktok/top-ads/detail",
             List.of(),
             List.of(
-            new QueryParam("range", false, "string", List.of("period", "day", "week", "month", "custom")),
-            new QueryParam("bucket", false, "string", List.of("hour", "day")),
-            new QueryParam("endpoint", false, "string", List.of()),
-            new QueryParam("from", false, "string", List.of()),
-            new QueryParam("to", false, "string", List.of())),
+            new QueryParam("material_id", true, "string", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("usage-platform-adjacency", new Operation(
-            "usage-platform-adjacency",
+        m.put("tiktok-top-ads-filters", new Operation(
+            "tiktok-top-ads-filters",
             "GET",
-            "/usage/platform-adjacency",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("usajobs-filters", new Operation(
-            "usajobs-filters",
-            "GET",
-            "/usajobs/filters",
+            "/tiktok/top-ads/filters",
             List.of(),
             List.of(),
             List.of(),
@@ -123,73 +110,127 @@ final class OperationChunk101 {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("usajobs-job", new Operation(
-            "usajobs-job",
+        m.put("tiktok-top-ads-list", new Operation(
+            "tiktok-top-ads-list",
             "GET",
-            "/usajobs/job",
+            "/tiktok/top-ads/list",
             List.of(),
             List.of(
-            new QueryParam("id", true, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("usajobs-search", new Operation(
-            "usajobs-search",
-            "GET",
-            "/usajobs/search",
-            List.of(),
-            List.of(
-            new QueryParam("q", false, "string", List.of()),
-            new QueryParam("job_title", false, "array", List.of()),
-            new QueryParam("location", false, "array", List.of()),
-            new QueryParam("radius", false, "integer", List.of("5", "10", "25", "50", "100")),
-            new QueryParam("hiring_path", false, "array", List.of("public", "fed-competitive", "fed-excepted", "fed-internal-search", "fed-transition", "land", "vet", "mspouse", "nguard", "student", "graduates", "ses", "disability", "overseas", "native", "peace", "special-authorities")),
-            new QueryParam("department", false, "array", List.of()),
-            new QueryParam("agency", false, "array", List.of()),
-            new QueryParam("exclude_organizations", false, "boolean", List.of()),
-            new QueryParam("series", false, "array", List.of()),
-            new QueryParam("grade", false, "array", List.of("0", "1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12", "13", "14", "15", "16")),
-            new QueryParam("salary_min", false, "integer", List.of()),
-            new QueryParam("salary_max", false, "integer", List.of()),
-            new QueryParam("appointment_type", false, "array", List.of("15317", "15318", "15319", "15320", "15321", "15322", "15323", "15326", "15327", "15328", "15522")),
-            new QueryParam("work_schedule", false, "array", List.of("1", "2", "3", "4", "5", "6")),
-            new QueryParam("travel", false, "array", List.of("0", "1", "2", "5", "7", "8")),
-            new QueryParam("security_clearance", false, "array", List.of("0", "1", "2", "3", "4", "5", "7", "8")),
-            new QueryParam("remote", false, "boolean", List.of()),
-            new QueryParam("telework", false, "boolean", List.of()),
-            new QueryParam("relocation", false, "boolean", List.of()),
-            new QueryParam("supervisory", false, "boolean", List.of()),
-            new QueryParam("sort", false, "string", List.of("relevance", "startdate", "enddate", "jobtitle", "salary")),
+            new QueryParam("period", false, "integer", List.of("7", "30", "180")),
             new QueryParam("page", false, "integer", List.of()),
-            new QueryParam("page_size", false, "integer", List.of())),
+            new QueryParam("limit", false, "integer", List.of()),
+            new QueryParam("order_by", false, "string", List.of("for_you", "impression", "ctr", "play_2s_rate", "play_6s_rate", "cvr", "like")),
+            new QueryParam("country_code", false, "string", List.of()),
+            new QueryParam("keyword", false, "string", List.of()),
+            new QueryParam("industry", false, "string", List.of()),
+            new QueryParam("objective", false, "string", List.of()),
+            new QueryParam("ad_language", false, "string", List.of()),
+            new QueryParam("pattern_label", false, "string", List.of()),
+            new QueryParam("duration", false, "string", List.of("time-2", "time-3", "time-4", "time-5", "time-6", "time-7")),
+            new QueryParam("like", false, "string", List.of("1", "2", "3", "4", "5")),
+            new QueryParam("ad_format", false, "string", List.of("1", "2"))),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             true,
             List.of()));
-        m.put("usajobs-suggest", new Operation(
-            "usajobs-suggest",
+        m.put("tiktok-top-ads-location-info", new Operation(
+            "tiktok-top-ads-location-info",
             "GET",
-            "/usajobs/suggest",
+            "/tiktok/top-ads/location-info",
             List.of(),
             List.of(
-            new QueryParam("type", false, "string", List.of("keyword", "location", "occupation", "language")),
-            new QueryParam("q", false, "string", List.of()),
-            new QueryParam("size", false, "integer", List.of())),
+            new QueryParam("module", false, "integer", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("usatoday-article", new Operation(
-            "usatoday-article",
+        m.put("tiktok-top-ads-locations", new Operation(
+            "tiktok-top-ads-locations",
             "GET",
-            "/usatoday/article",
+            "/tiktok/top-ads/locations",
+            List.of(),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("tiktok-top-ads-recommend", new Operation(
+            "tiktok-top-ads-recommend",
+            "GET",
+            "/tiktok/top-ads/recommend",
+            List.of(),
+            List.of(
+            new QueryParam("material_id", true, "string", List.of()),
+            new QueryParam("page", false, "integer", List.of()),
+            new QueryParam("limit", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
+            List.of()));
+        m.put("tiktok-top-ads-safety", new Operation(
+            "tiktok-top-ads-safety",
+            "GET",
+            "/tiktok/top-ads/safety",
+            List.of(),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("tiktok-top-ads-spotlight", new Operation(
+            "tiktok-top-ads-spotlight",
+            "GET",
+            "/tiktok/top-ads/spotlight",
+            List.of(),
+            List.of(
+            new QueryParam("page", false, "integer", List.of()),
+            new QueryParam("limit", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
+            List.of()));
+        m.put("tiktok-top-ads-suggestions", new Operation(
+            "tiktok-top-ads-suggestions",
+            "GET",
+            "/tiktok/top-ads/suggestions",
+            List.of(),
+            List.of(
+            new QueryParam("count", false, "integer", List.of()),
+            new QueryParam("scenario", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("tiktok-trending", new Operation(
+            "tiktok-trending",
+            "GET",
+            "/tiktok/trending",
+            List.of(),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("time-article", new Operation(
+            "time-article",
+            "GET",
+            "/time/article",
             List.of(),
             List.of(
             new QueryParam("url", true, "string", List.of())),
@@ -199,10 +240,10 @@ final class OperationChunk101 {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("usatoday-author", new Operation(
-            "usatoday-author",
+        m.put("time-author", new Operation(
+            "time-author",
             "GET",
-            "/usatoday/author",
+            "/time/author",
             List.of(),
             List.of(
             new QueryParam("url", true, "string", List.of())),
@@ -212,35 +253,23 @@ final class OperationChunk101 {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("usatoday-headlines", new Operation(
-            "usatoday-headlines",
+        m.put("time-headlines", new Operation(
+            "time-headlines",
             "GET",
-            "/usatoday/headlines",
+            "/time/headlines",
             List.of(),
             List.of(
-            new QueryParam("section", true, "string", List.of("news", "sports", "entertainment", "life", "money", "tech", "travel", "opinion", "cars", "shopping", "weather", "politics", "grocery"))),
+            new QueryParam("section", true, "string", List.of("news", "politics", "world", "business", "technology", "health", "entertainment", "sports", "ideas", "climate"))),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("usatoday-news", new Operation(
-            "usatoday-news",
+        m.put("time-news", new Operation(
+            "time-news",
             "GET",
-            "/usatoday/news",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("usatoday-sections", new Operation(
-            "usatoday-sections",
-            "GET",
-            "/usatoday/sections",
+            "/time/news",
             List.of(),
             List.of(),
             List.of(),
@@ -249,199 +278,341 @@ final class OperationChunk101 {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("user-me", new Operation(
-            "user-me",
+        m.put("time-sections", new Operation(
+            "time-sections",
             "GET",
-            "/user/me",
+            "/time/sections",
             List.of(),
             List.of(),
             List.of(),
             null,
             false,
-            List.of("JWTAuth"),
+            List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("user-me-api-keys", new Operation(
-            "user-me-api-keys",
+        m.put("timeslive-article", new Operation(
+            "timeslive-article",
             "GET",
-            "/user/me/api-keys",
+            "/timeslive/article",
+            List.of(),
+            List.of(
+            new QueryParam("url", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("timeslive-headlines", new Operation(
+            "timeslive-headlines",
+            "GET",
+            "/timeslive/headlines",
+            List.of(),
+            List.of(
+            new QueryParam("section", true, "string", List.of("news", "news/south-africa", "news/africa", "news/world", "news/business", "news/sci-tech", "politics", "opinion", "ideas", "investigations", "tshisa-live", "lifestyle", "lifestyle/fashion", "lifestyle/food", "lifestyle/travel", "lifestyle/books", "lifestyle/spotlight", "sport", "sport/soccer", "sport/rugby", "sport/cricket", "sport/arena-sports-show", "motoring"))),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("timeslive-news", new Operation(
+            "timeslive-news",
+            "GET",
+            "/timeslive/news",
             List.of(),
             List.of(),
             List.of(),
             null,
             false,
-            List.of("JWTAuth"),
+            List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("user-me-api-keys-rotate", new Operation(
-            "user-me-api-keys-rotate",
-            "POST",
-            "/user/me/api-keys/rotate",
+        m.put("timeslive-sections", new Operation(
+            "timeslive-sections",
+            "GET",
+            "/timeslive/sections",
             List.of(),
             List.of(),
             List.of(),
             null,
             false,
-            List.of("JWTAuth"),
+            List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("user-me-api-keys-reveal", new Operation(
-            "user-me-api-keys-reveal",
-            "POST",
-            "/user/me/api-keys/{id}/reveal",
+        m.put("timesofindia-article", new Operation(
+            "timesofindia-article",
+            "GET",
+            "/timesofindia/article",
+            List.of(),
+            List.of(
+            new QueryParam("url", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("timesofindia-author", new Operation(
+            "timesofindia-author",
+            "GET",
+            "/timesofindia/author",
+            List.of(),
+            List.of(
+            new QueryParam("url", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("timesofindia-headlines", new Operation(
+            "timesofindia-headlines",
+            "GET",
+            "/timesofindia/headlines",
+            List.of(),
+            List.of(
+            new QueryParam("section", true, "string", List.of("top-stories", "india", "world", "nri", "business", "cricket", "sports", "science", "environment", "tech", "education", "entertainment", "life-style", "astrology", "auto", "mumbai", "delhi", "bangalore", "hyderabad", "chennai", "ahmedabad", "allahabad", "bhubaneswar", "coimbatore", "gurgaon", "guwahati", "hubli", "kanpur", "kolkata", "ludhiana", "mangalore", "mysore", "noida", "pune", "goa", "chandigarh", "lucknow", "patna", "jaipur", "nagpur", "rajkot", "ranchi", "surat", "vadodara", "varanasi", "thane", "thiruvananthapuram", "us", "pakistan", "south-asia", "uk", "europe", "china", "middle-east", "rest-of-world"))),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("timesofindia-news", new Operation(
+            "timesofindia-news",
+            "GET",
+            "/timesofindia/news",
+            List.of(),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("timesofindia-sections", new Operation(
+            "timesofindia-sections",
+            "GET",
+            "/timesofindia/sections",
+            List.of(),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("timesofisrael-article", new Operation(
+            "timesofisrael-article",
+            "GET",
+            "/timesofisrael/article",
+            List.of(),
+            List.of(
+            new QueryParam("url", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("timesofisrael-author", new Operation(
+            "timesofisrael-author",
+            "GET",
+            "/timesofisrael/author",
+            List.of(),
+            List.of(
+            new QueryParam("url", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("timesofisrael-headlines", new Operation(
+            "timesofisrael-headlines",
+            "GET",
+            "/timesofisrael/headlines",
+            List.of(),
+            List.of(
+            new QueryParam("section", true, "string", List.of("israel-and-the-region", "israel-inside", "jewish-times", "real-estate-israel", "tech-israel"))),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("timesofisrael-news", new Operation(
+            "timesofisrael-news",
+            "GET",
+            "/timesofisrael/news",
+            List.of(),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("timesofisrael-sections", new Operation(
+            "timesofisrael-sections",
+            "GET",
+            "/timesofisrael/sections",
+            List.of(),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("tmdb-collection", new Operation(
+            "tmdb-collection",
+            "GET",
+            "/tmdb/collection/{id}",
             List.of("id"),
             List.of(),
             List.of(),
             null,
             false,
-            List.of("JWTAuth"),
+            List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("user-me-browser-language", new Operation(
-            "user-me-browser-language",
-            "POST",
-            "/user/me/browser-language",
-            List.of(),
-            List.of(),
-            List.of(),
-            "body",
-            true,
-            List.of("JWTAuth"),
-            false,
-            List.of()));
-        m.put("account-deletion-cancel", new Operation(
-            "account-deletion-cancel",
-            "DELETE",
-            "/user/me/deletion-request",
+        m.put("tmdb-genres", new Operation(
+            "tmdb-genres",
+            "GET",
+            "/tmdb/genres",
             List.of(),
             List.of(),
             List.of(),
             null,
             false,
-            List.of("JWTAuth"),
+            List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("account-deletion-my-request", new Operation(
-            "account-deletion-my-request",
+        m.put("tmdb-movie-list", new Operation(
+            "tmdb-movie-list",
             "GET",
-            "/user/me/deletion-request",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("JWTAuth"),
-            false,
-            List.of()));
-        m.put("account-deletion-request", new Operation(
-            "account-deletion-request",
-            "POST",
-            "/user/me/deletion-request",
-            List.of(),
-            List.of(),
-            List.of(),
-            "request",
-            false,
-            List.of("JWTAuth"),
-            false,
-            List.of()));
-        m.put("usmagazine-article", new Operation(
-            "usmagazine-article",
-            "GET",
-            "/usmagazine/article",
+            "/tmdb/movie/list",
             List.of(),
             List.of(
-            new QueryParam("url", true, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("usmagazine-author", new Operation(
-            "usmagazine-author",
-            "GET",
-            "/usmagazine/author",
-            List.of(),
-            List.of(
-            new QueryParam("url", true, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("usmagazine-headlines", new Operation(
-            "usmagazine-headlines",
-            "GET",
-            "/usmagazine/headlines",
-            List.of(),
-            List.of(
-            new QueryParam("section", true, "string", List.of("celebrity-news", "entertainment", "sports", "shopping", "crime-news", "stylish", "celebrity-moms", "celebrity-body", "food", "reviews", "reality-tv", "royal-family"))),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("usmagazine-news", new Operation(
-            "usmagazine-news",
-            "GET",
-            "/usmagazine/news",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("usmagazine-sections", new Operation(
-            "usmagazine-sections",
-            "GET",
-            "/usmagazine/sections",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("usptoppubs-detail", new Operation(
-            "usptoppubs-detail",
-            "GET",
-            "/usptoppubs/detail",
-            List.of(),
-            List.of(
-            new QueryParam("guid", true, "string", List.of()),
-            new QueryParam("source", true, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("usptoppubs-search", new Operation(
-            "usptoppubs-search",
-            "GET",
-            "/usptoppubs/search",
-            List.of(),
-            List.of(
-            new QueryParam("q", true, "string", List.of()),
-            new QueryParam("databases", false, "string", List.of()),
-            new QueryParam("num", false, "integer", List.of()),
-            new QueryParam("page", false, "integer", List.of())),
+            new QueryParam("category", false, "string", List.of("popular", "top_rated", "now_playing", "upcoming")),
+            new QueryParam("page", false, "integer", List.of()),
+            new QueryParam("sort_by", false, "string", List.of("popularity.desc", "popularity.asc", "vote_average.desc", "vote_average.asc", "primary_release_date.desc", "primary_release_date.asc", "title.asc", "title.desc")),
+            new QueryParam("with_genres", false, "string", List.of()),
+            new QueryParam("original_language", false, "string", List.of()),
+            new QueryParam("date_from", false, "string", List.of()),
+            new QueryParam("date_to", false, "string", List.of()),
+            new QueryParam("min_rating", false, "number", List.of()),
+            new QueryParam("max_rating", false, "number", List.of()),
+            new QueryParam("min_votes", false, "integer", List.of()),
+            new QueryParam("min_runtime", false, "integer", List.of()),
+            new QueryParam("max_runtime", false, "integer", List.of()),
+            new QueryParam("include_adult", false, "boolean", List.of()),
+            new QueryParam("limit", false, "integer", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             true,
             List.of()));
-        m.put("vanguardng-article", new Operation(
-            "vanguardng-article",
+        m.put("tmdb-movie", new Operation(
+            "tmdb-movie",
             "GET",
-            "/vanguardng/article",
+            "/tmdb/movie/{id}",
+            List.of("id"),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("tmdb-person-list", new Operation(
+            "tmdb-person-list",
+            "GET",
+            "/tmdb/person/list",
+            List.of(),
+            List.of(
+            new QueryParam("page", false, "integer", List.of()),
+            new QueryParam("limit", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
+            List.of()));
+        m.put("tmdb-person", new Operation(
+            "tmdb-person",
+            "GET",
+            "/tmdb/person/{id}",
+            List.of("id"),
+            List.of(
+            new QueryParam("limit", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("tmdb-search", new Operation(
+            "tmdb-search",
+            "GET",
+            "/tmdb/search",
+            List.of(),
+            List.of(
+            new QueryParam("query", true, "string", List.of()),
+            new QueryParam("type", false, "string", List.of("movie", "tv", "person", "collection")),
+            new QueryParam("page", false, "integer", List.of()),
+            new QueryParam("limit", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
+            List.of()));
+        m.put("tmdb-tv-list", new Operation(
+            "tmdb-tv-list",
+            "GET",
+            "/tmdb/tv/list",
+            List.of(),
+            List.of(
+            new QueryParam("category", false, "string", List.of("popular", "top_rated", "airing_today", "on_the_air")),
+            new QueryParam("page", false, "integer", List.of()),
+            new QueryParam("sort_by", false, "string", List.of("popularity.desc", "popularity.asc", "vote_average.desc", "vote_average.asc", "first_air_date.desc", "first_air_date.asc", "name.asc", "name.desc")),
+            new QueryParam("with_genres", false, "string", List.of()),
+            new QueryParam("original_language", false, "string", List.of()),
+            new QueryParam("date_from", false, "string", List.of()),
+            new QueryParam("date_to", false, "string", List.of()),
+            new QueryParam("min_rating", false, "number", List.of()),
+            new QueryParam("max_rating", false, "number", List.of()),
+            new QueryParam("min_votes", false, "integer", List.of()),
+            new QueryParam("min_runtime", false, "integer", List.of()),
+            new QueryParam("max_runtime", false, "integer", List.of()),
+            new QueryParam("include_adult", false, "boolean", List.of()),
+            new QueryParam("limit", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
+            List.of()));
+        m.put("tmdb-tv", new Operation(
+            "tmdb-tv",
+            "GET",
+            "/tmdb/tv/{id}",
+            List.of("id"),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("tmz-article", new Operation(
+            "tmz-article",
+            "GET",
+            "/tmz/article",
             List.of(),
             List.of(
             new QueryParam("url", true, "string", List.of())),
@@ -451,137 +622,10 @@ final class OperationChunk101 {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("vanguardng-author", new Operation(
-            "vanguardng-author",
+        m.put("tmz-author", new Operation(
+            "tmz-author",
             "GET",
-            "/vanguardng/author",
-            List.of(),
-            List.of(
-            new QueryParam("name", true, "string", List.of()),
-            new QueryParam("section", false, "string", List.of("national-news", "top-stories", "more-news", "politics", "business", "business/energy", "business/insurance-and-you", "sports", "entertainment", "health", "education-2", "technology", "innovation-2", "aviation", "agric", "motoring", "pension", "foreign", "editorial", "opinion", "columns", "viewpoints", "discourse", "features", "special-reports", "thearts", "cartoons", "romance-an-relationships", "homes-property", "travel-and-tourism", "style/allure/interviews", "tribute", "promoted", "videos", "top-podcasts", "national-news/icymi", "more", "more/education", "more/interview", "more/labour", "more/law-and-human-rights", "more/metro"))),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("vanguardng-headlines", new Operation(
-            "vanguardng-headlines",
-            "GET",
-            "/vanguardng/headlines",
-            List.of(),
-            List.of(
-            new QueryParam("section", true, "string", List.of("national-news", "top-stories", "more-news", "politics", "business", "business/energy", "business/insurance-and-you", "sports", "entertainment", "health", "education-2", "technology", "innovation-2", "aviation", "agric", "motoring", "pension", "foreign", "editorial", "opinion", "columns", "viewpoints", "discourse", "features", "special-reports", "thearts", "cartoons", "romance-an-relationships", "homes-property", "travel-and-tourism", "style/allure/interviews", "tribute", "promoted", "videos", "top-podcasts", "national-news/icymi", "more", "more/education", "more/interview", "more/labour", "more/law-and-human-rights", "more/metro"))),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("vanguardng-news", new Operation(
-            "vanguardng-news",
-            "GET",
-            "/vanguardng/news",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("vanguardng-sections", new Operation(
-            "vanguardng-sections",
-            "GET",
-            "/vanguardng/sections",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("vanityfair-article", new Operation(
-            "vanityfair-article",
-            "GET",
-            "/vanityfair/article",
-            List.of(),
-            List.of(
-            new QueryParam("url", true, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("vanityfair-author", new Operation(
-            "vanityfair-author",
-            "GET",
-            "/vanityfair/author",
-            List.of(),
-            List.of(
-            new QueryParam("url", true, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("vanityfair-headlines", new Operation(
-            "vanityfair-headlines",
-            "GET",
-            "/vanityfair/headlines",
-            List.of(),
-            List.of(
-            new QueryParam("section", true, "string", List.of("hollywood", "movies", "television", "award-season", "what-is-cinema", "culture", "politics", "business", "style", "beauty", "fashion", "royals"))),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("vanityfair-news", new Operation(
-            "vanityfair-news",
-            "GET",
-            "/vanityfair/news",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("vanityfair-sections", new Operation(
-            "vanityfair-sections",
-            "GET",
-            "/vanityfair/sections",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("variety-article", new Operation(
-            "variety-article",
-            "GET",
-            "/variety/article",
-            List.of(),
-            List.of(
-            new QueryParam("url", true, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("variety-author", new Operation(
-            "variety-author",
-            "GET",
-            "/variety/author",
+            "/tmz/author",
             List.of(),
             List.of(
             new QueryParam("slug", false, "string", List.of()),
@@ -593,35 +637,23 @@ final class OperationChunk101 {
             List.of("ApiKeyAuth"),
             true,
             List.of()));
-        m.put("variety-headlines", new Operation(
-            "variety-headlines",
+        m.put("tmz-headlines", new Operation(
+            "tmz-headlines",
             "GET",
-            "/variety/headlines",
+            "/tmz/headlines",
             List.of(),
             List.of(
-            new QueryParam("section", true, "string", List.of("artisans", "awards", "biz", "data", "digital", "dirt", "film", "gaming", "global", "legit", "music", "politics", "scene", "shopping", "sports", "streaming", "theater", "tune-in", "tv", "video", "vintage", "vip", "vivant", "voices"))),
+            new QueryParam("section", true, "string", List.of("news", "sports"))),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("variety-news", new Operation(
-            "variety-news",
+        m.put("tmz-news", new Operation(
+            "tmz-news",
             "GET",
-            "/variety/news",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("variety-sections", new Operation(
-            "variety-sections",
-            "GET",
-            "/variety/sections",
+            "/tmz/news",
             List.of(),
             List.of(),
             List.of(),
@@ -630,10 +662,10 @@ final class OperationChunk101 {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("vestiaire-brands", new Operation(
-            "vestiaire-brands",
+        m.put("tmz-sections", new Operation(
+            "tmz-sections",
             "GET",
-            "/vestiaire/brands",
+            "/tmz/sections",
             List.of(),
             List.of(),
             List.of(),
@@ -642,34 +674,23 @@ final class OperationChunk101 {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("vestiaire-categories", new Operation(
-            "vestiaire-categories",
+        m.put("tokopedia-autocomplete", new Operation(
+            "tokopedia-autocomplete",
             "GET",
-            "/vestiaire/categories",
+            "/tokopedia/autocomplete",
             List.of(),
-            List.of(),
+            List.of(
+            new QueryParam("q", true, "string", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("vestiaire-conditions", new Operation(
-            "vestiaire-conditions",
+        m.put("tokopedia-category", new Operation(
+            "tokopedia-category",
             "GET",
-            "/vestiaire/conditions",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("vestiaire-product", new Operation(
-            "vestiaire-product",
-            "GET",
-            "/vestiaire/product",
+            "/tokopedia/category",
             List.of(),
             List.of(
             new QueryParam("path", true, "string", List.of())),
@@ -679,29 +700,79 @@ final class OperationChunk101 {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("vestiaire-search", new Operation(
-            "vestiaire-search",
+        m.put("tokopedia-home", new Operation(
+            "tokopedia-home",
             "GET",
-            "/vestiaire/search",
+            "/tokopedia/home",
             List.of(),
             List.of(
-            new QueryParam("q", false, "string", List.of()),
-            new QueryParam("category_id", false, "string", List.of()),
-            new QueryParam("brand_id", false, "string", List.of()),
-            new QueryParam("condition_id", false, "string", List.of("1", "2", "3", "4", "5")),
-            new QueryParam("sort", false, "string", List.of("relevance", "price_asc", "price_desc", "recency")),
+            new QueryParam("tab_id", false, "string", List.of()),
+            new QueryParam("page", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
+            List.of()));
+        m.put("tokopedia-home-tabs", new Operation(
+            "tokopedia-home-tabs",
+            "GET",
+            "/tokopedia/home/tabs",
+            List.of(),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("tokopedia-product", new Operation(
+            "tokopedia-product",
+            "GET",
+            "/tokopedia/product",
+            List.of(),
+            List.of(
+            new QueryParam("shop_domain", true, "string", List.of()),
+            new QueryParam("product_key", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("tokopedia-product-review-filters", new Operation(
+            "tokopedia-product-review-filters",
+            "GET",
+            "/tokopedia/product/review-filters",
+            List.of(),
+            List.of(
+            new QueryParam("product_id", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("tokopedia-search", new Operation(
+            "tokopedia-search",
+            "GET",
+            "/tokopedia/search",
+            List.of(),
+            List.of(
+            new QueryParam("q", true, "string", List.of()),
             new QueryParam("page", false, "integer", List.of()),
-            new QueryParam("per_page", false, "integer", List.of())),
+            new QueryParam("sort", false, "integer", List.of("3", "4", "5", "9", "23")),
+            new QueryParam("filter", false, "array", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             true,
             List.of()));
-        m.put("vestiaire-search-sellers", new Operation(
-            "vestiaire-search-sellers",
+        m.put("tokopedia-search-filters", new Operation(
+            "tokopedia-search-filters",
             "GET",
-            "/vestiaire/search-sellers",
+            "/tokopedia/search/filters",
             List.of(),
             List.of(
             new QueryParam("q", true, "string", List.of())),
@@ -711,111 +782,53 @@ final class OperationChunk101 {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("vestiaire-seller", new Operation(
-            "vestiaire-seller",
+        m.put("tomsguide-article", new Operation(
+            "tomsguide-article",
             "GET",
-            "/vestiaire/seller",
-            List.of(),
-            List.of(
-            new QueryParam("id", true, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("vestiaire-suggest", new Operation(
-            "vestiaire-suggest",
-            "GET",
-            "/vestiaire/suggest",
-            List.of(),
-            List.of(
-            new QueryParam("q", true, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("viator-attraction", new Operation(
-            "viator-attraction",
-            "GET",
-            "/viator/attraction",
-            List.of(),
-            List.of(
-            new QueryParam("url", true, "string", List.of()),
-            new QueryParam("page", false, "integer", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            true,
-            List.of()));
-        m.put("viator-attractions", new Operation(
-            "viator-attractions",
-            "GET",
-            "/viator/attractions",
-            List.of(),
-            List.of(
-            new QueryParam("destination_id", true, "string", List.of()),
-            new QueryParam("slug", true, "string", List.of()),
-            new QueryParam("page", false, "integer", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            true,
-            List.of()));
-        m.put("viator-category", new Operation(
-            "viator-category",
-            "GET",
-            "/viator/category",
-            List.of(),
-            List.of(
-            new QueryParam("url", true, "string", List.of()),
-            new QueryParam("page", false, "integer", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            true,
-            List.of()));
-        m.put("viator-destination", new Operation(
-            "viator-destination",
-            "GET",
-            "/viator/destination",
-            List.of(),
-            List.of(
-            new QueryParam("destination_id", true, "string", List.of()),
-            new QueryParam("slug", true, "string", List.of()),
-            new QueryParam("section", false, "string", List.of("overview", "things-to-do")),
-            new QueryParam("page", false, "integer", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            true,
-            List.of()));
-        m.put("viator-destinations", new Operation(
-            "viator-destinations",
-            "GET",
-            "/viator/destinations",
-            List.of(),
-            List.of(
-            new QueryParam("continent_id", false, "string", List.of("1", "2", "3", "4", "6", "8", "9"))),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("viator-itinerary", new Operation(
-            "viator-itinerary",
-            "GET",
-            "/viator/itinerary",
+            "/tomsguide/article",
             List.of(),
             List.of(
             new QueryParam("url", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("tomsguide-author", new Operation(
+            "tomsguide-author",
+            "GET",
+            "/tomsguide/author",
+            List.of(),
+            List.of(
+            new QueryParam("slug", false, "string", List.of()),
+            new QueryParam("url", false, "string", List.of()),
+            new QueryParam("page", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
+            List.of()));
+        m.put("tomsguide-headlines", new Operation(
+            "tomsguide-headlines",
+            "GET",
+            "/tomsguide/headlines",
+            List.of(),
+            List.of(
+            new QueryParam("section", true, "string", List.of("ai", "audio", "best-picks", "cameras-photography", "computing", "deals", "entertainment", "face-off", "gaming", "home", "how-to", "mattresses", "news", "reference", "reviews", "sales-events", "tech", "tech-events", "tvs", "vehicle-tech", "wellness", "phones"))),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("tomsguide-news", new Operation(
+            "tomsguide-news",
+            "GET",
+            "/tomsguide/news",
+            List.of(),
+            List.of(),
             List.of(),
             null,
             false,

@@ -9,473 +9,10 @@ final class OperationChunk81 {
     private OperationChunk81() {}
 
     static void populate(Map<String, Operation> m) {
-        m.put("sephora-product-reviews", new Operation(
-            "sephora-product-reviews",
+        m.put("rnz-article", new Operation(
+            "rnz-article",
             "GET",
-            "/sephora/product/reviews",
-            List.of(),
-            List.of(
-            new QueryParam("product_id", true, "string", List.of()),
-            new QueryParam("page", false, "integer", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            true,
-            List.of()));
-        m.put("sephora-search", new Operation(
-            "sephora-search",
-            "GET",
-            "/sephora/search",
-            List.of(),
-            List.of(
-            new QueryParam("query", true, "string", List.of()),
-            new QueryParam("page", false, "integer", List.of()),
-            new QueryParam("page_size", false, "integer", List.of()),
-            new QueryParam("sort_by", false, "string", List.of("featured", "top_rated", "new", "best_selling", "price_low_to_high", "price_high_to_low")),
-            new QueryParam("price_min", false, "integer", List.of()),
-            new QueryParam("price_max", false, "integer", List.of()),
-            new QueryParam("brand", false, "array", List.of()),
-            new QueryParam("rating_min", false, "integer", List.of()),
-            new QueryParam("is_new", false, "boolean", List.of()),
-            new QueryParam("filter", false, "array", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            true,
-            List.of()));
-        m.put("sephora-stores", new Operation(
-            "sephora-stores",
-            "GET",
-            "/sephora/stores",
-            List.of(),
-            List.of(
-            new QueryParam("latitude", true, "number", List.of()),
-            new QueryParam("longitude", true, "number", List.of()),
-            new QueryParam("radius", false, "integer", List.of()),
-            new QueryParam("limit", false, "integer", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("sephora-suggest", new Operation(
-            "sephora-suggest",
-            "GET",
-            "/sephora/suggest",
-            List.of(),
-            List.of(
-            new QueryParam("query", true, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("serebii-abilitydex-ability", new Operation(
-            "serebii-abilitydex-ability",
-            "GET",
-            "/serebii/abilitydex/ability",
-            List.of(),
-            List.of(
-            new QueryParam("ability", true, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("serebii-abilitydex-ability-list", new Operation(
-            "serebii-abilitydex-ability-list",
-            "GET",
-            "/serebii/abilitydex/ability-list",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("serebii-attackdex-move", new Operation(
-            "serebii-attackdex-move",
-            "GET",
-            "/serebii/attackdex/move",
-            List.of(),
-            List.of(
-            new QueryParam("edition", true, "string", List.of("rby", "gs", "rs", "dp", "bw", "xy", "sm", "swsh", "sv", "champions")),
-            new QueryParam("move", true, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("serebii-attackdex-move-list", new Operation(
-            "serebii-attackdex-move-list",
-            "GET",
-            "/serebii/attackdex/move-list",
-            List.of(),
-            List.of(
-            new QueryParam("edition", true, "string", List.of("rby", "gs", "rs", "dp", "bw", "xy", "sm", "swsh", "sv", "champions"))),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("serebii-itemdex-item", new Operation(
-            "serebii-itemdex-item",
-            "GET",
-            "/serebii/itemdex/item",
-            List.of(),
-            List.of(
-            new QueryParam("item", true, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("serebii-itemdex-item-list", new Operation(
-            "serebii-itemdex-item-list",
-            "GET",
-            "/serebii/itemdex/item-list",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("serebii-news", new Operation(
-            "serebii-news",
-            "GET",
-            "/serebii/news",
-            List.of(),
-            List.of(
-            new QueryParam("month", false, "string", List.of()),
-            new QueryParam("date", false, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("serebii-pokedex-pokemon", new Operation(
-            "serebii-pokedex-pokemon",
-            "GET",
-            "/serebii/pokedex/pokemon",
-            List.of(),
-            List.of(
-            new QueryParam("edition", true, "string", List.of("rby", "gs", "rs", "dp", "bw", "xy", "sm", "swsh", "sv", "champions")),
-            new QueryParam("pokemon", true, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("serebii-pokedex-pokemon-list", new Operation(
-            "serebii-pokedex-pokemon-list",
-            "GET",
-            "/serebii/pokedex/pokemon-list",
-            List.of(),
-            List.of(
-            new QueryParam("edition", true, "string", List.of("rby", "gs", "rs", "dp", "bw", "xy", "sm", "swsh", "sv", "champions"))),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("serebii-pokemongo-event-detail-community-day", new Operation(
-            "serebii-pokemongo-event-detail-community-day",
-            "GET",
-            "/serebii/pokemongo/communityday/{filename}",
-            List.of("filename"),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("serebii-pokemongo-eggs", new Operation(
-            "serebii-pokemongo-eggs",
-            "GET",
-            "/serebii/pokemongo/eggs",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("serebii-pokemongo-event-categories", new Operation(
-            "serebii-pokemongo-event-categories",
-            "GET",
-            "/serebii/pokemongo/event-categories",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("serebii-pokemongo-event-only-moves", new Operation(
-            "serebii-pokemongo-event-only-moves",
-            "GET",
-            "/serebii/pokemongo/event-only-moves",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("serebii-pokemongo-event-only-research", new Operation(
-            "serebii-pokemongo-event-only-research",
-            "GET",
-            "/serebii/pokemongo/event-only-research",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("serebii-pokemongo-events", new Operation(
-            "serebii-pokemongo-events",
-            "GET",
-            "/serebii/pokemongo/events",
-            List.of(),
-            List.of(
-            new QueryParam("category", true, "string", List.of("events.shtml", "reallifeevents.shtml", "ticketevents.shtml", "communityday.shtml", "raidday.shtml", "maxbattleday.shtml", "incenseday.shtml", "limitedresearchday.shtml", "hatchday.shtml"))),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("serebii-pokemongo-event-detail-global", new Operation(
-            "serebii-pokemongo-event-detail-global",
-            "GET",
-            "/serebii/pokemongo/events/{filename}",
-            List.of("filename"),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("serebii-pokemongo-event-detail-hatch-day", new Operation(
-            "serebii-pokemongo-event-detail-hatch-day",
-            "GET",
-            "/serebii/pokemongo/hatchday/{filename}",
-            List.of("filename"),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("serebii-pokemongo-event-detail-incense-day", new Operation(
-            "serebii-pokemongo-event-detail-incense-day",
-            "GET",
-            "/serebii/pokemongo/incenseday/{filename}",
-            List.of("filename"),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("serebii-pokemongo-event-detail-research-day", new Operation(
-            "serebii-pokemongo-event-detail-research-day",
-            "GET",
-            "/serebii/pokemongo/limitedresearchday/{filename}",
-            List.of("filename"),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("serebii-pokemongo-event-detail-max-battle-day", new Operation(
-            "serebii-pokemongo-event-detail-max-battle-day",
-            "GET",
-            "/serebii/pokemongo/maxbattleday/{filename}",
-            List.of("filename"),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("serebii-pokemongo-page", new Operation(
-            "serebii-pokemongo-page",
-            "GET",
-            "/serebii/pokemongo/page",
-            List.of(),
-            List.of(
-            new QueryParam("page", true, "string", List.of("backgrounds", "buddy", "evolution", "exclusives", "fieldresearch", "gobattleleague", "items", "masterworkresearch", "maxbattles", "medals", "megaevolution", "moves", "seasons", "shadowpokemon", "shiny", "specialresearch", "stickers", "teamgorockettakeovers", "tms", "todaysviewresearch", "weather"))),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            true,
-            List.of()));
-        m.put("serebii-pokemongo-pokemon", new Operation(
-            "serebii-pokemongo-pokemon",
-            "GET",
-            "/serebii/pokemongo/pokemon",
-            List.of(),
-            List.of(
-            new QueryParam("number", true, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("serebii-pokemongo-pokemon-list", new Operation(
-            "serebii-pokemongo-pokemon-list",
-            "GET",
-            "/serebii/pokemongo/pokemon-list",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("serebii-pokemongo-raid-bosses", new Operation(
-            "serebii-pokemongo-raid-bosses",
-            "GET",
-            "/serebii/pokemongo/raid-bosses",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("serebii-pokemongo-event-detail-raid-day", new Operation(
-            "serebii-pokemongo-event-detail-raid-day",
-            "GET",
-            "/serebii/pokemongo/raidday/{filename}",
-            List.of("filename"),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("serebii-pokemongo-event-detail-real-life", new Operation(
-            "serebii-pokemongo-event-detail-real-life",
-            "GET",
-            "/serebii/pokemongo/reallifeevents/{filename}",
-            List.of("filename"),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("serebii-pokemongo-spotlight-hours", new Operation(
-            "serebii-pokemongo-spotlight-hours",
-            "GET",
-            "/serebii/pokemongo/spotlight-hours",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("serebii-pokemongo-team-go-rocket", new Operation(
-            "serebii-pokemongo-team-go-rocket",
-            "GET",
-            "/serebii/pokemongo/team-go-rocket",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("serebii-pokemongo-event-detail-ticket", new Operation(
-            "serebii-pokemongo-event-detail-ticket",
-            "GET",
-            "/serebii/pokemongo/ticketevents/{filename}",
-            List.of("filename"),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("serebii-pokemongo-unown-events", new Operation(
-            "serebii-pokemongo-unown-events",
-            "GET",
-            "/serebii/pokemongo/unown-events",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("serebii-scarletviolet-tera-raid-events", new Operation(
-            "serebii-scarletviolet-tera-raid-events",
-            "GET",
-            "/serebii/scarletviolet/tera-raid-events",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("serebii-serial-codes", new Operation(
-            "serebii-serial-codes",
-            "GET",
-            "/serebii/serial-codes",
-            List.of(),
-            List.of(
-            new QueryParam("game", true, "string", List.of("scarletviolet", "legendsz-a", "pokemonchampions", "pokemonpokopia", "swordshield", "brilliantdiamondshiningpearl", "legendsarceus", "letsgopikachueevee", "ultrasunultramoon", "sunmoon", "xy"))),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("sevennewsau-article", new Operation(
-            "sevennewsau-article",
-            "GET",
-            "/sevennewsau/article",
+            "/rnz/article",
             List.of(),
             List.of(
             new QueryParam("url", true, "string", List.of())),
@@ -485,10 +22,10 @@ final class OperationChunk81 {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("sevennewsau-author", new Operation(
-            "sevennewsau-author",
+        m.put("rnz-author", new Operation(
+            "rnz-author",
             "GET",
-            "/sevennewsau/author",
+            "/rnz/author",
             List.of(),
             List.of(
             new QueryParam("slug", false, "string", List.of()),
@@ -499,35 +36,23 @@ final class OperationChunk81 {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("sevennewsau-headlines", new Operation(
-            "sevennewsau-headlines",
+        m.put("rnz-headlines", new Operation(
+            "rnz-headlines",
             "GET",
-            "/sevennewsau/headlines",
+            "/rnz/headlines",
             List.of(),
             List.of(
-            new QueryParam("section", true, "string", List.of("7you", "7you-beauty", "7you-books", "7you-fashion", "7you-health-fitness", "7you-home", "7you-tech", "7you-travel", "business", "business-economy", "business-energy", "business-property", "business-retail", "entertainment", "entertainment-australian-idol", "entertainment-celebrity", "entertainment-farmer-wants-a-wife", "entertainment-home-and-away", "entertainment-movies", "entertainment-music", "entertainment-my-kitchen-rules", "entertainment-the-voice-australia", "entertainment-tv", "lifestyle", "lifestyle-fashion", "lifestyle-food", "lifestyle-health-wellbeing", "lifestyle-parenting", "lifestyle-personal-finance", "lifestyle-pets", "lifestyle-real-estate", "lifestyle-recipes", "lifestyle-relationships", "lifestyle-shopping", "lifestyle-sponsored", "motoring", "news", "news-act", "news-adelaide", "news-asia", "news-australia", "news-brisbane", "news-canberra", "news-conflict", "news-crime", "news-darwin", "news-disaster-and-emergency", "news-education", "news-europe", "news-gold-coast", "news-hobart", "news-israel", "news-melbourne", "news-middle-east", "news-missing-person", "news-new-zealand", "news-newcastle", "news-nsw", "news-nsw-police", "news-nt", "news-perth", "news-protest", "news-qld", "news-russia", "news-sa", "news-sydney", "news-ukraine", "news-united-states", "news-vic", "news-wa", "news-weather", "news-world", "opinion", "politics", "politics-federal-politics", "politics-state-politics", "sport", "sport-afl", "sport-aflw", "sport-baseball", "sport-basketball", "sport-boxing", "sport-cricket", "sport-cycling", "sport-f1", "sport-golf", "sport-horse-racing", "sport-mixed-martial-arts", "sport-motorsport", "sport-netball", "sport-nfl", "sport-olympics", "sport-rugby-league", "sport-rugby-union", "sport-soccer", "sport-supercars", "sport-tennis", "sport-ufc", "spotlight", "sunrise", "sunrise-cooking", "sunrise-cooking-with-coles", "sunrise-entertainment", "technology", "technology-gaming", "the-morning-show", "travel", "travel-jetstar", "travel-qantas"))),
+            new QueryParam("section", true, "string", List.of("news", "national", "world", "political", "business", "pacific", "sport", "health", "education", "community", "country", "regional", "te-manu-korihi", "on-the-inside", "in-depth", "indonz", "ldr", "chinese", "weather"))),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("sevennewsau-news", new Operation(
-            "sevennewsau-news",
+        m.put("rnz-news", new Operation(
+            "rnz-news",
             "GET",
-            "/sevennewsau/news",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("sevennewsau-sections", new Operation(
-            "sevennewsau-sections",
-            "GET",
-            "/sevennewsau/sections",
+            "/rnz/news",
             List.of(),
             List.of(),
             List.of(),
@@ -536,101 +61,76 @@ final class OperationChunk81 {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("sfchronicle-archive", new Operation(
-            "sfchronicle-archive",
+        m.put("rnz-sections", new Operation(
+            "rnz-sections",
             "GET",
-            "/sfchronicle/archive",
+            "/rnz/sections",
+            List.of(),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("roblox-badges", new Operation(
+            "roblox-badges",
+            "GET",
+            "/roblox/badges",
             List.of(),
             List.of(
-            new QueryParam("date", true, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("sfchronicle-article", new Operation(
-            "sfchronicle-article",
-            "GET",
-            "/sfchronicle/article",
-            List.of(),
-            List.of(
-            new QueryParam("url", true, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("sfchronicle-author", new Operation(
-            "sfchronicle-author",
-            "GET",
-            "/sfchronicle/author",
-            List.of(),
-            List.of(
-            new QueryParam("url", true, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("sfchronicle-headlines", new Operation(
-            "sfchronicle-headlines",
-            "GET",
-            "/sfchronicle/headlines",
-            List.of(),
-            List.of(
-            new QueryParam("section", true, "string", List.of("bayarea", "sf", "transit", "crime", "opioid-epidemic", "goldengatepark", "health-coronavirus", "health", "data", "pge", "bayareahousingcrisis", "totalsf", "graying-bay-area", "weather", "weather-forecast", "climate", "drought", "california-wildfires", "food", "food-restaurants", "bay-area-restaurant-closures", "food-wine", "sports", "sports-giants", "sports-warriors", "sports-49ers", "sports-athletics", "sports-high-school", "bay-fc", "womens-sports", "sports-college", "valkyries", "politics", "election", "opinion", "opinion-editorials", "opinion-letterstotheeditor", "home-insurance", "realestate", "commercial-real-estate", "california", "tahoe", "tech", "entertainment", "entertainment-events", "entertainment-movies-tv", "entertainment-music", "entertainment-theater", "entertainment-dance", "entertainment-arts-exhibits", "entertainment-classical", "entertainment-books", "us-world", "travel", "outdoors", "oursf", "in-depth-projects-2025", "season-of-sharing"))),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("sfchronicle-news", new Operation(
-            "sfchronicle-news",
-            "GET",
-            "/sfchronicle/news",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("sfchronicle-news-sitemap", new Operation(
-            "sfchronicle-news-sitemap",
-            "GET",
-            "/sfchronicle/news-sitemap",
-            List.of(),
-            List.of(
-            new QueryParam("shard", true, "string", List.of("local", "ap")),
-            new QueryParam("limit", false, "integer", List.of()),
-            new QueryParam("offset", false, "integer", List.of())),
+            new QueryParam("universe_id", true, "integer", List.of()),
+            new QueryParam("cursor", false, "string", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             true,
-            List.of()));
-        m.put("sfchronicle-sections", new Operation(
-            "sfchronicle-sections",
+            List.of("cursor")));
+        m.put("roblox-game", new Operation(
+            "roblox-game",
             "GET",
-            "/sfchronicle/sections",
+            "/roblox/game",
             List.of(),
-            List.of(),
+            List.of(
+            new QueryParam("universe_id", true, "integer", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("sfgate-article", new Operation(
-            "sfgate-article",
+        m.put("roblox-rankings", new Operation(
+            "roblox-rankings",
             "GET",
-            "/sfgate/article",
+            "/roblox/rankings",
+            List.of(),
+            List.of(
+            new QueryParam("sort_id", false, "string", List.of("top-trending", "up-and-coming", "top-playing-now", "fun-with-friends", "top-revisited"))),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("roblox-search", new Operation(
+            "roblox-search",
+            "GET",
+            "/roblox/search",
+            List.of(),
+            List.of(
+            new QueryParam("q", true, "string", List.of()),
+            new QueryParam("page_token", false, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
+            List.of("page_token")));
+        m.put("rollingstone-article", new Operation(
+            "rollingstone-article",
+            "GET",
+            "/rollingstone/article",
             List.of(),
             List.of(
             new QueryParam("url", true, "string", List.of())),
@@ -640,10 +140,10 @@ final class OperationChunk81 {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("sfgate-author", new Operation(
-            "sfgate-author",
+        m.put("rollingstone-author", new Operation(
+            "rollingstone-author",
             "GET",
-            "/sfgate/author",
+            "/rollingstone/author",
             List.of(),
             List.of(
             new QueryParam("url", true, "string", List.of())),
@@ -653,35 +153,23 @@ final class OperationChunk81 {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("sfgate-headlines", new Operation(
-            "sfgate-headlines",
+        m.put("rollingstone-headlines", new Operation(
+            "rollingstone-headlines",
             "GET",
-            "/sfgate/headlines",
+            "/rollingstone/headlines",
             List.of(),
             List.of(
-            new QueryParam("section", true, "string", List.of("top-news", "bay-area", "business-technology", "entertainment", "celebrity", "food-dining", "travel", "routes", "top-sports", "giants", "49ers", "warriors"))),
+            new QueryParam("section", true, "string", List.of("music", "music-news", "music-features", "music-lists", "music-album-reviews", "music-live-reviews", "music-country", "music-latin", "music-pictures", "politics", "politics-news", "politics-features", "politics-lists", "tv-movies", "tv-movie-news", "tv-movie-features", "tv-movie-lists", "tv-movie-recaps", "tv-movie-reviews", "culture", "culture-news", "culture-features", "culture-lists", "rs-gaming", "product-recommendations", "pro", "artist-you-need-to-know", "song-to-know", "photo-gallery", "creators", "rs-recommends", "rs-essentials", "audio-awards", "gift-guide"))),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("sfgate-news", new Operation(
-            "sfgate-news",
+        m.put("rollingstone-news", new Operation(
+            "rollingstone-news",
             "GET",
-            "/sfgate/news",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("sfgate-sections", new Operation(
-            "sfgate-sections",
-            "GET",
-            "/sfgate/sections",
+            "/rollingstone/news",
             List.of(),
             List.of(),
             List.of(),
@@ -690,42 +178,120 @@ final class OperationChunk81 {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("shakeshack-locations", new Operation(
-            "shakeshack-locations",
+        m.put("rollingstone-sections", new Operation(
+            "rollingstone-sections",
             "GET",
-            "/shakeshack/locations",
+            "/rollingstone/sections",
+            List.of(),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("rothys-collections", new Operation(
+            "rothys-collections",
+            "GET",
+            "/rothys/collections",
             List.of(),
             List.of(
             new QueryParam("page", false, "integer", List.of()),
-            new QueryParam("page_size", false, "integer", List.of())),
+            new QueryParam("limit", false, "integer", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             true,
             List.of()));
-        m.put("shakeshack-menu", new Operation(
-            "shakeshack-menu",
+        m.put("rothys-collection-products", new Operation(
+            "rothys-collection-products",
             "GET",
-            "/shakeshack/menu",
+            "/rothys/collections/{handle}/products",
+            List.of("handle"),
+            List.of(
+            new QueryParam("page", false, "integer", List.of()),
+            new QueryParam("limit", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
+            List.of()));
+        m.put("rothys-pages", new Operation(
+            "rothys-pages",
+            "GET",
+            "/rothys/pages",
             List.of(),
             List.of(
-            new QueryParam("location_id", true, "integer", List.of())),
+            new QueryParam("page", false, "integer", List.of()),
+            new QueryParam("limit", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
+            List.of()));
+        m.put("rothys-page", new Operation(
+            "rothys-page",
+            "GET",
+            "/rothys/pages/{handle}",
+            List.of("handle"),
+            List.of(),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("shakeshack-nearby", new Operation(
-            "shakeshack-nearby",
+        m.put("rothys-products", new Operation(
+            "rothys-products",
             "GET",
-            "/shakeshack/nearby",
+            "/rothys/products",
             List.of(),
             List.of(
-            new QueryParam("latitude", true, "number", List.of()),
-            new QueryParam("longitude", true, "number", List.of()),
-            new QueryParam("radius", false, "integer", List.of()),
+            new QueryParam("page", false, "integer", List.of()),
+            new QueryParam("limit", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
+            List.of()));
+        m.put("rothys-product", new Operation(
+            "rothys-product",
+            "GET",
+            "/rothys/products/{handle}",
+            List.of("handle"),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("rothys-product-recommendations", new Operation(
+            "rothys-product-recommendations",
+            "GET",
+            "/rothys/products/{handle}/recommendations",
+            List.of("handle"),
+            List.of(
+            new QueryParam("limit", false, "integer", List.of()),
+            new QueryParam("intent", false, "string", List.of("related", "complementary"))),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("rothys-search-suggest", new Operation(
+            "rothys-search-suggest",
+            "GET",
+            "/rothys/search/suggest",
+            List.of(),
+            List.of(
+            new QueryParam("q", true, "string", List.of()),
+            new QueryParam("types", false, "string", List.of()),
             new QueryParam("limit", false, "integer", List.of())),
             List.of(),
             null,
@@ -733,10 +299,185 @@ final class OperationChunk81 {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("shakeshack-store", new Operation(
-            "shakeshack-store",
+        m.put("rothys-sitemap-urls", new Operation(
+            "rothys-sitemap-urls",
             "GET",
-            "/shakeshack/store",
+            "/rothys/sitemap/urls",
+            List.of(),
+            List.of(
+            new QueryParam("type", false, "string", List.of("all", "products", "collections", "pages", "blogs", "agentic_discovery", "other")),
+            new QueryParam("limit", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("rothys-sitemaps", new Operation(
+            "rothys-sitemaps",
+            "GET",
+            "/rothys/sitemaps",
+            List.of(),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("rothys-store", new Operation(
+            "rothys-store",
+            "GET",
+            "/rothys/store",
+            List.of(),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("rottentomatoes-browse-filters", new Operation(
+            "rottentomatoes-browse-filters",
+            "GET",
+            "/rottentomatoes/browse/filters",
+            List.of(),
+            List.of(
+            new QueryParam("list", false, "string", List.of("movies_in_theaters", "movies_at_home", "movies_coming_soon", "tv_series_browse"))),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("rottentomatoes-browse-movies", new Operation(
+            "rottentomatoes-browse-movies",
+            "GET",
+            "/rottentomatoes/browse/movies",
+            List.of(),
+            List.of(
+            new QueryParam("list", false, "string", List.of("movies_in_theaters", "movies_at_home", "movies_coming_soon")),
+            new QueryParam("sort", false, "string", List.of("popular", "newest", "top_box_office", "a_z", "critic_highest", "critic_lowest", "audience_highest", "audience_lowest")),
+            new QueryParam("genres", false, "string", List.of("action", "adventure", "animation", "anime", "biography", "comedy", "crime", "documentary", "drama", "entertainment", "faith_and_spirituality", "fantasy", "game_show", "lgbtq", "health_and_wellness", "history", "holiday", "horror", "house_and_garden", "kids_and_family", "music", "musical", "mystery_and_thriller", "nature", "news", "reality", "romance", "sci_fi", "short", "soap", "special_interest", "sports", "stand_up", "talk_show", "travel", "variety", "war", "western")),
+            new QueryParam("ratings", false, "string", List.of("g", "pg", "pg_13", "r", "nc_17", "nr", "ur")),
+            new QueryParam("audience", false, "string", List.of("verified_hot", "upright", "spilled")),
+            new QueryParam("critics", false, "string", List.of("certified_fresh", "fresh", "rotten")),
+            new QueryParam("affiliates", false, "string", List.of("theaters", "fandango", "apple-tv-plus", "netflix", "prime-video", "disney-plus", "max", "peacock", "hulu", "paramount-plus", "amc-plus", "acorn-tv", "apple-tv")),
+            new QueryParam("after", false, "string", List.of()),
+            new QueryParam("limit", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("rottentomatoes-browse-tv", new Operation(
+            "rottentomatoes-browse-tv",
+            "GET",
+            "/rottentomatoes/browse/tv",
+            List.of(),
+            List.of(
+            new QueryParam("list", false, "string", List.of("tv_series_browse")),
+            new QueryParam("sort", false, "string", List.of("popular", "newest", "a_z", "critic_highest", "critic_lowest", "audience_highest", "audience_lowest")),
+            new QueryParam("genres", false, "string", List.of("action", "adventure", "animation", "anime", "biography", "comedy", "crime", "documentary", "drama", "entertainment", "faith_and_spirituality", "fantasy", "game_show", "lgbtq", "health_and_wellness", "history", "holiday", "horror", "house_and_garden", "kids_and_family", "music", "musical", "mystery_and_thriller", "nature", "news", "reality", "romance", "sci_fi", "short", "soap", "special_interest", "sports", "stand_up", "talk_show", "travel", "variety", "war", "western")),
+            new QueryParam("ratings", false, "string", List.of("tvy", "tvy7", "tvg", "tvpg", "tv14", "tvma")),
+            new QueryParam("audience", false, "string", List.of("upright", "spilled")),
+            new QueryParam("critics", false, "string", List.of("fresh", "rotten")),
+            new QueryParam("affiliates", false, "string", List.of("theaters", "fandango", "apple-tv-plus", "netflix", "prime-video", "disney-plus", "max", "peacock", "hulu", "paramount-plus", "amc-plus", "acorn-tv", "apple-tv")),
+            new QueryParam("after", false, "string", List.of()),
+            new QueryParam("limit", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("rottentomatoes-critic", new Operation(
+            "rottentomatoes-critic",
+            "GET",
+            "/rottentomatoes/critic",
+            List.of(),
+            List.of(
+            new QueryParam("path", false, "string", List.of()),
+            new QueryParam("url", false, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("rottentomatoes-critic-publications", new Operation(
+            "rottentomatoes-critic-publications",
+            "GET",
+            "/rottentomatoes/critic/publications",
+            List.of(),
+            List.of(
+            new QueryParam("path", false, "string", List.of()),
+            new QueryParam("url", false, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("rottentomatoes-critic-reviews", new Operation(
+            "rottentomatoes-critic-reviews",
+            "GET",
+            "/rottentomatoes/critic/reviews",
+            List.of(),
+            List.of(
+            new QueryParam("path", false, "string", List.of()),
+            new QueryParam("url", false, "string", List.of()),
+            new QueryParam("limit", false, "integer", List.of()),
+            new QueryParam("after", false, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("rottentomatoes-critics-authors", new Operation(
+            "rottentomatoes-critics-authors",
+            "GET",
+            "/rottentomatoes/critics/authors",
+            List.of(),
+            List.of(
+            new QueryParam("letter", false, "string", List.of("#", "a", "b", "c", "d", "e", "f", "g", "h", "i", "j", "k", "l", "m", "n", "o", "p", "q", "r", "s", "t", "u", "v", "w", "x", "y", "z")),
+            new QueryParam("search", false, "string", List.of()),
+            new QueryParam("inactive", false, "boolean", List.of()),
+            new QueryParam("after", false, "string", List.of()),
+            new QueryParam("before", false, "string", List.of()),
+            new QueryParam("limit", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("rottentomatoes-editorial-content", new Operation(
+            "rottentomatoes-editorial-content",
+            "GET",
+            "/rottentomatoes/editorial/content",
+            List.of(),
+            List.of(
+            new QueryParam("type", true, "string", List.of("article", "guide", "gallery", "hub-subpage", "non-rt-publication", "rt-hub", "how-to", "otg-article", "prev", "rt_poll", "pages")),
+            new QueryParam("query", false, "string", List.of()),
+            new QueryParam("page", false, "integer", List.of()),
+            new QueryParam("limit", false, "integer", List.of()),
+            new QueryParam("taxonomy", false, "string", List.of("categories", "tags", "related-movie-id", "related-tv-season-id", "related-tv-series-id", "related-tv-episode-id", "related-celebrity-id", "publication", "franchise", "coauthors")),
+            new QueryParam("term_ids", false, "string", List.of()),
+            new QueryParam("operator", false, "string", List.of("AND", "OR")),
+            new QueryParam("include_children", false, "boolean", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
+            List.of()));
+        m.put("rottentomatoes-editorial-detail", new Operation(
+            "rottentomatoes-editorial-detail",
+            "GET",
+            "/rottentomatoes/editorial/detail",
             List.of(),
             List.of(
             new QueryParam("path", true, "string", List.of())),
@@ -746,38 +487,384 @@ final class OperationChunk81 {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("shein-brands", new Operation(
-            "shein-brands",
+        m.put("rottentomatoes-editorial-search", new Operation(
+            "rottentomatoes-editorial-search",
             "GET",
-            "/shein/brands",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("shein-categories", new Operation(
-            "shein-categories",
-            "GET",
-            "/shein/categories",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("shein-category-filters", new Operation(
-            "shein-category-filters",
-            "GET",
-            "/shein/category/filters",
+            "/rottentomatoes/editorial/search",
             List.of(),
             List.of(
-            new QueryParam("cat_id", true, "string", List.of()),
-            new QueryParam("country", false, "string", List.of("AD", "AE", "AL", "AM", "AO", "AR", "AT", "AU", "BA", "BE", "BG", "BH", "BR", "BY", "CA", "CH", "CL", "CO", "CR", "CY", "CZ", "DE", "DK", "DO", "DZ", "EC", "EE", "EG", "ES", "FI", "FR", "GB", "GE", "GH", "GR", "GT", "GY", "HK", "HR", "HU", "ID", "IE", "IL", "IS", "IT", "JO", "JP", "KR", "KW", "KZ", "LB", "LI", "LT", "LU", "LV", "MA", "MC", "MD", "ME", "MK", "MN", "MT", "MX", "MY", "NG", "NL", "NO", "NZ", "OM", "PE", "PH", "PK", "PL", "PR", "PT", "QA", "RO", "RS", "RU", "SA", "SE", "SG", "SI", "SK", "SM", "TH", "TR", "TT", "TW", "UA", "US", "UY", "VA", "VN", "ZA", "ZM"))),
+            new QueryParam("query", true, "string", List.of()),
+            new QueryParam("page", false, "integer", List.of()),
+            new QueryParam("limit", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
+            List.of()));
+        m.put("rottentomatoes-editorial-section", new Operation(
+            "rottentomatoes-editorial-section",
+            "GET",
+            "/rottentomatoes/editorial/section",
+            List.of(),
+            List.of(
+            new QueryParam("path", true, "string", List.of()),
+            new QueryParam("page", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
+            List.of()));
+        m.put("rottentomatoes-editorial-taxonomies", new Operation(
+            "rottentomatoes-editorial-taxonomies",
+            "GET",
+            "/rottentomatoes/editorial/taxonomies",
+            List.of(),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("rottentomatoes-editorial-terms", new Operation(
+            "rottentomatoes-editorial-terms",
+            "GET",
+            "/rottentomatoes/editorial/terms",
+            List.of(),
+            List.of(
+            new QueryParam("taxonomy", true, "string", List.of("categories", "tags", "related-movie-id", "related-tv-season-id", "related-tv-series-id", "related-tv-episode-id", "related-celebrity-id", "publication", "franchise", "coauthors")),
+            new QueryParam("search", false, "string", List.of()),
+            new QueryParam("page", false, "integer", List.of()),
+            new QueryParam("limit", false, "integer", List.of()),
+            new QueryParam("hide_empty", false, "boolean", List.of()),
+            new QueryParam("order", false, "string", List.of("asc", "desc")),
+            new QueryParam("orderby", false, "string", List.of("id", "include", "name", "slug", "include_slugs", "term_group", "description", "count")),
+            new QueryParam("include", false, "string", List.of()),
+            new QueryParam("exclude", false, "string", List.of()),
+            new QueryParam("slug", false, "string", List.of()),
+            new QueryParam("post", false, "integer", List.of()),
+            new QueryParam("offset", false, "integer", List.of()),
+            new QueryParam("parent", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
+            List.of()));
+        m.put("rottentomatoes-editorial-types", new Operation(
+            "rottentomatoes-editorial-types",
+            "GET",
+            "/rottentomatoes/editorial/types",
+            List.of(),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("rottentomatoes-episode", new Operation(
+            "rottentomatoes-episode",
+            "GET",
+            "/rottentomatoes/episode",
+            List.of(),
+            List.of(
+            new QueryParam("path", false, "string", List.of()),
+            new QueryParam("url", false, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("rottentomatoes-episode-reviews", new Operation(
+            "rottentomatoes-episode-reviews",
+            "GET",
+            "/rottentomatoes/episode/reviews",
+            List.of(),
+            List.of(
+            new QueryParam("path", false, "string", List.of()),
+            new QueryParam("url", false, "string", List.of()),
+            new QueryParam("type", false, "string", List.of("critics", "top-critics", "audience")),
+            new QueryParam("limit", false, "integer", List.of()),
+            new QueryParam("after", false, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("rottentomatoes-movie", new Operation(
+            "rottentomatoes-movie",
+            "GET",
+            "/rottentomatoes/movie",
+            List.of(),
+            List.of(
+            new QueryParam("path", false, "string", List.of()),
+            new QueryParam("url", false, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("rottentomatoes-movie-reviews", new Operation(
+            "rottentomatoes-movie-reviews",
+            "GET",
+            "/rottentomatoes/movie/reviews",
+            List.of(),
+            List.of(
+            new QueryParam("path", false, "string", List.of()),
+            new QueryParam("url", false, "string", List.of()),
+            new QueryParam("type", false, "string", List.of("critics", "top-critics", "audience", "verified-audience")),
+            new QueryParam("limit", false, "integer", List.of()),
+            new QueryParam("after", false, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("rottentomatoes-movie-videos", new Operation(
+            "rottentomatoes-movie-videos",
+            "GET",
+            "/rottentomatoes/movie/videos",
+            List.of(),
+            List.of(
+            new QueryParam("path", false, "string", List.of()),
+            new QueryParam("url", false, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("rottentomatoes-movies", new Operation(
+            "rottentomatoes-movies",
+            "GET",
+            "/rottentomatoes/movies",
+            List.of(),
+            List.of(
+            new QueryParam("ids", false, "string", List.of()),
+            new QueryParam("paths", false, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("rottentomatoes-person", new Operation(
+            "rottentomatoes-person",
+            "GET",
+            "/rottentomatoes/person",
+            List.of(),
+            List.of(
+            new QueryParam("path", false, "string", List.of()),
+            new QueryParam("url", false, "string", List.of()),
+            new QueryParam("media_type", false, "string", List.of("movie", "tv")),
+            new QueryParam("sort", false, "string", List.of("newest", "oldest", "audience_highest", "audience_lowest", "critic_highest", "critic_lowest")),
+            new QueryParam("after", false, "string", List.of()),
+            new QueryParam("limit", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("rottentomatoes-publication", new Operation(
+            "rottentomatoes-publication",
+            "GET",
+            "/rottentomatoes/publication",
+            List.of(),
+            List.of(
+            new QueryParam("id", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("rottentomatoes-publication-reviews", new Operation(
+            "rottentomatoes-publication-reviews",
+            "GET",
+            "/rottentomatoes/publication/reviews",
+            List.of(),
+            List.of(
+            new QueryParam("id", true, "string", List.of()),
+            new QueryParam("limit", false, "integer", List.of()),
+            new QueryParam("after", false, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("rottentomatoes-search", new Operation(
+            "rottentomatoes-search",
+            "GET",
+            "/rottentomatoes/search",
+            List.of(),
+            List.of(
+            new QueryParam("query", true, "string", List.of()),
+            new QueryParam("limit", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("rottentomatoes-season", new Operation(
+            "rottentomatoes-season",
+            "GET",
+            "/rottentomatoes/season",
+            List.of(),
+            List.of(
+            new QueryParam("path", false, "string", List.of()),
+            new QueryParam("url", false, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("rottentomatoes-season-reviews", new Operation(
+            "rottentomatoes-season-reviews",
+            "GET",
+            "/rottentomatoes/season/reviews",
+            List.of(),
+            List.of(
+            new QueryParam("path", false, "string", List.of()),
+            new QueryParam("url", false, "string", List.of()),
+            new QueryParam("type", false, "string", List.of("critics", "top-critics", "audience")),
+            new QueryParam("limit", false, "integer", List.of()),
+            new QueryParam("after", false, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("rottentomatoes-series", new Operation(
+            "rottentomatoes-series",
+            "GET",
+            "/rottentomatoes/series",
+            List.of(),
+            List.of(
+            new QueryParam("path", false, "string", List.of()),
+            new QueryParam("url", false, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("rottentomatoes-sitemap-urls", new Operation(
+            "rottentomatoes-sitemap-urls",
+            "GET",
+            "/rottentomatoes/sitemap/urls",
+            List.of(),
+            List.of(
+            new QueryParam("name", true, "string", List.of()),
+            new QueryParam("offset", false, "integer", List.of()),
+            new QueryParam("limit", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
+            List.of()));
+        m.put("rottentomatoes-sitemaps", new Operation(
+            "rottentomatoes-sitemaps",
+            "GET",
+            "/rottentomatoes/sitemaps",
+            List.of(),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("rover-reviews", new Operation(
+            "rover-reviews",
+            "GET",
+            "/rover/reviews",
+            List.of(),
+            List.of(
+            new QueryParam("person_opk", true, "string", List.of()),
+            new QueryParam("page", false, "integer", List.of()),
+            new QueryParam("page_size", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
+            List.of()));
+        m.put("rover-sitter-search", new Operation(
+            "rover-sitter-search",
+            "GET",
+            "/rover/search",
+            List.of(),
+            List.of(
+            new QueryParam("location", true, "string", List.of()),
+            new QueryParam("service_type", true, "string", List.of()),
+            new QueryParam("page", false, "integer", List.of()),
+            new QueryParam("pet_type", false, "string", List.of()),
+            new QueryParam("min_price", false, "integer", List.of()),
+            new QueryParam("max_price", false, "integer", List.of()),
+            new QueryParam("star_sitter_only", false, "boolean", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
+            List.of()));
+        m.put("rover-sitter-profile", new Operation(
+            "rover-sitter-profile",
+            "GET",
+            "/rover/sitter/{slug}",
+            List.of("slug"),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("rover-trainer-search", new Operation(
+            "rover-trainer-search",
+            "GET",
+            "/rover/trainer-search",
+            List.of(),
+            List.of(
+            new QueryParam("location", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("rover-trainer-profile", new Operation(
+            "rover-trainer-profile",
+            "GET",
+            "/rover/trainer/{slug}",
+            List.of("slug"),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("rte-article", new Operation(
+            "rte-article",
+            "GET",
+            "/rte/article",
+            List.of(),
+            List.of(
+            new QueryParam("url", true, "string", List.of())),
             List.of(),
             null,
             false,

@@ -63,6 +63,37 @@ public final class AmazonGroup {
     }
 
     /**
+     * amazon-deals (GET /amazon/deals).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object deals(Map<String, Object> params) {
+        return deals(params, null);
+    }
+
+    /**
+     * amazon-deals (GET /amazon/deals). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object deals(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("amazon-deals", params);
+        return client.request("amazon-deals", params, options);
+    }
+
+    /**
+     * amazon-deals (GET /amazon/deals). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object deals() {
+        return deals(Map.of(), null);
+    }
+
+    /**
      * amazon-product (GET /amazon/product/{asin}).
      *
      * @param params operation parameters
@@ -85,6 +116,28 @@ public final class AmazonGroup {
     }
 
     /**
+     * amazon-product-offers (GET /amazon/product/{asin}/offers).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object productOffers(Map<String, Object> params) {
+        return productOffers(params, null);
+    }
+
+    /**
+     * amazon-product-offers (GET /amazon/product/{asin}/offers). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object productOffers(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("amazon-product-offers", params);
+        return client.request("amazon-product-offers", params, options);
+    }
+
+    /**
      * amazon-search (GET /amazon/search).
      *
      * @param params operation parameters
@@ -104,6 +157,121 @@ public final class AmazonGroup {
     public Object search(Map<String, Object> params, RequestOptions options) {
         OperationGroup.checkParams("amazon-search", params);
         return client.request("amazon-search", params, options);
+    }
+
+    /**
+     * amazon-search (GET /amazon/search). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object search() {
+        return search(Map.of(), null);
+    }
+
+    /**
+     * amazon-search-departments (GET /amazon/search/departments).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object searchDepartments(Map<String, Object> params) {
+        return searchDepartments(params, null);
+    }
+
+    /**
+     * amazon-search-departments (GET /amazon/search/departments). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object searchDepartments(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("amazon-search-departments", params);
+        return client.request("amazon-search-departments", params, options);
+    }
+
+    /**
+     * amazon-search-departments (GET /amazon/search/departments). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object searchDepartments() {
+        return searchDepartments(Map.of(), null);
+    }
+
+    /**
+     * amazon-search-filters (GET /amazon/search/filters).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object searchFilters(Map<String, Object> params) {
+        return searchFilters(params, null);
+    }
+
+    /**
+     * amazon-search-filters (GET /amazon/search/filters). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object searchFilters(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("amazon-search-filters", params);
+        return client.request("amazon-search-filters", params, options);
+    }
+
+    /**
+     * amazon-search-filters (GET /amazon/search/filters). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object searchFilters() {
+        return searchFilters(Map.of(), null);
+    }
+
+    /**
+     * amazon-seller (GET /amazon/seller/{seller_id}).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object seller(Map<String, Object> params) {
+        return seller(params, null);
+    }
+
+    /**
+     * amazon-seller (GET /amazon/seller/{seller_id}). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object seller(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("amazon-seller", params);
+        return client.request("amazon-seller", params, options);
+    }
+
+    /**
+     * amazon-seller-feedback (GET /amazon/seller/{seller_id}/feedback).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object sellerFeedback(Map<String, Object> params) {
+        return sellerFeedback(params, null);
+    }
+
+    /**
+     * amazon-seller-feedback (GET /amazon/seller/{seller_id}/feedback). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object sellerFeedback(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("amazon-seller-feedback", params);
+        return client.request("amazon-seller-feedback", params, options);
     }
 
     /**

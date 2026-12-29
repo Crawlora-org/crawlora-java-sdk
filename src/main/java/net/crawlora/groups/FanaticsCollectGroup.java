@@ -19,6 +19,37 @@ public final class FanaticsCollectGroup {
     }
 
     /**
+     * fanaticscollect-auction-calendar (GET /fanaticscollect/auction-calendar).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object fanaticscollectAuctionCalendar(Map<String, Object> params) {
+        return fanaticscollectAuctionCalendar(params, null);
+    }
+
+    /**
+     * fanaticscollect-auction-calendar (GET /fanaticscollect/auction-calendar). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object fanaticscollectAuctionCalendar(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("fanaticscollect-auction-calendar", params);
+        return client.request("fanaticscollect-auction-calendar", params, options);
+    }
+
+    /**
+     * fanaticscollect-auction-calendar (GET /fanaticscollect/auction-calendar). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object fanaticscollectAuctionCalendar() {
+        return fanaticscollectAuctionCalendar(Map.of(), null);
+    }
+
+    /**
      * fanaticscollect-auctions (GET /fanaticscollect/auctions).
      *
      * @param params operation parameters
@@ -47,6 +78,50 @@ public final class FanaticsCollectGroup {
      */
     public Object fanaticscollectAuctions() {
         return fanaticscollectAuctions(Map.of(), null);
+    }
+
+    /**
+     * fanaticscollect-card-catalog-item (GET /fanaticscollect/card-catalog/item).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object fanaticscollectCardCatalogItem(Map<String, Object> params) {
+        return fanaticscollectCardCatalogItem(params, null);
+    }
+
+    /**
+     * fanaticscollect-card-catalog-item (GET /fanaticscollect/card-catalog/item). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object fanaticscollectCardCatalogItem(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("fanaticscollect-card-catalog-item", params);
+        return client.request("fanaticscollect-card-catalog-item", params, options);
+    }
+
+    /**
+     * fanaticscollect-card-catalog-search (GET /fanaticscollect/card-catalog/search).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object fanaticscollectCardCatalogSearch(Map<String, Object> params) {
+        return fanaticscollectCardCatalogSearch(params, null);
+    }
+
+    /**
+     * fanaticscollect-card-catalog-search (GET /fanaticscollect/card-catalog/search). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object fanaticscollectCardCatalogSearch(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("fanaticscollect-card-catalog-search", params);
+        return client.request("fanaticscollect-card-catalog-search", params, options);
     }
 
     /**
@@ -383,6 +458,37 @@ public final class FanaticsCollectGroup {
      */
     public Object fanaticscollectSearch() {
         return fanaticscollectSearch(Map.of(), null);
+    }
+
+    /**
+     * fanaticscollect-search-suggestions (GET /fanaticscollect/search-suggestions).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object fanaticscollectSearchSuggestions(Map<String, Object> params) {
+        return fanaticscollectSearchSuggestions(params, null);
+    }
+
+    /**
+     * fanaticscollect-search-suggestions (GET /fanaticscollect/search-suggestions). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object fanaticscollectSearchSuggestions(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("fanaticscollect-search-suggestions", params);
+        return client.request("fanaticscollect-search-suggestions", params, options);
+    }
+
+    /**
+     * fanaticscollect-search-suggestions (GET /fanaticscollect/search-suggestions). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object fanaticscollectSearchSuggestions() {
+        return fanaticscollectSearchSuggestions(Map.of(), null);
     }
 
     /**

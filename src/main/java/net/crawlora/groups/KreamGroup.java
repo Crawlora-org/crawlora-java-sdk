@@ -288,6 +288,15 @@ public final class KreamGroup {
     }
 
     /**
+     * kream-search (GET /kream/search). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object search() {
+        return search(Map.of(), null);
+    }
+
+    /**
      * kream-suggest (GET /kream/suggest).
      *
      * @param params operation parameters

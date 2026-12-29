@@ -9,40 +9,10 @@ final class OperationChunk36 {
     private OperationChunk36() {}
 
     static void populate(Map<String, Operation> m) {
-        m.put("gab-account-statuses", new Operation(
-            "gab-account-statuses",
+        m.put("fortune-sections", new Operation(
+            "fortune-sections",
             "GET",
-            "/gab/account/statuses",
-            List.of(),
-            List.of(
-            new QueryParam("id", true, "string", List.of()),
-            new QueryParam("max_id", false, "string", List.of()),
-            new QueryParam("pinned", false, "boolean", List.of()),
-            new QueryParam("only_media", false, "boolean", List.of()),
-            new QueryParam("exclude_replies", false, "boolean", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("gab-business", new Operation(
-            "gab-business",
-            "GET",
-            "/gab/business",
-            List.of(),
-            List.of(
-            new QueryParam("id", true, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("gab-business-browse", new Operation(
-            "gab-business-browse",
-            "GET",
-            "/gab/business/browse",
+            "/fortune/sections",
             List.of(),
             List.of(),
             List.of(),
@@ -51,10 +21,10 @@ final class OperationChunk36 {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("gab-business-categories", new Operation(
-            "gab-business-categories",
+        m.put("fotmob-audio-coverage", new Operation(
+            "fotmob-audio-coverage",
             "GET",
-            "/gab/business/categories",
+            "/fotmob/audio-coverage",
             List.of(),
             List.of(),
             List.of(),
@@ -63,26 +33,10 @@ final class OperationChunk36 {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("gab-business-search", new Operation(
-            "gab-business-search",
+        m.put("fotmob-audio-matches", new Operation(
+            "fotmob-audio-matches",
             "GET",
-            "/gab/business/search",
-            List.of(),
-            List.of(
-            new QueryParam("query", false, "string", List.of()),
-            new QueryParam("category_id", false, "string", List.of()),
-            new QueryParam("category_slug", false, "string", List.of()),
-            new QueryParam("page", false, "integer", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            true,
-            List.of()));
-        m.put("gab-custom-emojis", new Operation(
-            "gab-custom-emojis",
-            "GET",
-            "/gab/custom-emojis",
+            "/fotmob/audio-matches",
             List.of(),
             List.of(),
             List.of(),
@@ -91,24 +45,10 @@ final class OperationChunk36 {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("gab-explore", new Operation(
-            "gab-explore",
+        m.put("fotmob-commentary", new Operation(
+            "fotmob-commentary",
             "GET",
-            "/gab/explore",
-            List.of(),
-            List.of(
-            new QueryParam("sort_by", false, "string", List.of("hot", "rising", "top_today", "top_weekly", "top_monthly", "top_yearly", "top_all_time")),
-            new QueryParam("page", false, "integer", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            true,
-            List.of()));
-        m.put("gab-group", new Operation(
-            "gab-group",
-            "GET",
-            "/gab/group",
+            "/fotmob/commentary",
             List.of(),
             List.of(
             new QueryParam("id", true, "string", List.of())),
@@ -118,10 +58,37 @@ final class OperationChunk36 {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("gab-group-categories", new Operation(
-            "gab-group-categories",
+        m.put("fotmob-fifa-ranking-periods", new Operation(
+            "fotmob-fifa-ranking-periods",
             "GET",
-            "/gab/group/categories",
+            "/fotmob/fifa-ranking-periods",
+            List.of(),
+            List.of(
+            new QueryParam("gender", true, "string", List.of("men", "women"))),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("fotmob-fifa-rankings", new Operation(
+            "fotmob-fifa-rankings",
+            "GET",
+            "/fotmob/fifa-rankings",
+            List.of(),
+            List.of(
+            new QueryParam("gender", true, "string", List.of("men", "women")),
+            new QueryParam("period_id", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("fotmob-fifa-rankings-current", new Operation(
+            "fotmob-fifa-rankings-current",
+            "GET",
+            "/fotmob/fifa-rankings-current",
             List.of(),
             List.of(),
             List.of(),
@@ -130,10 +97,140 @@ final class OperationChunk36 {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("gab-group-pins", new Operation(
-            "gab-group-pins",
+        m.put("fotmob-fixture-difficulty", new Operation(
+            "fotmob-fixture-difficulty",
             "GET",
-            "/gab/group/pins",
+            "/fotmob/fixture-difficulty",
+            List.of(),
+            List.of(
+            new QueryParam("league_id", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("fotmob-head-to-head", new Operation(
+            "fotmob-head-to-head",
+            "GET",
+            "/fotmob/head-to-head",
+            List.of(),
+            List.of(
+            new QueryParam("home_id", true, "string", List.of()),
+            new QueryParam("away_id", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("fotmob-latest-news", new Operation(
+            "fotmob-latest-news",
+            "GET",
+            "/fotmob/latest-news",
+            List.of(),
+            List.of(
+            new QueryParam("start_index", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("fotmob-league-fixtures", new Operation(
+            "fotmob-league-fixtures",
+            "GET",
+            "/fotmob/league-fixtures",
+            List.of(),
+            List.of(
+            new QueryParam("league_id", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("fotmob-league-profile", new Operation(
+            "fotmob-league-profile",
+            "GET",
+            "/fotmob/league-profile",
+            List.of(),
+            List.of(
+            new QueryParam("league_id", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("fotmob-league-table", new Operation(
+            "fotmob-league-table",
+            "GET",
+            "/fotmob/league-table",
+            List.of(),
+            List.of(
+            new QueryParam("league_id", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("fotmob-league-top-stats", new Operation(
+            "fotmob-league-top-stats",
+            "GET",
+            "/fotmob/league-top-stats",
+            List.of(),
+            List.of(
+            new QueryParam("league_id", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("fotmob-leagues", new Operation(
+            "fotmob-leagues",
+            "GET",
+            "/fotmob/leagues",
+            List.of(),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("fotmob-lineup-builder-players", new Operation(
+            "fotmob-lineup-builder-players",
+            "GET",
+            "/fotmob/lineup-builder-players",
+            List.of(),
+            List.of(
+            new QueryParam("player_ids", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("fotmob-lineup-builder-team", new Operation(
+            "fotmob-lineup-builder-team",
+            "GET",
+            "/fotmob/lineup-builder-team",
+            List.of(),
+            List.of(
+            new QueryParam("team_id", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("fotmob-match", new Operation(
+            "fotmob-match",
+            "GET",
+            "/fotmob/match",
             List.of(),
             List.of(
             new QueryParam("id", true, "string", List.of())),
@@ -143,73 +240,23 @@ final class OperationChunk36 {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("gab-group-timeline", new Operation(
-            "gab-group-timeline",
+        m.put("fotmob-match-heatmap", new Operation(
+            "fotmob-match-heatmap",
             "GET",
-            "/gab/group/timeline",
+            "/fotmob/match-heatmap",
             List.of(),
             List.of(
-            new QueryParam("id", true, "string", List.of()),
-            new QueryParam("sort_by", false, "string", List.of("hot", "newest", "recent", "rising", "top_today", "top_weekly", "top_monthly", "top_yearly", "top_all_time")),
-            new QueryParam("page", false, "integer", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            true,
-            List.of()));
-        m.put("gab-groups-featured", new Operation(
-            "gab-groups-featured",
-            "GET",
-            "/gab/groups/featured",
-            List.of(),
-            List.of(),
+            new QueryParam("match_id", true, "string", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("gab-marketplace-attributes", new Operation(
-            "gab-marketplace-attributes",
+        m.put("fotmob-match-media", new Operation(
+            "fotmob-match-media",
             "GET",
-            "/gab/marketplace/attributes",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("gab-marketplace-browse", new Operation(
-            "gab-marketplace-browse",
-            "GET",
-            "/gab/marketplace/browse",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("gab-marketplace-categories", new Operation(
-            "gab-marketplace-categories",
-            "GET",
-            "/gab/marketplace/categories",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("gab-marketplace-listing", new Operation(
-            "gab-marketplace-listing",
-            "GET",
-            "/gab/marketplace/listing",
+            "/fotmob/match-media",
             List.of(),
             List.of(
             new QueryParam("id", true, "string", List.of())),
@@ -219,59 +266,10 @@ final class OperationChunk36 {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("gab-marketplace-search", new Operation(
-            "gab-marketplace-search",
+        m.put("fotmob-match-news", new Operation(
+            "fotmob-match-news",
             "GET",
-            "/gab/marketplace/search",
-            List.of(),
-            List.of(
-            new QueryParam("query", false, "string", List.of()),
-            new QueryParam("category_id", false, "string", List.of()),
-            new QueryParam("category_slug", false, "string", List.of()),
-            new QueryParam("price_min", false, "integer", List.of()),
-            new QueryParam("price_max", false, "integer", List.of()),
-            new QueryParam("sort_by", false, "string", List.of("newest", "oldest", "price-asc", "price-desc")),
-            new QueryParam("business_id", false, "string", List.of()),
-            new QueryParam("account_id", false, "string", List.of()),
-            new QueryParam("page", false, "integer", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            true,
-            List.of()));
-        m.put("gab-popular", new Operation(
-            "gab-popular",
-            "GET",
-            "/gab/popular",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("gab-search", new Operation(
-            "gab-search",
-            "GET",
-            "/gab/search",
-            List.of(),
-            List.of(
-            new QueryParam("q", true, "string", List.of()),
-            new QueryParam("type", false, "string", List.of("top", "account", "group", "status", "link", "feed", "hashtag", "business")),
-            new QueryParam("only_verified", false, "boolean", List.of()),
-            new QueryParam("page", false, "integer", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            true,
-            List.of()));
-        m.put("gab-status", new Operation(
-            "gab-status",
-            "GET",
-            "/gab/status",
+            "/fotmob/match-news",
             List.of(),
             List.of(
             new QueryParam("id", true, "string", List.of())),
@@ -281,26 +279,54 @@ final class OperationChunk36 {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("gab-status-comments", new Operation(
-            "gab-status-comments",
+        m.put("fotmob-match-odds", new Operation(
+            "fotmob-match-odds",
             "GET",
-            "/gab/status/comments",
+            "/fotmob/match-odds",
             List.of(),
             List.of(
-            new QueryParam("id", true, "string", List.of()),
-            new QueryParam("sort_by", false, "string", List.of("oldest", "newest", "most-liked")),
-            new QueryParam("max_id", false, "string", List.of()),
-            new QueryParam("min_id", false, "string", List.of())),
+            new QueryParam("match_id", true, "string", List.of()),
+            new QueryParam("provider_name", true, "string", List.of()),
+            new QueryParam("status_id", false, "integer", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("gab-status-context", new Operation(
-            "gab-status-context",
+        m.put("fotmob-matches", new Operation(
+            "fotmob-matches",
             "GET",
-            "/gab/status/context",
+            "/fotmob/matches",
+            List.of(),
+            List.of(
+            new QueryParam("date", true, "string", List.of()),
+            new QueryParam("timezone", false, "string", List.of()),
+            new QueryParam("ongoing", false, "boolean", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("fotmob-news", new Operation(
+            "fotmob-news",
+            "GET",
+            "/fotmob/news",
+            List.of(),
+            List.of(
+            new QueryParam("league_id", true, "string", List.of()),
+            new QueryParam("start_index", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("fotmob-news-article", new Operation(
+            "fotmob-news-article",
+            "GET",
+            "/fotmob/news-article",
             List.of(),
             List.of(
             new QueryParam("id", true, "string", List.of())),
@@ -310,24 +336,35 @@ final class OperationChunk36 {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("gab-status-reblogged-by", new Operation(
-            "gab-status-reblogged-by",
+        m.put("fotmob-odds", new Operation(
+            "fotmob-odds",
             "GET",
-            "/gab/status/reblogged-by",
+            "/fotmob/odds",
             List.of(),
             List.of(
-            new QueryParam("id", true, "string", List.of()),
-            new QueryParam("max_id", false, "string", List.of())),
+            new QueryParam("country", true, "string", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("gab-status-stats", new Operation(
-            "gab-status-stats",
+        m.put("fotmob-odds-countries", new Operation(
+            "fotmob-odds-countries",
             "GET",
-            "/gab/status/stats",
+            "/fotmob/odds-countries",
+            List.of(),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("fotmob-player", new Operation(
+            "fotmob-player",
+            "GET",
+            "/fotmob/player",
             List.of(),
             List.of(
             new QueryParam("id", true, "string", List.of())),
@@ -337,95 +374,224 @@ final class OperationChunk36 {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("gab-status-thread", new Operation(
-            "gab-status-thread",
+        m.put("fotmob-player-matches", new Operation(
+            "fotmob-player-matches",
             "GET",
-            "/gab/status/thread",
+            "/fotmob/player-matches",
             List.of(),
             List.of(
-            new QueryParam("id", true, "string", List.of()),
+            new QueryParam("player_id", true, "string", List.of()),
+            new QueryParam("league_id", false, "string", List.of()),
+            new QueryParam("team_id", false, "string", List.of()),
+            new QueryParam("before", false, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("fotmob-player-vs-player", new Operation(
+            "fotmob-player-vs-player",
+            "GET",
+            "/fotmob/player-vs-player",
+            List.of(),
+            List.of(
+            new QueryParam("player_id1", true, "string", List.of()),
+            new QueryParam("player_id2", true, "string", List.of()),
+            new QueryParam("stage_ids1", false, "string", List.of()),
+            new QueryParam("stage_ids2", false, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("fotmob-referee-profile", new Operation(
+            "fotmob-referee-profile",
+            "GET",
+            "/fotmob/referee-profile",
+            List.of(),
+            List.of(
+            new QueryParam("id", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("fotmob-rumours", new Operation(
+            "fotmob-rumours",
+            "GET",
+            "/fotmob/rumours",
+            List.of(),
+            List.of(
             new QueryParam("page", false, "integer", List.of()),
-            new QueryParam("sort_by", false, "string", List.of("oldest", "newest", "most-liked"))),
+            new QueryParam("last", false, "string", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             true,
             List.of()));
-        m.put("gab-suggested-accounts", new Operation(
-            "gab-suggested-accounts",
+        m.put("fotmob-search", new Operation(
+            "fotmob-search",
             "GET",
-            "/gab/suggestions/verified",
+            "/fotmob/search",
             List.of(),
-            List.of(),
+            List.of(
+            new QueryParam("term", true, "string", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("gab-links-timeline", new Operation(
-            "gab-links-timeline",
+        m.put("fotmob-table", new Operation(
+            "fotmob-table",
             "GET",
-            "/gab/timeline/links",
+            "/fotmob/table",
             List.of(),
             List.of(
-            new QueryParam("sort_by", false, "string", List.of("hot", "newest", "recent", "top_today", "top_weekly", "top_monthly", "top_yearly", "top_all_time")),
-            new QueryParam("page", false, "integer", List.of())),
+            new QueryParam("league_id", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("fotmob-team", new Operation(
+            "fotmob-team",
+            "GET",
+            "/fotmob/team",
+            List.of(),
+            List.of(
+            new QueryParam("id", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("fotmob-team-fixtures", new Operation(
+            "fotmob-team-fixtures",
+            "GET",
+            "/fotmob/team-fixtures",
+            List.of(),
+            List.of(
+            new QueryParam("team_id", true, "string", List.of()),
+            new QueryParam("cursor", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
+            List.of("cursor")));
+        m.put("fotmob-team-news", new Operation(
+            "fotmob-team-news",
+            "GET",
+            "/fotmob/team-news",
+            List.of(),
+            List.of(
+            new QueryParam("team_id", true, "integer", List.of()),
+            new QueryParam("start_index", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("fotmob-transfer-feed", new Operation(
+            "fotmob-transfer-feed",
+            "GET",
+            "/fotmob/transfer-feed",
+            List.of(),
+            List.of(
+            new QueryParam("page", false, "integer", List.of()),
+            new QueryParam("last", false, "string", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             true,
             List.of()));
-        m.put("gab-polls-timeline", new Operation(
-            "gab-polls-timeline",
+        m.put("fotmob-transfers", new Operation(
+            "fotmob-transfers",
             "GET",
-            "/gab/timeline/polls",
+            "/fotmob/transfers",
             List.of(),
             List.of(
-            new QueryParam("sort_by", false, "string", List.of("hot", "newest", "recent", "rising", "most_votes", "top_today", "top_weekly", "top_monthly", "top_yearly", "top_all_time")),
-            new QueryParam("page", false, "integer", List.of())),
+            new QueryParam("mode", false, "string", List.of("all", "rumours", "popular")),
+            new QueryParam("page", false, "integer", List.of()),
+            new QueryParam("last", false, "string", List.of("6months", "1year", "2years", "3years")),
+            new QueryParam("direction", false, "string", List.of("all", "in", "out")),
+            new QueryParam("min_fee", false, "integer", List.of()),
+            new QueryParam("max_fee", false, "integer", List.of()),
+            new QueryParam("league_ids", false, "string", List.of()),
+            new QueryParam("team_ids", false, "string", List.of()),
+            new QueryParam("order_by", false, "string", List.of("lastModified", "fee", "date", "name", "fromClubName", "toClubName")),
+            new QueryParam("exclude_extensions", false, "boolean", List.of()),
+            new QueryParam("likely_only", false, "boolean", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             true,
             List.of()));
-        m.put("gab-pro-timeline", new Operation(
-            "gab-pro-timeline",
+        m.put("fotmob-trending-news", new Operation(
+            "fotmob-trending-news",
             "GET",
-            "/gab/timeline/pro",
+            "/fotmob/trending-news",
             List.of(),
-            List.of(
-            new QueryParam("sort_by", false, "string", List.of("hot", "newest", "recent", "top_today", "top_weekly", "top_monthly", "top_yearly", "top_all_time")),
-            new QueryParam("media_type", false, "string", List.of("photos")),
-            new QueryParam("page", false, "integer", List.of())),
             List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            true,
-            List.of()));
-        m.put("gab-video-timeline", new Operation(
-            "gab-video-timeline",
-            "GET",
-            "/gab/timeline/video",
-            List.of(),
-            List.of(
-            new QueryParam("sort_by", false, "string", List.of("newest", "top_today", "top_weekly", "top_monthly", "top_yearly", "top_all_time")),
-            new QueryParam("media_type", false, "string", List.of("clips")),
-            new QueryParam("max_id", false, "string", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("gamerant-article", new Operation(
-            "gamerant-article",
+        m.put("fotmob-tv-guide", new Operation(
+            "fotmob-tv-guide",
             "GET",
-            "/gamerant/article",
+            "/fotmob/tv-guide",
+            List.of(),
+            List.of(
+            new QueryParam("country", true, "string", List.of("us", "se", "gb", "de", "no", "es", "mx", "ar", "bo", "cl", "co", "cr", "ec", "gt", "hn", "ni", "pa", "py", "pe", "uy", "ve", "da", "ca", "au", "at", "be", "bg", "hr", "cy", "cz", "ee", "fi", "fr", "gr", "hu", "is", "ie", "il", "it", "nl", "pl", "pt", "ro", "ru", "ch", "tr", "za", "br", "in", "me", "id", "th", "mm", "al", "az", "bl", "ba", "ks", "la", "li", "mk", "rs", "sk", "ua", "essv", "nz", "bd", "cn", "gh", "hk", "jp", "kr", "ma", "mt", "my", "ng", "ph", "pk", "sg", "si", "tz")),
+            new QueryParam("timezone", false, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("fotmob-tv-guide-channels", new Operation(
+            "fotmob-tv-guide-channels",
+            "GET",
+            "/fotmob/tv-guide-channels",
+            List.of(),
+            List.of(
+            new QueryParam("country", true, "string", List.of("us", "se", "gb", "de", "no", "es", "mx", "ar", "bo", "cl", "co", "cr", "ec", "gt", "hn", "ni", "pa", "py", "pe", "uy", "ve", "da", "ca", "au", "at", "be", "bg", "hr", "cy", "cz", "ee", "fi", "fr", "gr", "hu", "is", "ie", "il", "it", "nl", "pl", "pt", "ro", "ru", "ch", "tr", "za", "br", "in", "me", "id", "th", "mm", "al", "az", "bl", "ba", "ks", "la", "li", "mk", "rs", "sk", "ua", "essv", "nz", "bd", "cn", "gh", "hk", "jp", "kr", "ma", "mt", "my", "ng", "ph", "pk", "sg", "si", "tz"))),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("fotmob-tv-guide-countries", new Operation(
+            "fotmob-tv-guide-countries",
+            "GET",
+            "/fotmob/tv-guide-countries",
+            List.of(),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("foxnews-article", new Operation(
+            "foxnews-article",
+            "GET",
+            "/foxnews/article",
             List.of(),
             List.of(
             new QueryParam("url", true, "string", List.of())),
@@ -435,202 +601,10 @@ final class OperationChunk36 {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("gamerant-author", new Operation(
-            "gamerant-author",
+        m.put("foxnews-author", new Operation(
+            "foxnews-author",
             "GET",
-            "/gamerant/author",
-            List.of(),
-            List.of(
-            new QueryParam("url", true, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("gamerant-headlines", new Operation(
-            "gamerant-headlines",
-            "GET",
-            "/gamerant/headlines",
-            List.of(),
-            List.of(
-            new QueryParam("section", true, "string", List.of("games", "gaming", "pc-news", "steam-news", "core-news", "xbox-series-xs-news", "xbox-news", "xbox-one-news", "platforms", "lists", "strategy-guide", "anime", "anime-news", "nintendo-news", "legend-of-zelda-news", "originals", "features", "gaming-features", "exclusives", "ps5-news", "bethesda-news", "playstation-news", "pokemon-news", "animal-crossing-news", "activision-news", "call-of-duty-news", "grand-theft-auto-news", "epic-games-store-news", "nintendo-switch-news", "fortnite-news", "one-piece-news", "anime-editorial", "diablo-news", "pokemon-go-news", "mobile-news", "ios-news", "android-news", "tabletop", "dc-news", "mortal-kombat-news", "latest-videos", "game-rant-series", "gamerant-gaming-videos-original", "videos", "disney-news", "movies-tv", "movies-tv-news", "movies-tv-lists", "movies-tv-features", "giveaways-contests", "stardew-valley-articles", "grand-theft-auto-5-news", "cd-projekt-red-news", "halo-news", "persona-news", "death-stranding-news", "dragon-ball-z-news", "genshin-impact-guides", "lord-of-the-rings-news", "world-of-warcraft-news", "streaming", "the-witcher-franchise-news", "final-fantasy-news", "resident-evil-news", "final-fantasy-7-news", "ps4-news", "call-of-duty-warzone-news", "the-elder-scrolls-news", "destiny-news", "fallout-news", "red-dead-redemption-news", "game-reviews", "final-fantasy-14-news", "the-last-of-us-news", "nintendo-3ds-news", "fallout-76-news", "marvel-news", "featured", "editorial", "ps3-news", "xbox-360-news", "video-interviews", "assassins-creed-news", "pause-for-thought", "star-wars-news", "pokemon-scarlet-violet-news", "theme-parks", "bloodborne-news", "review-roundup", "apex-legends-news", "dungeons-and-dragons-news", "kingdom-hearts-franchise-news", "dragon-age-news", "overwatch-news", "overwatch-2-news", "pokemon-legends-z-a-news", "pokemon-videos", "minecraft-news", "game-previews", "elden-ring-news", "amazon-news", "doom-news", "no-mans-sky-news", "metroid-franchise-news", "league-of-legends-news", "borderlands-news", "super-smash-bros-news", "valheim-news", "spider-man-news", "wii-news", "pokemon-go-guides", "the-witcher-3-news", "red-dead-redemption-2-news", "battlefield-franchise-news", "gta-online-news", "cod-modern-warfare-news", "video-lists", "playstation-videos", "xbox-videos", "dark-souls-news", "video-originals", "genshin-impact-news", "elden-ring-videos", "mass-effect-news", "rainbow-six-siege-news", "rainbow-six-franchise-news", "god-of-war-news", "persona-5-news", "the-last-of-us-2-news", "explainer", "stardew-valley-guides", "halo-infinite-news", "hardware-reviews", "movie-review", "dead-by-daylight-news", "far-cry-franchise-news", "zelda-breath-of-the-wild-news", "pokemon-go-reading", "365-days-later", "dead-space-news", "acnh-news", "game-rant-advance", "nintendo-switch-reviews", "pokemon-scarlet-and-violet-features", "red-dead-online-news", "game-deals", "steam-videos", "psn-news", "complete-guides-walkthroughs", "horizon-forbidden-west-news", "tv-review", "game-trailers", "assassins-creed-videos", "wii-u-news", "pc-videos", "pubg-news", "buyers-guides", "cyberpunk-videos", "baldurs-gate-3-videos", "pokemon-legends-z-a-guides", "rantable", "pokemon-scarlet-and-violet-guides", "fallout-videos", "fallout-4-videos", "game-rant-mailbag", "video-news", "star-wars-outlaws-videos", "hype-train-videos", "borderlands-3-news", "bite-size-lore", "open-world-videos", "gamers-said", "red-dead-redemption-2-videos", "stardew-valley-videos", "have-you-heard-of", "creators-on-game-rant", "movies-tv-trailers", "indie-videos"))),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("gamerant-news", new Operation(
-            "gamerant-news",
-            "GET",
-            "/gamerant/news",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("gamerant-sections", new Operation(
-            "gamerant-sections",
-            "GET",
-            "/gamerant/sections",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("gamespot-article", new Operation(
-            "gamespot-article",
-            "GET",
-            "/gamespot/article",
-            List.of(),
-            List.of(
-            new QueryParam("url", true, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("gamespot-author", new Operation(
-            "gamespot-author",
-            "GET",
-            "/gamespot/author",
-            List.of(),
-            List.of(
-            new QueryParam("url", true, "string", List.of()),
-            new QueryParam("page", false, "integer", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            true,
-            List.of()));
-        m.put("gamespot-headlines", new Operation(
-            "gamespot-headlines",
-            "GET",
-            "/gamespot/headlines",
-            List.of(),
-            List.of(
-            new QueryParam("section", true, "string", List.of("news", "game-news", "playstation-news", "xbox-news", "nintendo-news", "pc-news", "mobile-news", "reviews", "playstation-reviews", "xbox-reviews", "nintendo-reviews", "pc-reviews", "mobile-reviews", "guides", "what-to-play", "shopping", "entertainment", "anime", "movies", "tv", "gaming"))),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("gamespot-news", new Operation(
-            "gamespot-news",
-            "GET",
-            "/gamespot/news",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("gamespot-sections", new Operation(
-            "gamespot-sections",
-            "GET",
-            "/gamespot/sections",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("gamesradar-article", new Operation(
-            "gamesradar-article",
-            "GET",
-            "/gamesradar/article",
-            List.of(),
-            List.of(
-            new QueryParam("url", true, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("gamesradar-author", new Operation(
-            "gamesradar-author",
-            "GET",
-            "/gamesradar/author",
-            List.of(),
-            List.of(
-            new QueryParam("slug", false, "string", List.of()),
-            new QueryParam("url", false, "string", List.of()),
-            new QueryParam("page", false, "integer", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            true,
-            List.of()));
-        m.put("gamesradar-headlines", new Operation(
-            "gamesradar-headlines",
-            "GET",
-            "/gamesradar/headlines",
-            List.of(),
-            List.of(
-            new QueryParam("section", true, "string", List.of("games", "platforms", "entertainment", "comics", "hardware", "toys-collectibles", "tabletop-gaming", "buying-guides", "lego", "dungeons-and-dragons", "videos", "games-news", "games-features", "games-reviews", "games-guides", "hardware-news", "hardware-reviews", "hardware-features", "entertainment-tv", "entertainment-movies", "entertainment-streaming"))),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("gamesradar-news", new Operation(
-            "gamesradar-news",
-            "GET",
-            "/gamesradar/news",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("gamesradar-sections", new Operation(
-            "gamesradar-sections",
-            "GET",
-            "/gamesradar/sections",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("gbnews-article", new Operation(
-            "gbnews-article",
-            "GET",
-            "/gbnews/article",
-            List.of(),
-            List.of(
-            new QueryParam("url", true, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("gbnews-author", new Operation(
-            "gbnews-author",
-            "GET",
-            "/gbnews/author",
+            "/foxnews/author",
             List.of(),
             List.of(
             new QueryParam("slug", false, "string", List.of()),
@@ -641,35 +615,23 @@ final class OperationChunk36 {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("gbnews-headlines", new Operation(
-            "gbnews-headlines",
+        m.put("foxnews-headlines", new Operation(
+            "foxnews-headlines",
             "GET",
-            "/gbnews/headlines",
+            "/foxnews/headlines",
             List.of(),
             List.of(
-            new QueryParam("section", true, "string", List.of("news", "news/animals", "news/army", "news/benefit-fraudsters", "news/best-of-britain", "news/christianity", "news/crime", "news/defence", "news/education", "news/energy", "news/environment", "news/falkland-islands", "news/fire", "news/free-speech", "news/fuel-crisis", "news/gibraltar", "news/grooming-gangs", "news/lgbt", "news/m25", "news/madeleine-mccann", "news/migrant-crisis", "news/national-lottery", "news/neighbour-rows", "news/oil", "news/police", "news/protests", "news/social-media", "news/taxpayer-waste", "news/tesco", "news/trains", "news/transport", "news/uk", "news/uk/birmingham", "news/uk/bristol", "news/uk/east-midlands", "news/uk/east-of-england", "news/uk/edinburgh", "news/uk/england", "news/uk/essex", "news/uk/glasgow", "news/uk/kent", "news/uk/liverpool", "news/uk/london", "news/uk/manchester", "news/uk/north-east", "news/uk/north-west", "news/uk/northern-ireland", "news/uk/scotland", "news/uk/south-east", "news/uk/south-west", "news/uk/wales", "news/uk/west-midlands", "news/uk/yorkshire", "news/us", "news/us/elon-musk", "news/us/melania-trump", "news/us/new-york", "news/video-news", "news/woke-madness", "news/world", "news/world/australia", "news/world/canada", "news/world/china", "news/world/emmanuel-macron", "news/world/europe", "news/world/france", "news/world/germany", "news/world/greece", "news/world/iran", "news/world/ireland", "news/world/isis", "news/world/israel", "news/world/italy", "news/world/nato", "news/world/poland", "news/world/portugal", "news/world/russia", "news/world/spain", "news/world/terrorism", "news/world/ukraine", "news/world/vladimir-putin", "news/world/volodymyr-zelenskyy", "news/world/war", "editorial", "politics", "politics/boris-johnson", "politics/brexit", "politics/ed-davey", "politics/elections", "politics/green-party", "politics/uk", "politics/uk/andy-burnham", "politics/uk/angela-rayner", "politics/uk/conservative-party", "politics/uk/government", "politics/uk/home-office", "politics/uk/house-of-commons", "politics/uk/john-healey", "politics/uk/keir-starmer", "politics/uk/kemi-badenoch", "politics/uk/labour-party", "politics/uk/liberal-democrats", "politics/uk/nicola-sturgeon", "politics/uk/pmqs", "politics/uk/rachel-reeves", "politics/uk/reform-uk", "politics/uk/robert-jenrick", "politics/uk/sadiq-khan", "politics/uk/snp", "politics/uk/suella-braverman", "politics/uk/tony-blair", "politics/us", "politics/us/donald-trump", "politics/us/jd-vance", "politics/us/joe-biden", "politics/world", "politics/world/eu", "us", "sport", "sport/boxing", "sport/boxing/anthony-joshua", "sport/boxing/tyson-fury", "sport/cricket", "sport/cricket/england-cricket", "sport/darts", "sport/darts/luke-littler", "sport/f1", "sport/f1/christian-horner", "sport/f1/george-russell", "sport/f1/lando-norris", "sport/f1/lewis-hamilton", "sport/f1/max-verstappen", "sport/f1/michael-schumacher", "sport/football", "sport/football/arsenal", "sport/football/champions-league", "sport/football/chelsea", "sport/football/cristiano-ronaldo", "sport/football/efl", "sport/football/england-football", "sport/football/liverpool", "sport/football/manchester-city", "sport/football/manchester-united", "sport/football/premier-league", "sport/football/scotland-football", "sport/football/tottenham-hotspur", "sport/football/world-cup", "sport/golf", "sport/golf/rory-mcilroy", "sport/golf/tiger-woods", "sport/horse-racing", "sport/nfl", "sport/olympics", "sport/other-sport", "sport/rugby", "sport/snooker", "sport/snooker/ronnie-osullivan", "sport/tennis", "sport/tennis/carlos-alcaraz", "sport/tennis/emma-raducanu", "sport/tennis/novak-djokovic", "sport/us-sport", "opinion", "celebrity", "celebrity/22-kids-and-counting", "celebrity/bbc", "celebrity/big-brother", "celebrity/britains-got-talent", "celebrity/brooklyn-beckham", "celebrity/channel-4", "celebrity/channel-5", "celebrity/clarksons-farm", "celebrity/coronation-street", "celebrity/david-beckham", "celebrity/disney", "celebrity/dragons-den", "celebrity/eurovision", "celebrity/film", "celebrity/gary-lineker", "celebrity/gogglebox", "celebrity/harry-potter", "celebrity/im-a-celebrity-get-me-out-of-here", "celebrity/itv", "celebrity/james-bond", "celebrity/jk-rowling", "celebrity/katie-price", "celebrity/music", "celebrity/netflix", "celebrity/ricky-gervais", "celebrity/rod-stewart", "celebrity/strictly-come-dancing", "celebrity/the-grand-tour", "celebrity/this-morning", "celebrity/tom-jones", "celebrity/tv", "royal", "royal/buckingham-palace", "royal/camilla", "royal/coronation", "royal/duchess-of-edinburgh", "royal/earl-charles-spencer", "royal/edoardo-mapelli-mozzi", "royal/invictus-games", "royal/james-middleton", "royal/kate-middleton", "royal/king-charles", "royal/king-frederik", "royal/lady-louise", "royal/lilibet", "royal/meghan-markle", "royal/mike-tindall", "royal/pippa-middleton", "royal/prince-albert", "royal/prince-andrew", "royal/prince-archie", "royal/prince-edward", "royal/prince-george", "royal/prince-harry", "royal/prince-louis", "royal/prince-philip", "royal/prince-william", "royal/princess-anne", "royal/princess-beatrice", "royal/princess-charlene", "royal/princess-charlotte", "royal/princess-diana", "royal/princess-eugenie", "royal/queen-elizabeth", "royal/sarah-ferguson", "royal/zara-tindall", "money", "money/amazon", "money/bank-branch-closures", "money/bank-of-england", "money/barclays", "money/cost-of-living", "money/coventry-building-society", "money/dwp", "money/economy", "money/energy-bills", "money/high-street", "money/hmrc", "money/inflation", "money/inheritance-tax", "money/interest-rates", "money/isa", "money/jobs", "money/lloyds-bank", "money/martin-lewis", "money/mortgage", "money/national-insurance", "money/nationwide-building-society", "money/net-zero", "money/nsi", "money/octopus-energy", "money/pension-credit", "money/pensions", "money/pip", "money/poundland", "money/premium-bonds", "money/royal-mail", "money/savings", "money/skipton-building-society", "money/state-pension", "money/store-closures", "money/student-loans", "money/tax", "money/universal-credit", "money/yorkshire-building-society", "lifestyle", "lifestyle/aldi", "lifestyle/asda", "lifestyle/beauty", "lifestyle/cars", "lifestyle/cars/bmw", "lifestyle/cars/byd", "lifestyle/cars/car-finance", "lifestyle/cars/car-insurance", "lifestyle/cars/car-tax", "lifestyle/cars/chery", "lifestyle/cars/classic-cars", "lifestyle/cars/diesel", "lifestyle/cars/driving-laws", "lifestyle/cars/driving-licences", "lifestyle/cars/dvla", "lifestyle/cars/dvsa", "lifestyle/cars/electric-bikes", "lifestyle/cars/electric-vehicles", "lifestyle/cars/ford", "lifestyle/cars/highway-code", "lifestyle/cars/hydrogen-vehicles", "lifestyle/cars/hyundai", "lifestyle/cars/jaguar", "lifestyle/cars/kia", "lifestyle/cars/land-rover", "lifestyle/cars/mercedes", "lifestyle/cars/mini", "lifestyle/cars/mot", "lifestyle/cars/nissan", "lifestyle/cars/parking", "lifestyle/cars/petrol", "lifestyle/cars/renault", "lifestyle/cars/roads", "lifestyle/cars/self-driving", "lifestyle/cars/tesla", "lifestyle/cars/toyota", "lifestyle/cars/ulez", "lifestyle/cars/vauxhall", "lifestyle/cars/volkswagen", "lifestyle/cars/volvo", "lifestyle/diet", "lifestyle/food", "lifestyle/hair", "lifestyle/how-to-look-younger", "lifestyle/lidl", "lifestyle/marks-spencer", "lifestyle/morrisons", "lifestyle/property", "lifestyle/sainsburys", "lifestyle/skin-care", "lifestyle/style", "lifestyle/tesco", "travel", "travel/british-airways", "travel/cruise", "travel/deals", "travel/egypt", "travel/france", "travel/greece", "travel/italy", "travel/jet2", "travel/spain", "travel/staycation", "travel/tui", "travel/turkey", "travel/wizz-air", "health", "health/cancer", "health/covid", "health/dementia", "health/diabetes", "health/nhs", "health/sleep", "health/vaccine", "health/world-health-organisation", "science", "science/archaeology", "science/space", "tech", "tech/ai", "tech/android", "tech/apple", "tech/broadband", "tech/chatgpt", "tech/deals", "tech/dyson", "tech/ee", "tech/fire-tv", "tech/freely", "tech/freeview", "tech/gemini", "tech/google", "tech/kindle", "tech/malware", "tech/meta", "tech/microsoft", "tech/nintendo", "tech/oura", "tech/playstation", "tech/prime-video", "tech/privacy", "tech/reviews", "tech/roku", "tech/samsung", "tech/sky-tv", "tech/streaming", "tech/virgin", "tech/vpn", "tech/whatsapp", "tech/windows", "weather", "weather/flood", "weather/heatwave", "weather/rain", "weather/storms", "traffic-travel", "reflections", "newsfromus", "watch", "watch/originals"))),
+            new QueryParam("section", true, "string", List.of("us", "world", "politics", "science", "health", "sports", "travel", "tech", "opinion", "entertainment", "media", "lifestyle"))),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("gbnews-news", new Operation(
-            "gbnews-news",
+        m.put("foxnews-news", new Operation(
+            "foxnews-news",
             "GET",
-            "/gbnews/news",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("gbnews-sections", new Operation(
-            "gbnews-sections",
-            "GET",
-            "/gbnews/sections",
+            "/foxnews/news",
             List.of(),
             List.of(),
             List.of(),
@@ -678,189 +640,126 @@ final class OperationChunk36 {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("gdelt-context", new Operation(
-            "gdelt-context",
+        m.put("foxnews-search", new Operation(
+            "foxnews-search",
             "GET",
-            "/gdelt/context",
+            "/foxnews/search",
             List.of(),
             List.of(
-            new QueryParam("query", true, "string", List.of()),
-            new QueryParam("domain", false, "string", List.of()),
-            new QueryParam("language", false, "string", List.of()),
-            new QueryParam("is_quote", false, "boolean", List.of()),
-            new QueryParam("timespan", false, "string", List.of()),
-            new QueryParam("from", false, "string", List.of()),
-            new QueryParam("to", false, "string", List.of()),
-            new QueryParam("sort", false, "string", List.of("relevance", "datedesc", "dateasc")),
-            new QueryParam("maxrecords", false, "integer", List.of())),
+            new QueryParam("q", true, "string", List.of()),
+            new QueryParam("start", false, "integer", List.of()),
+            new QueryParam("type", false, "string", List.of("article", "video", "slideshow"))),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
+            List.of("start")));
+        m.put("foxnews-sections", new Operation(
+            "foxnews-sections",
+            "GET",
+            "/foxnews/sections",
+            List.of(),
+            List.of(),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("gdelt-search", new Operation(
-            "gdelt-search",
+        m.put("foxsports-article", new Operation(
+            "foxsports-article",
             "GET",
-            "/gdelt/search",
+            "/foxsports/article",
             List.of(),
             List.of(
-            new QueryParam("query", true, "string", List.of()),
-            new QueryParam("country", false, "string", List.of()),
-            new QueryParam("language", false, "string", List.of()),
-            new QueryParam("domain", false, "string", List.of()),
-            new QueryParam("timespan", false, "string", List.of()),
-            new QueryParam("from", false, "string", List.of()),
-            new QueryParam("to", false, "string", List.of()),
-            new QueryParam("sort", false, "string", List.of("relevance", "datedesc", "dateasc", "tonedesc", "toneasc")),
-            new QueryParam("maxrecords", false, "integer", List.of())),
+            new QueryParam("url", true, "string", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("gdelt-timeline", new Operation(
-            "gdelt-timeline",
+        m.put("foxsports-headlines", new Operation(
+            "foxsports-headlines",
             "GET",
-            "/gdelt/timeline",
+            "/foxsports/headlines",
             List.of(),
             List.of(
-            new QueryParam("query", true, "string", List.of()),
-            new QueryParam("metric", false, "string", List.of("volume", "volume_raw", "tone", "lang", "country")),
-            new QueryParam("country", false, "string", List.of()),
-            new QueryParam("language", false, "string", List.of()),
-            new QueryParam("domain", false, "string", List.of()),
-            new QueryParam("timespan", false, "string", List.of()),
-            new QueryParam("from", false, "string", List.of()),
-            new QueryParam("to", false, "string", List.of()),
-            new QueryParam("smooth", false, "integer", List.of())),
+            new QueryParam("section", true, "string", List.of("top", "mlb", "nfl", "college-football", "ufl", "nba", "nhl", "college-basketball", "nascar", "ufc", "motor-sports", "golf", "soccer", "fifa-world-cup", "fifa-womens-world-cup", "olympics", "tennis", "horseracing", "westminster-kennel-club-dog-show", "wnba", "womens-college-basketball", "world-baseball-classic", "wwe"))),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("gdelt-tonechart", new Operation(
-            "gdelt-tonechart",
+        m.put("foxsports-news", new Operation(
+            "foxsports-news",
             "GET",
-            "/gdelt/tonechart",
+            "/foxsports/news",
+            List.of(),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("foxsports-sections", new Operation(
+            "foxsports-sections",
+            "GET",
+            "/foxsports/sections",
+            List.of(),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("france24-article", new Operation(
+            "france24-article",
+            "GET",
+            "/france24/article",
             List.of(),
             List.of(
-            new QueryParam("query", true, "string", List.of()),
-            new QueryParam("country", false, "string", List.of()),
-            new QueryParam("language", false, "string", List.of()),
-            new QueryParam("domain", false, "string", List.of()),
-            new QueryParam("timespan", false, "string", List.of()),
-            new QueryParam("from", false, "string", List.of()),
-            new QueryParam("to", false, "string", List.of())),
+            new QueryParam("url", true, "string", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("gdelt-tv-concept-entities", new Operation(
-            "gdelt-tv-concept-entities",
+        m.put("france24-author", new Operation(
+            "france24-author",
             "GET",
-            "/gdelt/tv-concept-entities",
+            "/france24/author",
             List.of(),
             List.of(
-            new QueryParam("limit", false, "integer", List.of())),
+            new QueryParam("url", true, "string", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("gdelt-tv-search", new Operation(
-            "gdelt-tv-search",
+        m.put("france24-headlines", new Operation(
+            "france24-headlines",
             "GET",
-            "/gdelt/tv-search",
+            "/france24/headlines",
             List.of(),
             List.of(
-            new QueryParam("transcript", false, "array", List.of()),
-            new QueryParam("caption", false, "array", List.of()),
-            new QueryParam("concept", false, "array", List.of()),
-            new QueryParam("onscreen_text", false, "array", List.of()),
-            new QueryParam("visual", false, "array", List.of()),
-            new QueryParam("exclude_transcript", false, "array", List.of()),
-            new QueryParam("exclude_caption", false, "array", List.of()),
-            new QueryParam("exclude_concept", false, "array", List.of()),
-            new QueryParam("exclude_onscreen_text", false, "array", List.of()),
-            new QueryParam("exclude_visual", false, "array", List.of()),
-            new QueryParam("station", true, "string", List.of("CNN", "MSNBC", "FOXNEWS", "BBCNEWS", "KGO", "KPIX", "KNTV")),
-            new QueryParam("show", false, "string", List.of()),
-            new QueryParam("day_of_week", false, "integer", List.of()),
-            new QueryParam("timespan", false, "string", List.of()),
-            new QueryParam("from", false, "string", List.of()),
-            new QueryParam("to", false, "string", List.of()),
-            new QueryParam("sort", false, "string", List.of("relevance", "datedesc", "dateasc")),
-            new QueryParam("maxrecords", false, "integer", List.of())),
+            new QueryParam("section", true, "string", List.of("africa", "americas", "asia-pacific", "europe", "france", "middle-east", "business-tech", "culture", "environment", "sport", "live-news", "tv-shows"))),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("gdelt-tv-showchart", new Operation(
-            "gdelt-tv-showchart",
+        m.put("france24-news", new Operation(
+            "france24-news",
             "GET",
-            "/gdelt/tv-showchart",
-            List.of(),
-            List.of(
-            new QueryParam("transcript", false, "array", List.of()),
-            new QueryParam("caption", false, "array", List.of()),
-            new QueryParam("concept", false, "array", List.of()),
-            new QueryParam("onscreen_text", false, "array", List.of()),
-            new QueryParam("visual", false, "array", List.of()),
-            new QueryParam("exclude_transcript", false, "array", List.of()),
-            new QueryParam("exclude_caption", false, "array", List.of()),
-            new QueryParam("exclude_concept", false, "array", List.of()),
-            new QueryParam("exclude_onscreen_text", false, "array", List.of()),
-            new QueryParam("exclude_visual", false, "array", List.of()),
-            new QueryParam("station", true, "array", List.of("CNN", "MSNBC", "FOXNEWS", "BBCNEWS", "KGO", "KPIX", "KNTV")),
-            new QueryParam("show", false, "string", List.of()),
-            new QueryParam("timespan", false, "string", List.of()),
-            new QueryParam("from", false, "string", List.of()),
-            new QueryParam("to", false, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("gdelt-tv-stationchart", new Operation(
-            "gdelt-tv-stationchart",
-            "GET",
-            "/gdelt/tv-stationchart",
-            List.of(),
-            List.of(
-            new QueryParam("transcript", false, "array", List.of()),
-            new QueryParam("caption", false, "array", List.of()),
-            new QueryParam("concept", false, "array", List.of()),
-            new QueryParam("onscreen_text", false, "array", List.of()),
-            new QueryParam("visual", false, "array", List.of()),
-            new QueryParam("exclude_transcript", false, "array", List.of()),
-            new QueryParam("exclude_caption", false, "array", List.of()),
-            new QueryParam("exclude_concept", false, "array", List.of()),
-            new QueryParam("exclude_onscreen_text", false, "array", List.of()),
-            new QueryParam("exclude_visual", false, "array", List.of()),
-            new QueryParam("station", true, "array", List.of("CNN", "MSNBC", "FOXNEWS", "BBCNEWS", "KGO", "KPIX", "KNTV")),
-            new QueryParam("show", false, "string", List.of()),
-            new QueryParam("timespan", false, "string", List.of()),
-            new QueryParam("from", false, "string", List.of()),
-            new QueryParam("to", false, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("gdelt-tv-stationdetails", new Operation(
-            "gdelt-tv-stationdetails",
-            "GET",
-            "/gdelt/tv-stationdetails",
+            "/france24/news",
             List.of(),
             List.of(),
             List.of(),
@@ -869,27 +768,36 @@ final class OperationChunk36 {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("gdelt-tv-timeline", new Operation(
-            "gdelt-tv-timeline",
+        m.put("france24-sections", new Operation(
+            "france24-sections",
             "GET",
-            "/gdelt/tv-timeline",
+            "/france24/sections",
             List.of(),
-            List.of(
-            new QueryParam("transcript", false, "array", List.of()),
-            new QueryParam("caption", false, "array", List.of()),
-            new QueryParam("concept", false, "array", List.of()),
-            new QueryParam("onscreen_text", false, "array", List.of()),
-            new QueryParam("visual", false, "array", List.of()),
-            new QueryParam("exclude_transcript", false, "array", List.of()),
-            new QueryParam("exclude_caption", false, "array", List.of()),
-            new QueryParam("exclude_concept", false, "array", List.of()),
-            new QueryParam("exclude_onscreen_text", false, "array", List.of()),
-            new QueryParam("exclude_visual", false, "array", List.of()),
-            new QueryParam("station", true, "string", List.of("CNN", "MSNBC", "FOXNEWS", "BBCNEWS", "KGO", "KPIX", "KNTV")),
-            new QueryParam("show", false, "string", List.of()),
-            new QueryParam("timespan", false, "string", List.of()),
-            new QueryParam("from", false, "string", List.of()),
-            new QueryParam("to", false, "string", List.of())),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("freemalaysiatoday-news", new Operation(
+            "freemalaysiatoday-news",
+            "GET",
+            "/freemalaysiatoday/news",
+            List.of(),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("freemalaysiatoday-sections", new Operation(
+            "freemalaysiatoday-sections",
+            "GET",
+            "/freemalaysiatoday/sections",
+            List.of(),
+            List.of(),
             List.of(),
             null,
             false,

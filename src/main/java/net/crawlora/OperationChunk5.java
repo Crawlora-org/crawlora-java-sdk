@@ -9,6 +9,136 @@ final class OperationChunk5 {
     private OperationChunk5() {}
 
     static void populate(Map<String, Operation> m) {
+        m.put("backmarket-popular-searches", new Operation(
+            "backmarket-popular-searches",
+            "GET",
+            "/backmarket/popular-searches",
+            List.of(),
+            List.of(
+            new QueryParam("market", false, "string", List.of("at", "au", "be", "de", "es", "fi", "fr", "gb", "gr", "ie", "it", "jp", "nl", "pt", "se", "sk", "us"))),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("backmarket-product", new Operation(
+            "backmarket-product",
+            "GET",
+            "/backmarket/product/{product_id}",
+            List.of("product_id"),
+            List.of(
+            new QueryParam("market", false, "string", List.of("at", "au", "be", "de", "es", "fi", "fr", "gb", "gr", "ie", "it", "jp", "nl", "pt", "se", "sk", "us"))),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("backmarket-search", new Operation(
+            "backmarket-search",
+            "GET",
+            "/backmarket/search",
+            List.of(),
+            List.of(
+            new QueryParam("q", false, "string", List.of()),
+            new QueryParam("market", false, "string", List.of("at", "au", "be", "de", "es", "fi", "fr", "gb", "gr", "ie", "it", "jp", "nl", "pt", "se", "sk", "us")),
+            new QueryParam("category_id", false, "string", List.of()),
+            new QueryParam("sort", false, "string", List.of("best_sales", "price_asc", "price_desc")),
+            new QueryParam("filter", false, "array", List.of()),
+            new QueryParam("price_min", false, "number", List.of()),
+            new QueryParam("price_max", false, "number", List.of()),
+            new QueryParam("page", false, "integer", List.of()),
+            new QueryParam("per_page", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
+            List.of()));
+        m.put("baidu-search", new Operation(
+            "baidu-search",
+            "GET",
+            "/baidu/search",
+            List.of(),
+            List.of(
+            new QueryParam("q", true, "string", List.of()),
+            new QueryParam("page", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
+            List.of()));
+        m.put("baidu-suggest", new Operation(
+            "baidu-suggest",
+            "GET",
+            "/baidu/suggest",
+            List.of(),
+            List.of(
+            new QueryParam("q", true, "string", List.of()),
+            new QueryParam("count", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("balenciaga-categories", new Operation(
+            "balenciaga-categories",
+            "GET",
+            "/balenciaga/categories",
+            List.of(),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("balenciaga-category", new Operation(
+            "balenciaga-category",
+            "GET",
+            "/balenciaga/category",
+            List.of(),
+            List.of(
+            new QueryParam("path", true, "string", List.of()),
+            new QueryParam("sort", false, "string", List.of("latest", "price_ascending", "price_descending")),
+            new QueryParam("page", false, "integer", List.of()),
+            new QueryParam("limit", false, "integer", List.of()),
+            new QueryParam("filters", false, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
+            List.of()));
+        m.put("balenciaga-product", new Operation(
+            "balenciaga-product",
+            "GET",
+            "/balenciaga/product",
+            List.of(),
+            List.of(
+            new QueryParam("url", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("balenciaga-product-variants", new Operation(
+            "balenciaga-product-variants",
+            "GET",
+            "/balenciaga/product/variants",
+            List.of(),
+            List.of(
+            new QueryParam("url", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
         m.put("balenciaga-search", new Operation(
             "balenciaga-search",
             "GET",
@@ -514,71 +644,6 @@ final class OperationChunk5 {
             List.of("ApiKeyAuth"),
             true,
             List.of()));
-        m.put("beckett-pop-report-card", new Operation(
-            "beckett-pop-report-card",
-            "GET",
-            "/beckett/pop-report/card",
-            List.of(),
-            List.of(
-            new QueryParam("master_item_id", true, "integer", List.of()),
-            new QueryParam("grade_value", true, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("beckett-pop-report-cards", new Operation(
-            "beckett-pop-report-cards",
-            "GET",
-            "/beckett/pop-report/cards",
-            List.of(),
-            List.of(
-            new QueryParam("q", true, "string", List.of()),
-            new QueryParam("type", true, "string", List.of("player", "set", "card", "item")),
-            new QueryParam("page", false, "integer", List.of()),
-            new QueryParam("page_size", false, "integer", List.of()),
-            new QueryParam("sport", false, "array", List.of()),
-            new QueryParam("sort", false, "string", List.of("NAME_ASC", "NAME_DESC", "HIGHEST_GRADE_DESC", "LOWEST_GRADE_ASC")),
-            new QueryParam("player", false, "array", List.of()),
-            new QueryParam("year", false, "array", List.of()),
-            new QueryParam("manufacturer", false, "array", List.of()),
-            new QueryParam("set", false, "array", List.of()),
-            new QueryParam("set_type", false, "array", List.of()),
-            new QueryParam("brand", false, "array", List.of()),
-            new QueryParam("team", false, "array", List.of()),
-            new QueryParam("player_college", false, "array", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            true,
-            List.of()));
-        m.put("beckett-pop-report-search", new Operation(
-            "beckett-pop-report-search",
-            "GET",
-            "/beckett/pop-report/search",
-            List.of(),
-            List.of(
-            new QueryParam("q", false, "string", List.of()),
-            new QueryParam("type", false, "string", List.of("ALL", "PLAYER", "SET", "CARD")),
-            new QueryParam("page", false, "integer", List.of()),
-            new QueryParam("limit", false, "integer", List.of()),
-            new QueryParam("sport", false, "array", List.of()),
-            new QueryParam("player", false, "array", List.of()),
-            new QueryParam("year", false, "array", List.of()),
-            new QueryParam("manufacturer", false, "array", List.of()),
-            new QueryParam("set", false, "array", List.of()),
-            new QueryParam("set_type", false, "array", List.of()),
-            new QueryParam("brand", false, "array", List.of()),
-            new QueryParam("team", false, "array", List.of()),
-            new QueryParam("player_college", false, "array", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            true,
-            List.of()));
         m.put("benzinga-article", new Operation(
             "benzinga-article",
             "GET",
@@ -779,86 +844,6 @@ final class OperationChunk5 {
             List.of(
             new QueryParam("state", true, "string", List.of()),
             new QueryParam("city", true, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("bigcommerce-category", new Operation(
-            "bigcommerce-category",
-            "GET",
-            "/bigcommerce/category",
-            List.of(),
-            List.of(
-            new QueryParam("url", true, "string", List.of()),
-            new QueryParam("page", false, "integer", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            true,
-            List.of()));
-        m.put("bigcommerce-product", new Operation(
-            "bigcommerce-product",
-            "GET",
-            "/bigcommerce/product",
-            List.of(),
-            List.of(
-            new QueryParam("url", true, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("bigcommerce-search", new Operation(
-            "bigcommerce-search",
-            "GET",
-            "/bigcommerce/search",
-            List.of(),
-            List.of(
-            new QueryParam("url", true, "string", List.of()),
-            new QueryParam("q", true, "string", List.of()),
-            new QueryParam("page", false, "integer", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            true,
-            List.of()));
-        m.put("bilibili-anime-home", new Operation(
-            "bilibili-anime-home",
-            "GET",
-            "/bilibili/anime-home",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("bilibili-autocomplete", new Operation(
-            "bilibili-autocomplete",
-            "GET",
-            "/bilibili/autocomplete",
-            List.of(),
-            List.of(
-            new QueryParam("q", true, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("bilibili-creator", new Operation(
-            "bilibili-creator",
-            "GET",
-            "/bilibili/creator",
-            List.of(),
-            List.of(
-            new QueryParam("mid", true, "string", List.of())),
             List.of(),
             null,
             false,
