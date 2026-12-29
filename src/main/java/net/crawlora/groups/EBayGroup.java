@@ -19,6 +19,165 @@ public final class EBayGroup {
     }
 
     /**
+     * ebay-app-deals (GET /ebay/app/deals).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object ebayAppDeals(Map<String, Object> params) {
+        return ebayAppDeals(params, null);
+    }
+
+    /**
+     * ebay-app-deals (GET /ebay/app/deals). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object ebayAppDeals(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("ebay-app-deals", params);
+        return client.request("ebay-app-deals", params, options);
+    }
+
+    /**
+     * ebay-app-deals (GET /ebay/app/deals). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object ebayAppDeals() {
+        return ebayAppDeals(Map.of(), null);
+    }
+
+    /**
+     * ebay-app-item-media (GET /ebay/app/item-media).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object ebayAppItemMedia(Map<String, Object> params) {
+        return ebayAppItemMedia(params, null);
+    }
+
+    /**
+     * ebay-app-item-media (GET /ebay/app/item-media). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object ebayAppItemMedia(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("ebay-app-item-media", params);
+        return client.request("ebay-app-item-media", params, options);
+    }
+
+    /**
+     * ebay-app-search (GET /ebay/app/search).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object ebayAppSearch(Map<String, Object> params) {
+        return ebayAppSearch(params, null);
+    }
+
+    /**
+     * ebay-app-search (GET /ebay/app/search). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object ebayAppSearch(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("ebay-app-search", params);
+        return client.request("ebay-app-search", params, options);
+    }
+
+    /**
+     * ebay-app-status (GET /ebay/app/status).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object ebayAppStatus(Map<String, Object> params) {
+        return ebayAppStatus(params, null);
+    }
+
+    /**
+     * ebay-app-status (GET /ebay/app/status). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object ebayAppStatus(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("ebay-app-status", params);
+        return client.request("ebay-app-status", params, options);
+    }
+
+    /**
+     * ebay-app-status (GET /ebay/app/status). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object ebayAppStatus() {
+        return ebayAppStatus(Map.of(), null);
+    }
+
+    /**
+     * ebay-app-taxonomy (GET /ebay/app/taxonomy).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object ebayAppTaxonomy(Map<String, Object> params) {
+        return ebayAppTaxonomy(params, null);
+    }
+
+    /**
+     * ebay-app-taxonomy (GET /ebay/app/taxonomy). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object ebayAppTaxonomy(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("ebay-app-taxonomy", params);
+        return client.request("ebay-app-taxonomy", params, options);
+    }
+
+    /**
+     * ebay-app-taxonomy (GET /ebay/app/taxonomy). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object ebayAppTaxonomy() {
+        return ebayAppTaxonomy(Map.of(), null);
+    }
+
+    /**
+     * ebay-autosuggest (GET /ebay/autosuggest).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object ebayAutosuggest(Map<String, Object> params) {
+        return ebayAutosuggest(params, null);
+    }
+
+    /**
+     * ebay-autosuggest (GET /ebay/autosuggest). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object ebayAutosuggest(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("ebay-autosuggest", params);
+        return client.request("ebay-autosuggest", params, options);
+    }
+
+    /**
      * ebay-item (GET /ebay/item/{item_id}).
      *
      * @param params operation parameters

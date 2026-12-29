@@ -9,147 +9,104 @@ final class OperationChunk78 {
     private OperationChunk78() {}
 
     static void populate(Map<String, Operation> m) {
-        m.put("retailmenot-blog-posts", new Operation(
-            "retailmenot-blog-posts",
+        m.put("puma-category", new Operation(
+            "puma-category",
             "GET",
-            "/retailmenot/blog-posts",
+            "/puma/category",
             List.of(),
             List.of(
-            new QueryParam("query", false, "string", List.of()),
-            new QueryParam("category", false, "string", List.of()),
-            new QueryParam("tag", false, "string", List.of()),
-            new QueryParam("order_by", false, "string", List.of("date", "modified", "title", "relevance")),
-            new QueryParam("order", false, "string", List.of("desc", "asc")),
+            new QueryParam("category", true, "string", List.of()),
             new QueryParam("page", false, "integer", List.of()),
-            new QueryParam("page_size", false, "integer", List.of())),
+            new QueryParam("sort", false, "string", List.of("price_asc", "price_desc", "newest")),
+            new QueryParam("filter", false, "array", List.of()),
+            new QueryParam("min_price", false, "number", List.of()),
+            new QueryParam("max_price", false, "number", List.of()),
+            new QueryParam("region", false, "string", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             true,
             List.of()));
-        m.put("retailmenot-blog-tags", new Operation(
-            "retailmenot-blog-tags",
+        m.put("puma-product", new Operation(
+            "puma-product",
             "GET",
-            "/retailmenot/blog-tags",
+            "/puma/product/{model}/{id}",
+            List.of("model", "id"),
+            List.of(
+            new QueryParam("region", false, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("puma-regions", new Operation(
+            "puma-regions",
+            "GET",
+            "/puma/regions",
+            List.of(),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("puma-search", new Operation(
+            "puma-search",
+            "GET",
+            "/puma/search",
             List.of(),
             List.of(
-            new QueryParam("query", false, "string", List.of()),
+            new QueryParam("q", true, "string", List.of()),
+            new QueryParam("sort", false, "string", List.of("price_asc", "price_desc", "newest", "bestsellers")),
+            new QueryParam("filter", false, "array", List.of()),
+            new QueryParam("min_price", false, "number", List.of()),
+            new QueryParam("max_price", false, "number", List.of()),
             new QueryParam("page", false, "integer", List.of()),
-            new QueryParam("page_size", false, "integer", List.of())),
+            new QueryParam("region", false, "string", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             true,
             List.of()));
-        m.put("retailmenot-cashback", new Operation(
-            "retailmenot-cashback",
+        m.put("puma-stores", new Operation(
+            "puma-stores",
             "GET",
-            "/retailmenot/cashback",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("retailmenot-categories", new Operation(
-            "retailmenot-categories",
-            "GET",
-            "/retailmenot/categories",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("retailmenot-category", new Operation(
-            "retailmenot-category",
-            "GET",
-            "/retailmenot/category",
+            "/puma/stores",
             List.of(),
             List.of(
-            new QueryParam("slug", true, "string", List.of()),
-            new QueryParam("page", false, "integer", List.of())),
+            new QueryParam("search", false, "string", List.of()),
+            new QueryParam("lat", false, "number", List.of()),
+            new QueryParam("lng", false, "number", List.of()),
+            new QueryParam("radius", false, "integer", List.of()),
+            new QueryParam("limit", false, "integer", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
-            true,
+            false,
             List.of()));
-        m.put("retailmenot-deal-event", new Operation(
-            "retailmenot-deal-event",
+        m.put("puma-suggest", new Operation(
+            "puma-suggest",
             "GET",
-            "/retailmenot/deal-event",
+            "/puma/suggest",
             List.of(),
             List.of(
-            new QueryParam("slug", true, "string", List.of())),
+            new QueryParam("q", false, "string", List.of()),
+            new QueryParam("region", false, "string", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("retailmenot-deal-events", new Operation(
-            "retailmenot-deal-events",
+        m.put("punch-article", new Operation(
+            "punch-article",
             "GET",
-            "/retailmenot/deal-events",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("retailmenot-home", new Operation(
-            "retailmenot-home",
-            "GET",
-            "/retailmenot/home",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("retailmenot-store", new Operation(
-            "retailmenot-store",
-            "GET",
-            "/retailmenot/store",
-            List.of(),
-            List.of(
-            new QueryParam("domain", true, "string", List.of()),
-            new QueryParam("market", false, "string", List.of("us", "ca"))),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("retailmenot-stores", new Operation(
-            "retailmenot-stores",
-            "GET",
-            "/retailmenot/stores",
-            List.of(),
-            List.of(
-            new QueryParam("letter", true, "string", List.of("a", "b", "c", "d", "e", "f", "g", "h", "i", "j", "k", "l", "m", "n", "o", "p", "q", "r", "s", "t", "u", "v", "w", "x", "y", "z", "0-9")),
-            new QueryParam("market", false, "string", List.of("us", "ca"))),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("reuters-article", new Operation(
-            "reuters-article",
-            "GET",
-            "/reuters/article",
+            "/punch/article",
             List.of(),
             List.of(
             new QueryParam("url", true, "string", List.of())),
@@ -159,23 +116,10 @@ final class OperationChunk78 {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("reuters-articles", new Operation(
-            "reuters-articles",
+        m.put("punch-author", new Operation(
+            "punch-author",
             "GET",
-            "/reuters/articles",
-            List.of(),
-            List.of(
-            new QueryParam("page", false, "integer", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            true,
-            List.of()));
-        m.put("reuters-author", new Operation(
-            "reuters-author",
-            "GET",
-            "/reuters/author",
+            "/punch/author",
             List.of(),
             List.of(
             new QueryParam("url", true, "string", List.of())),
@@ -185,123 +129,118 @@ final class OperationChunk78 {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("reuters-news", new Operation(
-            "reuters-news",
+        m.put("punch-headlines", new Operation(
+            "punch-headlines",
             "GET",
-            "/reuters/news",
+            "/punch/headlines",
             List.of(),
             List.of(
-            new QueryParam("page", false, "integer", List.of())),
+            new QueryParam("section", true, "string", List.of("business", "columns", "continuation-from-print", "diaspora", "editorial", "education", "entertainment", "feature", "featured", "foreign-news", "health", "healthwise", "information-technology", "interactive", "interview", "latest-news", "law-digest-2", "letters", "metro-plus", "news", "opinion", "osun-decides", "panorama", "politics", "punch-lite", "sex-relationship", "smart-tips", "society", "special-features", "spice", "sponsored", "sports", "technology", "top-stories", "video", "weekend-starter"))),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
-            true,
+            false,
             List.of()));
-        m.put("reuters-section", new Operation(
-            "reuters-section",
+        m.put("punch-news", new Operation(
+            "punch-news",
             "GET",
-            "/reuters/section",
+            "/punch/news",
+            List.of(),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("punch-sections", new Operation(
+            "punch-sections",
+            "GET",
+            "/punch/sections",
+            List.of(),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("quince-categories", new Operation(
+            "quince-categories",
+            "GET",
+            "/quince/categories",
+            List.of(),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("quince-navigation", new Operation(
+            "quince-navigation",
+            "GET",
+            "/quince/navigation",
+            List.of(),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("quince-product", new Operation(
+            "quince-product",
+            "GET",
+            "/quince/product",
             List.of(),
             List.of(
-            new QueryParam("section", true, "string", List.of("world", "business", "markets", "technology", "sports", "legal", "sustainability", "commentary", "lifestyle", "science", "live", "podcasts", "media-center", "investigations", "fact-check", "wider-image", "city-memo", "data", "video")),
-            new QueryParam("page", false, "integer", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            true,
-            List.of()));
-        m.put("reuters-sections", new Operation(
-            "reuters-sections",
-            "GET",
-            "/reuters/sections",
-            List.of(),
-            List.of(),
+            new QueryParam("handle", true, "string", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("reverb-categories", new Operation(
-            "reverb-categories",
+        m.put("quince-product-faq", new Operation(
+            "quince-product-faq",
             "GET",
-            "/reverb/categories",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("reverb-listing", new Operation(
-            "reverb-listing",
-            "GET",
-            "/reverb/listing",
+            "/quince/product/faq",
             List.of(),
             List.of(
-            new QueryParam("id", true, "integer", List.of())),
+            new QueryParam("handle", true, "string", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("reverb-makes", new Operation(
-            "reverb-makes",
+        m.put("quince-product-reviews", new Operation(
+            "quince-product-reviews",
             "GET",
-            "/reverb/makes",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("reverb-price-guide", new Operation(
-            "reverb-price-guide",
-            "GET",
-            "/reverb/price-guide",
+            "/quince/product/reviews",
             List.of(),
             List.of(
-            new QueryParam("slug", true, "string", List.of()),
-            new QueryParam("canonical_product_id", false, "string", List.of()),
-            new QueryParam("condition", false, "string", List.of("mint", "excellent", "very-good", "good", "fair", "poor")),
-            new QueryParam("range", false, "string", List.of("months_6", "years_1", "years_2")),
-            new QueryParam("limit", false, "integer", List.of())),
+            new QueryParam("handle", true, "string", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("reverb-price-guide-search", new Operation(
-            "reverb-price-guide-search",
+        m.put("quince-search", new Operation(
+            "quince-search",
             "GET",
-            "/reverb/price-guide-search",
+            "/quince/search",
             List.of(),
             List.of(
-            new QueryParam("query", true, "string", List.of()),
-            new QueryParam("limit", false, "integer", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("reverb-search", new Operation(
-            "reverb-search",
-            "GET",
-            "/reverb/search",
-            List.of(),
-            List.of(
-            new QueryParam("query", false, "string", List.of()),
+            new QueryParam("q", false, "string", List.of()),
+            new QueryParam("department", false, "string", List.of()),
             new QueryParam("category", false, "string", List.of()),
-            new QueryParam("product_type", false, "string", List.of("accessories", "acoustic-guitars", "amps", "band-and-orchestra", "bass-guitars", "dj-and-lighting-gear", "drums-and-percussion", "effects-and-pedals", "electric-guitars", "folk-instruments", "home-audio", "keyboards-and-synths", "parts", "pro-audio")),
-            new QueryParam("make", false, "string", List.of()),
+            new QueryParam("material", false, "string", List.of()),
+            new QueryParam("color", false, "string", List.of()),
+            new QueryParam("size", false, "string", List.of()),
             new QueryParam("min_price", false, "number", List.of()),
             new QueryParam("max_price", false, "number", List.of()),
             new QueryParam("page", false, "integer", List.of()),
@@ -312,69 +251,13 @@ final class OperationChunk78 {
             List.of("ApiKeyAuth"),
             true,
             List.of()));
-        m.put("reverb-shop", new Operation(
-            "reverb-shop",
+        m.put("quince-sitemap-urls", new Operation(
+            "quince-sitemap-urls",
             "GET",
-            "/reverb/shop",
+            "/quince/sitemap/urls",
             List.of(),
             List.of(
-            new QueryParam("slug", true, "string", List.of()),
-            new QueryParam("query", false, "string", List.of()),
-            new QueryParam("page", false, "integer", List.of()),
-            new QueryParam("limit", false, "integer", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            true,
-            List.of()));
-        m.put("reverb-shop-feedback", new Operation(
-            "reverb-shop-feedback",
-            "GET",
-            "/reverb/shop-feedback",
-            List.of(),
-            List.of(
-            new QueryParam("slug", true, "string", List.of()),
-            new QueryParam("page", false, "integer", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            true,
-            List.of()));
-        m.put("rightmove-agents", new Operation(
-            "rightmove-agents",
-            "GET",
-            "/rightmove/agents",
-            List.of(),
-            List.of(
-            new QueryParam("location", true, "string", List.of()),
-            new QueryParam("page", false, "integer", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            true,
-            List.of()));
-        m.put("rightmove-agent-branch", new Operation(
-            "rightmove-agent-branch",
-            "GET",
-            "/rightmove/agents/{id}",
-            List.of("id"),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("rightmove-autocomplete", new Operation(
-            "rightmove-autocomplete",
-            "GET",
-            "/rightmove/autocomplete",
-            List.of(),
-            List.of(
-            new QueryParam("query", true, "string", List.of()),
+            new QueryParam("type", false, "string", List.of("all", "products", "collections", "subcollections", "pages")),
             new QueryParam("limit", false, "integer", List.of())),
             List.of(),
             null,
@@ -382,109 +265,206 @@ final class OperationChunk78 {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("rightmove-commercial-search", new Operation(
-            "rightmove-commercial-search",
+        m.put("quince-sitemaps", new Operation(
+            "quince-sitemaps",
             "GET",
-            "/rightmove/commercial/search",
+            "/quince/sitemaps",
+            List.of(),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("quince-suggest", new Operation(
+            "quince-suggest",
+            "GET",
+            "/quince/suggest",
             List.of(),
             List.of(
-            new QueryParam("location", true, "string", List.of()),
-            new QueryParam("page", false, "integer", List.of()),
-            new QueryParam("status", false, "string", List.of("buy", "let")),
-            new QueryParam("min_price", false, "integer", List.of()),
-            new QueryParam("max_price", false, "integer", List.of()),
-            new QueryParam("min_size", false, "integer", List.of()),
-            new QueryParam("max_size", false, "integer", List.of()),
-            new QueryParam("property_type", false, "string", List.of("business-park", "office", "serviced-office", "convenience-store", "hairdresser-barber-shop", "post-office", "retail_property_high_street_", "retail_property_out_of_town_", "retail_property_pop_up_", "retail_property_retail_park_", "retail_property_shopping_centre_", "shop", "showroom", "trade-counter", "bar-nightclub", "cafe", "leisure-facility", "guest-house", "hotel", "hospitality", "pub", "restaurant", "takeaway", "other", "distribution-warehouse", "factory", "heavy-industrial", "industrial-park", "light-industrial", "storage", "warehouse", "workshop", "industrial-development", "land", "farm", "residential-development", "healthcare-facility", "childcare-facility", "commercial-property", "garage", "mixed-use", "commercial-development", "petrol_station", "place_of_worship"))),
+            new QueryParam("q", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("qwant-suggest", new Operation(
+            "qwant-suggest",
+            "GET",
+            "/qwant/suggest",
+            List.of(),
+            List.of(
+            new QueryParam("q", true, "string", List.of()),
+            new QueryParam("count", false, "integer", List.of()),
+            new QueryParam("locale", false, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("raisingcanes-directory", new Operation(
+            "raisingcanes-directory",
+            "GET",
+            "/raisingcanes/directory",
+            List.of(),
+            List.of(
+            new QueryParam("path", false, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("raisingcanes-menu", new Operation(
+            "raisingcanes-menu",
+            "GET",
+            "/raisingcanes/menu",
+            List.of(),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("raisingcanes-nearby", new Operation(
+            "raisingcanes-nearby",
+            "GET",
+            "/raisingcanes/nearby",
+            List.of(),
+            List.of(
+            new QueryParam("latitude", true, "number", List.of()),
+            new QueryParam("longitude", true, "number", List.of()),
+            new QueryParam("radius", false, "integer", List.of()),
+            new QueryParam("limit", false, "integer", List.of()),
+            new QueryParam("offset", false, "integer", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             true,
             List.of()));
-        m.put("rightmove-new-homes-search", new Operation(
-            "rightmove-new-homes-search",
+        m.put("raisingcanes-promotion", new Operation(
+            "raisingcanes-promotion",
             "GET",
-            "/rightmove/new-homes/search",
+            "/raisingcanes/promotion",
             List.of(),
             List.of(
-            new QueryParam("location", true, "string", List.of()),
-            new QueryParam("page", false, "integer", List.of()),
-            new QueryParam("min_price", false, "integer", List.of()),
-            new QueryParam("max_price", false, "integer", List.of()),
-            new QueryParam("min_bedrooms", false, "integer", List.of()),
-            new QueryParam("max_bedrooms", false, "integer", List.of()),
-            new QueryParam("min_bathrooms", false, "number", List.of()),
-            new QueryParam("max_bathrooms", false, "number", List.of()),
-            new QueryParam("property_type", false, "string", List.of("detached", "semi-detached", "terraced", "flat", "bungalow", "land", "park-home"))),
+            new QueryParam("path", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("raisingcanes-promotions", new Operation(
+            "raisingcanes-promotions",
+            "GET",
+            "/raisingcanes/promotions",
+            List.of(),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("raisingcanes-store", new Operation(
+            "raisingcanes-store",
+            "GET",
+            "/raisingcanes/store",
+            List.of(),
+            List.of(
+            new QueryParam("path", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("rakuten-genres", new Operation(
+            "rakuten-genres",
+            "GET",
+            "/rakuten/genres",
+            List.of(),
+            List.of(
+            new QueryParam("genre_id", false, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("rakuten-item", new Operation(
+            "rakuten-item",
+            "GET",
+            "/rakuten/item",
+            List.of(),
+            List.of(
+            new QueryParam("shop_code", true, "string", List.of()),
+            new QueryParam("manage_number", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("rakuten-ranking", new Operation(
+            "rakuten-ranking",
+            "GET",
+            "/rakuten/ranking",
+            List.of(),
+            List.of(
+            new QueryParam("period", false, "string", List.of("realtime", "daily", "weekly", "monthly")),
+            new QueryParam("genre_id", false, "string", List.of()),
+            new QueryParam("gender", false, "string", List.of("all", "male", "female")),
+            new QueryParam("page", false, "integer", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             true,
             List.of()));
-        m.put("rightmove-property", new Operation(
-            "rightmove-property",
+        m.put("rakuten-reviews", new Operation(
+            "rakuten-reviews",
             "GET",
-            "/rightmove/properties/{id}",
-            List.of("id"),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("rightmove-search", new Operation(
-            "rightmove-search",
-            "GET",
-            "/rightmove/search",
+            "/rakuten/reviews",
             List.of(),
             List.of(
-            new QueryParam("location", true, "string", List.of()),
-            new QueryParam("page", false, "integer", List.of()),
-            new QueryParam("status", false, "string", List.of("for_sale", "to_let")),
-            new QueryParam("min_price", false, "integer", List.of()),
-            new QueryParam("max_price", false, "integer", List.of()),
-            new QueryParam("min_bedrooms", false, "integer", List.of()),
-            new QueryParam("max_bedrooms", false, "integer", List.of()),
-            new QueryParam("min_bathrooms", false, "number", List.of()),
-            new QueryParam("max_bathrooms", false, "number", List.of()),
-            new QueryParam("property_type", false, "string", List.of("detached", "semi-detached", "terraced", "flat", "bungalow", "land", "park-home", "private-halls")),
-            new QueryParam("radius", false, "number", List.of("0", "0.25", "0.5", "1", "3", "5", "10", "15", "20", "30", "40")),
-            new QueryParam("must_have", false, "string", List.of("garden", "parking", "retirement", "newHome", "sharedOwnership", "auction")),
-            new QueryParam("dont_show", false, "string", List.of("newHome", "retirement", "sharedOwnership", "auction")),
-            new QueryParam("tenure_types", false, "string", List.of("FREEHOLD", "LEASEHOLD", "SHARE_OF_FREEHOLD")),
-            new QueryParam("sort", false, "string", List.of("lowest_price", "highest_price", "newest_listed", "oldest_listed"))),
+            new QueryParam("shop_id", true, "string", List.of()),
+            new QueryParam("item_id", true, "string", List.of()),
+            new QueryParam("page", false, "integer", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             true,
             List.of()));
-        m.put("rightmove-student-search", new Operation(
-            "rightmove-student-search",
+        m.put("rakuten-search", new Operation(
+            "rakuten-search",
             "GET",
-            "/rightmove/student/search",
+            "/rakuten/search",
             List.of(),
             List.of(
-            new QueryParam("location", true, "string", List.of()),
+            new QueryParam("q", true, "string", List.of()),
             new QueryParam("page", false, "integer", List.of()),
+            new QueryParam("sort", false, "string", List.of("relevancy", "price_low_to_high", "price_high_to_low", "newest", "review_count", "review_score", "review_count_all", "price_plus_shippingfee_low_to_high")),
             new QueryParam("min_price", false, "integer", List.of()),
             new QueryParam("max_price", false, "integer", List.of()),
-            new QueryParam("min_bedrooms", false, "integer", List.of()),
-            new QueryParam("max_bedrooms", false, "integer", List.of()),
-            new QueryParam("furnish_type", false, "string", List.of("furnished", "unfurnished", "part_furnished"))),
+            new QueryParam("genre_id", false, "string", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             true,
             List.of()));
-        m.put("rnz-article", new Operation(
-            "rnz-article",
+        m.put("rappler-article", new Operation(
+            "rappler-article",
             "GET",
-            "/rnz/article",
+            "/rappler/article",
             List.of(),
             List.of(
             new QueryParam("url", true, "string", List.of())),
@@ -494,10 +474,10 @@ final class OperationChunk78 {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("rnz-author", new Operation(
-            "rnz-author",
+        m.put("rappler-author", new Operation(
+            "rappler-author",
             "GET",
-            "/rnz/author",
+            "/rappler/author",
             List.of(),
             List.of(
             new QueryParam("slug", false, "string", List.of()),
@@ -508,35 +488,23 @@ final class OperationChunk78 {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("rnz-headlines", new Operation(
-            "rnz-headlines",
+        m.put("rappler-headlines", new Operation(
+            "rappler-headlines",
             "GET",
-            "/rnz/headlines",
+            "/rappler/headlines",
             List.of(),
             List.of(
-            new QueryParam("section", true, "string", List.of("news", "national", "world", "political", "business", "pacific", "sport", "health", "education", "community", "country", "regional", "te-manu-korihi", "on-the-inside", "in-depth", "indonz", "ldr", "chinese", "weather"))),
+            new QueryParam("section", true, "string", List.of("about", "awards-recognition", "news-updates", "policies", "special-projects", "team", "brandrap", "announcements", "beyond-the-buy", "communicart", "data-stories", "detours", "finance-and-industries", "first-look", "food-drinks-dining", "get-ready-with-me", "goodrap", "health-beauty-and-wellness", "home-and-parenting", "lifestyle-and-entertainment", "profiles-and-advocacies", "reading-book-recommendations", "tech-and-innovation", "travel-and-food", "bulletin-board", "advisories", "campus", "contests-awards", "corrections", "events", "examination-results", "philippine-government-job-openings", "scholarships", "trainings-workshops", "business", "consumer-issues", "corporate", "economy", "industries", "infrastructure", "personal-finance", "stocks-banking", "culture-desk", "astrology", "careers", "food-drinks", "health-and-wellness", "literature", "noteworthy", "relationships", "style", "travel", "editors-pick", "elections-philippines-stories", "entertainment", "celebrities", "korean-popular-music", "live-jam", "movies", "music", "pageants", "series", "theater", "environment", "climate-change", "disasters", "nature", "pollution", "faith-religion", "hustle", "adulting", "food", "play", "purpose", "work", "moveph", "advocacies", "agos", "partners", "social-good-summit", "nation", "newsbreak", "data-documents", "explainers", "fact-check", "in-depth", "inside-track", "investigative", "iq", "podcasts-videos", "people", "actors", "artists", "athletes", "crimes", "human-interest", "neighbors", "newsmakers", "obituary", "profiles", "philippines", "elections", "government", "luzon", "metro-manila", "mindanao", "national-news", "overseas-filipinos", "rappler-talk", "special-coverage", "visayas", "weather", "plus-membership-program", "exclusive-content", "exclusive-events", "science", "discoveries-inventions", "earth-space", "life-health", "society-culture", "social-issues", "sports", "boxing", "fiba", "football", "gilas-pilipinas", "nba", "ncaa", "palarong-pambansa", "pba", "southeast-asian-games", "uaap", "volleyball", "technology", "apps", "features", "gadgets", "gaming", "innovations", "internet-culture", "reviews", "social-media", "the-wrap", "top-stories", "video", "act-one", "basagan-ng-trip", "daily-wrap", "documentaries", "editorial", "hold-the-line-maria-ressa-interview", "rappler-live-jam", "rappler-talk-video", "reporters-vlogs", "top-5-news-this-week", "video-explainers", "watch-now-live", "voices", "editorials", "imho", "ispeak", "new-school", "newsletters", "rappler-blogs", "thought-leaders", "world", "africa", "asia-pacific", "europe", "global-affairs", "indonesia", "latin-america", "middle-east", "south-central-asia", "us-canada"))),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("rnz-news", new Operation(
-            "rnz-news",
+        m.put("rappler-news", new Operation(
+            "rappler-news",
             "GET",
-            "/rnz/news",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("rnz-sections", new Operation(
-            "rnz-sections",
-            "GET",
-            "/rnz/sections",
+            "/rappler/news",
             List.of(),
             List.of(),
             List.of(),
@@ -545,64 +513,183 @@ final class OperationChunk78 {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("roblox-badges", new Operation(
-            "roblox-badges",
+        m.put("rappler-sections", new Operation(
+            "rappler-sections",
             "GET",
-            "/roblox/badges",
+            "/rappler/sections",
+            List.of(),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("ratemyprofessors-professor-courses", new Operation(
+            "ratemyprofessors-professor-courses",
+            "GET",
+            "/ratemyprofessors/professors/courses",
             List.of(),
             List.of(
-            new QueryParam("universe_id", true, "integer", List.of()),
-            new QueryParam("cursor", false, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            true,
-            List.of("cursor")));
-        m.put("roblox-game", new Operation(
-            "roblox-game",
-            "GET",
-            "/roblox/game",
-            List.of(),
-            List.of(
-            new QueryParam("universe_id", true, "integer", List.of())),
+            new QueryParam("professor_id", true, "string", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("roblox-rankings", new Operation(
-            "roblox-rankings",
+        m.put("ratemyprofessors-professor-profile", new Operation(
+            "ratemyprofessors-professor-profile",
             "GET",
-            "/roblox/rankings",
+            "/ratemyprofessors/professors/profile",
             List.of(),
             List.of(
-            new QueryParam("sort_id", false, "string", List.of("top-trending", "up-and-coming", "top-playing-now", "fun-with-friends", "top-revisited"))),
+            new QueryParam("professor_id", true, "string", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("roblox-search", new Operation(
-            "roblox-search",
+        m.put("ratemyprofessors-professor-ratings", new Operation(
+            "ratemyprofessors-professor-ratings",
             "GET",
-            "/roblox/search",
+            "/ratemyprofessors/professors/ratings",
+            List.of(),
+            List.of(
+            new QueryParam("professor_id", true, "string", List.of()),
+            new QueryParam("first", false, "integer", List.of()),
+            new QueryParam("after", false, "string", List.of()),
+            new QueryParam("course", false, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("ratemyprofessors-related-professors", new Operation(
+            "ratemyprofessors-related-professors",
+            "GET",
+            "/ratemyprofessors/professors/related",
+            List.of(),
+            List.of(
+            new QueryParam("professor_id", true, "string", List.of()),
+            new QueryParam("first", false, "integer", List.of()),
+            new QueryParam("after", false, "string", List.of()),
+            new QueryParam("last", false, "integer", List.of()),
+            new QueryParam("before", false, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("ratemyprofessors-professor-search", new Operation(
+            "ratemyprofessors-professor-search",
+            "GET",
+            "/ratemyprofessors/professors/search",
+            List.of(),
+            List.of(
+            new QueryParam("q", false, "string", List.of()),
+            new QueryParam("school_id", false, "string", List.of()),
+            new QueryParam("department_id", false, "string", List.of()),
+            new QueryParam("fallback", false, "boolean", List.of()),
+            new QueryParam("first", false, "integer", List.of()),
+            new QueryParam("after", false, "string", List.of()),
+            new QueryParam("last", false, "integer", List.of()),
+            new QueryParam("before", false, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("ratemyprofessors-professor-department-filters", new Operation(
+            "ratemyprofessors-professor-department-filters",
+            "GET",
+            "/ratemyprofessors/professors/search/departments",
+            List.of(),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("ratemyprofessors-rating-tags", new Operation(
+            "ratemyprofessors-rating-tags",
+            "GET",
+            "/ratemyprofessors/rating-tags",
+            List.of(),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("ratemyprofessors-school-departments", new Operation(
+            "ratemyprofessors-school-departments",
+            "GET",
+            "/ratemyprofessors/schools/departments",
+            List.of(),
+            List.of(
+            new QueryParam("school_id", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("ratemyprofessors-school-profile", new Operation(
+            "ratemyprofessors-school-profile",
+            "GET",
+            "/ratemyprofessors/schools/profile",
+            List.of(),
+            List.of(
+            new QueryParam("school_id", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("ratemyprofessors-school-ratings", new Operation(
+            "ratemyprofessors-school-ratings",
+            "GET",
+            "/ratemyprofessors/schools/ratings",
+            List.of(),
+            List.of(
+            new QueryParam("school_id", true, "string", List.of()),
+            new QueryParam("first", false, "integer", List.of()),
+            new QueryParam("after", false, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("ratemyprofessors-school-search", new Operation(
+            "ratemyprofessors-school-search",
+            "GET",
+            "/ratemyprofessors/schools/search",
             List.of(),
             List.of(
             new QueryParam("q", true, "string", List.of()),
-            new QueryParam("page_token", false, "string", List.of())),
+            new QueryParam("first", false, "integer", List.of()),
+            new QueryParam("after", false, "string", List.of()),
+            new QueryParam("last", false, "integer", List.of()),
+            new QueryParam("before", false, "string", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
-            true,
-            List.of("page_token")));
-        m.put("rollingstone-article", new Operation(
-            "rollingstone-article",
+            false,
+            List.of()));
+        m.put("rawstory-article", new Operation(
+            "rawstory-article",
             "GET",
-            "/rollingstone/article",
+            "/rawstory/article",
             List.of(),
             List.of(
             new QueryParam("url", true, "string", List.of())),
@@ -612,48 +699,37 @@ final class OperationChunk78 {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("rollingstone-author", new Operation(
-            "rollingstone-author",
+        m.put("rawstory-author", new Operation(
+            "rawstory-author",
             "GET",
-            "/rollingstone/author",
+            "/rawstory/author",
             List.of(),
             List.of(
-            new QueryParam("url", true, "string", List.of())),
+            new QueryParam("slug", false, "string", List.of()),
+            new QueryParam("url", false, "string", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("rollingstone-headlines", new Operation(
-            "rollingstone-headlines",
+        m.put("rawstory-headlines", new Operation(
+            "rawstory-headlines",
             "GET",
-            "/rollingstone/headlines",
+            "/rawstory/headlines",
             List.of(),
             List.of(
-            new QueryParam("section", true, "string", List.of("music", "music-news", "music-features", "music-lists", "music-album-reviews", "music-live-reviews", "music-country", "music-latin", "music-pictures", "politics", "politics-news", "politics-features", "politics-lists", "tv-movies", "tv-movie-news", "tv-movie-features", "tv-movie-lists", "tv-movie-recaps", "tv-movie-reviews", "culture", "culture-news", "culture-features", "culture-lists", "rs-gaming", "product-recommendations", "pro", "artist-you-need-to-know", "song-to-know", "photo-gallery", "creators", "rs-recommends", "rs-essentials", "audio-awards", "gift-guide"))),
+            new QueryParam("section", true, "string", List.of("us-news", "trump-news", "world", "enviro-science", "all-video", "raw-investigates", "also-read", "commentary", "blogs-media", "2026-midterm-elections-section", "presidential-campaign-issues", "smartnews", "super-head", "jd-vance", "supreme-court"))),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("rollingstone-news", new Operation(
-            "rollingstone-news",
+        m.put("rawstory-news", new Operation(
+            "rawstory-news",
             "GET",
-            "/rollingstone/news",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("rollingstone-sections", new Operation(
-            "rollingstone-sections",
-            "GET",
-            "/rollingstone/sections",
+            "/rawstory/news",
             List.of(),
             List.of(),
             List.of(),
@@ -662,38 +738,34 @@ final class OperationChunk78 {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("rothys-collections", new Operation(
-            "rothys-collections",
+        m.put("rawstory-sections", new Operation(
+            "rawstory-sections",
             "GET",
-            "/rothys/collections",
+            "/rawstory/sections",
             List.of(),
-            List.of(
-            new QueryParam("page", false, "integer", List.of()),
-            new QueryParam("limit", false, "integer", List.of())),
+            List.of(),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
-            true,
+            false,
             List.of()));
-        m.put("rothys-collection-products", new Operation(
-            "rothys-collection-products",
+        m.put("ready", new Operation(
+            "ready",
             "GET",
-            "/rothys/collections/{handle}/products",
-            List.of("handle"),
-            List.of(
-            new QueryParam("page", false, "integer", List.of()),
-            new QueryParam("limit", false, "integer", List.of())),
+            "/ready",
+            List.of(),
+            List.of(),
             List.of(),
             null,
             false,
-            List.of("ApiKeyAuth"),
-            true,
+            List.of(),
+            false,
             List.of()));
-        m.put("rothys-pages", new Operation(
-            "rothys-pages",
+        m.put("rebag-collections", new Operation(
+            "rebag-collections",
             "GET",
-            "/rothys/pages",
+            "/rebag/collections",
             List.of(),
             List.of(
             new QueryParam("page", false, "integer", List.of()),
@@ -704,22 +776,24 @@ final class OperationChunk78 {
             List.of("ApiKeyAuth"),
             true,
             List.of()));
-        m.put("rothys-page", new Operation(
-            "rothys-page",
+        m.put("rebag-collection-products", new Operation(
+            "rebag-collection-products",
             "GET",
-            "/rothys/pages/{handle}",
+            "/rebag/collections/{handle}/products",
             List.of("handle"),
-            List.of(),
+            List.of(
+            new QueryParam("page", false, "integer", List.of()),
+            new QueryParam("limit", false, "integer", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
-            false,
+            true,
             List.of()));
-        m.put("rothys-products", new Operation(
-            "rothys-products",
+        m.put("rebag-pages", new Operation(
+            "rebag-pages",
             "GET",
-            "/rothys/products",
+            "/rebag/pages",
             List.of(),
             List.of(
             new QueryParam("page", false, "integer", List.of()),
@@ -730,10 +804,10 @@ final class OperationChunk78 {
             List.of("ApiKeyAuth"),
             true,
             List.of()));
-        m.put("rothys-product", new Operation(
-            "rothys-product",
+        m.put("rebag-page", new Operation(
+            "rebag-page",
             "GET",
-            "/rothys/products/{handle}",
+            "/rebag/pages/{handle}",
             List.of("handle"),
             List.of(),
             List.of(),
@@ -742,122 +816,26 @@ final class OperationChunk78 {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("rothys-product-recommendations", new Operation(
-            "rothys-product-recommendations",
+        m.put("rebag-products", new Operation(
+            "rebag-products",
             "GET",
-            "/rothys/products/{handle}/recommendations",
+            "/rebag/products",
+            List.of(),
+            List.of(
+            new QueryParam("page", false, "integer", List.of()),
+            new QueryParam("limit", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
+            List.of()));
+        m.put("rebag-product", new Operation(
+            "rebag-product",
+            "GET",
+            "/rebag/products/{handle}",
             List.of("handle"),
-            List.of(
-            new QueryParam("limit", false, "integer", List.of()),
-            new QueryParam("intent", false, "string", List.of("related", "complementary"))),
             List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("rothys-search-suggest", new Operation(
-            "rothys-search-suggest",
-            "GET",
-            "/rothys/search/suggest",
-            List.of(),
-            List.of(
-            new QueryParam("q", true, "string", List.of()),
-            new QueryParam("types", false, "string", List.of()),
-            new QueryParam("limit", false, "integer", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("rothys-sitemap-urls", new Operation(
-            "rothys-sitemap-urls",
-            "GET",
-            "/rothys/sitemap/urls",
-            List.of(),
-            List.of(
-            new QueryParam("type", false, "string", List.of("all", "products", "collections", "pages", "blogs", "agentic_discovery", "other")),
-            new QueryParam("limit", false, "integer", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("rothys-sitemaps", new Operation(
-            "rothys-sitemaps",
-            "GET",
-            "/rothys/sitemaps",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("rothys-store", new Operation(
-            "rothys-store",
-            "GET",
-            "/rothys/store",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("rottentomatoes-browse-filters", new Operation(
-            "rottentomatoes-browse-filters",
-            "GET",
-            "/rottentomatoes/browse/filters",
-            List.of(),
-            List.of(
-            new QueryParam("list", false, "string", List.of("movies_in_theaters", "movies_at_home", "movies_coming_soon", "tv_series_browse"))),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("rottentomatoes-browse-movies", new Operation(
-            "rottentomatoes-browse-movies",
-            "GET",
-            "/rottentomatoes/browse/movies",
-            List.of(),
-            List.of(
-            new QueryParam("list", false, "string", List.of("movies_in_theaters", "movies_at_home", "movies_coming_soon")),
-            new QueryParam("sort", false, "string", List.of("popular", "newest", "top_box_office", "a_z", "critic_highest", "critic_lowest", "audience_highest", "audience_lowest")),
-            new QueryParam("genres", false, "string", List.of("action", "adventure", "animation", "anime", "biography", "comedy", "crime", "documentary", "drama", "entertainment", "faith_and_spirituality", "fantasy", "game_show", "lgbtq", "health_and_wellness", "history", "holiday", "horror", "house_and_garden", "kids_and_family", "music", "musical", "mystery_and_thriller", "nature", "news", "reality", "romance", "sci_fi", "short", "soap", "special_interest", "sports", "stand_up", "talk_show", "travel", "variety", "war", "western")),
-            new QueryParam("ratings", false, "string", List.of("g", "pg", "pg_13", "r", "nc_17", "nr", "ur")),
-            new QueryParam("audience", false, "string", List.of("verified_hot", "upright", "spilled")),
-            new QueryParam("critics", false, "string", List.of("certified_fresh", "fresh", "rotten")),
-            new QueryParam("affiliates", false, "string", List.of("theaters", "fandango", "apple-tv-plus", "netflix", "prime-video", "disney-plus", "max", "peacock", "hulu", "paramount-plus", "amc-plus", "acorn-tv", "apple-tv")),
-            new QueryParam("after", false, "string", List.of()),
-            new QueryParam("limit", false, "integer", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("rottentomatoes-browse-tv", new Operation(
-            "rottentomatoes-browse-tv",
-            "GET",
-            "/rottentomatoes/browse/tv",
-            List.of(),
-            List.of(
-            new QueryParam("list", false, "string", List.of("tv_series_browse")),
-            new QueryParam("sort", false, "string", List.of("popular", "newest", "a_z", "critic_highest", "critic_lowest", "audience_highest", "audience_lowest")),
-            new QueryParam("genres", false, "string", List.of("action", "adventure", "animation", "anime", "biography", "comedy", "crime", "documentary", "drama", "entertainment", "faith_and_spirituality", "fantasy", "game_show", "lgbtq", "health_and_wellness", "history", "holiday", "horror", "house_and_garden", "kids_and_family", "music", "musical", "mystery_and_thriller", "nature", "news", "reality", "romance", "sci_fi", "short", "soap", "special_interest", "sports", "stand_up", "talk_show", "travel", "variety", "war", "western")),
-            new QueryParam("ratings", false, "string", List.of("tvy", "tvy7", "tvg", "tvpg", "tv14", "tvma")),
-            new QueryParam("audience", false, "string", List.of("upright", "spilled")),
-            new QueryParam("critics", false, "string", List.of("fresh", "rotten")),
-            new QueryParam("affiliates", false, "string", List.of("theaters", "fandango", "apple-tv-plus", "netflix", "prime-video", "disney-plus", "max", "peacock", "hulu", "paramount-plus", "amc-plus", "acorn-tv", "apple-tv")),
-            new QueryParam("after", false, "string", List.of()),
-            new QueryParam("limit", false, "integer", List.of())),
             List.of(),
             null,
             false,

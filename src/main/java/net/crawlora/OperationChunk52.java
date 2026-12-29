@@ -9,11 +9,61 @@ final class OperationChunk52 {
     private OperationChunk52() {}
 
     static void populate(Map<String, Operation> m) {
-        m.put("latimes-sections", new Operation(
-            "latimes-sections",
+        m.put("kalshi-historical-market-history", new Operation(
+            "kalshi-historical-market-history",
             "GET",
-            "/latimes/sections",
+            "/kalshi/historical/market/{ticker}/history",
+            List.of("ticker"),
+            List.of(
+            new QueryParam("start_ts", false, "integer", List.of()),
+            new QueryParam("end_ts", false, "integer", List.of()),
+            new QueryParam("period_interval", false, "integer", List.of())),
             List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("kalshi-historical-markets", new Operation(
+            "kalshi-historical-markets",
+            "GET",
+            "/kalshi/historical/markets",
+            List.of(),
+            List.of(
+            new QueryParam("limit", false, "integer", List.of()),
+            new QueryParam("cursor", false, "string", List.of()),
+            new QueryParam("tickers", false, "string", List.of()),
+            new QueryParam("event_ticker", false, "string", List.of()),
+            new QueryParam("series_ticker", false, "string", List.of()),
+            new QueryParam("mve_filter", false, "string", List.of("exclude"))),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
+            List.of("cursor")));
+        m.put("kalshi-historical-trades", new Operation(
+            "kalshi-historical-trades",
+            "GET",
+            "/kalshi/historical/trades",
+            List.of(),
+            List.of(
+            new QueryParam("limit", false, "integer", List.of()),
+            new QueryParam("cursor", false, "string", List.of()),
+            new QueryParam("ticker", false, "string", List.of()),
+            new QueryParam("min_ts", false, "integer", List.of()),
+            new QueryParam("max_ts", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
+            List.of("cursor")));
+        m.put("kalshi-market", new Operation(
+            "kalshi-market",
+            "GET",
+            "/kalshi/market/{ticker}",
+            List.of("ticker"),
             List.of(),
             List.of(),
             null,
@@ -21,84 +71,315 @@ final class OperationChunk52 {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("lazada-categories", new Operation(
-            "lazada-categories",
+        m.put("kalshi-market-history", new Operation(
+            "kalshi-market-history",
             "GET",
-            "/lazada/categories",
-            List.of(),
+            "/kalshi/market/{ticker}/history",
+            List.of("ticker"),
             List.of(
-            new QueryParam("country", false, "string", List.of("id", "ph", "th", "my", "vn", "sg"))),
+            new QueryParam("series_ticker", false, "string", List.of()),
+            new QueryParam("start_ts", false, "integer", List.of()),
+            new QueryParam("end_ts", false, "integer", List.of()),
+            new QueryParam("period_interval", false, "integer", List.of()),
+            new QueryParam("include_latest_before_start", false, "boolean", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("lazada-category-products", new Operation(
-            "lazada-category-products",
+        m.put("kalshi-market-orderbook", new Operation(
+            "kalshi-market-orderbook",
             "GET",
-            "/lazada/category-products",
+            "/kalshi/market/{ticker}/orderbook",
+            List.of("ticker"),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("kalshi-markets", new Operation(
+            "kalshi-markets",
+            "GET",
+            "/kalshi/markets",
             List.of(),
             List.of(
-            new QueryParam("country", false, "string", List.of("id", "ph", "th", "my", "vn", "sg")),
-            new QueryParam("category", true, "string", List.of()),
-            new QueryParam("brand", false, "string", List.of()),
+            new QueryParam("limit", false, "integer", List.of()),
+            new QueryParam("cursor", false, "string", List.of()),
+            new QueryParam("event_ticker", false, "string", List.of()),
+            new QueryParam("series_ticker", false, "string", List.of()),
+            new QueryParam("status", false, "string", List.of("unopened", "open", "closed", "settled")),
+            new QueryParam("ticker", false, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
+            List.of("cursor")));
+        m.put("kalshi-markets-history", new Operation(
+            "kalshi-markets-history",
+            "GET",
+            "/kalshi/markets/history",
+            List.of(),
+            List.of(
+            new QueryParam("market_tickers", true, "string", List.of()),
+            new QueryParam("start_ts", false, "integer", List.of()),
+            new QueryParam("end_ts", false, "integer", List.of()),
+            new QueryParam("period_interval", false, "integer", List.of()),
+            new QueryParam("include_latest_before_start", false, "boolean", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("kalshi-markets-orderbooks", new Operation(
+            "kalshi-markets-orderbooks",
+            "GET",
+            "/kalshi/markets/orderbooks",
+            List.of(),
+            List.of(
+            new QueryParam("tickers", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("kalshi-series", new Operation(
+            "kalshi-series",
+            "GET",
+            "/kalshi/series",
+            List.of(),
+            List.of(
+            new QueryParam("limit", false, "integer", List.of()),
+            new QueryParam("cursor", false, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
+            List.of("cursor")));
+        m.put("kalshi-series-detail", new Operation(
+            "kalshi-series-detail",
+            "GET",
+            "/kalshi/series/{series_ticker}",
+            List.of("series_ticker"),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("kalshi-trades", new Operation(
+            "kalshi-trades",
+            "GET",
+            "/kalshi/trades",
+            List.of(),
+            List.of(
+            new QueryParam("limit", false, "integer", List.of()),
+            new QueryParam("cursor", false, "string", List.of()),
+            new QueryParam("ticker", false, "string", List.of()),
+            new QueryParam("min_ts", false, "integer", List.of()),
+            new QueryParam("max_ts", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
+            List.of("cursor")));
+        m.put("karirhub-codes", new Operation(
+            "karirhub-codes",
+            "GET",
+            "/karirhub/codes",
+            List.of(),
+            List.of(
+            new QueryParam("list", true, "string", List.of("job_types", "educations", "job_functions", "industries", "provinces", "cities", "disabilities", "platforms", "physicals")),
+            new QueryParam("keyword", false, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("karirhub-search", new Operation(
+            "karirhub-search",
+            "GET",
+            "/karirhub/search",
+            List.of(),
+            List.of(
+            new QueryParam("keyword", false, "string", List.of()),
+            new QueryParam("provinces", false, "string", List.of()),
+            new QueryParam("cities", false, "string", List.of()),
+            new QueryParam("job_types", false, "string", List.of()),
+            new QueryParam("educations", false, "string", List.of()),
+            new QueryParam("industries", false, "string", List.of()),
+            new QueryParam("job_functions", false, "string", List.of()),
+            new QueryParam("skills", false, "string", List.of()),
+            new QueryParam("physicals", false, "string", List.of()),
+            new QueryParam("disabilities", false, "string", List.of()),
+            new QueryParam("platforms", false, "string", List.of()),
+            new QueryParam("platform_type", false, "string", List.of("internal", "external")),
+            new QueryParam("employers", false, "string", List.of()),
             new QueryParam("page", false, "integer", List.of()),
-            new QueryParam("sort", false, "string", List.of("popularity", "priceasc", "pricedesc"))),
+            new QueryParam("limit", false, "integer", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             true,
             List.of()));
-        m.put("lazada-home", new Operation(
-            "lazada-home",
+        m.put("karirhub-skills", new Operation(
+            "karirhub-skills",
             "GET",
-            "/lazada/home",
+            "/karirhub/skills",
             List.of(),
             List.of(
-            new QueryParam("country", false, "string", List.of("id", "ph", "th", "my", "vn", "sg"))),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("lazada-product", new Operation(
-            "lazada-product",
-            "GET",
-            "/lazada/product",
-            List.of(),
-            List.of(
-            new QueryParam("country", false, "string", List.of("id", "ph", "th", "my", "vn", "sg")),
-            new QueryParam("item_id", true, "integer", List.of()),
-            new QueryParam("sku_id", false, "integer", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("lazada-search", new Operation(
-            "lazada-search",
-            "GET",
-            "/lazada/search",
-            List.of(),
-            List.of(
-            new QueryParam("country", false, "string", List.of("id", "ph", "th", "my", "vn", "sg")),
-            new QueryParam("q", true, "string", List.of()),
+            new QueryParam("keyword", false, "string", List.of()),
             new QueryParam("page", false, "integer", List.of()),
-            new QueryParam("sort", false, "string", List.of("popularity", "priceasc", "pricedesc"))),
+            new QueryParam("limit", false, "integer", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             true,
             List.of()));
-        m.put("leboncoin-listing", new Operation(
-            "leboncoin-listing",
+        m.put("karirhub-vacancy", new Operation(
+            "karirhub-vacancy",
             "GET",
-            "/leboncoin/listing",
+            "/karirhub/vacancy",
+            List.of(),
+            List.of(
+            new QueryParam("id", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("kfc-delivery-estimate", new Operation(
+            "kfc-delivery-estimate",
+            "GET",
+            "/kfc/delivery-estimate",
+            List.of(),
+            List.of(
+            new QueryParam("store_number", true, "string", List.of()),
+            new QueryParam("address1", true, "string", List.of()),
+            new QueryParam("address2", false, "string", List.of()),
+            new QueryParam("city", true, "string", List.of()),
+            new QueryParam("state", true, "string", List.of()),
+            new QueryParam("postal_code", true, "string", List.of()),
+            new QueryParam("country_code", false, "string", List.of()),
+            new QueryParam("latitude", true, "number", List.of()),
+            new QueryParam("longitude", true, "number", List.of()),
+            new QueryParam("order_subtotal", true, "number", List.of()),
+            new QueryParam("pickup_at", false, "string", List.of()),
+            new QueryParam("delivery_provider", false, "string", List.of("DOORDASH", "MOCK_DOORDASH", "INTERNAL"))),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("kfc-menu", new Operation(
+            "kfc-menu",
+            "GET",
+            "/kfc/menu",
+            List.of(),
+            List.of(
+            new QueryParam("store_number", true, "string", List.of()),
+            new QueryParam("channel", false, "string", List.of("WEB", "MOBILE", "POS", "KIOSK", "DOORDASH", "UBEREATS", "GRUBHUB", "IOS", "ANDROID", "DELIVEROO", "JUST_EAT", "CALL_CENTER"))),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("kfc-nearby", new Operation(
+            "kfc-nearby",
+            "GET",
+            "/kfc/nearby",
+            List.of(),
+            List.of(
+            new QueryParam("latitude", true, "number", List.of()),
+            new QueryParam("longitude", true, "number", List.of()),
+            new QueryParam("radius_miles", false, "number", List.of()),
+            new QueryParam("occasion", false, "string", List.of("DELIVERY", "CARRYOUT", "DINE_IN", "DRIVE_THRU", "CATERING_CARRYOUT")),
+            new QueryParam("max_results", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("kfc-promotion", new Operation(
+            "kfc-promotion",
+            "GET",
+            "/kfc/promotion",
+            List.of(),
+            List.of(
+            new QueryParam("code", false, "string", List.of()),
+            new QueryParam("serialized_code", false, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("kfc-promotions", new Operation(
+            "kfc-promotions",
+            "GET",
+            "/kfc/promotions",
+            List.of(),
+            List.of(
+            new QueryParam("store_number", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("kfc-store", new Operation(
+            "kfc-store",
+            "GET",
+            "/kfc/store",
+            List.of(),
+            List.of(
+            new QueryParam("store_number", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("kfc-stores", new Operation(
+            "kfc-stores",
+            "GET",
+            "/kfc/stores",
+            List.of(),
+            List.of(
+            new QueryParam("store_number", false, "string", List.of()),
+            new QueryParam("city", false, "string", List.of()),
+            new QueryParam("state", false, "string", List.of()),
+            new QueryParam("postal_code", false, "string", List.of()),
+            new QueryParam("name", false, "string", List.of()),
+            new QueryParam("franchise_code", false, "string", List.of()),
+            new QueryParam("appear_in_store_results", false, "boolean", List.of()),
+            new QueryParam("sort", false, "string", List.of("store_number_asc", "store_number_desc", "name_asc", "name_desc", "franchise_code_asc", "franchise_code_desc")),
+            new QueryParam("max_results", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("khaleejtimes-article", new Operation(
+            "khaleejtimes-article",
+            "GET",
+            "/khaleejtimes/article",
             List.of(),
             List.of(
             new QueryParam("url", true, "string", List.of())),
@@ -108,24 +389,37 @@ final class OperationChunk52 {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("leboncoin-search", new Operation(
-            "leboncoin-search",
+        m.put("khaleejtimes-author", new Operation(
+            "khaleejtimes-author",
             "GET",
-            "/leboncoin/search",
+            "/khaleejtimes/author",
             List.of(),
             List.of(
-            new QueryParam("location", true, "string", List.of())),
+            new QueryParam("url", true, "string", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("letterboxd-film", new Operation(
-            "letterboxd-film",
+        m.put("khaleejtimes-headlines", new Operation(
+            "khaleejtimes-headlines",
             "GET",
-            "/letterboxd/film/{slug}",
-            List.of("slug"),
+            "/khaleejtimes/headlines",
+            List.of(),
+            List.of(
+            new QueryParam("section", true, "string", List.of("business", "business-property", "metaverse", "metaverse-blockchain", "metaverse-web3", "business-auto", "business-aviation", "business-corporate", "business-cryptocurrency", "business-currency-exchange", "business-economy", "business-energy", "business-finance", "business-infrastructure", "business-markets", "business-personal-finance", "business-tech", "business-telecom", "entertainment", "entertainment-gaming", "entertainment-local-events", "entertainment-movies", "entertainment-music", "entertainment-ott", "entertainment-things-to-do-in-the-uae", "life-and-living", "life-and-living-banking-in-uae", "life-and-living-housing-in-uae", "life-and-living-public-transport-in-uae", "life-and-living-schooling-in-uae", "life-and-living-uae-holidays", "life-and-living-visa-and-immigration-in-uae", "lifestyle", "lifestyle-arts", "lifestyle-beauty", "lifestyle-books", "lifestyle-fashion", "lifestyle-food", "lifestyle-gadgets", "lifestyle-health", "lifestyle-home", "lifestyle-mental-health", "lifestyle-parenting", "lifestyle-restaurant-reviews", "lifestyle-shopping", "lifestyle-wellness", "lifestyle-women-and-money", "lifestyle-writers-corner", "opinion", "opinion-columnists", "opinion-editorial", "offbeat", "long-reads", "space", "reviews", "reviews-movie-reviews", "reviews-tech-reviews", "sports", "sports-cricket", "sports-f1", "sports-fifa-world-cup", "sports-football", "sports-golf", "sports-horse-racing", "sports-tennis", "sports-local-sports", "travel", "travel-uae-attractions", "uae", "uae-crime", "uae-education", "uae-emergencies", "uae-environment", "uae-expo-city-dubai", "uae-government", "uae-legal", "uae-transport", "uae-weather", "world", "world-africa", "world-americas", "world-asia", "world-europe", "world-gulf", "world-mena", "uae-eid-al-etihad", "metaverse-nfts", "leadership", "leadership-interviews", "leadership-breaking-bread", "leadership-stories", "leadership-contributors", "uae-schools-and-parents", "uae-global-indians"))),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("khaleejtimes-news", new Operation(
+            "khaleejtimes-news",
+            "GET",
+            "/khaleejtimes/news",
+            List.of(),
             List.of(),
             List.of(),
             null,
@@ -133,27 +427,195 @@ final class OperationChunk52 {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("letterboxd-film-members", new Operation(
-            "letterboxd-film-members",
+        m.put("khaleejtimes-sections", new Operation(
+            "khaleejtimes-sections",
             "GET",
-            "/letterboxd/film/{slug}/members",
-            List.of("slug"),
+            "/khaleejtimes/sections",
+            List.of(),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("kick-categories", new Operation(
+            "kick-categories",
+            "GET",
+            "/kick/categories",
+            List.of(),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("kick-category-clips", new Operation(
+            "kick-category-clips",
+            "GET",
+            "/kick/category-clips",
+            List.of(),
             List.of(
-            new QueryParam("type", false, "string", List.of("members", "fans", "likes")),
-            new QueryParam("sort", false, "string", List.of("date", "date-earliest", "name", "popular")),
-            new QueryParam("rating", false, "string", List.of()),
-            new QueryParam("page", false, "integer", List.of())),
+            new QueryParam("slug", true, "string", List.of()),
+            new QueryParam("cursor", false, "string", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             true,
-            List.of()));
-        m.put("letterboxd-film-rating-histogram", new Operation(
-            "letterboxd-film-rating-histogram",
+            List.of("cursor")));
+        m.put("kick-channel", new Operation(
+            "kick-channel",
             "GET",
-            "/letterboxd/film/{slug}/rating-histogram",
-            List.of("slug"),
+            "/kick/channel",
+            List.of(),
+            List.of(
+            new QueryParam("slug", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("kick-channel-chatroom", new Operation(
+            "kick-channel-chatroom",
+            "GET",
+            "/kick/channel-chatroom",
+            List.of(),
+            List.of(
+            new QueryParam("slug", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("kick-channel-clips", new Operation(
+            "kick-channel-clips",
+            "GET",
+            "/kick/channel-clips",
+            List.of(),
+            List.of(
+            new QueryParam("slug", true, "string", List.of()),
+            new QueryParam("cursor", false, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
+            List.of("cursor")));
+        m.put("kick-channel-emotes", new Operation(
+            "kick-channel-emotes",
+            "GET",
+            "/kick/channel-emotes",
+            List.of(),
+            List.of(
+            new QueryParam("slug", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("kick-channel-gift-leaderboard", new Operation(
+            "kick-channel-gift-leaderboard",
+            "GET",
+            "/kick/channel-gift-leaderboard",
+            List.of(),
+            List.of(
+            new QueryParam("slug", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("kick-channel-links", new Operation(
+            "kick-channel-links",
+            "GET",
+            "/kick/channel-links",
+            List.of(),
+            List.of(
+            new QueryParam("slug", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("kick-channel-streams", new Operation(
+            "kick-channel-streams",
+            "GET",
+            "/kick/channel-streams",
+            List.of(),
+            List.of(
+            new QueryParam("slug", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("kick-channel-videos", new Operation(
+            "kick-channel-videos",
+            "GET",
+            "/kick/channel-videos",
+            List.of(),
+            List.of(
+            new QueryParam("slug", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("kick-clip", new Operation(
+            "kick-clip",
+            "GET",
+            "/kick/clip",
+            List.of(),
+            List.of(
+            new QueryParam("id", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("kick-clips", new Operation(
+            "kick-clips",
+            "GET",
+            "/kick/clips",
+            List.of(),
+            List.of(
+            new QueryParam("sort", false, "string", List.of("date", "views")),
+            new QueryParam("time", false, "string", List.of("day", "week", "month", "all")),
+            new QueryParam("cursor", false, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
+            List.of("cursor")));
+        m.put("kick-drops", new Operation(
+            "kick-drops",
+            "GET",
+            "/kick/drops",
+            List.of(),
+            List.of(
+            new QueryParam("status", false, "string", List.of("active", "expired", "all"))),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("kick-gifts", new Operation(
+            "kick-gifts",
+            "GET",
+            "/kick/gifts",
+            List.of(),
             List.of(),
             List.of(),
             null,
@@ -161,28 +623,42 @@ final class OperationChunk52 {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("letterboxd-film-reviews", new Operation(
-            "letterboxd-film-reviews",
+        m.put("kick-languages", new Operation(
+            "kick-languages",
             "GET",
-            "/letterboxd/film/{slug}/reviews",
-            List.of("slug"),
+            "/kick/languages",
+            List.of(),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("kick-livestreams", new Operation(
+            "kick-livestreams",
+            "GET",
+            "/kick/livestreams",
+            List.of(),
             List.of(
+            new QueryParam("sort", false, "string", List.of("viewer_count_desc", "featured")),
+            new QueryParam("language", false, "string", List.of()),
+            new QueryParam("category_id", false, "integer", List.of()),
             new QueryParam("limit", false, "integer", List.of()),
-            new QueryParam("sort", false, "string", List.of("activity", "added", "added-earliest", "entry-rating", "entry-rating-lowest")),
-            new QueryParam("rating", false, "string", List.of()),
-            new QueryParam("page", false, "integer", List.of())),
+            new QueryParam("after", false, "string", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
-            true,
+            false,
             List.of()));
-        m.put("letterboxd-film-similar", new Operation(
-            "letterboxd-film-similar",
+        m.put("kick-search-categories", new Operation(
+            "kick-search-categories",
             "GET",
-            "/letterboxd/film/{slug}/similar",
-            List.of("slug"),
+            "/kick/search-categories",
+            List.of(),
             List.of(
+            new QueryParam("query", true, "string", List.of()),
             new QueryParam("limit", false, "integer", List.of())),
             List.of(),
             null,
@@ -190,21 +666,28 @@ final class OperationChunk52 {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("letterboxd-films", new Operation(
-            "letterboxd-films",
+        m.put("kick-search-channels", new Operation(
+            "kick-search-channels",
             "GET",
-            "/letterboxd/films",
+            "/kick/search-channels",
             List.of(),
             List.of(
-            new QueryParam("sort", false, "string", List.of("popular", "name", "release", "release-earliest", "rating", "rating-lowest", "shortest", "longest")),
-            new QueryParam("period", false, "string", List.of("day", "week", "month", "year")),
-            new QueryParam("genre", false, "string", List.of()),
-            new QueryParam("decade", false, "string", List.of()),
-            new QueryParam("year", false, "string", List.of()),
-            new QueryParam("upcoming", false, "boolean", List.of()),
-            new QueryParam("service", false, "string", List.of()),
-            new QueryParam("country", false, "string", List.of()),
-            new QueryParam("language", false, "string", List.of()),
+            new QueryParam("query", true, "string", List.of()),
+            new QueryParam("live", false, "boolean", List.of()),
+            new QueryParam("limit", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("kick-subcategories", new Operation(
+            "kick-subcategories",
+            "GET",
+            "/kick/subcategories",
+            List.of(),
+            List.of(
+            new QueryParam("category", false, "string", List.of("games", "irl", "music", "gambling", "creative", "alternative", "chat-roulette")),
             new QueryParam("page", false, "integer", List.of()),
             new QueryParam("limit", false, "integer", List.of())),
             List.of(),
@@ -213,300 +696,10 @@ final class OperationChunk52 {
             List.of("ApiKeyAuth"),
             true,
             List.of()));
-        m.put("letterboxd-films-filters", new Operation(
-            "letterboxd-films-filters",
+        m.put("kick-subcategory", new Operation(
+            "kick-subcategory",
             "GET",
-            "/letterboxd/films/filters",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("letterboxd-list", new Operation(
-            "letterboxd-list",
-            "GET",
-            "/letterboxd/list/{username}/{slug}",
-            List.of("username", "slug"),
-            List.of(
-            new QueryParam("page", false, "integer", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            true,
-            List.of()));
-        m.put("letterboxd-lists", new Operation(
-            "letterboxd-lists",
-            "GET",
-            "/letterboxd/lists",
-            List.of(),
-            List.of(
-            new QueryParam("period", false, "string", List.of("week", "month", "year")),
-            new QueryParam("page", false, "integer", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            true,
-            List.of()));
-        m.put("letterboxd-member", new Operation(
-            "letterboxd-member",
-            "GET",
-            "/letterboxd/member/{username}",
-            List.of("username"),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("letterboxd-member-diary", new Operation(
-            "letterboxd-member-diary",
-            "GET",
-            "/letterboxd/member/{username}/diary",
-            List.of("username"),
-            List.of(
-            new QueryParam("year", false, "integer", List.of()),
-            new QueryParam("month", false, "integer", List.of()),
-            new QueryParam("page", false, "integer", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            true,
-            List.of()));
-        m.put("letterboxd-member-film-activity", new Operation(
-            "letterboxd-member-film-activity",
-            "GET",
-            "/letterboxd/member/{username}/film/{slug}/activity",
-            List.of("username", "slug"),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("letterboxd-member-films", new Operation(
-            "letterboxd-member-films",
-            "GET",
-            "/letterboxd/member/{username}/films",
-            List.of("username"),
-            List.of(
-            new QueryParam("view", false, "string", List.of("films", "likes")),
-            new QueryParam("sort", false, "string", List.of("release", "date", "date-earliest", "entry-rating", "entry-rating-lowest", "longest", "name", "popular", "rated-date", "rated-date-earliest", "rating", "rating-lowest", "release-earliest", "shortest", "shuffle")),
-            new QueryParam("genre", false, "string", List.of()),
-            new QueryParam("decade", false, "string", List.of()),
-            new QueryParam("service", false, "string", List.of()),
-            new QueryParam("rating", false, "string", List.of()),
-            new QueryParam("page", false, "integer", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            true,
-            List.of()));
-        m.put("letterboxd-member-followers", new Operation(
-            "letterboxd-member-followers",
-            "GET",
-            "/letterboxd/member/{username}/followers",
-            List.of("username"),
-            List.of(
-            new QueryParam("page", false, "integer", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            true,
-            List.of()));
-        m.put("letterboxd-member-following", new Operation(
-            "letterboxd-member-following",
-            "GET",
-            "/letterboxd/member/{username}/following",
-            List.of("username"),
-            List.of(
-            new QueryParam("page", false, "integer", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            true,
-            List.of()));
-        m.put("letterboxd-member-lists", new Operation(
-            "letterboxd-member-lists",
-            "GET",
-            "/letterboxd/member/{username}/lists",
-            List.of("username"),
-            List.of(
-            new QueryParam("page", false, "integer", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            true,
-            List.of()));
-        m.put("letterboxd-member-watchlist", new Operation(
-            "letterboxd-member-watchlist",
-            "GET",
-            "/letterboxd/member/{username}/watchlist",
-            List.of("username"),
-            List.of(
-            new QueryParam("sort", false, "string", List.of("added", "added-earliest", "name", "popular", "shuffle", "release", "release-earliest", "rating", "rating-lowest", "shortest", "longest", "owner-diary", "owner-diary-earliest", "owner-rating", "owner-rating-lowest")),
-            new QueryParam("page", false, "integer", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            true,
-            List.of()));
-        m.put("letterboxd-options", new Operation(
-            "letterboxd-options",
-            "GET",
-            "/letterboxd/options",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("letterboxd-person", new Operation(
-            "letterboxd-person",
-            "GET",
-            "/letterboxd/person/{slug}",
-            List.of("slug"),
-            List.of(
-            new QueryParam("role", false, "string", List.of("actor", "director", "writer", "producer", "executive-producer", "editor", "cinematography", "composer", "production-design", "art-direction", "costume-design", "makeup", "sound", "visual-effects", "special-effects", "stunts", "lighting", "set-decoration", "additional-directing", "additional-photography", "assistant-director", "camera-operator", "story", "songs")),
-            new QueryParam("limit", false, "integer", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("letterboxd-popular", new Operation(
-            "letterboxd-popular",
-            "GET",
-            "/letterboxd/popular",
-            List.of(),
-            List.of(
-            new QueryParam("period", false, "string", List.of("day", "week", "month", "year")),
-            new QueryParam("genre", false, "string", List.of()),
-            new QueryParam("decade", false, "string", List.of()),
-            new QueryParam("limit", false, "integer", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("letterboxd-search", new Operation(
-            "letterboxd-search",
-            "GET",
-            "/letterboxd/search",
-            List.of(),
-            List.of(
-            new QueryParam("q", true, "string", List.of()),
-            new QueryParam("type", false, "string", List.of("film")),
-            new QueryParam("limit", false, "integer", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("levelsfyi-cities", new Operation(
-            "levelsfyi-cities",
-            "GET",
-            "/levelsfyi/cities",
-            List.of(),
-            List.of(
-            new QueryParam("query", true, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("levelsfyi-communities", new Operation(
-            "levelsfyi-communities",
-            "GET",
-            "/levelsfyi/communities",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("levelsfyi-community-comments", new Operation(
-            "levelsfyi-community-comments",
-            "GET",
-            "/levelsfyi/community-comments",
-            List.of(),
-            List.of(
-            new QueryParam("thread_id", true, "integer", List.of()),
-            new QueryParam("order", false, "string", List.of("DESC", "ASC")),
-            new QueryParam("limit", false, "integer", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("levelsfyi-community-feed", new Operation(
-            "levelsfyi-community-feed",
-            "GET",
-            "/levelsfyi/community-feed",
-            List.of(),
-            List.of(
-            new QueryParam("type", true, "string", List.of("trending", "new", "relevance", "topOfLastMonth")),
-            new QueryParam("community_id", false, "integer", List.of()),
-            new QueryParam("search", false, "string", List.of()),
-            new QueryParam("limit", false, "integer", List.of()),
-            new QueryParam("skip_thread_ids", false, "array", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("levelsfyi-community-thread", new Operation(
-            "levelsfyi-community-thread",
-            "GET",
-            "/levelsfyi/community-thread",
-            List.of(),
-            List.of(
-            new QueryParam("id", true, "integer", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("levelsfyi-companies-by-level", new Operation(
-            "levelsfyi-companies-by-level",
-            "GET",
-            "/levelsfyi/companies-by-level",
-            List.of(),
-            List.of(
-            new QueryParam("job_family_slug", false, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("levelsfyi-company", new Operation(
-            "levelsfyi-company",
-            "GET",
-            "/levelsfyi/company",
+            "/kick/subcategory",
             List.of(),
             List.of(
             new QueryParam("slug", true, "string", List.of())),
@@ -516,12 +709,38 @@ final class OperationChunk52 {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("levelsfyi-company-default-country", new Operation(
-            "levelsfyi-company-default-country",
+        m.put("kick-top-channels", new Operation(
+            "kick-top-channels",
             "GET",
-            "/levelsfyi/company-default-country",
+            "/kick/top-channels",
+            List.of(),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("kick-video", new Operation(
+            "kick-video",
+            "GET",
+            "/kick/video",
             List.of(),
             List.of(
+            new QueryParam("id", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("kickstarter-comments", new Operation(
+            "kickstarter-comments",
+            "GET",
+            "/kickstarter/comments",
+            List.of(),
+            List.of(
+            new QueryParam("creator", true, "string", List.of()),
             new QueryParam("slug", true, "string", List.of())),
             List.of(),
             null,
@@ -529,314 +748,135 @@ final class OperationChunk52 {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("levelsfyi-company-search", new Operation(
-            "levelsfyi-company-search",
+        m.put("kickstarter-discover", new Operation(
+            "kickstarter-discover",
             "GET",
-            "/levelsfyi/company-search",
+            "/kickstarter/discover",
             List.of(),
             List.of(
-            new QueryParam("query", true, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("levelsfyi-currencies", new Operation(
-            "levelsfyi-currencies",
-            "GET",
-            "/levelsfyi/currencies",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("levelsfyi-focus-tags", new Operation(
-            "levelsfyi-focus-tags",
-            "GET",
-            "/levelsfyi/focus-tags",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("levelsfyi-histogram", new Operation(
-            "levelsfyi-histogram",
-            "GET",
-            "/levelsfyi/histogram",
-            List.of(),
-            List.of(
-            new QueryParam("job_family_slug", true, "string", List.of()),
-            new QueryParam("location_slug", true, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("levelsfyi-job-families", new Operation(
-            "levelsfyi-job-families",
-            "GET",
-            "/levelsfyi/job-families",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("levelsfyi-job-titles", new Operation(
-            "levelsfyi-job-titles",
-            "GET",
-            "/levelsfyi/job-titles",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("levelsfyi-locations", new Operation(
-            "levelsfyi-locations",
-            "GET",
-            "/levelsfyi/locations",
-            List.of(),
-            List.of(
-            new QueryParam("slugs", true, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("levelsfyi-news-stories", new Operation(
-            "levelsfyi-news-stories",
-            "GET",
-            "/levelsfyi/news-stories",
-            List.of(),
-            List.of(
-            new QueryParam("limit", false, "integer", List.of()),
-            new QueryParam("offset", false, "integer", List.of())),
+            new QueryParam("category_id", false, "integer", List.of()),
+            new QueryParam("term", false, "string", List.of()),
+            new QueryParam("sort", false, "string", List.of("magic", "popularity", "newest", "end_date", "most_funded")),
+            new QueryParam("page", false, "integer", List.of()),
+            new QueryParam("state", false, "array", List.of("upcoming", "live", "late_pledge", "canceled", "failed", "successful")),
+            new QueryParam("staff_pick_only", false, "boolean", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             true,
             List.of()));
-        m.put("levelsfyi-salaries", new Operation(
-            "levelsfyi-salaries",
+        m.put("kickstarter-project", new Operation(
+            "kickstarter-project",
             "GET",
-            "/levelsfyi/salaries",
+            "/kickstarter/project",
             List.of(),
             List.of(
-            new QueryParam("job_family_slug", true, "string", List.of()),
-            new QueryParam("country_ids", false, "string", List.of()),
-            new QueryParam("currency", false, "string", List.of()),
-            new QueryParam("company_slug", false, "string", List.of()),
-            new QueryParam("focus_tag_slug", false, "string", List.of()),
+            new QueryParam("creator", true, "string", List.of()),
+            new QueryParam("slug", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("kickstarter-updates", new Operation(
+            "kickstarter-updates",
+            "GET",
+            "/kickstarter/updates",
+            List.of(),
+            List.of(
+            new QueryParam("creator", true, "string", List.of()),
+            new QueryParam("slug", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("klook-activity", new Operation(
+            "klook-activity",
+            "GET",
+            "/klook/activities/{activity_id}",
+            List.of("activity_id"),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("klook-attractions-categories", new Operation(
+            "klook-attractions-categories",
+            "GET",
+            "/klook/attractions/categories",
+            List.of(),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("klook-attractions-destinations", new Operation(
+            "klook-attractions-destinations",
+            "GET",
+            "/klook/attractions/destinations",
+            List.of(),
+            List.of(
+            new QueryParam("city_id", false, "integer", List.of()),
+            new QueryParam("country_id", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("klook-attractions-highlights", new Operation(
+            "klook-attractions-highlights",
+            "GET",
+            "/klook/attractions/highlights",
+            List.of(),
+            List.of(
+            new QueryParam("city_id", false, "integer", List.of()),
+            new QueryParam("country_id", false, "integer", List.of()),
+            new QueryParam("type", false, "string", List.of("city", "country"))),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("klook-attractions-search", new Operation(
+            "klook-attractions-search",
+            "GET",
+            "/klook/attractions/search",
+            List.of(),
+            List.of(
+            new QueryParam("city_id", false, "integer", List.of()),
+            new QueryParam("category_id", false, "integer", List.of()),
+            new QueryParam("sort", false, "string", List.of("recommended", "bestselling", "top_rated", "price_low_to_high", "newest")),
+            new QueryParam("price_min", false, "integer", List.of()),
+            new QueryParam("price_max", false, "integer", List.of()),
+            new QueryParam("service_lang_tag", false, "integer", List.of()),
+            new QueryParam("duration_tag", false, "integer", List.of()),
+            new QueryParam("other_filters_tag", false, "integer", List.of()),
+            new QueryParam("page", false, "integer", List.of()),
+            new QueryParam("per_page", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
+            List.of()));
+        m.put("klook-attractions-suggest", new Operation(
+            "klook-attractions-suggest",
+            "GET",
+            "/klook/attractions/suggest",
+            List.of(),
+            List.of(
+            new QueryParam("query", true, "string", List.of()),
             new QueryParam("limit", false, "integer", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("levelsfyi-sitemap", new Operation(
-            "levelsfyi-sitemap",
-            "GET",
-            "/levelsfyi/sitemap",
-            List.of(),
-            List.of(
-            new QueryParam("url", false, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("levelsfyi-top-companies", new Operation(
-            "levelsfyi-top-companies",
-            "GET",
-            "/levelsfyi/top-companies",
-            List.of(),
-            List.of(
-            new QueryParam("job_family_slug", true, "string", List.of()),
-            new QueryParam("country_id", true, "integer", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("lichess-broadcast", new Operation(
-            "lichess-broadcast",
-            "GET",
-            "/lichess/broadcast",
-            List.of(),
-            List.of(
-            new QueryParam("id", true, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("lichess-broadcast-pgn", new Operation(
-            "lichess-broadcast-pgn",
-            "GET",
-            "/lichess/broadcast/pgn",
-            List.of(),
-            List.of(
-            new QueryParam("id", true, "string", List.of()),
-            new QueryParam("clocks", false, "boolean", List.of()),
-            new QueryParam("comments", false, "boolean", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("lichess-broadcast-player", new Operation(
-            "lichess-broadcast-player",
-            "GET",
-            "/lichess/broadcast/player",
-            List.of(),
-            List.of(
-            new QueryParam("id", true, "string", List.of()),
-            new QueryParam("playerId", true, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("lichess-broadcast-players", new Operation(
-            "lichess-broadcast-players",
-            "GET",
-            "/lichess/broadcast/players",
-            List.of(),
-            List.of(
-            new QueryParam("id", true, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("lichess-broadcast-round", new Operation(
-            "lichess-broadcast-round",
-            "GET",
-            "/lichess/broadcast/round",
-            List.of(),
-            List.of(
-            new QueryParam("id", true, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("lichess-broadcast-round-pgn", new Operation(
-            "lichess-broadcast-round-pgn",
-            "GET",
-            "/lichess/broadcast/round/pgn",
-            List.of(),
-            List.of(
-            new QueryParam("id", true, "string", List.of()),
-            new QueryParam("clocks", false, "boolean", List.of()),
-            new QueryParam("comments", false, "boolean", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("lichess-broadcast-teams", new Operation(
-            "lichess-broadcast-teams",
-            "GET",
-            "/lichess/broadcast/teams",
-            List.of(),
-            List.of(
-            new QueryParam("id", true, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("lichess-broadcasts", new Operation(
-            "lichess-broadcasts",
-            "GET",
-            "/lichess/broadcasts",
-            List.of(),
-            List.of(
-            new QueryParam("nb", false, "integer", List.of()),
-            new QueryParam("live", false, "boolean", List.of()),
-            new QueryParam("html", false, "boolean", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("lichess-broadcasts-by-user", new Operation(
-            "lichess-broadcasts-by-user",
-            "GET",
-            "/lichess/broadcasts/by-user",
-            List.of(),
-            List.of(
-            new QueryParam("username", true, "string", List.of()),
-            new QueryParam("page", false, "integer", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            true,
-            List.of()));
-        m.put("lichess-broadcasts-search", new Operation(
-            "lichess-broadcasts-search",
-            "GET",
-            "/lichess/broadcasts/search",
-            List.of(),
-            List.of(
-            new QueryParam("q", true, "string", List.of()),
-            new QueryParam("page", false, "integer", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            true,
-            List.of()));
-        m.put("lichess-broadcasts-top", new Operation(
-            "lichess-broadcasts-top",
-            "GET",
-            "/lichess/broadcasts/top",
-            List.of(),
-            List.of(
-            new QueryParam("page", false, "integer", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            true,
-            List.of()));
-        m.put("lichess-cloud-eval", new Operation(
-            "lichess-cloud-eval",
-            "GET",
-            "/lichess/cloud-eval",
-            List.of(),
-            List.of(
-            new QueryParam("fen", true, "string", List.of()),
-            new QueryParam("multiPv", false, "integer", List.of()),
-            new QueryParam("variant", false, "string", List.of("standard", "chess960", "crazyhouse", "antichess", "atomic", "horde", "kingOfTheHill", "racingKings", "threeCheck", "fromPosition"))),
             List.of(),
             null,
             false,

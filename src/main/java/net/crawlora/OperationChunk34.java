@@ -9,145 +9,23 @@ final class OperationChunk34 {
     private OperationChunk34() {}
 
     static void populate(Map<String, Operation> m) {
-        m.put("fotmob-lineup-builder-team", new Operation(
-            "fotmob-lineup-builder-team",
+        m.put("flightaware-aircraft-types", new Operation(
+            "flightaware-aircraft-types",
             "GET",
-            "/fotmob/lineup-builder-team",
+            "/flightaware/aircraft-types",
             List.of(),
             List.of(
-            new QueryParam("team_id", true, "string", List.of())),
+            new QueryParam("view", false, "string", List.of("catalog", "airborne"))),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("fotmob-match", new Operation(
-            "fotmob-match",
+        m.put("flightaware-airlines", new Operation(
+            "flightaware-airlines",
             "GET",
-            "/fotmob/match",
-            List.of(),
-            List.of(
-            new QueryParam("id", true, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("fotmob-match-heatmap", new Operation(
-            "fotmob-match-heatmap",
-            "GET",
-            "/fotmob/match-heatmap",
-            List.of(),
-            List.of(
-            new QueryParam("match_id", true, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("fotmob-match-media", new Operation(
-            "fotmob-match-media",
-            "GET",
-            "/fotmob/match-media",
-            List.of(),
-            List.of(
-            new QueryParam("id", true, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("fotmob-match-news", new Operation(
-            "fotmob-match-news",
-            "GET",
-            "/fotmob/match-news",
-            List.of(),
-            List.of(
-            new QueryParam("id", true, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("fotmob-match-odds", new Operation(
-            "fotmob-match-odds",
-            "GET",
-            "/fotmob/match-odds",
-            List.of(),
-            List.of(
-            new QueryParam("match_id", true, "string", List.of()),
-            new QueryParam("provider_name", true, "string", List.of()),
-            new QueryParam("status_id", false, "integer", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("fotmob-matches", new Operation(
-            "fotmob-matches",
-            "GET",
-            "/fotmob/matches",
-            List.of(),
-            List.of(
-            new QueryParam("date", true, "string", List.of()),
-            new QueryParam("timezone", false, "string", List.of()),
-            new QueryParam("ongoing", false, "boolean", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("fotmob-news", new Operation(
-            "fotmob-news",
-            "GET",
-            "/fotmob/news",
-            List.of(),
-            List.of(
-            new QueryParam("league_id", true, "string", List.of()),
-            new QueryParam("start_index", false, "integer", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("fotmob-news-article", new Operation(
-            "fotmob-news-article",
-            "GET",
-            "/fotmob/news-article",
-            List.of(),
-            List.of(
-            new QueryParam("id", true, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("fotmob-odds", new Operation(
-            "fotmob-odds",
-            "GET",
-            "/fotmob/odds",
-            List.of(),
-            List.of(
-            new QueryParam("country", true, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("fotmob-odds-countries", new Operation(
-            "fotmob-odds-countries",
-            "GET",
-            "/fotmob/odds-countries",
+            "/flightaware/airlines",
             List.of(),
             List.of(),
             List.of(),
@@ -156,237 +34,533 @@ final class OperationChunk34 {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("fotmob-player", new Operation(
-            "fotmob-player",
+        m.put("flightaware-airport", new Operation(
+            "flightaware-airport",
             "GET",
-            "/fotmob/player",
+            "/flightaware/airport",
             List.of(),
             List.of(
-            new QueryParam("id", true, "string", List.of())),
+            new QueryParam("code", true, "string", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("fotmob-player-matches", new Operation(
-            "fotmob-player-matches",
+        m.put("flightaware-airport-directory", new Operation(
+            "flightaware-airport-directory",
             "GET",
-            "/fotmob/player-matches",
+            "/flightaware/airport-directory",
             List.of(),
             List.of(
-            new QueryParam("player_id", true, "string", List.of()),
-            new QueryParam("league_id", false, "string", List.of()),
-            new QueryParam("team_id", false, "string", List.of()),
-            new QueryParam("before", false, "string", List.of())),
+            new QueryParam("state", true, "string", List.of("AK", "AL", "AR", "AS", "AZ", "CA", "CO", "CQ", "CT", "DC", "DE", "FL", "GA", "GU", "HI", "IA", "ID", "IL", "IN", "KS", "KY", "LA", "MA", "MD", "ME", "MI", "MN", "MO", "MQ", "MS", "MT", "NC", "ND", "NE", "NH", "NJ", "NM", "NV", "NY", "OH", "OK", "OR", "PA", "PR", "RI", "SC", "SD", "TN", "TX", "UT", "VA", "VI", "VT", "WA", "WI", "WV", "WY"))),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("fotmob-player-vs-player", new Operation(
-            "fotmob-player-vs-player",
+        m.put("flightaware-airport-info", new Operation(
+            "flightaware-airport-info",
             "GET",
-            "/fotmob/player-vs-player",
+            "/flightaware/airport-info",
             List.of(),
             List.of(
-            new QueryParam("player_id1", true, "string", List.of()),
-            new QueryParam("player_id2", true, "string", List.of()),
-            new QueryParam("stage_ids1", false, "string", List.of()),
-            new QueryParam("stage_ids2", false, "string", List.of())),
+            new QueryParam("code", true, "string", List.of()),
+            new QueryParam("section", false, "string", List.of("overview", "weather", "remarks", "procedures"))),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("fotmob-referee-profile", new Operation(
-            "fotmob-referee-profile",
+        m.put("flightaware-airport-stats", new Operation(
+            "flightaware-airport-stats",
             "GET",
-            "/fotmob/referee-profile",
+            "/flightaware/airport-stats",
             List.of(),
             List.of(
-            new QueryParam("id", true, "string", List.of())),
+            new QueryParam("airport", true, "string", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("fotmob-rumours", new Operation(
-            "fotmob-rumours",
+        m.put("flightaware-cancellations", new Operation(
+            "flightaware-cancellations",
             "GET",
-            "/fotmob/rumours",
+            "/flightaware/cancellations",
             List.of(),
             List.of(
+            new QueryParam("type", true, "string", List.of("airline", "origin", "destination", "totals")),
+            new QueryParam("period", false, "string", List.of("minus3days", "minus2days", "yesterday", "today", "tomorrow", "plus2days")),
+            new QueryParam("airport", false, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("flightaware-delays", new Operation(
+            "flightaware-delays",
+            "GET",
+            "/flightaware/delays",
+            List.of(),
+            List.of(
+            new QueryParam("view", false, "string", List.of("map", "list"))),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("flightaware-findflight", new Operation(
+            "flightaware-findflight",
+            "GET",
+            "/flightaware/findflight",
+            List.of(),
+            List.of(
+            new QueryParam("origin", true, "string", List.of()),
+            new QueryParam("destination", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("flightaware-fir-boundaries", new Operation(
+            "flightaware-fir-boundaries",
+            "GET",
+            "/flightaware/fir-boundaries",
+            List.of(),
+            List.of(
+            new QueryParam("code", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("flightaware-fleet", new Operation(
+            "flightaware-fleet",
+            "GET",
+            "/flightaware/fleet",
+            List.of(),
+            List.of(
+            new QueryParam("airline", true, "string", List.of()),
+            new QueryParam("view", false, "string", List.of("airborne", "cancelled")),
+            new QueryParam("offset", false, "string", List.of()),
+            new QueryParam("order", false, "string", List.of("ident", "aircrafttype", "origin", "destination", "actualdeparturetime", "estimatedarrivaltime", "filed_departuretime")),
+            new QueryParam("sort", false, "string", List.of("ASC", "DESC"))),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
+            List.of()));
+        m.put("flightaware-flight", new Operation(
+            "flightaware-flight",
+            "GET",
+            "/flightaware/flight",
+            List.of(),
+            List.of(
+            new QueryParam("ident", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("flightaware-ifr-routes", new Operation(
+            "flightaware-ifr-routes",
+            "GET",
+            "/flightaware/ifr-routes",
+            List.of(),
+            List.of(
+            new QueryParam("origin", true, "string", List.of()),
+            new QueryParam("destination", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("flightaware-live-flights", new Operation(
+            "flightaware-live-flights",
+            "GET",
+            "/flightaware/live-flights",
+            List.of(),
+            List.of(
+            new QueryParam("aircraft_type", false, "string", List.of()),
+            new QueryParam("airline", false, "string", List.of()),
+            new QueryParam("airport", false, "string", List.of()),
+            new QueryParam("include_track", false, "string", List.of("true", "false"))),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("flightaware-registration", new Operation(
+            "flightaware-registration",
+            "GET",
+            "/flightaware/registration",
+            List.of(),
+            List.of(
+            new QueryParam("tail", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("flightaware-search", new Operation(
+            "flightaware-search",
+            "GET",
+            "/flightaware/search",
+            List.of(),
+            List.of(
+            new QueryParam("kind", true, "string", List.of("flight", "airport", "registration", "airline", "fir")),
+            new QueryParam("q", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("flightaware-sigmets", new Operation(
+            "flightaware-sigmets",
+            "GET",
+            "/flightaware/sigmets",
+            List.of(),
+            List.of(
+            new QueryParam("type", false, "string", List.of("all", "SIGMET", "AIRMET"))),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("flightaware-tfrs", new Operation(
+            "flightaware-tfrs",
+            "GET",
+            "/flightaware/tfrs",
+            List.of(),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("flightaware-vicinity-airports", new Operation(
+            "flightaware-vicinity-airports",
+            "GET",
+            "/flightaware/vicinity-airports",
+            List.of(),
+            List.of(
+            new QueryParam("min_lon", true, "string", List.of()),
+            new QueryParam("min_lat", true, "string", List.of()),
+            new QueryParam("max_lon", true, "string", List.of()),
+            new QueryParam("max_lat", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("flightradar24-aircraft", new Operation(
+            "flightradar24-aircraft",
+            "GET",
+            "/flightradar24/aircraft",
+            List.of(),
+            List.of(
+            new QueryParam("registration", true, "string", List.of()),
+            new QueryParam("date", false, "string", List.of()),
+            new QueryParam("page", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
+            List.of()));
+        m.put("flightradar24-aircraft-families", new Operation(
+            "flightradar24-aircraft-families",
+            "GET",
+            "/flightradar24/aircraft/families",
+            List.of(),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("flightradar24-airline", new Operation(
+            "flightradar24-airline",
+            "GET",
+            "/flightradar24/airline",
+            List.of(),
+            List.of(
+            new QueryParam("airline", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("flightradar24-airlines", new Operation(
+            "flightradar24-airlines",
+            "GET",
+            "/flightradar24/airlines",
+            List.of(),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("flightradar24-airport", new Operation(
+            "flightradar24-airport",
+            "GET",
+            "/flightradar24/airport",
+            List.of(),
+            List.of(
+            new QueryParam("code", true, "string", List.of()),
+            new QueryParam("plugin", false, "string", List.of("details", "flightdiary", "schedule", "weather", "runways", "satelliteImage", "scheduledRoutesStatistics")),
+            new QueryParam("satellite_scale", false, "string", List.of("1", "2", "4")),
+            new QueryParam("schedule_mode", false, "string", List.of("arrivals", "departures")),
+            new QueryParam("schedule_timestamp", false, "integer", List.of()),
             new QueryParam("page", false, "integer", List.of()),
-            new QueryParam("last", false, "string", List.of())),
+            new QueryParam("limit", false, "integer", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             true,
             List.of()));
-        m.put("fotmob-search", new Operation(
-            "fotmob-search",
+        m.put("flightradar24-airport-overview", new Operation(
+            "flightradar24-airport-overview",
             "GET",
-            "/fotmob/search",
+            "/flightradar24/airport/overview",
             List.of(),
             List.of(
-            new QueryParam("term", true, "string", List.of())),
+            new QueryParam("code", true, "string", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("fotmob-table", new Operation(
-            "fotmob-table",
+        m.put("flightradar24-airports", new Operation(
+            "flightradar24-airports",
             "GET",
-            "/fotmob/table",
+            "/flightradar24/airports",
             List.of(),
-            List.of(
-            new QueryParam("league_id", true, "string", List.of())),
+            List.of(),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("fotmob-team", new Operation(
-            "fotmob-team",
+        m.put("flightradar24-airports-country", new Operation(
+            "flightradar24-airports-country",
             "GET",
-            "/fotmob/team",
+            "/flightradar24/airports/country",
             List.of(),
             List.of(
-            new QueryParam("id", true, "string", List.of())),
+            new QueryParam("country", true, "string", List.of()),
+            new QueryParam("state", false, "string", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("fotmob-team-fixtures", new Operation(
-            "fotmob-team-fixtures",
+        m.put("flightradar24-airport-disruptions", new Operation(
+            "flightradar24-airport-disruptions",
             "GET",
-            "/fotmob/team-fixtures",
+            "/flightradar24/airports/disruptions",
             List.of(),
             List.of(
-            new QueryParam("team_id", true, "string", List.of()),
-            new QueryParam("cursor", true, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            true,
-            List.of("cursor")));
-        m.put("fotmob-team-news", new Operation(
-            "fotmob-team-news",
-            "GET",
-            "/fotmob/team-news",
-            List.of(),
-            List.of(
-            new QueryParam("team_id", true, "integer", List.of()),
-            new QueryParam("start_index", false, "integer", List.of())),
+            new QueryParam("continent", false, "string", List.of("worldwide", "europe", "north-america", "south-america", "asia", "africa", "oceania")),
+            new QueryParam("period", false, "string", List.of("live", "today", "yesterday", "tomorrow")),
+            new QueryParam("type", false, "string", List.of("arrivals", "departures", "both")),
+            new QueryParam("indices", false, "boolean", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("fotmob-transfer-feed", new Operation(
-            "fotmob-transfer-feed",
+        m.put("flightradar24-airport-traffic-stats", new Operation(
+            "flightradar24-airport-traffic-stats",
             "GET",
-            "/fotmob/transfer-feed",
+            "/flightradar24/airports/traffic-stats",
             List.of(),
             List.of(
+            new QueryParam("limit", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("flightradar24-flight", new Operation(
+            "flightradar24-flight",
+            "GET",
+            "/flightradar24/flight",
+            List.of(),
+            List.of(
+            new QueryParam("flight", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("flightradar24-flights", new Operation(
+            "flightradar24-flights",
+            "GET",
+            "/flightradar24/flights",
+            List.of(),
+            List.of(
+            new QueryParam("query", true, "string", List.of()),
+            new QueryParam("fetch_by", true, "string", List.of("flight", "reg")),
             new QueryParam("page", false, "integer", List.of()),
-            new QueryParam("last", false, "string", List.of())),
+            new QueryParam("limit", false, "integer", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             true,
             List.of()));
-        m.put("fotmob-transfers", new Operation(
-            "fotmob-transfers",
+        m.put("flightradar24-flight-history", new Operation(
+            "flightradar24-flight-history",
             "GET",
-            "/fotmob/transfers",
+            "/flightradar24/flights/history",
             List.of(),
             List.of(
-            new QueryParam("mode", false, "string", List.of("all", "rumours", "popular")),
-            new QueryParam("page", false, "integer", List.of()),
-            new QueryParam("last", false, "string", List.of("6months", "1year", "2years", "3years")),
-            new QueryParam("direction", false, "string", List.of("all", "in", "out")),
-            new QueryParam("min_fee", false, "integer", List.of()),
-            new QueryParam("max_fee", false, "integer", List.of()),
-            new QueryParam("league_ids", false, "string", List.of()),
-            new QueryParam("team_ids", false, "string", List.of()),
-            new QueryParam("order_by", false, "string", List.of("lastModified", "fee", "date", "name", "fromClubName", "toClubName")),
-            new QueryParam("exclude_extensions", false, "boolean", List.of()),
-            new QueryParam("likely_only", false, "boolean", List.of())),
+            new QueryParam("number", true, "string", List.of()),
+            new QueryParam("date", false, "string", List.of()),
+            new QueryParam("page", false, "integer", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             true,
             List.of()));
-        m.put("fotmob-trending-news", new Operation(
-            "fotmob-trending-news",
+        m.put("flightradar24-find", new Operation(
+            "flightradar24-find",
             "GET",
-            "/fotmob/trending-news",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("fotmob-tv-guide", new Operation(
-            "fotmob-tv-guide",
-            "GET",
-            "/fotmob/tv-guide",
+            "/flightradar24/search",
             List.of(),
             List.of(
-            new QueryParam("country", true, "string", List.of("us", "se", "gb", "de", "no", "es", "mx", "ar", "bo", "cl", "co", "cr", "ec", "gt", "hn", "ni", "pa", "py", "pe", "uy", "ve", "da", "ca", "au", "at", "be", "bg", "hr", "cy", "cz", "ee", "fi", "fr", "gr", "hu", "is", "ie", "il", "it", "nl", "pl", "pt", "ro", "ru", "ch", "tr", "za", "br", "in", "me", "id", "th", "mm", "al", "az", "bl", "ba", "ks", "la", "li", "mk", "rs", "sk", "ua", "essv", "nz", "bd", "cn", "gh", "hk", "jp", "kr", "ma", "mt", "my", "ng", "ph", "pk", "sg", "si", "tz")),
-            new QueryParam("timezone", false, "string", List.of())),
+            new QueryParam("query", true, "string", List.of()),
+            new QueryParam("limit", false, "integer", List.of()),
+            new QueryParam("type", false, "string", List.of("airport", "operator", "live", "schedule", "aircraft"))),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("fotmob-tv-guide-channels", new Operation(
-            "fotmob-tv-guide-channels",
+        m.put("flightradar24-statistics", new Operation(
+            "flightradar24-statistics",
             "GET",
-            "/fotmob/tv-guide-channels",
+            "/flightradar24/statistics",
+            List.of(),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("foodpanda-restaurant", new Operation(
+            "foodpanda-restaurant",
+            "GET",
+            "/foodpanda/restaurant",
             List.of(),
             List.of(
-            new QueryParam("country", true, "string", List.of("us", "se", "gb", "de", "no", "es", "mx", "ar", "bo", "cl", "co", "cr", "ec", "gt", "hn", "ni", "pa", "py", "pe", "uy", "ve", "da", "ca", "au", "at", "be", "bg", "hr", "cy", "cz", "ee", "fi", "fr", "gr", "hu", "is", "ie", "il", "it", "nl", "pl", "pt", "ro", "ru", "ch", "tr", "za", "br", "in", "me", "id", "th", "mm", "al", "az", "bl", "ba", "ks", "la", "li", "mk", "rs", "sk", "ua", "essv", "nz", "bd", "cn", "gh", "hk", "jp", "kr", "ma", "mt", "my", "ng", "ph", "pk", "sg", "si", "tz"))),
+            new QueryParam("market", false, "string", List.of("sg", "pk", "bd", "hk", "my", "ph", "la", "kh", "tw", "mm")),
+            new QueryParam("code", true, "string", List.of()),
+            new QueryParam("latitude", false, "number", List.of()),
+            new QueryParam("longitude", false, "number", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("fotmob-tv-guide-countries", new Operation(
-            "fotmob-tv-guide-countries",
+        m.put("foodpanda-restaurant-menu", new Operation(
+            "foodpanda-restaurant-menu",
             "GET",
-            "/fotmob/tv-guide-countries",
+            "/foodpanda/restaurant/menu",
             List.of(),
-            List.of(),
+            List.of(
+            new QueryParam("market", false, "string", List.of("sg", "pk", "bd", "hk", "my", "ph", "la", "kh", "tw", "mm")),
+            new QueryParam("code", true, "string", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("foxnews-article", new Operation(
-            "foxnews-article",
+        m.put("foodpanda-restaurant-reviews", new Operation(
+            "foodpanda-restaurant-reviews",
             "GET",
-            "/foxnews/article",
+            "/foodpanda/restaurant/reviews",
+            List.of(),
+            List.of(
+            new QueryParam("market", false, "string", List.of("sg", "pk", "bd", "hk", "my", "ph", "la", "kh", "tw", "mm")),
+            new QueryParam("code", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("foodpanda-search", new Operation(
+            "foodpanda-search",
+            "GET",
+            "/foodpanda/search",
+            List.of(),
+            List.of(
+            new QueryParam("market", false, "string", List.of("sg", "pk", "bd", "hk", "my", "ph", "la", "kh", "tw", "mm")),
+            new QueryParam("latitude", true, "number", List.of()),
+            new QueryParam("longitude", true, "number", List.of()),
+            new QueryParam("cuisine_id", false, "integer", List.of()),
+            new QueryParam("limit", false, "integer", List.of()),
+            new QueryParam("offset", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
+            List.of()));
+        m.put("foodpanda-search-cuisines", new Operation(
+            "foodpanda-search-cuisines",
+            "GET",
+            "/foodpanda/search/cuisines",
+            List.of(),
+            List.of(
+            new QueryParam("market", false, "string", List.of("sg", "pk", "bd", "hk", "my", "ph", "la", "kh", "tw", "mm")),
+            new QueryParam("latitude", true, "number", List.of()),
+            new QueryParam("longitude", true, "number", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("forbes-article", new Operation(
+            "forbes-article",
+            "GET",
+            "/forbes/article",
             List.of(),
             List.of(
             new QueryParam("url", true, "string", List.of())),
@@ -396,10 +570,10 @@ final class OperationChunk34 {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("foxnews-author", new Operation(
-            "foxnews-author",
+        m.put("forbes-author", new Operation(
+            "forbes-author",
             "GET",
-            "/foxnews/author",
+            "/forbes/author",
             List.of(),
             List.of(
             new QueryParam("slug", false, "string", List.of()),
@@ -410,302 +584,14 @@ final class OperationChunk34 {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("foxnews-headlines", new Operation(
-            "foxnews-headlines",
+        m.put("forbes-billionaires", new Operation(
+            "forbes-billionaires",
             "GET",
-            "/foxnews/headlines",
+            "/forbes/billionaires",
             List.of(),
             List.of(
-            new QueryParam("section", true, "string", List.of("us", "world", "politics", "science", "health", "sports", "travel", "tech", "opinion", "entertainment", "media", "lifestyle"))),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("foxnews-news", new Operation(
-            "foxnews-news",
-            "GET",
-            "/foxnews/news",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("foxnews-search", new Operation(
-            "foxnews-search",
-            "GET",
-            "/foxnews/search",
-            List.of(),
-            List.of(
-            new QueryParam("q", true, "string", List.of()),
-            new QueryParam("start", false, "integer", List.of()),
-            new QueryParam("type", false, "string", List.of("article", "video", "slideshow"))),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            true,
-            List.of("start")));
-        m.put("foxnews-sections", new Operation(
-            "foxnews-sections",
-            "GET",
-            "/foxnews/sections",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("foxsports-article", new Operation(
-            "foxsports-article",
-            "GET",
-            "/foxsports/article",
-            List.of(),
-            List.of(
-            new QueryParam("url", true, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("foxsports-headlines", new Operation(
-            "foxsports-headlines",
-            "GET",
-            "/foxsports/headlines",
-            List.of(),
-            List.of(
-            new QueryParam("section", true, "string", List.of("top", "mlb", "nfl", "college-football", "ufl", "nba", "nhl", "college-basketball", "nascar", "ufc", "motor-sports", "golf", "soccer", "fifa-world-cup", "fifa-womens-world-cup", "olympics", "tennis", "horseracing", "westminster-kennel-club-dog-show", "wnba", "womens-college-basketball", "world-baseball-classic", "wwe"))),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("foxsports-news", new Operation(
-            "foxsports-news",
-            "GET",
-            "/foxsports/news",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("foxsports-sections", new Operation(
-            "foxsports-sections",
-            "GET",
-            "/foxsports/sections",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("france24-article", new Operation(
-            "france24-article",
-            "GET",
-            "/france24/article",
-            List.of(),
-            List.of(
-            new QueryParam("url", true, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("france24-author", new Operation(
-            "france24-author",
-            "GET",
-            "/france24/author",
-            List.of(),
-            List.of(
-            new QueryParam("url", true, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("france24-headlines", new Operation(
-            "france24-headlines",
-            "GET",
-            "/france24/headlines",
-            List.of(),
-            List.of(
-            new QueryParam("section", true, "string", List.of("africa", "americas", "asia-pacific", "europe", "france", "middle-east", "business-tech", "culture", "environment", "sport", "live-news", "tv-shows"))),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("france24-news", new Operation(
-            "france24-news",
-            "GET",
-            "/france24/news",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("france24-sections", new Operation(
-            "france24-sections",
-            "GET",
-            "/france24/sections",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("freemalaysiatoday-news", new Operation(
-            "freemalaysiatoday-news",
-            "GET",
-            "/freemalaysiatoday/news",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("freemalaysiatoday-sections", new Operation(
-            "freemalaysiatoday-sections",
-            "GET",
-            "/freemalaysiatoday/sections",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("fresha-landing-pages", new Operation(
-            "fresha-landing-pages",
-            "GET",
-            "/fresha/landing-pages",
-            List.of(),
-            List.of(
-            new QueryParam("kind", true, "string", List.of("city", "business_type_city", "treatment_type_city", "business_type_country", "global_business_type", "global_treatment_type")),
-            new QueryParam("country", false, "string", List.of()),
-            new QueryParam("city", false, "string", List.of()),
-            new QueryParam("business_type", false, "string", List.of()),
-            new QueryParam("treatment_type", false, "string", List.of()),
+            new QueryParam("year", false, "integer", List.of()),
             new QueryParam("limit", false, "integer", List.of()),
-            new QueryParam("offset", false, "integer", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            true,
-            List.of()));
-        m.put("fresha-landing-venues", new Operation(
-            "fresha-landing-venues",
-            "GET",
-            "/fresha/landing-venues",
-            List.of(),
-            List.of(
-            new QueryParam("city", false, "string", List.of()),
-            new QueryParam("business_type", false, "string", List.of()),
-            new QueryParam("treatment_type", false, "string", List.of()),
-            new QueryParam("district", false, "string", List.of()),
-            new QueryParam("country", false, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("fresha-search-count", new Operation(
-            "fresha-search-count",
-            "GET",
-            "/fresha/search-count",
-            List.of(),
-            List.of(
-            new QueryParam("query", false, "string", List.of()),
-            new QueryParam("latitude", false, "number", List.of()),
-            new QueryParam("longitude", false, "number", List.of()),
-            new QueryParam("min_price", false, "number", List.of()),
-            new QueryParam("max_price", false, "number", List.of()),
-            new QueryParam("distance_max_km", false, "number", List.of()),
-            new QueryParam("service_gender", false, "string", List.of()),
-            new QueryParam("awards", false, "string", List.of()),
-            new QueryParam("treatment_category_id", false, "string", List.of()),
-            new QueryParam("treatment_tag_id", false, "string", List.of()),
-            new QueryParam("treatment_type_id", false, "string", List.of()),
-            new QueryParam("verified_only", false, "boolean", List.of()),
-            new QueryParam("has_deals", false, "boolean", List.of()),
-            new QueryParam("has_group_appointments", false, "boolean", List.of()),
-            new QueryParam("availability_date", false, "string", List.of()),
-            new QueryParam("availability_start_time_from", false, "string", List.of()),
-            new QueryParam("availability_start_time_to", false, "string", List.of()),
-            new QueryParam("availability_time_zone", false, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("fresha-search-venues", new Operation(
-            "fresha-search-venues",
-            "GET",
-            "/fresha/search-venues",
-            List.of(),
-            List.of(
-            new QueryParam("query", false, "string", List.of()),
-            new QueryParam("latitude", false, "number", List.of()),
-            new QueryParam("longitude", false, "number", List.of()),
-            new QueryParam("sort", false, "string", List.of("DISTANCE", "RATING", "RECOMMENDED")),
-            new QueryParam("min_price", false, "number", List.of()),
-            new QueryParam("max_price", false, "number", List.of()),
-            new QueryParam("distance_max_km", false, "number", List.of()),
-            new QueryParam("service_gender", false, "string", List.of()),
-            new QueryParam("awards", false, "string", List.of()),
-            new QueryParam("treatment_category_id", false, "string", List.of()),
-            new QueryParam("treatment_tag_id", false, "string", List.of()),
-            new QueryParam("treatment_type_id", false, "string", List.of()),
-            new QueryParam("verified_only", false, "boolean", List.of()),
-            new QueryParam("has_deals", false, "boolean", List.of()),
-            new QueryParam("has_group_appointments", false, "boolean", List.of()),
-            new QueryParam("availability_date", false, "string", List.of()),
-            new QueryParam("availability_start_time_from", false, "string", List.of()),
-            new QueryParam("availability_start_time_to", false, "string", List.of()),
-            new QueryParam("availability_time_zone", false, "string", List.of()),
-            new QueryParam("first", false, "integer", List.of()),
-            new QueryParam("after", false, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("fresha-taxonomy", new Operation(
-            "fresha-taxonomy",
-            "GET",
-            "/fresha/taxonomy",
-            List.of(),
-            List.of(
-            new QueryParam("query", false, "string", List.of()),
-            new QueryParam("first", false, "integer", List.of()),
             new QueryParam("start", false, "integer", List.of())),
             List.of(),
             null,
@@ -713,44 +599,48 @@ final class OperationChunk34 {
             List.of("ApiKeyAuth"),
             true,
             List.of("start")));
-        m.put("fresha-venue", new Operation(
-            "fresha-venue",
+        m.put("forbes-categories", new Operation(
+            "forbes-categories",
             "GET",
-            "/fresha/venue",
+            "/forbes/categories",
             List.of(),
-            List.of(
-            new QueryParam("slug", true, "string", List.of())),
+            List.of(),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("fresha-venue-reviews", new Operation(
-            "fresha-venue-reviews",
+        m.put("forbes-headlines", new Operation(
+            "forbes-headlines",
             "GET",
-            "/fresha/venue-reviews",
+            "/forbes/headlines",
             List.of(),
             List.of(
-            new QueryParam("slug", true, "string", List.of()),
-            new QueryParam("sort", false, "string", List.of("RELEVANCE", "LATEST", "BEST", "WORST")),
-            new QueryParam("ratings", false, "string", List.of()),
-            new QueryParam("reply", false, "string", List.of("WITH_REPLY", "WITHOUT_REPLY")),
-            new QueryParam("service_ids", false, "string", List.of()),
-            new QueryParam("employee_ids", false, "string", List.of()),
-            new QueryParam("search", false, "string", List.of()),
-            new QueryParam("first", false, "integer", List.of()),
-            new QueryParam("after", false, "string", List.of())),
+            new QueryParam("section", true, "string", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("ft-article", new Operation(
-            "ft-article",
+        m.put("forbes-person", new Operation(
+            "forbes-person",
             "GET",
-            "/ft/article",
+            "/forbes/person",
+            List.of(),
+            List.of(
+            new QueryParam("uri", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("foreignaffairs-article", new Operation(
+            "foreignaffairs-article",
+            "GET",
+            "/foreignaffairs/article",
             List.of(),
             List.of(
             new QueryParam("url", true, "string", List.of())),
@@ -760,14 +650,140 @@ final class OperationChunk34 {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("ft-author", new Operation(
-            "ft-author",
+        m.put("foreignaffairs-author", new Operation(
+            "foreignaffairs-author",
             "GET",
-            "/ft/author",
+            "/foreignaffairs/author",
             List.of(),
             List.of(
             new QueryParam("slug", false, "string", List.of()),
-            new QueryParam("url", false, "string", List.of()),
+            new QueryParam("url", false, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("foreignaffairs-headlines", new Operation(
+            "foreignaffairs-headlines",
+            "GET",
+            "/foreignaffairs/headlines",
+            List.of(),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("foreignaffairs-topic", new Operation(
+            "foreignaffairs-topic",
+            "GET",
+            "/foreignaffairs/topic",
+            List.of(),
+            List.of(
+            new QueryParam("topic", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("foreignaffairs-topics", new Operation(
+            "foreignaffairs-topics",
+            "GET",
+            "/foreignaffairs/topics",
+            List.of(),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("foreignpolicy-article", new Operation(
+            "foreignpolicy-article",
+            "GET",
+            "/foreignpolicy/article",
+            List.of(),
+            List.of(
+            new QueryParam("url", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("foreignpolicy-author", new Operation(
+            "foreignpolicy-author",
+            "GET",
+            "/foreignpolicy/author",
+            List.of(),
+            List.of(
+            new QueryParam("slug", false, "string", List.of()),
+            new QueryParam("url", false, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("foreignpolicy-headlines", new Operation(
+            "foreignpolicy-headlines",
+            "GET",
+            "/foreignpolicy/headlines",
+            List.of(),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("foreignpolicy-live", new Operation(
+            "foreignpolicy-live",
+            "GET",
+            "/foreignpolicy/live",
+            List.of(),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("foreignpolicy-live-detail", new Operation(
+            "foreignpolicy-live-detail",
+            "GET",
+            "/foreignpolicy/live-detail",
+            List.of(),
+            List.of(
+            new QueryParam("live", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("foreignpolicy-project", new Operation(
+            "foreignpolicy-project",
+            "GET",
+            "/foreignpolicy/project",
+            List.of(),
+            List.of(
+            new QueryParam("project", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("foreignpolicy-projects", new Operation(
+            "foreignpolicy-projects",
+            "GET",
+            "/foreignpolicy/projects",
+            List.of(),
+            List.of(
             new QueryParam("page", false, "integer", List.of())),
             List.of(),
             null,
@@ -775,25 +791,14 @@ final class OperationChunk34 {
             List.of("ApiKeyAuth"),
             true,
             List.of()));
-        m.put("ft-categories", new Operation(
-            "ft-categories",
+        m.put("foreignpolicy-topic", new Operation(
+            "foreignpolicy-topic",
             "GET",
-            "/ft/categories",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("ft-headlines", new Operation(
-            "ft-headlines",
-            "GET",
-            "/ft/headlines",
+            "/foreignpolicy/topic",
             List.of(),
             List.of(
-            new QueryParam("section", true, "string", List.of()),
+            new QueryParam("type", false, "string", List.of("category", "tag")),
+            new QueryParam("topic", true, "string", List.of()),
             new QueryParam("page", false, "integer", List.of())),
             List.of(),
             null,
@@ -801,85 +806,30 @@ final class OperationChunk34 {
             List.of("ApiKeyAuth"),
             true,
             List.of()));
-        m.put("ft-news", new Operation(
-            "ft-news",
+        m.put("formula1-driver", new Operation(
+            "formula1-driver",
             "GET",
-            "/ft/news",
+            "/formula1/driver",
             List.of(),
-            List.of(),
+            List.of(
+            new QueryParam("driver_slug", true, "string", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("ft-search", new Operation(
-            "ft-search",
+        m.put("formula1-driver-grid", new Operation(
+            "formula1-driver-grid",
             "GET",
-            "/ft/search",
+            "/formula1/driver-grid",
             List.of(),
-            List.of(
-            new QueryParam("q", true, "string", List.of()),
-            new QueryParam("page", false, "integer", List.of()),
-            new QueryParam("sort", false, "string", List.of("relevance", "date")),
-            new QueryParam("date_range", false, "string", List.of("now-24h", "now-7d", "now-30d", "now-1y"))),
             List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            true,
-            List.of()));
-        m.put("fussballde-amateur-stats", new Operation(
-            "fussballde-amateur-stats",
-            "GET",
-            "/fussballde/amateur-stats",
-            List.of(),
-            List.of(
-            new QueryParam("stat", true, "string", List.of("1", "2", "3", "4", "5", "6", "7", "8", "9", "10")),
-            new QueryParam("season", false, "string", List.of()),
-            new QueryParam("team_type", false, "string", List.of("1", "3", "6", "8", "4", "5", "7", "9")),
-            new QueryParam("federation_id", false, "string", List.of("89", "32", "31", "66", "61", "02", "03", "34", "62", "23", "22", "01", "41", "43", "63", "64", "04", "33", "42", "65", "21", "35")),
-            new QueryParam("limit", false, "integer", List.of()),
-            new QueryParam("offset", false, "integer", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            true,
-            List.of()));
-        m.put("fussballde-club", new Operation(
-            "fussballde-club",
-            "GET",
-            "/fussballde/club",
-            List.of(),
-            List.of(
-            new QueryParam("club_id", true, "string", List.of()),
-            new QueryParam("season", false, "string", List.of()),
-            new QueryParam("competition_kind", false, "string", List.of("1", "8", "3", "7", "6", "11", "2", "21", "9"))),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
-            List.of()));
-        m.put("fussballde-club-matches", new Operation(
-            "fussballde-club-matches",
-            "GET",
-            "/fussballde/club-matches",
-            List.of(),
-            List.of(
-            new QueryParam("club_id", true, "string", List.of()),
-            new QueryParam("kind", false, "string", List.of("all", "next", "previous")),
-            new QueryParam("date_from", false, "string", List.of()),
-            new QueryParam("date_to", false, "string", List.of()),
-            new QueryParam("competition_kind", false, "string", List.of("1", "8", "3", "7", "6", "11", "2", "21", "9")),
-            new QueryParam("limit", false, "integer", List.of()),
-            new QueryParam("offset", false, "integer", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            true,
             List.of()));
     }
 }

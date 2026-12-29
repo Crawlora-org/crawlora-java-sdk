@@ -9,58 +9,156 @@ final class OperationChunk27 {
     private OperationChunk27() {}
 
     static void populate(Map<String, Operation> m) {
-        m.put("expedia-properties-detail", new Operation(
-            "expedia-properties-detail",
-            "POST",
-            "/expedia/properties/detail",
-            List.of(),
-            List.of(),
-            List.of(),
-            "option",
-            true,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("expedia-properties-filters", new Operation(
-            "expedia-properties-filters",
-            "POST",
-            "/expedia/properties/filters",
-            List.of(),
-            List.of(),
-            List.of(),
-            "option",
-            true,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("expedia-properties-reviews", new Operation(
-            "expedia-properties-reviews",
-            "POST",
-            "/expedia/properties/reviews",
-            List.of(),
-            List.of(),
-            List.of(),
-            "option",
-            true,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("expedia-properties-search", new Operation(
-            "expedia-properties-search",
-            "POST",
-            "/expedia/properties/search",
-            List.of(),
-            List.of(),
-            List.of(),
-            "option",
-            true,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("expresstribune-article", new Operation(
-            "expresstribune-article",
+        m.put("duckduckgo-image", new Operation(
+            "duckduckgo-image",
             "GET",
-            "/expresstribune/article",
+            "/duckduckgo/image",
+            List.of(),
+            List.of(
+            new QueryParam("q", true, "string", List.of()),
+            new QueryParam("page", false, "integer", List.of()),
+            new QueryParam("region", false, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
+            List.of()));
+        m.put("duckduckgo-news", new Operation(
+            "duckduckgo-news",
+            "GET",
+            "/duckduckgo/news",
+            List.of(),
+            List.of(
+            new QueryParam("q", true, "string", List.of()),
+            new QueryParam("page", false, "integer", List.of()),
+            new QueryParam("region", false, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
+            List.of()));
+        m.put("duckduckgo-search", new Operation(
+            "duckduckgo-search",
+            "GET",
+            "/duckduckgo/search",
+            List.of(),
+            List.of(
+            new QueryParam("q", true, "string", List.of()),
+            new QueryParam("page", false, "integer", List.of()),
+            new QueryParam("region", false, "string", List.of()),
+            new QueryParam("time_range", false, "string", List.of("d", "w", "m", "y")),
+            new QueryParam("safe_search", false, "string", List.of("strict", "moderate", "off"))),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
+            List.of()));
+        m.put("duckduckgo-shopping", new Operation(
+            "duckduckgo-shopping",
+            "GET",
+            "/duckduckgo/shopping",
+            List.of(),
+            List.of(
+            new QueryParam("q", true, "string", List.of()),
+            new QueryParam("region", false, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("duckduckgo-suggest", new Operation(
+            "duckduckgo-suggest",
+            "GET",
+            "/duckduckgo/suggest",
+            List.of(),
+            List.of(
+            new QueryParam("q", true, "string", List.of()),
+            new QueryParam("count", false, "integer", List.of()),
+            new QueryParam("region", false, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("duckduckgo-video", new Operation(
+            "duckduckgo-video",
+            "GET",
+            "/duckduckgo/video",
+            List.of(),
+            List.of(
+            new QueryParam("q", true, "string", List.of()),
+            new QueryParam("page", false, "integer", List.of()),
+            new QueryParam("region", false, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
+            List.of()));
+        m.put("dunkin-directory", new Operation(
+            "dunkin-directory",
+            "GET",
+            "/dunkin/directory",
+            List.of(),
+            List.of(
+            new QueryParam("path", false, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("dunkin-menu", new Operation(
+            "dunkin-menu",
+            "GET",
+            "/dunkin/menu",
+            List.of(),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("dunkin-nearby", new Operation(
+            "dunkin-nearby",
+            "GET",
+            "/dunkin/nearby",
+            List.of(),
+            List.of(
+            new QueryParam("latitude", true, "number", List.of()),
+            new QueryParam("longitude", true, "number", List.of()),
+            new QueryParam("radius", false, "integer", List.of()),
+            new QueryParam("limit", false, "integer", List.of()),
+            new QueryParam("offset", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
+            List.of()));
+        m.put("dunkin-store", new Operation(
+            "dunkin-store",
+            "GET",
+            "/dunkin/store",
+            List.of(),
+            List.of(
+            new QueryParam("path", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("dw-article", new Operation(
+            "dw-article",
+            "GET",
+            "/dw/article",
             List.of(),
             List.of(
             new QueryParam("url", true, "string", List.of())),
@@ -70,13 +168,259 @@ final class OperationChunk27 {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("expresstribune-author", new Operation(
-            "expresstribune-author",
+        m.put("dw-author", new Operation(
+            "dw-author",
             "GET",
-            "/expresstribune/author",
+            "/dw/author",
             List.of(),
             List.of(
-            new QueryParam("url", true, "string", List.of()),
+            new QueryParam("url", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("dw-headlines", new Operation(
+            "dw-headlines",
+            "GET",
+            "/dw/headlines",
+            List.of(),
+            List.of(
+            new QueryParam("section", true, "string", List.of("africa", "asia", "europe", "latin-america", "middle-east", "north-america", "germany", "climate", "equality", "health", "human-rights", "migration", "technology", "business", "science", "environment", "culture", "sports"))),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("dw-news", new Operation(
+            "dw-news",
+            "GET",
+            "/dw/news",
+            List.of(),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("dw-sections", new Operation(
+            "dw-sections",
+            "GET",
+            "/dw/sections",
+            List.of(),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("ebay-app-deals", new Operation(
+            "ebay-app-deals",
+            "GET",
+            "/ebay/app/deals",
+            List.of(),
+            List.of(
+            new QueryParam("raw", false, "boolean", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("ebay-app-item-media", new Operation(
+            "ebay-app-item-media",
+            "GET",
+            "/ebay/app/item-media",
+            List.of(),
+            List.of(
+            new QueryParam("listing_ids", true, "array", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("ebay-app-search", new Operation(
+            "ebay-app-search",
+            "GET",
+            "/ebay/app/search",
+            List.of(),
+            List.of(
+            new QueryParam("keyword", true, "string", List.of()),
+            new QueryParam("page", false, "integer", List.of()),
+            new QueryParam("page_size", false, "integer", List.of("60", "120", "240")),
+            new QueryParam("raw", false, "boolean", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
+            List.of()));
+        m.put("ebay-app-status", new Operation(
+            "ebay-app-status",
+            "GET",
+            "/ebay/app/status",
+            List.of(),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("ebay-app-taxonomy", new Operation(
+            "ebay-app-taxonomy",
+            "GET",
+            "/ebay/app/taxonomy",
+            List.of(),
+            List.of(
+            new QueryParam("node_id", false, "integer", List.of()),
+            new QueryParam("raw", false, "boolean", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("ebay-autosuggest", new Operation(
+            "ebay-autosuggest",
+            "GET",
+            "/ebay/autosuggest",
+            List.of(),
+            List.of(
+            new QueryParam("keyword", true, "string", List.of()),
+            new QueryParam("site", false, "string", List.of("us", "ca", "uk", "au", "at", "be_fr", "fr", "de", "motors_us", "it", "be_nl", "nl", "es", "ch", "ie", "ca_fr", "pl"))),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("ebay-item", new Operation(
+            "ebay-item",
+            "GET",
+            "/ebay/item/{item_id}",
+            List.of("item_id"),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("ebay-live-streams", new Operation(
+            "ebay-live-streams",
+            "GET",
+            "/ebay/live/streams",
+            List.of(),
+            List.of(
+            new QueryParam("site", false, "string", List.of("us", "uk")),
+            new QueryParam("category", false, "string", List.of("explore", "IPqZx79LNuwFcSVt", "oHjQFTlZ5cYgWkjB", "l68DJtBAVZge4x4n", "2Nk3OYiOJHfXqpWG", "5quuEnjO3axyz46U", "nGpMTpm13Q86Eaoo", "sYRxeaskGmNC6xaB", "iYaYo88zN2vtQorh", "GYAbsFw6onSNloAb", "WJ9zLwYjK8njaBtN", "rALkRyk8gXHzIBR6", "DNta0sJ8Y6NXZsC9", "GU4UfBzZSF4jiteS", "IO7Oih07PtNJSWhU", "cF4xtF8z9riubmLh", "bywKDIdtxhi4hUSO", "FWmfQGrdorhkCRcS", "B0V98wGD2SvEETl1", "4aJGoEhOfnexASJQ", "GYP4ceSnL12U6XFI", "xvah1RiN8JzAoBUB", "7NTMbOoj5MtfowFA", "zG1UPbiGO0jIyLHC", "aIZVYv3jvWG7OEQr", "FPk6xeBZNAf0o2tp", "X45pku2s5j1iGIHQ", "DnZMB854u3dOleru", "rPDSrtU3Cjl2Lekr", "xzJnUUNDNSiFM7GF", "q4sTx3JHULTbgnZY", "yL5f6VSRPcjzJXR6", "PakqvVk4okSbbQcr", "orQs6iRA7QeAegK3", "ggoQmMxosnrqkeCz")),
+            new QueryParam("request_number", false, "integer", List.of()),
+            new QueryParam("session_id", false, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("ebay-live-streams-batch", new Operation(
+            "ebay-live-streams-batch",
+            "GET",
+            "/ebay/live/streams/batch",
+            List.of(),
+            List.of(
+            new QueryParam("ids", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("ebay-live-stream", new Operation(
+            "ebay-live-stream",
+            "GET",
+            "/ebay/live/streams/{id}",
+            List.of("id"),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("ebay-live-stream-items", new Operation(
+            "ebay-live-stream-items",
+            "GET",
+            "/ebay/live/streams/{id}/items",
+            List.of("id"),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("ebay-search", new Operation(
+            "ebay-search",
+            "POST",
+            "/ebay/search",
+            List.of(),
+            List.of(),
+            List.of(),
+            "option",
+            true,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("ebay-seller", new Operation(
+            "ebay-seller",
+            "GET",
+            "/ebay/seller/{seller}",
+            List.of("seller"),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("ebay-seller-about", new Operation(
+            "ebay-seller-about",
+            "GET",
+            "/ebay/seller/{seller}/about",
+            List.of("seller"),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("ebay-seller-feedback", new Operation(
+            "ebay-seller-feedback",
+            "GET",
+            "/ebay/seller/{seller}/feedback",
+            List.of("seller"),
+            List.of(
+            new QueryParam("page", false, "integer", List.of()),
+            new QueryParam("per_page", false, "integer", List.of("24", "48", "72"))),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
+            List.of()));
+        m.put("ebay-seller-shop", new Operation(
+            "ebay-seller-shop",
+            "GET",
+            "/ebay/seller/{seller}/shop",
+            List.of("seller"),
+            List.of(
             new QueryParam("page", false, "integer", List.of())),
             List.of(),
             null,
@@ -84,621 +428,10 @@ final class OperationChunk27 {
             List.of("ApiKeyAuth"),
             true,
             List.of()));
-        m.put("expresstribune-headlines", new Operation(
-            "expresstribune-headlines",
+        m.put("economictimes-article", new Operation(
+            "economictimes-article",
             "GET",
-            "/expresstribune/headlines",
-            List.of(),
-            List.of(
-            new QueryParam("section", true, "string", List.of("home", "latest", "analysis", "politics", "cricket", "movies", "health", "style", "pakistan", "sindh", "punjab", "balochistan", "khyber-pakhtunkhwa", "jammu-kashmir", "gilgit-baltistan", "business", "world", "sports", "technology", "games", "gadget", "life-style", "art-books", "music", "film", "fashion", "gossip", "tv", "theatre", "entertainment", "opinion", "editorial", "blogs"))),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("expresstribune-news", new Operation(
-            "expresstribune-news",
-            "GET",
-            "/expresstribune/news",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("expresstribune-sections", new Operation(
-            "expresstribune-sections",
-            "GET",
-            "/expresstribune/sections",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("extract", new Operation(
-            "extract",
-            "POST",
-            "/extract",
-            List.of(),
-            List.of(),
-            List.of(),
-            "extractOption",
-            true,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("facebook-marketplace-search", new Operation(
-            "facebook-marketplace-search",
-            "GET",
-            "/facebook/marketplace/search",
-            List.of(),
-            List.of(
-            new QueryParam("location", true, "string", List.of()),
-            new QueryParam("query", false, "string", List.of()),
-            new QueryParam("category", false, "string", List.of("vehicles", "property_rentals", "classifieds", "apparel", "electronics", "entertainment", "family", "free", "garden_outdoors", "hobbies", "home_goods", "home_improvement", "musical_instruments", "office_supplies", "pet_supplies", "property_sale", "sporting_goods", "toys_games")),
-            new QueryParam("min_price", false, "integer", List.of()),
-            new QueryParam("max_price", false, "integer", List.of()),
-            new QueryParam("sort_by", false, "string", List.of("best_match", "distance_ascend", "creation_time_descend", "price_ascend", "price_descend")),
-            new QueryParam("days_since_listed", false, "integer", List.of("1", "7", "30")),
-            new QueryParam("condition", false, "string", List.of("new", "used_like_new", "used_good", "used_fair"))),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("facebook-page", new Operation(
-            "facebook-page",
-            "GET",
-            "/facebook/{page}",
-            List.of("page"),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("faceit-ban-reasons", new Operation(
-            "faceit-ban-reasons",
-            "GET",
-            "/faceit/ban-reasons",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("faceit-banlist", new Operation(
-            "faceit-banlist",
-            "GET",
-            "/faceit/banlist",
-            List.of(),
-            List.of(
-            new QueryParam("size", false, "integer", List.of()),
-            new QueryParam("cursor", false, "string", List.of()),
-            new QueryParam("reason", false, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            true,
-            List.of("cursor")));
-        m.put("faceit-banlist-stats", new Operation(
-            "faceit-banlist-stats",
-            "GET",
-            "/faceit/banlist-stats",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("faceit-best-clips", new Operation(
-            "faceit-best-clips",
-            "GET",
-            "/faceit/best-clips",
-            List.of(),
-            List.of(
-            new QueryParam("game", true, "string", List.of("cs2")),
-            new QueryParam("user_id", true, "string", List.of()),
-            new QueryParam("from", true, "string", List.of()),
-            new QueryParam("to", true, "string", List.of()),
-            new QueryParam("limit", false, "integer", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("faceit-championship", new Operation(
-            "faceit-championship",
-            "GET",
-            "/faceit/championship",
-            List.of(),
-            List.of(
-            new QueryParam("id", true, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("faceit-championship-bracket", new Operation(
-            "faceit-championship-bracket",
-            "GET",
-            "/faceit/championship-bracket",
-            List.of(),
-            List.of(
-            new QueryParam("id", true, "string", List.of()),
-            new QueryParam("group", true, "integer", List.of()),
-            new QueryParam("round", true, "integer", List.of()),
-            new QueryParam("start", false, "integer", List.of()),
-            new QueryParam("end", false, "integer", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            true,
-            List.of("start")));
-        m.put("faceit-championship-participants", new Operation(
-            "faceit-championship-participants",
-            "GET",
-            "/faceit/championship-participants",
-            List.of(),
-            List.of(
-            new QueryParam("id", true, "string", List.of()),
-            new QueryParam("limit", false, "integer", List.of()),
-            new QueryParam("offset", false, "integer", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            true,
-            List.of()));
-        m.put("faceit-championship-search", new Operation(
-            "faceit-championship-search",
-            "GET",
-            "/faceit/championship-search",
-            List.of(),
-            List.of(
-            new QueryParam("entity_type", false, "string", List.of()),
-            new QueryParam("type", false, "string", List.of()),
-            new QueryParam("status", false, "string", List.of("ONGOING", "UPCOMING", "FINISHED")),
-            new QueryParam("subtype", false, "string", List.of()),
-            new QueryParam("country", false, "string", List.of()),
-            new QueryParam("game", false, "string", List.of("cs2", "csgo", "ow2", "valorant", "pubg", "tf2", "krunker", "pubgmobile", "apex", "fortnite", "wow", "brawl_stars", "insidia", "dota2", "hearthstone", "wildrift", "clash_royale", "smite", "lol_NA", "lol_EUW", "lol_EUN", "overwatch_EU", "wot_EU", "wot_RU", "rainbow_6", "csdz", "battalion")),
-            new QueryParam("has_drops", false, "boolean", List.of()),
-            new QueryParam("limit", false, "integer", List.of()),
-            new QueryParam("offset", false, "integer", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            true,
-            List.of()));
-        m.put("faceit-clip", new Operation(
-            "faceit-clip",
-            "GET",
-            "/faceit/clip",
-            List.of(),
-            List.of(
-            new QueryParam("id", true, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("faceit-clips", new Operation(
-            "faceit-clips",
-            "GET",
-            "/faceit/clips",
-            List.of(),
-            List.of(
-            new QueryParam("game", true, "string", List.of("cs2")),
-            new QueryParam("user_id", true, "string", List.of()),
-            new QueryParam("limit", false, "integer", List.of()),
-            new QueryParam("offset", false, "integer", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            true,
-            List.of()));
-        m.put("faceit-competition-matches", new Operation(
-            "faceit-competition-matches",
-            "GET",
-            "/faceit/competition-matches",
-            List.of(),
-            List.of(
-            new QueryParam("id", true, "string", List.of()),
-            new QueryParam("type", true, "string", List.of()),
-            new QueryParam("player_id", false, "string", List.of()),
-            new QueryParam("page", false, "integer", List.of()),
-            new QueryParam("size", false, "integer", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            true,
-            List.of()));
-        m.put("faceit-fpl", new Operation(
-            "faceit-fpl",
-            "GET",
-            "/faceit/fpl",
-            List.of(),
-            List.of(
-            new QueryParam("game", false, "string", List.of("cs2", "csgo", "ow2", "valorant", "pubg", "tf2", "krunker", "pubgmobile", "apex", "fortnite", "wow", "brawl_stars", "insidia", "dota2", "hearthstone", "wildrift", "clash_royale", "smite", "lol_NA", "lol_EUW", "lol_EUN", "overwatch_EU", "wot_EU", "wot_RU", "rainbow_6", "csdz", "battalion")),
-            new QueryParam("limit", false, "integer", List.of()),
-            new QueryParam("offset", false, "integer", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            true,
-            List.of()));
-        m.put("faceit-game-modes", new Operation(
-            "faceit-game-modes",
-            "GET",
-            "/faceit/game-modes",
-            List.of(),
-            List.of(
-            new QueryParam("game", true, "string", List.of("cs2", "csgo", "ow2", "valorant", "pubg", "tf2", "krunker", "pubgmobile", "apex", "fortnite", "wow", "brawl_stars", "insidia", "dota2", "hearthstone", "wildrift", "clash_royale", "smite", "lol_NA", "lol_EUW", "lol_EUN", "overwatch_EU", "wot_EU", "wot_RU", "rainbow_6", "csdz", "battalion")),
-            new QueryParam("region", true, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("faceit-games", new Operation(
-            "faceit-games",
-            "GET",
-            "/faceit/games",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("faceit-hub", new Operation(
-            "faceit-hub",
-            "GET",
-            "/faceit/hub",
-            List.of(),
-            List.of(
-            new QueryParam("id", true, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("faceit-hub-categories", new Operation(
-            "faceit-hub-categories",
-            "GET",
-            "/faceit/hub-categories",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("faceit-hub-memberships", new Operation(
-            "faceit-hub-memberships",
-            "GET",
-            "/faceit/hub-memberships",
-            List.of(),
-            List.of(
-            new QueryParam("user_id", true, "string", List.of()),
-            new QueryParam("category", false, "string", List.of("community", "chat", "ihl")),
-            new QueryParam("limit", false, "integer", List.of()),
-            new QueryParam("offset", false, "integer", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            true,
-            List.of()));
-        m.put("faceit-hubs", new Operation(
-            "faceit-hubs",
-            "GET",
-            "/faceit/hubs",
-            List.of(),
-            List.of(
-            new QueryParam("ids", true, "array", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("faceit-hubs-detailed", new Operation(
-            "faceit-hubs-detailed",
-            "GET",
-            "/faceit/hubs-detailed",
-            List.of(),
-            List.of(
-            new QueryParam("ids", true, "array", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("faceit-leaderboard", new Operation(
-            "faceit-leaderboard",
-            "GET",
-            "/faceit/leaderboard",
-            List.of(),
-            List.of(
-            new QueryParam("game", true, "string", List.of("cs2", "csgo", "ow2", "valorant", "pubg", "tf2", "krunker", "pubgmobile", "apex", "fortnite", "wow", "brawl_stars", "insidia", "dota2", "hearthstone", "wildrift", "clash_royale", "smite", "lol_NA", "lol_EUW", "lol_EUN", "overwatch_EU", "wot_EU", "wot_RU", "rainbow_6", "csdz", "battalion")),
-            new QueryParam("region", true, "string", List.of()),
-            new QueryParam("season", false, "integer", List.of()),
-            new QueryParam("limit", false, "integer", List.of()),
-            new QueryParam("offset", false, "integer", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            true,
-            List.of()));
-        m.put("faceit-leaderboard-detail", new Operation(
-            "faceit-leaderboard-detail",
-            "GET",
-            "/faceit/leaderboard-detail",
-            List.of(),
-            List.of(
-            new QueryParam("id", true, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("faceit-leaderboard-statuses", new Operation(
-            "faceit-leaderboard-statuses",
-            "GET",
-            "/faceit/leaderboard-statuses",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("faceit-maps", new Operation(
-            "faceit-maps",
-            "GET",
-            "/faceit/maps",
-            List.of(),
-            List.of(
-            new QueryParam("game", true, "string", List.of("cs2", "csgo", "ow2", "valorant", "pubg", "tf2", "krunker", "pubgmobile", "apex", "fortnite", "wow", "brawl_stars", "insidia", "dota2", "hearthstone", "wildrift", "clash_royale", "smite", "lol_NA", "lol_EUW", "lol_EUN", "overwatch_EU", "wot_EU", "wot_RU", "rainbow_6", "csdz", "battalion"))),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("faceit-match-clips", new Operation(
-            "faceit-match-clips",
-            "GET",
-            "/faceit/match-clips",
-            List.of(),
-            List.of(
-            new QueryParam("game", true, "string", List.of("cs2")),
-            new QueryParam("match_id", true, "string", List.of()),
-            new QueryParam("limit", false, "integer", List.of()),
-            new QueryParam("offset", false, "integer", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            true,
-            List.of()));
-        m.put("faceit-organizer", new Operation(
-            "faceit-organizer",
-            "GET",
-            "/faceit/organizer",
-            List.of(),
-            List.of(
-            new QueryParam("id", true, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("faceit-player", new Operation(
-            "faceit-player",
-            "GET",
-            "/faceit/player",
-            List.of(),
-            List.of(
-            new QueryParam("nickname", false, "string", List.of()),
-            new QueryParam("user_id", false, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("faceit-player-rank", new Operation(
-            "faceit-player-rank",
-            "GET",
-            "/faceit/player-rank",
-            List.of(),
-            List.of(
-            new QueryParam("game", true, "string", List.of("cs2", "csgo", "ow2", "valorant", "pubg", "tf2", "krunker", "pubgmobile", "apex", "fortnite", "wow", "brawl_stars", "insidia", "dota2", "hearthstone", "wildrift", "clash_royale", "smite", "lol_NA", "lol_EUW", "lol_EUN", "overwatch_EU", "wot_EU", "wot_RU", "rainbow_6", "csdz", "battalion")),
-            new QueryParam("region", true, "string", List.of()),
-            new QueryParam("nickname", false, "string", List.of()),
-            new QueryParam("user_id", false, "string", List.of()),
-            new QueryParam("season", false, "integer", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("faceit-regions", new Operation(
-            "faceit-regions",
-            "GET",
-            "/faceit/regions",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("faceit-rule", new Operation(
-            "faceit-rule",
-            "GET",
-            "/faceit/rule",
-            List.of(),
-            List.of(
-            new QueryParam("id", true, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("faceit-rules", new Operation(
-            "faceit-rules",
-            "GET",
-            "/faceit/rules",
-            List.of(),
-            List.of(
-            new QueryParam("limit", false, "integer", List.of()),
-            new QueryParam("offset", false, "integer", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            true,
-            List.of()));
-        m.put("faceit-skill-levels", new Operation(
-            "faceit-skill-levels",
-            "GET",
-            "/faceit/skill-levels",
-            List.of(),
-            List.of(
-            new QueryParam("game", true, "string", List.of("cs2", "csgo", "ow2", "valorant", "pubg", "tf2", "krunker", "pubgmobile", "apex", "fortnite", "wow", "brawl_stars", "insidia", "dota2", "hearthstone", "wildrift", "clash_royale", "smite", "lol_NA", "lol_EUW", "lol_EUN", "overwatch_EU", "wot_EU", "wot_RU", "rainbow_6", "csdz", "battalion"))),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("faceit-standings", new Operation(
-            "faceit-standings",
-            "GET",
-            "/faceit/standings",
-            List.of(),
-            List.of(
-            new QueryParam("entity_id", true, "string", List.of()),
-            new QueryParam("group", true, "integer", List.of()),
-            new QueryParam("round", true, "string", List.of()),
-            new QueryParam("segment", false, "integer", List.of()),
-            new QueryParam("match", false, "integer", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("faceit-team", new Operation(
-            "faceit-team",
-            "GET",
-            "/faceit/team",
-            List.of(),
-            List.of(
-            new QueryParam("id", true, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("faceit-tournaments-past", new Operation(
-            "faceit-tournaments-past",
-            "GET",
-            "/faceit/tournaments-past",
-            List.of(),
-            List.of(
-            new QueryParam("nickname", true, "string", List.of()),
-            new QueryParam("limit", false, "integer", List.of()),
-            new QueryParam("offset", false, "integer", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            true,
-            List.of()));
-        m.put("faceit-user-skills", new Operation(
-            "faceit-user-skills",
-            "GET",
-            "/faceit/user-skills",
-            List.of(),
-            List.of(
-            new QueryParam("user_ids", true, "array", List.of()),
-            new QueryParam("game", true, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("fanatics-categories", new Operation(
-            "fanatics-categories",
-            "GET",
-            "/fanatics/categories",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("fanatics-category", new Operation(
-            "fanatics-category",
-            "GET",
-            "/fanatics/category",
-            List.of(),
-            List.of(
-            new QueryParam("url", true, "string", List.of()),
-            new QueryParam("page_number", false, "integer", List.of()),
-            new QueryParam("page_size", false, "integer", List.of()),
-            new QueryParam("sort", false, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("fanatics-product", new Operation(
-            "fanatics-product",
-            "GET",
-            "/fanatics/product",
+            "/economictimes/article",
             List.of(),
             List.of(
             new QueryParam("url", true, "string", List.of())),
@@ -708,75 +441,36 @@ final class OperationChunk27 {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("fanatics-search", new Operation(
-            "fanatics-search",
+        m.put("economictimes-author", new Operation(
+            "economictimes-author",
             "GET",
-            "/fanatics/search",
+            "/economictimes/author",
             List.of(),
             List.of(
-            new QueryParam("query", true, "string", List.of()),
-            new QueryParam("page_number", false, "integer", List.of()),
-            new QueryParam("page_size", false, "integer", List.of()),
-            new QueryParam("sort", false, "string", List.of())),
+            new QueryParam("url", true, "string", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("fanaticscollect-auctions", new Operation(
-            "fanaticscollect-auctions",
+        m.put("economictimes-headlines", new Operation(
+            "economictimes-headlines",
             "GET",
-            "/fanaticscollect/auctions",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("fanaticscollect-categories", new Operation(
-            "fanaticscollect-categories",
-            "GET",
-            "/fanaticscollect/categories",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("fanaticscollect-instant-pack-release", new Operation(
-            "fanaticscollect-instant-pack-release",
-            "GET",
-            "/fanaticscollect/instant-packs/release",
+            "/economictimes/headlines",
             List.of(),
             List.of(
-            new QueryParam("checklist_id", true, "string", List.of())),
+            new QueryParam("section", true, "string", List.of("top-stories", "ai", "ai-ai-insights", "astrology-chalisa-bhajan", "astrology-horoscope", "astrology-love-horoscope", "astrology-numerology-predictions", "astrology-others", "astrology-panchang", "astrology-planets-transits", "astrology-tarot-readings", "astrology-us", "industry", "industry-auto", "industry-banking-finance", "industry-cons-products", "industry-csr", "industry-energy", "industry-healthcare-biotech", "industry-indl-goods-svs", "industry-media-entertainment", "industry-miscellaneous", "industry-renewables", "industry-services", "industry-telecom", "industry-transportation", "jobs", "jobs-c-suite", "jobs-exams-results", "jobs-fresher", "jobs-government-jobs", "jobs-hr-policies-trends", "jobs-mid-career", "magazines", "magazines-et-magazine", "magazines-luxury", "magazines-panache", "market-data", "market-data-etlearn", "markets", "markets-aif-pms", "markets-bonds", "markets-commodities", "markets-cryptocurrency", "markets-digital-real-estate", "markets-expert-view", "markets-forex", "markets-investment-ideas", "markets-ipos-fpos", "markets-market-moguls", "markets-mind-over-money", "markets-options", "markets-stocks", "markets-stocks-podcast", "markets-us-stocks", "markets-web-stories", "mf", "mf-analysis", "mf-elss", "mf-learn", "mf-mf-news", "mf-web-stories", "news", "news-top-trending-products", "news-bengaluru-news", "news-company", "news-defence", "news-economy", "news-elections", "news-environment", "news-et-evoke", "news-et-explains", "news-india", "news-international", "news-latest-news", "news-morning-brief-podcast", "news-mumbai-news", "news-new-updates", "news-newsblogs", "news-politics-and-nation", "news-pune-news", "news-science", "news-sports", "news-videos", "nri", "nri-country-pages", "nri-invest", "nri-latest-updates", "nri-migrate", "nri-study", "nri-test-guide", "nri-visit", "nri-web-stories", "nri-work", "opinion", "opinion-bliss-of-everyday-life", "opinion-et-commentary", "opinion-et-editorial", "opinion-et-view", "opinion-just-in-jest", "opinion-speaking-tree", "podcasts", "prime", "prime-collections", "prime-consumer", "prime-corporate-governance", "prime-economy-and-policy", "prime-energy", "prime-environment", "prime-fintech-and-bfsi", "prime-infrastructure", "prime-media-and-communications", "prime-money-and-markets", "prime-pharma-and-healthcare", "prime-prime-decoder", "prime-prime-vantage", "prime-primeshots", "prime-technology-and-startups", "prime-transportation", "small-biz", "small-biz-entrepreneurship", "small-biz-gst", "small-biz-hr-leadership", "small-biz-legal", "small-biz-marketing-branding", "small-biz-money", "small-biz-policy-trends", "small-biz-resources", "small-biz-security-tech", "small-biz-sme-sector", "small-biz-sme-summits", "small-biz-sustainability", "small-biz-trade", "tech", "tech-artificial-intelligence", "tech-catalysts", "tech-funding", "tech-information-tech", "tech-newsletters", "tech-startups", "tech-tech-and-gadgets", "tech-tech-bytes", "tech-technology", "wealth", "wealth-borrow", "wealth-earn", "wealth-et-wealth", "wealth-insure", "wealth-invest", "wealth-legal-will", "wealth-mutual-funds", "wealth-p2p", "wealth-personal-finance-news", "wealth-plan", "wealth-real-estate", "wealth-save", "wealth-spend", "wealth-tax"))),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("fanaticscollect-instant-pack-releases", new Operation(
-            "fanaticscollect-instant-pack-releases",
+        m.put("economictimes-news", new Operation(
+            "economictimes-news",
             "GET",
-            "/fanaticscollect/instant-packs/releases",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("fanaticscollect-instant-rips-categories", new Operation(
-            "fanaticscollect-instant-rips-categories",
-            "GET",
-            "/fanaticscollect/instant-rips/categories",
+            "/economictimes/news",
             List.of(),
             List.of(),
             List.of(),
@@ -785,10 +479,10 @@ final class OperationChunk27 {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("fanaticscollect-instant-rips-pack-categories", new Operation(
-            "fanaticscollect-instant-rips-pack-categories",
+        m.put("economictimes-sections", new Operation(
+            "economictimes-sections",
             "GET",
-            "/fanaticscollect/instant-rips/pack-categories",
+            "/economictimes/sections",
             List.of(),
             List.of(),
             List.of(),
@@ -797,41 +491,321 @@ final class OperationChunk27 {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("fanaticscollect-instant-rips-pack-checklist", new Operation(
-            "fanaticscollect-instant-rips-pack-checklist",
+        m.put("email-verify", new Operation(
+            "email-verify",
+            "POST",
+            "/email/verify",
+            List.of(),
+            List.of(),
+            List.of(),
+            "option",
+            true,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("engadget-article", new Operation(
+            "engadget-article",
             "GET",
-            "/fanaticscollect/instant-rips/pack-checklist",
+            "/engadget/article",
             List.of(),
             List.of(
-            new QueryParam("checklist_id", true, "string", List.of()),
-            new QueryParam("tier", false, "string", List.of("BASE", "CHASE", "GRAIL")),
-            new QueryParam("cursor", false, "string", List.of())),
+            new QueryParam("url", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("engadget-author", new Operation(
+            "engadget-author",
+            "GET",
+            "/engadget/author",
+            List.of(),
+            List.of(
+            new QueryParam("slug", false, "string", List.of()),
+            new QueryParam("url", false, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("engadget-headlines", new Operation(
+            "engadget-headlines",
+            "GET",
+            "/engadget/headlines",
+            List.of(),
+            List.of(
+            new QueryParam("section", true, "string", List.of("ai", "amazon", "apple", "apps", "best-tech", "big-tech", "computer-accessories", "computing", "cybersecurity", "entertainment", "features", "gaming", "gaming-reviews", "google", "headphones-buying-guides", "headphones-reviews", "home-product-reviews", "laptop-buying-guides", "laptop-pc-reviews", "laptops", "meta", "microsoft", "mobile", "news", "nintendo", "pc", "photography-reviews", "playstation", "reviews", "robotics", "samsung", "science", "smart-home-buying-guides", "smart-home-reviews", "smartphone-reviews", "smartphones", "social-media", "space", "streaming", "tablet-reviews", "tablets", "tomorrow", "transportation-evs", "tv-movies", "vpn", "wearable-reviews", "wearables", "xbox"))),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("engadget-news", new Operation(
+            "engadget-news",
+            "GET",
+            "/engadget/news",
+            List.of(),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("engadget-sections", new Operation(
+            "engadget-sections",
+            "GET",
+            "/engadget/sections",
+            List.of(),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("eonline-article", new Operation(
+            "eonline-article",
+            "GET",
+            "/eonline/article",
+            List.of(),
+            List.of(
+            new QueryParam("url", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("eonline-author", new Operation(
+            "eonline-author",
+            "GET",
+            "/eonline/author",
+            List.of(),
+            List.of(
+            new QueryParam("url", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("eonline-headlines", new Operation(
+            "eonline-headlines",
+            "GET",
+            "/eonline/headlines",
+            List.of(),
+            List.of(
+            new QueryParam("section", true, "string", List.of("top_stories", "tv", "movies", "music", "celebrities", "couples", "royals", "red_carpet", "influencer", "style", "fashion", "shop"))),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("eonline-news", new Operation(
+            "eonline-news",
+            "GET",
+            "/eonline/news",
+            List.of(),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("eonline-sections", new Operation(
+            "eonline-sections",
+            "GET",
+            "/eonline/sections",
+            List.of(),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("epicgames-achievements", new Operation(
+            "epicgames-achievements",
+            "GET",
+            "/epicgames/achievements",
+            List.of(),
+            List.of(
+            new QueryParam("namespace", true, "string", List.of()),
+            new QueryParam("locale", false, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("epicgames-addons", new Operation(
+            "epicgames-addons",
+            "GET",
+            "/epicgames/addons",
+            List.of(),
+            List.of(
+            new QueryParam("namespace", true, "string", List.of()),
+            new QueryParam("categories", false, "string", List.of()),
+            new QueryParam("sortBy", false, "string", List.of("releaseDate", "title", "currentPrice", "creationDate", "effectiveDate", "viewableDate", "lastModifiedDate")),
+            new QueryParam("sortDir", false, "string", List.of("ASC", "DESC")),
+            new QueryParam("count", false, "integer", List.of()),
+            new QueryParam("country", false, "string", List.of()),
+            new QueryParam("locale", false, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("epicgames-bundle", new Operation(
+            "epicgames-bundle",
+            "GET",
+            "/epicgames/bundle/{slug}",
+            List.of("slug"),
+            List.of(
+            new QueryParam("locale", false, "string", List.of("ar", "de", "en-US", "es-ES", "es-MX", "fr", "it", "ja", "ko", "pl", "pt-BR", "ru", "th", "tr", "zh-CN", "zh-Hant"))),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("epicgames-bundles", new Operation(
+            "epicgames-bundles",
+            "GET",
+            "/epicgames/bundles",
+            List.of(),
+            List.of(
+            new QueryParam("locale", false, "string", List.of("ar", "de", "en-US", "es-ES", "es-MX", "fr", "it", "ja", "ko", "pl", "pt-BR", "ru", "th", "tr", "zh-CN", "zh-Hant"))),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("epicgames-catalog-item", new Operation(
+            "epicgames-catalog-item",
+            "GET",
+            "/epicgames/catalog-item",
+            List.of(),
+            List.of(
+            new QueryParam("namespace", true, "string", List.of()),
+            new QueryParam("id", true, "string", List.of()),
+            new QueryParam("locale", false, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("epicgames-categories", new Operation(
+            "epicgames-categories",
+            "GET",
+            "/epicgames/categories",
+            List.of(),
+            List.of(
+            new QueryParam("locale", false, "string", List.of("ar", "de", "en-US", "es-ES", "es-MX", "fr", "it", "ja", "ko", "pl", "pt-BR", "ru", "th", "tr", "zh-CN", "zh-Hant"))),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("epicgames-category", new Operation(
+            "epicgames-category",
+            "GET",
+            "/epicgames/category/{slug}",
+            List.of("slug"),
+            List.of(
+            new QueryParam("locale", false, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("epicgames-country", new Operation(
+            "epicgames-country",
+            "GET",
+            "/epicgames/country",
+            List.of(),
+            List.of(
+            new QueryParam("country", true, "string", List.of()),
+            new QueryParam("currency", false, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("epicgames-event", new Operation(
+            "epicgames-event",
+            "GET",
+            "/epicgames/event/{slug}",
+            List.of("slug"),
+            List.of(
+            new QueryParam("locale", false, "string", List.of("ar", "de", "en-US", "es-ES", "es-MX", "fr", "it", "ja", "ko", "pl", "pt-BR", "ru", "th", "tr", "zh-CN", "zh-Hant"))),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("epicgames-events", new Operation(
+            "epicgames-events",
+            "GET",
+            "/epicgames/events",
+            List.of(),
+            List.of(
+            new QueryParam("locale", false, "string", List.of("ar", "de", "en-US", "es-ES", "es-MX", "fr", "it", "ja", "ko", "pl", "pt-BR", "ru", "th", "tr", "zh-CN", "zh-Hant"))),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("epicgames-external-search", new Operation(
+            "epicgames-external-search",
+            "GET",
+            "/epicgames/external-search",
+            List.of(),
+            List.of(
+            new QueryParam("keyword", true, "string", List.of()),
+            new QueryParam("start", false, "integer", List.of()),
+            new QueryParam("count", false, "integer", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             true,
-            List.of("cursor")));
-        m.put("fanaticscollect-instant-rips-packs", new Operation(
-            "fanaticscollect-instant-rips-packs",
+            List.of("start")));
+        m.put("epicgames-free-promotions", new Operation(
+            "epicgames-free-promotions",
             "GET",
-            "/fanaticscollect/instant-rips/packs",
+            "/epicgames/free-promotions",
             List.of(),
             List.of(
-            new QueryParam("category_id", true, "string", List.of())),
+            new QueryParam("locale", false, "string", List.of()),
+            new QueryParam("country", false, "string", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("fanaticscollect-recently-ripped", new Operation(
-            "fanaticscollect-recently-ripped",
+        m.put("epicgames-namespace", new Operation(
+            "epicgames-namespace",
             "GET",
-            "/fanaticscollect/instant-rips/recently-ripped",
+            "/epicgames/namespace",
             List.of(),
             List.of(
-            new QueryParam("checklist_id", false, "string", List.of())),
+            new QueryParam("namespace", true, "string", List.of())),
             List.of(),
             null,
             false,

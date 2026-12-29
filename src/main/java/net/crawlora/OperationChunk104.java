@@ -9,344 +9,107 @@ final class OperationChunk104 {
     private OperationChunk104() {}
 
     static void populate(Map<String, Operation> m) {
-        m.put("wallapop-item-detail", new Operation(
-            "wallapop-item-detail",
+        m.put("twitch-channel-home-carousel", new Operation(
+            "twitch-channel-home-carousel",
             "GET",
-            "/wallapop/item",
+            "/twitch/channel-home-carousel",
             List.of(),
             List.of(
-            new QueryParam("url", true, "string", List.of())),
+            new QueryParam("login", true, "string", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("wallapop-search", new Operation(
-            "wallapop-search",
+        m.put("twitch-channel-leaderboards", new Operation(
+            "twitch-channel-leaderboards",
             "GET",
-            "/wallapop/search",
+            "/twitch/channel-leaderboards",
             List.of(),
             List.of(
-            new QueryParam("q", true, "string", List.of()),
-            new QueryParam("latitude", true, "number", List.of()),
-            new QueryParam("longitude", true, "number", List.of()),
-            new QueryParam("category_id", false, "integer", List.of()),
-            new QueryParam("sort", false, "string", List.of("closest", "most_relevance", "newest", "price_low_to_high", "price_high_to_low")),
-            new QueryParam("min_price", false, "number", List.of()),
-            new QueryParam("max_price", false, "number", List.of()),
-            new QueryParam("condition", false, "string", List.of()),
-            new QueryParam("is_shippable", false, "string", List.of("true")),
-            new QueryParam("time_filter", false, "string", List.of("today", "lastWeek", "lastMonth")),
-            new QueryParam("distance_in_km", false, "integer", List.of()),
-            new QueryParam("filter", false, "array", List.of()),
-            new QueryParam("cursor", false, "string", List.of())),
+            new QueryParam("login", true, "string", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
-            true,
-            List.of("cursor")));
-        m.put("wallapop-seller", new Operation(
-            "wallapop-seller",
+            false,
+            List.of()));
+        m.put("twitch-channel-panels", new Operation(
+            "twitch-channel-panels",
             "GET",
-            "/wallapop/seller",
+            "/twitch/channel-panels",
             List.of(),
             List.of(
-            new QueryParam("user_id", true, "string", List.of())),
+            new QueryParam("login", true, "string", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("wallapop-seller-extra-info", new Operation(
-            "wallapop-seller-extra-info",
+        m.put("twitch-channel-shell", new Operation(
+            "twitch-channel-shell",
             "GET",
-            "/wallapop/seller-extra-info",
+            "/twitch/channel-shell",
             List.of(),
             List.of(
-            new QueryParam("user_id", true, "string", List.of())),
+            new QueryParam("login", true, "string", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("wallapop-seller-items", new Operation(
-            "wallapop-seller-items",
+        m.put("twitch-channel-support-buttons", new Operation(
+            "twitch-channel-support-buttons",
             "GET",
-            "/wallapop/seller-items",
+            "/twitch/channel-support-buttons",
             List.of(),
             List.of(
-            new QueryParam("user_id", true, "string", List.of())),
+            new QueryParam("login", true, "string", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("wallapop-seller-reviews", new Operation(
-            "wallapop-seller-reviews",
+        m.put("twitch-clips", new Operation(
+            "twitch-clips",
             "GET",
-            "/wallapop/seller-reviews",
+            "/twitch/clips",
             List.of(),
             List.of(
-            new QueryParam("user_id", true, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("wallapop-seller-reviews-summary", new Operation(
-            "wallapop-seller-reviews-summary",
-            "GET",
-            "/wallapop/seller-reviews-summary",
-            List.of(),
-            List.of(
-            new QueryParam("user_id", true, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("wallapop-seller-stats", new Operation(
-            "wallapop-seller-stats",
-            "GET",
-            "/wallapop/seller-stats",
-            List.of(),
-            List.of(
-            new QueryParam("user_id", true, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("walmart-product", new Operation(
-            "walmart-product",
-            "GET",
-            "/walmart/product/{item_id}",
-            List.of("item_id"),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("walmart-product-reviews", new Operation(
-            "walmart-product-reviews",
-            "GET",
-            "/walmart/product/{item_id}/reviews",
-            List.of("item_id"),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("walmart-search", new Operation(
-            "walmart-search",
-            "GET",
-            "/walmart/search",
-            List.of(),
-            List.of(
-            new QueryParam("q", true, "string", List.of()),
-            new QueryParam("page", false, "integer", List.of()),
-            new QueryParam("sort", false, "string", List.of("best_match", "price_low", "price_high", "best_seller", "new_arrivals", "rating_high"))),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            true,
-            List.of()));
-        m.put("wapo-article", new Operation(
-            "wapo-article",
-            "GET",
-            "/wapo/article",
-            List.of(),
-            List.of(
-            new QueryParam("url", true, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("wapo-author", new Operation(
-            "wapo-author",
-            "GET",
-            "/wapo/author",
-            List.of(),
-            List.of(
-            new QueryParam("slug", false, "string", List.of()),
-            new QueryParam("url", false, "string", List.of()),
-            new QueryParam("page", false, "integer", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            true,
-            List.of()));
-        m.put("wapo-headlines", new Operation(
-            "wapo-headlines",
-            "GET",
-            "/wapo/headlines",
-            List.of(),
-            List.of(
-            new QueryParam("section", true, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("wapo-news", new Operation(
-            "wapo-news",
-            "GET",
-            "/wapo/news",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("wapo-sections", new Operation(
-            "wapo-sections",
-            "GET",
-            "/wapo/sections",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("wattpad-categories", new Operation(
-            "wattpad-categories",
-            "GET",
-            "/wattpad/categories",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("wattpad-languages", new Operation(
-            "wattpad-languages",
-            "GET",
-            "/wattpad/languages",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("wattpad-part", new Operation(
-            "wattpad-part",
-            "GET",
-            "/wattpad/part",
-            List.of(),
-            List.of(
-            new QueryParam("part_id", true, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("wattpad-part-comments", new Operation(
-            "wattpad-part-comments",
-            "GET",
-            "/wattpad/part-comments",
-            List.of(),
-            List.of(
-            new QueryParam("part_id", true, "string", List.of()),
+            new QueryParam("login", true, "string", List.of()),
             new QueryParam("limit", false, "integer", List.of()),
-            new QueryParam("offset", false, "integer", List.of())),
+            new QueryParam("filter", false, "string", List.of("last_day", "last_week", "last_month", "all_time"))),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
-            true,
+            false,
             List.of()));
-        m.put("wattpad-search", new Operation(
-            "wattpad-search",
+        m.put("twitch-schedule", new Operation(
+            "twitch-schedule",
             "GET",
-            "/wattpad/search",
+            "/twitch/schedule",
             List.of(),
             List.of(
-            new QueryParam("query", false, "string", List.of()),
-            new QueryParam("filter", false, "string", List.of("hot", "new", "featured")),
-            new QueryParam("category", false, "integer", List.of()),
-            new QueryParam("language", false, "integer", List.of("1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12", "13", "14", "15", "16", "17", "18", "19", "20", "21", "22", "23", "24", "25", "26", "27", "28", "29", "30", "32", "33", "34", "35", "36", "37", "38", "39", "40", "41", "42", "43", "44", "46", "47", "48", "49", "50", "51", "53")),
-            new QueryParam("limit", false, "integer", List.of()),
-            new QueryParam("offset", false, "integer", List.of())),
+            new QueryParam("channel", true, "string", List.of()),
+            new QueryParam("weeks", false, "integer", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
-            true,
+            false,
             List.of()));
-        m.put("wattpad-search-users", new Operation(
-            "wattpad-search-users",
+        m.put("twitch-search", new Operation(
+            "twitch-search",
             "GET",
-            "/wattpad/search-users",
+            "/twitch/search",
             List.of(),
             List.of(
             new QueryParam("query", true, "string", List.of()),
-            new QueryParam("limit", false, "integer", List.of()),
-            new QueryParam("offset", false, "integer", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            true,
-            List.of()));
-        m.put("wattpad-story", new Operation(
-            "wattpad-story",
-            "GET",
-            "/wattpad/story",
-            List.of(),
-            List.of(
-            new QueryParam("story_id", true, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("wattpad-story-parts", new Operation(
-            "wattpad-story-parts",
-            "GET",
-            "/wattpad/story-parts",
-            List.of(),
-            List.of(
-            new QueryParam("story_id", true, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("wattpad-story-recommendations", new Operation(
-            "wattpad-story-recommendations",
-            "GET",
-            "/wattpad/story-recommendations",
-            List.of(),
-            List.of(
-            new QueryParam("story_id", true, "string", List.of()),
             new QueryParam("limit", false, "integer", List.of())),
             List.of(),
             null,
@@ -354,27 +117,67 @@ final class OperationChunk104 {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("wattpad-user", new Operation(
-            "wattpad-user",
+        m.put("twitch-streams", new Operation(
+            "twitch-streams",
             "GET",
-            "/wattpad/user",
+            "/twitch/streams",
             List.of(),
             List.of(
-            new QueryParam("username", true, "string", List.of())),
+            new QueryParam("game", true, "string", List.of()),
+            new QueryParam("limit", false, "integer", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("wattpad-user-stories", new Operation(
-            "wattpad-user-stories",
+        m.put("twitch-team", new Operation(
+            "twitch-team",
             "GET",
-            "/wattpad/user-stories",
+            "/twitch/team",
             List.of(),
             List.of(
-            new QueryParam("username", true, "string", List.of()),
-            new QueryParam("limit", false, "integer", List.of()),
+            new QueryParam("team", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("twitch-top-games", new Operation(
+            "twitch-top-games",
+            "GET",
+            "/twitch/top-games",
+            List.of(),
+            List.of(
+            new QueryParam("limit", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("twitch-videos", new Operation(
+            "twitch-videos",
+            "GET",
+            "/twitch/videos",
+            List.of(),
+            List.of(
+            new QueryParam("login", true, "string", List.of()),
+            new QueryParam("limit", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("twitch-vod-comments", new Operation(
+            "twitch-vod-comments",
+            "GET",
+            "/twitch/vod-comments",
+            List.of(),
+            List.of(
+            new QueryParam("video", true, "string", List.of()),
             new QueryParam("offset", false, "integer", List.of())),
             List.of(),
             null,
@@ -382,13 +185,68 @@ final class OperationChunk104 {
             List.of("ApiKeyAuth"),
             true,
             List.of()));
-        m.put("wayfair-categories", new Operation(
-            "wayfair-categories",
+        m.put("tyomarkkinatori-codes", new Operation(
+            "tyomarkkinatori-codes",
             "GET",
-            "/wayfair/categories",
+            "/tyomarkkinatori/codes",
+            List.of(),
+            List.of(
+            new QueryParam("codeset", true, "string", List.of("municipality", "region", "country", "language", "work_time", "work_time_detail", "continuity_of_work", "employment_relationship", "source", "industry", "driving_license", "wage_principle", "wage_range", "temporary_duration", "criminal_record_check", "permit_card", "advertiser_type", "posting_status"))),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("tyomarkkinatori-job", new Operation(
+            "tyomarkkinatori-job",
+            "GET",
+            "/tyomarkkinatori/job",
+            List.of(),
+            List.of(
+            new QueryParam("id", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("tyomarkkinatori-occupations", new Operation(
+            "tyomarkkinatori-occupations",
+            "GET",
+            "/tyomarkkinatori/occupations",
+            List.of(),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("tyomarkkinatori-search", new Operation(
+            "tyomarkkinatori-search",
+            "GET",
+            "/tyomarkkinatori/search",
             List.of(),
             List.of(
             new QueryParam("q", false, "string", List.of()),
+            new QueryParam("free_text_operator", false, "string", List.of("AND", "OR")),
+            new QueryParam("region", false, "array", List.of("01", "02", "04", "05", "06", "07", "08", "09", "10", "11", "12", "13", "14", "15", "16", "17", "18", "19", "21")),
+            new QueryParam("municipality", false, "array", List.of()),
+            new QueryParam("country", false, "array", List.of()),
+            new QueryParam("foreign_countries", false, "boolean", List.of()),
+            new QueryParam("isco", false, "array", List.of()),
+            new QueryParam("work_time", false, "array", List.of("01", "02")),
+            new QueryParam("work_time_detail", false, "array", List.of("01", "02", "03", "04", "05", "06", "07", "08")),
+            new QueryParam("continuity_of_work", false, "array", List.of("01", "02", "0201", "0202", "0203")),
+            new QueryParam("employment_relationship", false, "array", List.of("01", "0101", "02", "03", "04")),
+            new QueryParam("posting_language", false, "array", List.of("fi", "sv", "en")),
+            new QueryParam("work_language", false, "array", List.of()),
+            new QueryParam("source", false, "array", List.of("TMT", "ATMT", "API", "SYSTEM", "KIPA")),
+            new QueryParam("official_municipality", false, "array", List.of()),
+            new QueryParam("published_after", false, "string", List.of()),
+            new QueryParam("closes_before", false, "string", List.of()),
+            new QueryParam("sort", false, "string", List.of("LATEST", "MOST_RELEVANT", "CLOSING")),
             new QueryParam("page", false, "integer", List.of()),
             new QueryParam("page_size", false, "integer", List.of())),
             List.of(),
@@ -397,288 +255,14 @@ final class OperationChunk104 {
             List.of("ApiKeyAuth"),
             true,
             List.of()));
-        m.put("wayfair-category", new Operation(
-            "wayfair-category",
+        m.put("ubereats-feed", new Operation(
+            "ubereats-feed",
             "GET",
-            "/wayfair/category",
+            "/ubereats/feed",
             List.of(),
             List.of(
-            new QueryParam("category", true, "string", List.of()),
-            new QueryParam("page", false, "integer", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            true,
-            List.of()));
-        m.put("wayfair-product", new Operation(
-            "wayfair-product",
-            "GET",
-            "/wayfair/product/{id}",
-            List.of("id"),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("wccftech-article", new Operation(
-            "wccftech-article",
-            "GET",
-            "/wccftech/article",
-            List.of(),
-            List.of(
-            new QueryParam("url", true, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("wccftech-author", new Operation(
-            "wccftech-author",
-            "GET",
-            "/wccftech/author",
-            List.of(),
-            List.of(
-            new QueryParam("slug", false, "string", List.of()),
-            new QueryParam("url", false, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("wccftech-headlines", new Operation(
-            "wccftech-headlines",
-            "GET",
-            "/wccftech/headlines",
-            List.of(),
-            List.of(
-            new QueryParam("section", true, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("wccftech-news", new Operation(
-            "wccftech-news",
-            "GET",
-            "/wccftech/news",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("wccftech-sections", new Operation(
-            "wccftech-sections",
-            "GET",
-            "/wccftech/sections",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("web-capabilities", new Operation(
-            "web-capabilities",
-            "GET",
-            "/web/capabilities",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("web-crawl", new Operation(
-            "web-crawl",
-            "POST",
-            "/web/crawl",
-            List.of(),
-            List.of(),
-            List.of(),
-            "request",
-            true,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("web-crawl-status", new Operation(
-            "web-crawl-status",
-            "GET",
-            "/web/crawl/{job_id}",
-            List.of("job_id"),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("web-crawl-cancel", new Operation(
-            "web-crawl-cancel",
-            "POST",
-            "/web/crawl/{job_id}/cancel",
-            List.of("job_id"),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("web-crawl-results", new Operation(
-            "web-crawl-results",
-            "GET",
-            "/web/crawl/{job_id}/results",
-            List.of("job_id"),
-            List.of(
-            new QueryParam("cursor", false, "string", List.of()),
-            new QueryParam("limit", false, "integer", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            true,
-            List.of("cursor")));
-        m.put("web-map", new Operation(
-            "web-map",
-            "POST",
-            "/web/map",
-            List.of(),
-            List.of(),
-            List.of(),
-            "request",
-            true,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("web-scrape", new Operation(
-            "web-scrape",
-            "POST",
-            "/web/scrape",
-            List.of(),
-            List.of(),
-            List.of(),
-            "scrapeOption",
-            true,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("web-search", new Operation(
-            "web-search",
-            "POST",
-            "/web/search",
-            List.of(),
-            List.of(),
-            List.of(),
-            "request",
-            true,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("web-techstack", new Operation(
-            "web-techstack",
-            "POST",
-            "/web/techstack",
-            List.of(),
-            List.of(),
-            List.of(),
-            "request",
-            true,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("webstaurantstore-category", new Operation(
-            "webstaurantstore-category",
-            "GET",
-            "/webstaurantstore/category",
-            List.of(),
-            List.of(
-            new QueryParam("url", false, "string", List.of()),
-            new QueryParam("category_id", false, "integer", List.of()),
-            new QueryParam("slug", false, "string", List.of()),
-            new QueryParam("order", false, "string", List.of("relevancy_desc", "price_asc", "price_desc", "rating_asc", "rating_desc", "date_asc", "date_desc")),
-            new QueryParam("page", false, "integer", List.of()),
-            new QueryParam("facet_url", false, "string", List.of()),
-            new QueryParam("vendor", false, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            true,
-            List.of()));
-        m.put("webstaurantstore-navigation", new Operation(
-            "webstaurantstore-navigation",
-            "GET",
-            "/webstaurantstore/navigation",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("webstaurantstore-orders", new Operation(
-            "webstaurantstore-orders",
-            "GET",
-            "/webstaurantstore/orders",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("webstaurantstore-product", new Operation(
-            "webstaurantstore-product",
-            "GET",
-            "/webstaurantstore/product",
-            List.of(),
-            List.of(
-            new QueryParam("url", true, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("webstaurantstore-search", new Operation(
-            "webstaurantstore-search",
-            "GET",
-            "/webstaurantstore/search",
-            List.of(),
-            List.of(
-            new QueryParam("q", true, "string", List.of()),
-            new QueryParam("order", false, "string", List.of("relevancy_desc", "price_asc", "price_desc", "rating_asc", "rating_desc", "date_asc", "date_desc")),
-            new QueryParam("page", false, "integer", List.of()),
-            new QueryParam("parts", false, "boolean", List.of()),
-            new QueryParam("vendor", false, "string", List.of()),
-            new QueryParam("facet_url", false, "string", List.of()),
-            new QueryParam("category_id", false, "integer", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            true,
-            List.of()));
-        m.put("webstaurantstore-sitemap-categories", new Operation(
-            "webstaurantstore-sitemap-categories",
-            "GET",
-            "/webstaurantstore/sitemap/categories",
-            List.of(),
-            List.of(
-            new QueryParam("shard", true, "string", List.of("business-1", "commercial-furniture-1", "disposables-1", "equipment-parts-1", "food-beverage-1", "industrial-supplies-1", "janitorial-supplies-1", "office-products-1", "refrigeration-equipment-1", "restaurant-equipment-1", "smallwares-1", "storage-transport-1", "tabletop-1")),
+            new QueryParam("latitude", true, "number", List.of()),
+            new QueryParam("longitude", true, "number", List.of()),
             new QueryParam("offset", false, "integer", List.of()),
             new QueryParam("limit", false, "integer", List.of())),
             List.of(),
@@ -687,11 +271,29 @@ final class OperationChunk104 {
             List.of("ApiKeyAuth"),
             true,
             List.of()));
-        m.put("webstaurantstore-sitemap-categories-index", new Operation(
-            "webstaurantstore-sitemap-categories-index",
+        m.put("ubereats-search", new Operation(
+            "ubereats-search",
             "GET",
-            "/webstaurantstore/sitemap/categories/index",
+            "/ubereats/search",
             List.of(),
+            List.of(
+            new QueryParam("latitude", true, "number", List.of()),
+            new QueryParam("longitude", true, "number", List.of()),
+            new QueryParam("query", false, "string", List.of()),
+            new QueryParam("offset", false, "integer", List.of()),
+            new QueryParam("limit", false, "integer", List.of()),
+            new QueryParam("cursor", false, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
+            List.of("cursor")));
+        m.put("ubereats-store", new Operation(
+            "ubereats-store",
+            "GET",
+            "/ubereats/store/{store_id}",
+            List.of("store_id"),
             List.of(),
             List.of(),
             null,
@@ -699,135 +301,561 @@ final class OperationChunk104 {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("webtoon-canvas", new Operation(
-            "webtoon-canvas",
+        m.put("ubereats-store-menu", new Operation(
+            "ubereats-store-menu",
             "GET",
-            "/webtoon/canvas",
+            "/ubereats/store/{store_id}/menu",
+            List.of("store_id"),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("ubereats-store-reviews", new Operation(
+            "ubereats-store-reviews",
+            "GET",
+            "/ubereats/store/{store_id}/reviews",
+            List.of("store_id"),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("ufc-athletes", new Operation(
+            "ufc-athletes",
+            "GET",
+            "/ufc/athletes",
             List.of(),
             List.of(
-            new QueryParam("genre_tab", false, "string", List.of("ALL", "ACTION", "ALL_AGES", "ANIMALS", "BL_GL", "COMEDY", "CRIME_MYSTERY", "DRAMA", "FANTASY", "HEARTWARMING", "HISTORICAL", "HORROR", "INSPIRATIONAL", "POST_APOCALYPTIC", "ROMANCE", "ROMANTIC_FANTASY", "SCHOOL", "SF", "SHORT_STORY", "SLICE_OF_LIFE", "SPORTS", "SUPERNATURAL", "SUPER_HERO", "THRILLER", "TIPTOON", "ZOMBIES")),
-            new QueryParam("sort", false, "string", List.of("MANA", "LIKEIT", "UPDATE")),
             new QueryParam("page", false, "integer", List.of()),
-            new QueryParam("language", false, "string", List.of("en", "zh-hant", "th", "id", "es", "fr", "de"))),
+            new QueryParam("search", false, "string", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             true,
             List.of()));
-        m.put("webtoon-comment-replies", new Operation(
-            "webtoon-comment-replies",
+        m.put("ufc-athlete", new Operation(
+            "ufc-athlete",
             "GET",
-            "/webtoon/comment-replies",
+            "/ufc/athletes/{slug}",
+            List.of("slug"),
+            List.of(
+            new QueryParam("page", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
+            List.of()));
+        m.put("ufc-events", new Operation(
+            "ufc-events",
+            "GET",
+            "/ufc/events",
             List.of(),
             List.of(
-            new QueryParam("comment_id", true, "string", List.of()),
+            new QueryParam("page", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
+            List.of()));
+        m.put("ufc-event", new Operation(
+            "ufc-event",
+            "GET",
+            "/ufc/events/{event}",
+            List.of("event"),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("ufc-fight", new Operation(
+            "ufc-fight",
+            "GET",
+            "/ufc/fights/{fight_id}",
+            List.of("fight_id"),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("ufc-rankings", new Operation(
+            "ufc-rankings",
+            "GET",
+            "/ufc/rankings",
+            List.of(),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("ufcstats-events", new Operation(
+            "ufcstats-events",
+            "GET",
+            "/ufcstats/events",
+            List.of(),
+            List.of(
+            new QueryParam("scope", false, "string", List.of("completed", "upcoming")),
+            new QueryParam("page", false, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
+            List.of()));
+        m.put("ufcstats-event", new Operation(
+            "ufcstats-event",
+            "GET",
+            "/ufcstats/events/{id}",
+            List.of("id"),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("ufcstats-fighters", new Operation(
+            "ufcstats-fighters",
+            "GET",
+            "/ufcstats/fighters",
+            List.of(),
+            List.of(
+            new QueryParam("char", false, "string", List.of()),
+            new QueryParam("query", false, "string", List.of()),
+            new QueryParam("page", false, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
+            List.of()));
+        m.put("ufcstats-fighter", new Operation(
+            "ufcstats-fighter",
+            "GET",
+            "/ufcstats/fighters/{id}",
+            List.of("id"),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("ufcstats-fight", new Operation(
+            "ufcstats-fight",
+            "GET",
+            "/ufcstats/fights/{id}",
+            List.of("id"),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("ufcstats-stat-leaders", new Operation(
+            "ufcstats-stat-leaders",
+            "GET",
+            "/ufcstats/stat-leaders/{category}",
+            List.of("category"),
+            List.of(
+            new QueryParam("fighter_status", false, "string", List.of("0", "1")),
+            new QueryParam("weight_class", false, "string", List.of("HW", "LHW", "MW", "WW", "LW", "FTW", "BW", "FLW", "WBW", "WFLW", "WSW")),
+            new QueryParam("country", false, "string", List.of("aus", "bra", "can", "chn", "jpn", "kor", "mex", "nzl", "rus", "swe", "gbr", "usa")),
+            new QueryParam("locale", false, "string", List.of("en", "pt", "ru"))),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("ulta-categories", new Operation(
+            "ulta-categories",
+            "GET",
+            "/ulta/categories",
+            List.of(),
+            List.of(
+            new QueryParam("department", false, "string", List.of("makeup-nails", "skin-care", "hair-care", "fragrance", "body-care", "wellness", "mens-care", "tools-brushes"))),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("ulta-category", new Operation(
+            "ulta-category",
+            "GET",
+            "/ulta/category",
+            List.of(),
+            List.of(
+            new QueryParam("category", true, "string", List.of()),
+            new QueryParam("filter", false, "string", List.of()),
+            new QueryParam("page", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
+            List.of()));
+        m.put("ulta-product-questions", new Operation(
+            "ulta-product-questions",
+            "GET",
+            "/ulta/product/questions",
+            List.of(),
+            List.of(
+            new QueryParam("product_id", true, "string", List.of()),
+            new QueryParam("page", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
+            List.of()));
+        m.put("ulta-product-reviews", new Operation(
+            "ulta-product-reviews",
+            "GET",
+            "/ulta/product/reviews",
+            List.of(),
+            List.of(
+            new QueryParam("product_id", true, "string", List.of()),
+            new QueryParam("page", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
+            List.of()));
+        m.put("ulta-product", new Operation(
+            "ulta-product",
+            "GET",
+            "/ulta/product/{productId}",
+            List.of("productId"),
+            List.of(
+            new QueryParam("sku", false, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("ulta-search", new Operation(
+            "ulta-search",
+            "GET",
+            "/ulta/search",
+            List.of(),
+            List.of(
+            new QueryParam("query", true, "string", List.of()),
+            new QueryParam("page", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
+            List.of()));
+        m.put("ulta-stores", new Operation(
+            "ulta-stores",
+            "GET",
+            "/ulta/stores",
+            List.of(),
+            List.of(
+            new QueryParam("search", false, "string", List.of()),
+            new QueryParam("lat", false, "number", List.of()),
+            new QueryParam("lng", false, "number", List.of()),
+            new QueryParam("radius_meters", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("ulta-suggest", new Operation(
+            "ulta-suggest",
+            "GET",
+            "/ulta/suggest",
+            List.of(),
+            List.of(
+            new QueryParam("query", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("upwork-freelancer", new Operation(
+            "upwork-freelancer",
+            "GET",
+            "/upwork/freelancer/{id}",
+            List.of("id"),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("upwork-job", new Operation(
+            "upwork-job",
+            "GET",
+            "/upwork/job/{id}",
+            List.of("id"),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("upwork-search", new Operation(
+            "upwork-search",
+            "GET",
+            "/upwork/search",
+            List.of(),
+            List.of(
+            new QueryParam("q", true, "string", List.of()),
+            new QueryParam("page", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
+            List.of()));
+        m.put("usage-me-endpoints", new Operation(
+            "usage-me-endpoints",
+            "GET",
+            "/usage/me/endpoints",
+            List.of(),
+            List.of(
+            new QueryParam("range", false, "string", List.of("period", "day", "week", "month", "custom")),
             new QueryParam("limit", false, "integer", List.of()),
-            new QueryParam("cursor", false, "string", List.of())),
+            new QueryParam("from", false, "string", List.of()),
+            new QueryParam("to", false, "string", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
-            true,
-            List.of("cursor")));
-        m.put("webtoon-comments", new Operation(
-            "webtoon-comments",
+            false,
+            List.of()));
+        m.put("usage-me-overview", new Operation(
+            "usage-me-overview",
             "GET",
-            "/webtoon/comments",
+            "/usage/me/overview",
             List.of(),
             List.of(
-            new QueryParam("title_no", true, "integer", List.of()),
-            new QueryParam("episode_no", true, "integer", List.of()),
-            new QueryParam("type", false, "string", List.of("originals", "canvas")),
-            new QueryParam("sort", false, "string", List.of("newest", "top")),
+            new QueryParam("range", false, "string", List.of("period", "day", "week", "month", "custom")),
+            new QueryParam("from", false, "string", List.of()),
+            new QueryParam("to", false, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("usage-me-recent-ips", new Operation(
+            "usage-me-recent-ips",
+            "GET",
+            "/usage/me/recent-ips",
+            List.of(),
+            List.of(
+            new QueryParam("range", false, "string", List.of("period", "day", "week", "month", "custom")),
             new QueryParam("limit", false, "integer", List.of()),
-            new QueryParam("cursor", false, "string", List.of())),
+            new QueryParam("from", false, "string", List.of()),
+            new QueryParam("to", false, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("usage-me-timeseries", new Operation(
+            "usage-me-timeseries",
+            "GET",
+            "/usage/me/timeseries",
+            List.of(),
+            List.of(
+            new QueryParam("range", false, "string", List.of("period", "day", "week", "month", "custom")),
+            new QueryParam("bucket", false, "string", List.of("hour", "day")),
+            new QueryParam("endpoint", false, "string", List.of()),
+            new QueryParam("from", false, "string", List.of()),
+            new QueryParam("to", false, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("usage-platform-adjacency", new Operation(
+            "usage-platform-adjacency",
+            "GET",
+            "/usage/platform-adjacency",
+            List.of(),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("usajobs-filters", new Operation(
+            "usajobs-filters",
+            "GET",
+            "/usajobs/filters",
+            List.of(),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("usajobs-job", new Operation(
+            "usajobs-job",
+            "GET",
+            "/usajobs/job",
+            List.of(),
+            List.of(
+            new QueryParam("id", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("usajobs-search", new Operation(
+            "usajobs-search",
+            "GET",
+            "/usajobs/search",
+            List.of(),
+            List.of(
+            new QueryParam("q", false, "string", List.of()),
+            new QueryParam("job_title", false, "array", List.of()),
+            new QueryParam("location", false, "array", List.of()),
+            new QueryParam("radius", false, "integer", List.of("5", "10", "25", "50", "100")),
+            new QueryParam("hiring_path", false, "array", List.of("public", "fed-competitive", "fed-excepted", "fed-internal-search", "fed-transition", "land", "vet", "mspouse", "nguard", "student", "graduates", "ses", "disability", "overseas", "native", "peace", "special-authorities")),
+            new QueryParam("department", false, "array", List.of()),
+            new QueryParam("agency", false, "array", List.of()),
+            new QueryParam("exclude_organizations", false, "boolean", List.of()),
+            new QueryParam("series", false, "array", List.of()),
+            new QueryParam("grade", false, "array", List.of("0", "1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12", "13", "14", "15", "16")),
+            new QueryParam("salary_min", false, "integer", List.of()),
+            new QueryParam("salary_max", false, "integer", List.of()),
+            new QueryParam("appointment_type", false, "array", List.of("15317", "15318", "15319", "15320", "15321", "15322", "15323", "15326", "15327", "15328", "15522")),
+            new QueryParam("work_schedule", false, "array", List.of("1", "2", "3", "4", "5", "6")),
+            new QueryParam("travel", false, "array", List.of("0", "1", "2", "5", "7", "8")),
+            new QueryParam("security_clearance", false, "array", List.of("0", "1", "2", "3", "4", "5", "7", "8")),
+            new QueryParam("remote", false, "boolean", List.of()),
+            new QueryParam("telework", false, "boolean", List.of()),
+            new QueryParam("relocation", false, "boolean", List.of()),
+            new QueryParam("supervisory", false, "boolean", List.of()),
+            new QueryParam("sort", false, "string", List.of("relevance", "startdate", "enddate", "jobtitle", "salary")),
+            new QueryParam("page", false, "integer", List.of()),
+            new QueryParam("page_size", false, "integer", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             true,
-            List.of("cursor")));
-        m.put("webtoon-creator", new Operation(
-            "webtoon-creator",
+            List.of()));
+        m.put("usajobs-suggest", new Operation(
+            "usajobs-suggest",
             "GET",
-            "/webtoon/creator",
+            "/usajobs/suggest",
             List.of(),
             List.of(
-            new QueryParam("creator_id", true, "string", List.of()),
-            new QueryParam("language", false, "string", List.of("en", "zh-hant", "th", "id", "es", "fr", "de"))),
+            new QueryParam("type", false, "string", List.of("keyword", "location", "occupation", "language")),
+            new QueryParam("q", false, "string", List.of()),
+            new QueryParam("size", false, "integer", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("webtoon-episode-likes", new Operation(
-            "webtoon-episode-likes",
+        m.put("usatoday-article", new Operation(
+            "usatoday-article",
             "GET",
-            "/webtoon/episode-likes",
+            "/usatoday/article",
             List.of(),
             List.of(
-            new QueryParam("title_no", true, "integer", List.of()),
-            new QueryParam("episodes", true, "string", List.of()),
-            new QueryParam("type", false, "string", List.of("originals", "canvas"))),
+            new QueryParam("url", true, "string", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("webtoon-episodes-feed", new Operation(
-            "webtoon-episodes-feed",
+        m.put("usatoday-author", new Operation(
+            "usatoday-author",
             "GET",
-            "/webtoon/episodes-feed",
+            "/usatoday/author",
             List.of(),
             List.of(
-            new QueryParam("title_no", true, "integer", List.of())),
+            new QueryParam("url", true, "string", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("webtoon-genre", new Operation(
-            "webtoon-genre",
+        m.put("usatoday-headlines", new Operation(
+            "usatoday-headlines",
             "GET",
-            "/webtoon/genre",
+            "/usatoday/headlines",
             List.of(),
             List.of(
-            new QueryParam("genre", true, "string", List.of()),
-            new QueryParam("sort", false, "string", List.of("MANA", "LIKEIT", "UPDATE")),
-            new QueryParam("language", false, "string", List.of("en", "zh-hant", "th", "id", "es", "fr", "de"))),
+            new QueryParam("section", true, "string", List.of("news", "sports", "entertainment", "life", "money", "tech", "travel", "opinion", "cars", "shopping", "weather", "politics", "grocery"))),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("webtoon-genres", new Operation(
-            "webtoon-genres",
+        m.put("usatoday-news", new Operation(
+            "usatoday-news",
             "GET",
-            "/webtoon/genres",
+            "/usatoday/news",
             List.of(),
-            List.of(
-            new QueryParam("language", false, "string", List.of("en", "zh-hant", "th", "id", "es", "fr", "de"))),
+            List.of(),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("webtoon-locales", new Operation(
-            "webtoon-locales",
+        m.put("usatoday-sections", new Operation(
+            "usatoday-sections",
             "GET",
-            "/webtoon/locales",
+            "/usatoday/sections",
             List.of(),
             List.of(),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("user-me", new Operation(
+            "user-me",
+            "GET",
+            "/user/me",
+            List.of(),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("JWTAuth"),
             false,
             List.of()));
     }

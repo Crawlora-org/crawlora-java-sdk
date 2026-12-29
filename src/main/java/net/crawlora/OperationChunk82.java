@@ -9,716 +9,11 @@ final class OperationChunk82 {
     private OperationChunk82() {}
 
     static void populate(Map<String, Operation> m) {
-        m.put("shein-category-goods", new Operation(
-            "shein-category-goods",
+        m.put("rte-author", new Operation(
+            "rte-author",
             "GET",
-            "/shein/category/goods",
+            "/rte/author",
             List.of(),
-            List.of(
-            new QueryParam("cat_id", true, "string", List.of()),
-            new QueryParam("page", false, "integer", List.of()),
-            new QueryParam("page_size", false, "integer", List.of()),
-            new QueryParam("sort", false, "string", List.of()),
-            new QueryParam("country", false, "string", List.of("AD", "AE", "AL", "AM", "AO", "AR", "AT", "AU", "BA", "BE", "BG", "BH", "BR", "BY", "CA", "CH", "CL", "CO", "CR", "CY", "CZ", "DE", "DK", "DO", "DZ", "EC", "EE", "EG", "ES", "FI", "FR", "GB", "GE", "GH", "GR", "GT", "GY", "HK", "HR", "HU", "ID", "IE", "IL", "IS", "IT", "JO", "JP", "KR", "KW", "KZ", "LB", "LI", "LT", "LU", "LV", "MA", "MC", "MD", "ME", "MK", "MN", "MT", "MX", "MY", "NG", "NL", "NO", "NZ", "OM", "PE", "PH", "PK", "PL", "PR", "PT", "QA", "RO", "RS", "RU", "SA", "SE", "SG", "SI", "SK", "SM", "TH", "TR", "TT", "TW", "UA", "US", "UY", "VA", "VN", "ZA", "ZM"))),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            true,
-            List.of()));
-        m.put("shein-category-nav", new Operation(
-            "shein-category-nav",
-            "GET",
-            "/shein/category/nav",
-            List.of(),
-            List.of(
-            new QueryParam("cat_id", true, "string", List.of()),
-            new QueryParam("country", false, "string", List.of("AD", "AE", "AL", "AM", "AO", "AR", "AT", "AU", "BA", "BE", "BG", "BH", "BR", "BY", "CA", "CH", "CL", "CO", "CR", "CY", "CZ", "DE", "DK", "DO", "DZ", "EC", "EE", "EG", "ES", "FI", "FR", "GB", "GE", "GH", "GR", "GT", "GY", "HK", "HR", "HU", "ID", "IE", "IL", "IS", "IT", "JO", "JP", "KR", "KW", "KZ", "LB", "LI", "LT", "LU", "LV", "MA", "MC", "MD", "ME", "MK", "MN", "MT", "MX", "MY", "NG", "NL", "NO", "NZ", "OM", "PE", "PH", "PK", "PL", "PR", "PT", "QA", "RO", "RS", "RU", "SA", "SE", "SG", "SI", "SK", "SM", "TH", "TR", "TT", "TW", "UA", "US", "UY", "VA", "VN", "ZA", "ZM"))),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("shein-countries", new Operation(
-            "shein-countries",
-            "GET",
-            "/shein/countries",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("shein-deals-categories", new Operation(
-            "shein-deals-categories",
-            "GET",
-            "/shein/deals/categories",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("shein-deals-products", new Operation(
-            "shein-deals-products",
-            "GET",
-            "/shein/deals/products",
-            List.of(),
-            List.of(
-            new QueryParam("page", false, "integer", List.of()),
-            new QueryParam("page_size", false, "integer", List.of()),
-            new QueryParam("country", false, "string", List.of("AD", "AE", "AL", "AM", "AO", "AR", "AT", "AU", "BA", "BE", "BG", "BH", "BR", "BY", "CA", "CH", "CL", "CO", "CR", "CY", "CZ", "DE", "DK", "DO", "DZ", "EC", "EE", "EG", "ES", "FI", "FR", "GB", "GE", "GH", "GR", "GT", "GY", "HK", "HR", "HU", "ID", "IE", "IL", "IS", "IT", "JO", "JP", "KR", "KW", "KZ", "LB", "LI", "LT", "LU", "LV", "MA", "MC", "MD", "ME", "MK", "MN", "MT", "MX", "MY", "NG", "NL", "NO", "NZ", "OM", "PE", "PH", "PK", "PL", "PR", "PT", "QA", "RO", "RS", "RU", "SA", "SE", "SG", "SI", "SK", "SM", "TH", "TR", "TT", "TW", "UA", "US", "UY", "VA", "VN", "ZA", "ZM"))),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            true,
-            List.of()));
-        m.put("shein-deals-tabs", new Operation(
-            "shein-deals-tabs",
-            "GET",
-            "/shein/deals/tabs",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("shein-home-channels", new Operation(
-            "shein-home-channels",
-            "GET",
-            "/shein/home/channels",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("shein-products-aggregation-filters", new Operation(
-            "shein-products-aggregation-filters",
-            "POST",
-            "/shein/products/aggregation-filters",
-            List.of(),
-            List.of(
-            new QueryParam("keyword", true, "string", List.of()),
-            new QueryParam("cat_id", false, "string", List.of()),
-            new QueryParam("country", false, "string", List.of("AD", "AE", "AL", "AM", "AO", "AR", "AT", "AU", "BA", "BE", "BG", "BH", "BR", "BY", "CA", "CH", "CL", "CO", "CR", "CY", "CZ", "DE", "DK", "DO", "DZ", "EC", "EE", "EG", "ES", "FI", "FR", "GB", "GE", "GH", "GR", "GT", "GY", "HK", "HR", "HU", "ID", "IE", "IL", "IS", "IT", "JO", "JP", "KR", "KW", "KZ", "LB", "LI", "LT", "LU", "LV", "MA", "MC", "MD", "ME", "MK", "MN", "MT", "MX", "MY", "NG", "NL", "NO", "NZ", "OM", "PE", "PH", "PK", "PL", "PR", "PT", "QA", "RO", "RS", "RU", "SA", "SE", "SG", "SI", "SK", "SM", "TH", "TR", "TT", "TW", "UA", "US", "UY", "VA", "VN", "ZA", "ZM"))),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("shein-products-detail", new Operation(
-            "shein-products-detail",
-            "GET",
-            "/shein/products/detail",
-            List.of(),
-            List.of(
-            new QueryParam("goods_id", true, "string", List.of()),
-            new QueryParam("goods_sn", false, "string", List.of()),
-            new QueryParam("country", false, "string", List.of("AD", "AE", "AL", "AM", "AO", "AR", "AT", "AU", "BA", "BE", "BG", "BH", "BR", "BY", "CA", "CH", "CL", "CO", "CR", "CY", "CZ", "DE", "DK", "DO", "DZ", "EC", "EE", "EG", "ES", "FI", "FR", "GB", "GE", "GH", "GR", "GT", "GY", "HK", "HR", "HU", "ID", "IE", "IL", "IS", "IT", "JO", "JP", "KR", "KW", "KZ", "LB", "LI", "LT", "LU", "LV", "MA", "MC", "MD", "ME", "MK", "MN", "MT", "MX", "MY", "NG", "NL", "NO", "NZ", "OM", "PE", "PH", "PK", "PL", "PR", "PT", "QA", "RO", "RS", "RU", "SA", "SE", "SG", "SI", "SK", "SM", "TH", "TR", "TT", "TW", "UA", "US", "UY", "VA", "VN", "ZA", "ZM"))),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("shein-products-search", new Operation(
-            "shein-products-search",
-            "POST",
-            "/shein/products/search",
-            List.of(),
-            List.of(
-            new QueryParam("keyword", true, "string", List.of()),
-            new QueryParam("page", false, "integer", List.of()),
-            new QueryParam("page_size", false, "integer", List.of()),
-            new QueryParam("sort", false, "string", List.of()),
-            new QueryParam("country", false, "string", List.of("AD", "AE", "AL", "AM", "AO", "AR", "AT", "AU", "BA", "BE", "BG", "BH", "BR", "BY", "CA", "CH", "CL", "CO", "CR", "CY", "CZ", "DE", "DK", "DO", "DZ", "EC", "EE", "EG", "ES", "FI", "FR", "GB", "GE", "GH", "GR", "GT", "GY", "HK", "HR", "HU", "ID", "IE", "IL", "IS", "IT", "JO", "JP", "KR", "KW", "KZ", "LB", "LI", "LT", "LU", "LV", "MA", "MC", "MD", "ME", "MK", "MN", "MT", "MX", "MY", "NG", "NL", "NO", "NZ", "OM", "PE", "PH", "PK", "PL", "PR", "PT", "QA", "RO", "RS", "RU", "SA", "SE", "SG", "SI", "SK", "SM", "TH", "TR", "TT", "TW", "UA", "US", "UY", "VA", "VN", "ZA", "ZM"))),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            true,
-            List.of()));
-        m.put("shein-search-autocomplete", new Operation(
-            "shein-search-autocomplete",
-            "POST",
-            "/shein/search/autocomplete",
-            List.of(),
-            List.of(
-            new QueryParam("word", true, "string", List.of()),
-            new QueryParam("country", false, "string", List.of("AD", "AE", "AL", "AM", "AO", "AR", "AT", "AU", "BA", "BE", "BG", "BH", "BR", "BY", "CA", "CH", "CL", "CO", "CR", "CY", "CZ", "DE", "DK", "DO", "DZ", "EC", "EE", "EG", "ES", "FI", "FR", "GB", "GE", "GH", "GR", "GT", "GY", "HK", "HR", "HU", "ID", "IE", "IL", "IS", "IT", "JO", "JP", "KR", "KW", "KZ", "LB", "LI", "LT", "LU", "LV", "MA", "MC", "MD", "ME", "MK", "MN", "MT", "MX", "MY", "NG", "NL", "NO", "NZ", "OM", "PE", "PH", "PK", "PL", "PR", "PT", "QA", "RO", "RS", "RU", "SA", "SE", "SG", "SI", "SK", "SM", "TH", "TR", "TT", "TW", "UA", "US", "UY", "VA", "VN", "ZA", "ZM"))),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("shein-search-keywords", new Operation(
-            "shein-search-keywords",
-            "POST",
-            "/shein/search/keywords",
-            List.of(),
-            List.of(
-            new QueryParam("scene", false, "string", List.of()),
-            new QueryParam("word_type", false, "string", List.of()),
-            new QueryParam("country", false, "string", List.of("AD", "AE", "AL", "AM", "AO", "AR", "AT", "AU", "BA", "BE", "BG", "BH", "BR", "BY", "CA", "CH", "CL", "CO", "CR", "CY", "CZ", "DE", "DK", "DO", "DZ", "EC", "EE", "EG", "ES", "FI", "FR", "GB", "GE", "GH", "GR", "GT", "GY", "HK", "HR", "HU", "ID", "IE", "IL", "IS", "IT", "JO", "JP", "KR", "KW", "KZ", "LB", "LI", "LT", "LU", "LV", "MA", "MC", "MD", "ME", "MK", "MN", "MT", "MX", "MY", "NG", "NL", "NO", "NZ", "OM", "PE", "PH", "PK", "PL", "PR", "PT", "QA", "RO", "RS", "RU", "SA", "SE", "SG", "SI", "SK", "SM", "TH", "TR", "TT", "TW", "UA", "US", "UY", "VA", "VN", "ZA", "ZM"))),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("shein-store", new Operation(
-            "shein-store",
-            "GET",
-            "/shein/store",
-            List.of(),
-            List.of(
-            new QueryParam("store_code", true, "string", List.of()),
-            new QueryParam("country", false, "string", List.of("AD", "AE", "AL", "AM", "AO", "AR", "AT", "AU", "BA", "BE", "BG", "BH", "BR", "BY", "CA", "CH", "CL", "CO", "CR", "CY", "CZ", "DE", "DK", "DO", "DZ", "EC", "EE", "EG", "ES", "FI", "FR", "GB", "GE", "GH", "GR", "GT", "GY", "HK", "HR", "HU", "ID", "IE", "IL", "IS", "IT", "JO", "JP", "KR", "KW", "KZ", "LB", "LI", "LT", "LU", "LV", "MA", "MC", "MD", "ME", "MK", "MN", "MT", "MX", "MY", "NG", "NL", "NO", "NZ", "OM", "PE", "PH", "PK", "PL", "PR", "PT", "QA", "RO", "RS", "RU", "SA", "SE", "SG", "SI", "SK", "SM", "TH", "TR", "TT", "TW", "UA", "US", "UY", "VA", "VN", "ZA", "ZM"))),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("shein-store-products", new Operation(
-            "shein-store-products",
-            "GET",
-            "/shein/store/products",
-            List.of(),
-            List.of(
-            new QueryParam("store_code", true, "string", List.of()),
-            new QueryParam("category_id", true, "string", List.of()),
-            new QueryParam("page", false, "integer", List.of()),
-            new QueryParam("page_size", false, "integer", List.of()),
-            new QueryParam("country", false, "string", List.of("AD", "AE", "AL", "AM", "AO", "AR", "AT", "AU", "BA", "BE", "BG", "BH", "BR", "BY", "CA", "CH", "CL", "CO", "CR", "CY", "CZ", "DE", "DK", "DO", "DZ", "EC", "EE", "EG", "ES", "FI", "FR", "GB", "GE", "GH", "GR", "GT", "GY", "HK", "HR", "HU", "ID", "IE", "IL", "IS", "IT", "JO", "JP", "KR", "KW", "KZ", "LB", "LI", "LT", "LU", "LV", "MA", "MC", "MD", "ME", "MK", "MN", "MT", "MX", "MY", "NG", "NL", "NO", "NZ", "OM", "PE", "PH", "PK", "PL", "PR", "PT", "QA", "RO", "RS", "RU", "SA", "SE", "SG", "SI", "SK", "SM", "TH", "TR", "TT", "TW", "UA", "US", "UY", "VA", "VN", "ZA", "ZM"))),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            true,
-            List.of()));
-        m.put("shein-trending-categories", new Operation(
-            "shein-trending-categories",
-            "GET",
-            "/shein/trending/categories",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("shein-trending-filters", new Operation(
-            "shein-trending-filters",
-            "GET",
-            "/shein/trending/filters",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("shop-app-analysis", new Operation(
-            "shop-app-analysis",
-            "GET",
-            "/shop-app/analysis",
-            List.of(),
-            List.of(
-            new QueryParam("query", true, "string", List.of()),
-            new QueryParam("limit", false, "integer", List.of()),
-            new QueryParam("in_stock", false, "boolean", List.of()),
-            new QueryParam("on_sale", false, "boolean", List.of()),
-            new QueryParam("deep_search", false, "boolean", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("shop-app-categories", new Operation(
-            "shop-app-categories",
-            "GET",
-            "/shop-app/categories",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("shop-app-product", new Operation(
-            "shop-app-product",
-            "GET",
-            "/shop-app/products/{id}",
-            List.of("id"),
-            List.of(
-            new QueryParam("variant_id", false, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("shop-app-product-related", new Operation(
-            "shop-app-product-related",
-            "GET",
-            "/shop-app/products/{id}/related",
-            List.of("id"),
-            List.of(
-            new QueryParam("limit", false, "integer", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("shop-app-product-reviews", new Operation(
-            "shop-app-product-reviews",
-            "GET",
-            "/shop-app/products/{id}/reviews",
-            List.of("id"),
-            List.of(
-            new QueryParam("limit", false, "integer", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("shop-app-product-shop", new Operation(
-            "shop-app-product-shop",
-            "GET",
-            "/shop-app/products/{id}/shop",
-            List.of("id"),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("shop-app-product-variant", new Operation(
-            "shop-app-product-variant",
-            "GET",
-            "/shop-app/products/{id}/variant",
-            List.of("id"),
-            List.of(
-            new QueryParam("selected_options", false, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("shop-app-product-variants", new Operation(
-            "shop-app-product-variants",
-            "GET",
-            "/shop-app/products/{id}/variants",
-            List.of("id"),
-            List.of(
-            new QueryParam("selected_options", false, "string", List.of()),
-            new QueryParam("limit", false, "integer", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("shop-app-search", new Operation(
-            "shop-app-search",
-            "GET",
-            "/shop-app/search",
-            List.of(),
-            List.of(
-            new QueryParam("query", true, "string", List.of()),
-            new QueryParam("limit", false, "integer", List.of()),
-            new QueryParam("in_stock", false, "boolean", List.of()),
-            new QueryParam("on_sale", false, "boolean", List.of()),
-            new QueryParam("deep_search", false, "boolean", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("shop-app-shop", new Operation(
-            "shop-app-shop",
-            "GET",
-            "/shop-app/shops/{handle}",
-            List.of("handle"),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("shop-app-collection-products", new Operation(
-            "shop-app-collection-products",
-            "GET",
-            "/shop-app/shops/{handle}/collections/{collection_id}/products",
-            List.of("handle", "collection_id"),
-            List.of(
-            new QueryParam("limit", false, "integer", List.of()),
-            new QueryParam("sort_by", false, "string", List.of("MOST_SALES", "PRICE_LOW_TO_HIGH", "PRICE_HIGH_TO_LOW", "RELEVANCE")),
-            new QueryParam("in_stock", false, "boolean", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("shop-app-shop-locations", new Operation(
-            "shop-app-shop-locations",
-            "GET",
-            "/shop-app/shops/{handle}/locations",
-            List.of("handle"),
-            List.of(
-            new QueryParam("limit", false, "integer", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("shop-app-shop-products", new Operation(
-            "shop-app-shop-products",
-            "GET",
-            "/shop-app/shops/{handle}/products",
-            List.of("handle"),
-            List.of(
-            new QueryParam("limit", false, "integer", List.of()),
-            new QueryParam("sort_by", false, "string", List.of("MOST_SALES", "PRICE_LOW_TO_HIGH", "PRICE_HIGH_TO_LOW", "RELEVANCE")),
-            new QueryParam("in_stock", false, "boolean", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("shop-app-shop-reviews", new Operation(
-            "shop-app-shop-reviews",
-            "GET",
-            "/shop-app/shops/{handle}/reviews",
-            List.of("handle"),
-            List.of(
-            new QueryParam("limit", false, "integer", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("shop-app-shop-typeahead", new Operation(
-            "shop-app-shop-typeahead",
-            "GET",
-            "/shop-app/shops/{handle}/typeahead",
-            List.of("handle"),
-            List.of(
-            new QueryParam("query", true, "string", List.of()),
-            new QueryParam("limit", false, "integer", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("shop-app-suggestions", new Operation(
-            "shop-app-suggestions",
-            "GET",
-            "/shop-app/suggestions",
-            List.of(),
-            List.of(
-            new QueryParam("query", true, "string", List.of()),
-            new QueryParam("limit", false, "integer", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("shopee-banners", new Operation(
-            "shopee-banners",
-            "GET",
-            "/shopee/banners",
-            List.of(),
-            List.of(
-            new QueryParam("region", false, "string", List.of("my", "sg", "id", "th", "vn", "ph", "tw", "br", "mx", "co", "cl")),
-            new QueryParam("slot", false, "string", List.of("HOME_CAROUSEL_01", "HOME_SKINNY_01", "HOME_NUZ_CAROUSEL_01", "HOME_FLOATING", "HOME_POPUP_01", "HOME_MALL_01")),
-            new QueryParam("space_key", false, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("shopee-categories", new Operation(
-            "shopee-categories",
-            "GET",
-            "/shopee/categories",
-            List.of(),
-            List.of(
-            new QueryParam("region", false, "string", List.of("my", "sg", "id", "th", "vn", "ph", "tw", "br", "mx", "co", "cl"))),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("shopee-category-detail", new Operation(
-            "shopee-category-detail",
-            "GET",
-            "/shopee/category-detail",
-            List.of(),
-            List.of(
-            new QueryParam("region", false, "string", List.of("my", "sg", "id", "th", "vn", "ph", "tw", "br", "mx", "co", "cl")),
-            new QueryParam("catids", true, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("shopee-flash-sale", new Operation(
-            "shopee-flash-sale",
-            "GET",
-            "/shopee/flash-sale",
-            List.of(),
-            List.of(
-            new QueryParam("region", false, "string", List.of("my", "sg", "id", "th", "vn", "ph", "tw", "br", "mx", "co", "cl")),
-            new QueryParam("limit", false, "integer", List.of()),
-            new QueryParam("offset", false, "integer", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            true,
-            List.of()));
-        m.put("shopee-footer", new Operation(
-            "shopee-footer",
-            "GET",
-            "/shopee/footer",
-            List.of(),
-            List.of(
-            new QueryParam("region", false, "string", List.of("my", "sg", "id", "th", "vn", "ph", "tw", "br", "mx", "co", "cl"))),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("shopee-home", new Operation(
-            "shopee-home",
-            "GET",
-            "/shopee/home",
-            List.of(),
-            List.of(
-            new QueryParam("region", false, "string", List.of("my", "sg", "id", "th", "vn", "ph", "tw", "br", "mx", "co", "cl"))),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("shopee-home-categories", new Operation(
-            "shopee-home-categories",
-            "GET",
-            "/shopee/home-categories",
-            List.of(),
-            List.of(
-            new QueryParam("region", false, "string", List.of("my", "sg", "id", "th", "vn", "ph", "tw", "br", "mx", "co", "cl"))),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("shopee-location-filters", new Operation(
-            "shopee-location-filters",
-            "GET",
-            "/shopee/location-filters",
-            List.of(),
-            List.of(
-            new QueryParam("region", false, "string", List.of("my", "sg", "id", "th", "vn", "ph", "tw", "br", "mx", "co", "cl"))),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("shopee-mall-categories", new Operation(
-            "shopee-mall-categories",
-            "GET",
-            "/shopee/mall-categories",
-            List.of(),
-            List.of(
-            new QueryParam("region", false, "string", List.of("my", "sg", "id", "th", "vn", "ph", "tw", "br", "mx", "co", "cl"))),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("shopee-prefills", new Operation(
-            "shopee-prefills",
-            "GET",
-            "/shopee/prefills",
-            List.of(),
-            List.of(
-            new QueryParam("region", false, "string", List.of("my", "sg", "id", "th", "vn", "ph", "tw", "br", "mx", "co", "cl"))),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("shopee-search-filters", new Operation(
-            "shopee-search-filters",
-            "GET",
-            "/shopee/search-filters",
-            List.of(),
-            List.of(
-            new QueryParam("region", false, "string", List.of("my", "sg", "id", "th", "vn", "ph", "tw", "br", "mx", "co", "cl")),
-            new QueryParam("keyword", false, "string", List.of()),
-            new QueryParam("category", false, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("shopee-search-hints", new Operation(
-            "shopee-search-hints",
-            "GET",
-            "/shopee/search-hints",
-            List.of(),
-            List.of(
-            new QueryParam("region", false, "string", List.of("my", "sg", "id", "th", "vn", "ph", "tw", "br", "mx", "co", "cl")),
-            new QueryParam("keyword", true, "string", List.of()),
-            new QueryParam("version", false, "integer", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("shopee-shop-info", new Operation(
-            "shopee-shop-info",
-            "GET",
-            "/shopee/shop-info",
-            List.of(),
-            List.of(
-            new QueryParam("region", false, "string", List.of("my", "sg", "id", "th", "vn", "ph", "tw", "br", "mx", "co", "cl")),
-            new QueryParam("shop_id", true, "integer", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("shopee-shops", new Operation(
-            "shopee-shops",
-            "GET",
-            "/shopee/shops",
-            List.of(),
-            List.of(
-            new QueryParam("region", false, "string", List.of("my", "sg", "id", "th", "vn", "ph", "tw", "br", "mx", "co", "cl")),
-            new QueryParam("limit", false, "integer", List.of()),
-            new QueryParam("offset", false, "integer", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            true,
-            List.of()));
-        m.put("shopee-suggest", new Operation(
-            "shopee-suggest",
-            "GET",
-            "/shopee/suggest",
-            List.of(),
-            List.of(
-            new QueryParam("region", false, "string", List.of("my", "sg", "id", "th", "vn", "ph", "tw", "br", "mx", "co", "cl")),
-            new QueryParam("keyword", true, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("shopify-collections", new Operation(
-            "shopify-collections",
-            "GET",
-            "/shopify/collections",
-            List.of(),
-            List.of(
-            new QueryParam("url", true, "string", List.of()),
-            new QueryParam("page", false, "integer", List.of()),
-            new QueryParam("limit", false, "integer", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            true,
-            List.of()));
-        m.put("shopify-collection-products", new Operation(
-            "shopify-collection-products",
-            "GET",
-            "/shopify/collections/{handle}/products",
-            List.of("handle"),
-            List.of(
-            new QueryParam("url", true, "string", List.of()),
-            new QueryParam("page", false, "integer", List.of()),
-            new QueryParam("limit", false, "integer", List.of()),
-            new QueryParam("sortBy", false, "string", List.of("sortLTH", "sortHTL", "newest")),
-            new QueryParam("sort_by", false, "string", List.of("manual", "best-selling", "title-ascending", "title-descending", "price-ascending", "price-descending", "created-ascending", "created-descending")),
-            new QueryParam("min_price", false, "number", List.of()),
-            new QueryParam("max_price", false, "number", List.of()),
-            new QueryParam("product_type", false, "string", List.of()),
-            new QueryParam("in_stock_only", false, "boolean", List.of()),
-            new QueryParam("option_size", false, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            true,
-            List.of()));
-        m.put("shopify-pages", new Operation(
-            "shopify-pages",
-            "GET",
-            "/shopify/pages",
-            List.of(),
-            List.of(
-            new QueryParam("url", true, "string", List.of()),
-            new QueryParam("page", false, "integer", List.of()),
-            new QueryParam("limit", false, "integer", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            true,
-            List.of()));
-        m.put("shopify-page", new Operation(
-            "shopify-page",
-            "GET",
-            "/shopify/pages/{handle}",
-            List.of("handle"),
             List.of(
             new QueryParam("url", true, "string", List.of())),
             List.of(),
@@ -727,33 +22,48 @@ final class OperationChunk82 {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("shopify-products", new Operation(
-            "shopify-products",
+        m.put("rte-headlines", new Operation(
+            "rte-headlines",
             "GET",
-            "/shopify/products",
+            "/rte/headlines",
             List.of(),
             List.of(
-            new QueryParam("url", true, "string", List.of()),
-            new QueryParam("page", false, "integer", List.of()),
-            new QueryParam("limit", false, "integer", List.of()),
-            new QueryParam("sortBy", false, "string", List.of("sortLTH", "sortHTL", "newest")),
-            new QueryParam("sort_by", false, "string", List.of("manual", "best-selling", "title-ascending", "title-descending", "price-ascending", "price-descending", "created-ascending", "created-descending")),
-            new QueryParam("min_price", false, "number", List.of()),
-            new QueryParam("max_price", false, "number", List.of()),
-            new QueryParam("product_type", false, "string", List.of()),
-            new QueryParam("in_stock_only", false, "boolean", List.of()),
-            new QueryParam("option_size", false, "string", List.of())),
+            new QueryParam("section", true, "string", List.of("ireland", "world", "politics", "business", "regional", "connacht", "dublin", "leinster", "munster", "ulster", "middle-east", "europe", "uk", "us", "ukraine", "a-european-perspective", "nuacht", "newslens", "analysis-and-comment", "investigations-unit", "crime", "courts", "education", "health", "environment", "science", "technology", "weather", "your-money"))),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
-            true,
+            false,
             List.of()));
-        m.put("shopify-product", new Operation(
-            "shopify-product",
+        m.put("rte-news", new Operation(
+            "rte-news",
             "GET",
-            "/shopify/products/{handle}",
-            List.of("handle"),
+            "/rte/news",
+            List.of(),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("rte-sections", new Operation(
+            "rte-sections",
+            "GET",
+            "/rte/sections",
+            List.of(),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("salon-article", new Operation(
+            "salon-article",
+            "GET",
+            "/salon/article",
+            List.of(),
             List.of(
             new QueryParam("url", true, "string", List.of())),
             List.of(),
@@ -762,102 +72,759 @@ final class OperationChunk82 {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("shopify-product-recommendations", new Operation(
-            "shopify-product-recommendations",
+        m.put("salon-author", new Operation(
+            "salon-author",
             "GET",
-            "/shopify/products/{handle}/recommendations",
-            List.of("handle"),
+            "/salon/author",
+            List.of(),
             List.of(
-            new QueryParam("url", true, "string", List.of()),
-            new QueryParam("limit", false, "integer", List.of()),
-            new QueryParam("intent", false, "string", List.of("related", "complementary"))),
+            new QueryParam("url", true, "string", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("shopify-search-suggest", new Operation(
-            "shopify-search-suggest",
+        m.put("salon-headlines", new Operation(
+            "salon-headlines",
             "GET",
-            "/shopify/search/suggest",
+            "/salon/headlines",
+            List.of(),
+            List.of(
+            new QueryParam("section", true, "string", List.of("home", "audio", "blog", "business", "culture", "economy", "economy-and-innovation", "elections", "entertainment", "food", "guides", "innovation", "life", "life-stories", "media", "money", "news", "news-and-politics", "opinion", "oscars_2012", "politics", "satire", "science-and-health", "sex-and-love", "social", "sustainability", "sxsw_2013", "technology", "the_brief", "video", "vpn", "working_ahead"))),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("salon-news", new Operation(
+            "salon-news",
+            "GET",
+            "/salon/news",
+            List.of(),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("salon-sections", new Operation(
+            "salon-sections",
+            "GET",
+            "/salon/sections",
+            List.of(),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("samsclub-category", new Operation(
+            "samsclub-category",
+            "GET",
+            "/samsclub/category",
+            List.of(),
+            List.of(
+            new QueryParam("id", true, "string", List.of()),
+            new QueryParam("page", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
+            List.of()));
+        m.put("samsclub-content", new Operation(
+            "samsclub-content",
+            "GET",
+            "/samsclub/content/{id}",
+            List.of("id"),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("samsclub-departments", new Operation(
+            "samsclub-departments",
+            "GET",
+            "/samsclub/departments",
+            List.of(),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("samsclub-product", new Operation(
+            "samsclub-product",
+            "GET",
+            "/samsclub/product/{id}",
+            List.of("id"),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("samsclub-product-related", new Operation(
+            "samsclub-product-related",
+            "GET",
+            "/samsclub/product/{id}/related",
+            List.of("id"),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("sbsnews-article", new Operation(
+            "sbsnews-article",
+            "GET",
+            "/sbsnews/article",
+            List.of(),
+            List.of(
+            new QueryParam("url", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("sbsnews-author", new Operation(
+            "sbsnews-author",
+            "GET",
+            "/sbsnews/author",
             List.of(),
             List.of(
             new QueryParam("url", true, "string", List.of()),
+            new QueryParam("page", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
+            List.of()));
+        m.put("sbsnews-headlines", new Operation(
+            "sbsnews-headlines",
+            "GET",
+            "/sbsnews/headlines",
+            List.of(),
+            List.of(
+            new QueryParam("section", true, "string", List.of("top", "latest", "australia", "world", "politics", "indigenous", "environment", "life", "cost-of-living", "immigration", "health-and-wellbeing", "sport", "education", "technology-and-social-media", "arts-and-entertainment"))),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("sbsnews-news", new Operation(
+            "sbsnews-news",
+            "GET",
+            "/sbsnews/news",
+            List.of(),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("sbsnews-sections", new Operation(
+            "sbsnews-sections",
+            "GET",
+            "/sbsnews/sections",
+            List.of(),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("sciencealert-article", new Operation(
+            "sciencealert-article",
+            "GET",
+            "/sciencealert/article",
+            List.of(),
+            List.of(
+            new QueryParam("url", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("sciencealert-author", new Operation(
+            "sciencealert-author",
+            "GET",
+            "/sciencealert/author",
+            List.of(),
+            List.of(
+            new QueryParam("url", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("sciencealert-headlines", new Operation(
+            "sciencealert-headlines",
+            "GET",
+            "/sciencealert/headlines",
+            List.of(),
+            List.of(
+            new QueryParam("section", true, "string", List.of("space", "health", "environment", "humans", "tech", "nature", "physics", "this-week-in-science"))),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("sciencealert-news", new Operation(
+            "sciencealert-news",
+            "GET",
+            "/sciencealert/news",
+            List.of(),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("sciencealert-sections", new Operation(
+            "sciencealert-sections",
+            "GET",
+            "/sciencealert/sections",
+            List.of(),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("scmp-article", new Operation(
+            "scmp-article",
+            "GET",
+            "/scmp/article",
+            List.of(),
+            List.of(
+            new QueryParam("url", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("scmp-author", new Operation(
+            "scmp-author",
+            "GET",
+            "/scmp/author",
+            List.of(),
+            List.of(
+            new QueryParam("url", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("scmp-headlines", new Operation(
+            "scmp-headlines",
+            "GET",
+            "/scmp/headlines",
+            List.of(),
+            List.of(
+            new QueryParam("section", true, "string", List.of("news", "business", "property", "tech", "lifestyle", "culture", "sport", "postmag", "style", "this-week-in-asia", "cooking", "hong-kong", "china", "asia", "world", "people-culture", "china-politics", "china-diplomacy", "china-economy", "hong-kong-politics", "hong-kong-economy", "hong-kong-health-environment", "hong-kong-education", "world-us-canada", "world-europe", "world-middle-east", "world-americas", "world-africa", "world-russia-central-asia", "asia-australasia", "asia-diplomacy", "asia-east-asia", "asia-southeast-asia", "asia-south-asia", "business-companies", "business-investor-relations", "business-global-economy", "business-money-wealth", "opinion-comment", "opinion-harrys-view", "opinion-blogs", "opinion-polls", "opinion-letters", "property-hong-kong-china", "property-international", "tech-big-tech", "tech-enterprises", "tech-innovation", "tech-leaders-founders", "tech-science-research", "lifestyle-fashion-beauty", "lifestyle-travel-leisure", "lifestyle-motoring", "lifestyle-food-drink", "lifestyle-health-wellness", "lifestyle-watches", "culture-books", "culture-music", "culture-film-tv", "culture-arts", "sport-hong-kong", "sport-china", "sport-golf", "sport-racing", "sport-rugby", "sport-football", "sport-tennis", "sport-other", "sport-boxing", "sport-hong-kong-sevens", "postmag-culture", "postmag-travel", "postmag-food-drink", "postmag-passions", "postmag-wellness", "postmag-design-interiors", "style-luxury", "style-fashion", "style-beauty", "style-people", "style-lifestyle", "this-week-in-asia-politics", "this-week-in-asia-geopolitics", "this-week-in-asia-economics", "this-week-in-asia-society", "this-week-in-asia-opinion", "this-week-in-asia-asia-buzz", "this-week-in-asia-people"))),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("scmp-sections", new Operation(
+            "scmp-sections",
+            "GET",
+            "/scmp/sections",
+            List.of(),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("screenrant-article", new Operation(
+            "screenrant-article",
+            "GET",
+            "/screenrant/article",
+            List.of(),
+            List.of(
+            new QueryParam("url", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("screenrant-author", new Operation(
+            "screenrant-author",
+            "GET",
+            "/screenrant/author",
+            List.of(),
+            List.of(
+            new QueryParam("url", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("screenrant-headlines", new Operation(
+            "screenrant-headlines",
+            "GET",
+            "/screenrant/headlines",
+            List.of(),
+            List.of(
+            new QueryParam("section", true, "string", List.of("movies", "movie-news", "movie-features", "movie-reviews", "movie-lists", "movie-trailers", "tv", "tv-news", "tv-features", "tv-reviews", "tv-lists", "network-tv", "reality-tv", "reality-tv-news", "reality-tv-features", "reality-tv-lists", "comics", "comics-news", "comics-features", "comics-reviews", "comics-lists", "gaming", "game-news", "game-features", "game-lists", "game-reviews", "anime", "books", "interviews", "lists", "videos", "podcasts", "exclusives", "streaming-movies-and-tv-guide"))),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("screenrant-news", new Operation(
+            "screenrant-news",
+            "GET",
+            "/screenrant/news",
+            List.of(),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("screenrant-sections", new Operation(
+            "screenrant-sections",
+            "GET",
+            "/screenrant/sections",
+            List.of(),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("scryfall-bulk-index", new Operation(
+            "scryfall-bulk-index",
+            "GET",
+            "/scryfall/bulk-data",
+            List.of(),
+            List.of(
+            new QueryParam("pretty", false, "boolean", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("scryfall-bulk", new Operation(
+            "scryfall-bulk",
+            "GET",
+            "/scryfall/bulk-data/lookup",
+            List.of(),
+            List.of(
+            new QueryParam("type", false, "string", List.of("oracle_cards", "unique_artwork", "default_cards", "all_cards", "rulings", "art_tags", "oracle_tags")),
+            new QueryParam("id", false, "string", List.of()),
+            new QueryParam("format", false, "string", List.of("json", "file")),
+            new QueryParam("pretty", false, "boolean", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("scryfall-autocomplete", new Operation(
+            "scryfall-autocomplete",
+            "GET",
+            "/scryfall/cards/autocomplete",
+            List.of(),
+            List.of(
             new QueryParam("q", true, "string", List.of()),
-            new QueryParam("types", false, "string", List.of()),
-            new QueryParam("limit", false, "integer", List.of())),
+            new QueryParam("include_extras", false, "boolean", List.of()),
+            new QueryParam("format", false, "string", List.of("json")),
+            new QueryParam("pretty", false, "boolean", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("shopify-sitemap-urls", new Operation(
-            "shopify-sitemap-urls",
-            "GET",
-            "/shopify/sitemap/urls",
+        m.put("scryfall-collection", new Operation(
+            "scryfall-collection",
+            "POST",
+            "/scryfall/cards/collection",
             List.of(),
             List.of(
-            new QueryParam("url", true, "string", List.of()),
-            new QueryParam("type", false, "string", List.of("all", "products", "collections", "pages", "blogs", "agentic_discovery", "other")),
-            new QueryParam("limit", false, "integer", List.of())),
+            new QueryParam("pretty", false, "boolean", List.of())),
             List.of(),
-            null,
-            false,
+            "request",
+            true,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("shopify-sitemaps", new Operation(
-            "shopify-sitemaps",
+        m.put("scryfall-card", new Operation(
+            "scryfall-card",
             "GET",
-            "/shopify/sitemaps",
+            "/scryfall/cards/lookup",
             List.of(),
             List.of(
-            new QueryParam("url", true, "string", List.of())),
+            new QueryParam("kind", true, "string", List.of("id", "collector", "multiverse", "mtgo", "arena", "tcgplayer", "cardmarket")),
+            new QueryParam("id", false, "string", List.of()),
+            new QueryParam("set", false, "string", List.of()),
+            new QueryParam("collector_number", false, "string", List.of()),
+            new QueryParam("lang", false, "string", List.of("en", "es", "fr", "de", "it", "pt", "ja", "ko", "ru", "zhs", "zht", "he", "la", "grc", "ar", "sa", "ph", "qya", "dw", "tlh")),
+            new QueryParam("format", false, "string", List.of("json", "text", "image")),
+            new QueryParam("face", false, "string", List.of("back")),
+            new QueryParam("version", false, "string", List.of("png", "small", "normal", "large", "border_crop", "art_crop", "thumb", "grid", "display", "crop", "art")),
+            new QueryParam("pretty", false, "boolean", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("shopify-store", new Operation(
-            "shopify-store",
+        m.put("scryfall-manifest", new Operation(
+            "scryfall-manifest",
             "GET",
-            "/shopify/store",
+            "/scryfall/cards/manifest",
             List.of(),
             List.of(
-            new QueryParam("url", true, "string", List.of())),
+            new QueryParam("lang", false, "string", List.of("en", "es", "fr", "de", "it", "pt", "ja", "ko", "ru", "zhs", "zht", "he", "la", "grc", "ar", "sa", "ph", "qya", "dw", "tlh")),
+            new QueryParam("order", false, "string", List.of("released", "imageupdated")),
+            new QueryParam("page", false, "integer", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
-            false,
+            true,
             List.of()));
-        m.put("similarweb-search", new Operation(
-            "similarweb-search",
+        m.put("scryfall-named", new Operation(
+            "scryfall-named",
             "GET",
-            "/similarweb/search",
+            "/scryfall/cards/named",
             List.of(),
             List.of(
-            new QueryParam("q", true, "string", List.of())),
+            new QueryParam("exact", false, "string", List.of()),
+            new QueryParam("fuzzy", false, "string", List.of()),
+            new QueryParam("set", false, "string", List.of()),
+            new QueryParam("format", false, "string", List.of("json", "text", "image")),
+            new QueryParam("face", false, "string", List.of("back")),
+            new QueryParam("version", false, "string", List.of("png", "small", "normal", "large", "border_crop", "art_crop", "thumb", "grid", "display", "crop", "art")),
+            new QueryParam("pretty", false, "boolean", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("similarweb-web", new Operation(
-            "similarweb-web",
+        m.put("scryfall-random", new Operation(
+            "scryfall-random",
             "GET",
-            "/similarweb/web/{domain}",
-            List.of("domain"),
+            "/scryfall/cards/random",
+            List.of(),
+            List.of(
+            new QueryParam("q", false, "string", List.of()),
+            new QueryParam("format", false, "string", List.of("json", "text", "image")),
+            new QueryParam("face", false, "string", List.of("back")),
+            new QueryParam("version", false, "string", List.of("png", "small", "normal", "large", "border_crop", "art_crop", "thumb", "grid", "display", "crop", "art")),
+            new QueryParam("pretty", false, "boolean", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("scryfall-rulings", new Operation(
+            "scryfall-rulings",
+            "GET",
+            "/scryfall/cards/rulings",
+            List.of(),
+            List.of(
+            new QueryParam("kind", true, "string", List.of("id", "collector", "multiverse", "mtgo", "arena")),
+            new QueryParam("id", false, "string", List.of()),
+            new QueryParam("set", false, "string", List.of()),
+            new QueryParam("collector_number", false, "string", List.of()),
+            new QueryParam("pretty", false, "boolean", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("scryfall-search", new Operation(
+            "scryfall-search",
+            "GET",
+            "/scryfall/cards/search",
+            List.of(),
+            List.of(
+            new QueryParam("q", true, "string", List.of()),
+            new QueryParam("unique", false, "string", List.of("cards", "art", "prints")),
+            new QueryParam("order", false, "string", List.of("name", "set", "released", "rarity", "color", "usd", "tix", "eur", "cmc", "power", "toughness", "edhrec", "penny", "artist", "review")),
+            new QueryParam("dir", false, "string", List.of("auto", "asc", "desc")),
+            new QueryParam("include_extras", false, "boolean", List.of()),
+            new QueryParam("include_multilingual", false, "boolean", List.of()),
+            new QueryParam("include_variations", false, "boolean", List.of()),
+            new QueryParam("page", false, "integer", List.of()),
+            new QueryParam("format", false, "string", List.of("json", "csv")),
+            new QueryParam("pretty", false, "boolean", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
+            List.of()));
+        m.put("scryfall-advanced-filters", new Operation(
+            "scryfall-advanced-filters",
+            "GET",
+            "/scryfall/cards/search/filters",
+            List.of(),
             List.of(),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
+            List.of()));
+        m.put("scryfall-catalog", new Operation(
+            "scryfall-catalog",
+            "GET",
+            "/scryfall/catalog",
+            List.of(),
+            List.of(
+            new QueryParam("name", true, "string", List.of("card-names", "artist-names", "word-bank", "supertypes", "card-types", "artifact-types", "battle-types", "creature-types", "enchantment-types", "land-types", "planeswalker-types", "spell-types", "powers", "toughnesses", "loyalties", "keyword-abilities", "keyword-actions", "ability-words", "flavor-words", "watermarks")),
+            new QueryParam("pretty", false, "boolean", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("scryfall-filters", new Operation(
+            "scryfall-filters",
+            "GET",
+            "/scryfall/filters",
+            List.of(),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("scryfall-migrations", new Operation(
+            "scryfall-migrations",
+            "GET",
+            "/scryfall/migrations",
+            List.of(),
+            List.of(
+            new QueryParam("page", false, "integer", List.of()),
+            new QueryParam("pretty", false, "boolean", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
+            List.of()));
+        m.put("scryfall-migration", new Operation(
+            "scryfall-migration",
+            "GET",
+            "/scryfall/migrations/lookup",
+            List.of(),
+            List.of(
+            new QueryParam("id", true, "string", List.of()),
+            new QueryParam("pretty", false, "boolean", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("scryfall-sets", new Operation(
+            "scryfall-sets",
+            "GET",
+            "/scryfall/sets",
+            List.of(),
+            List.of(
+            new QueryParam("pretty", false, "boolean", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("scryfall-set", new Operation(
+            "scryfall-set",
+            "GET",
+            "/scryfall/sets/lookup",
+            List.of(),
+            List.of(
+            new QueryParam("kind", true, "string", List.of("code", "id", "tcgplayer")),
+            new QueryParam("id", true, "string", List.of()),
+            new QueryParam("pretty", false, "boolean", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("scryfall-symbology", new Operation(
+            "scryfall-symbology",
+            "GET",
+            "/scryfall/symbology",
+            List.of(),
+            List.of(
+            new QueryParam("pretty", false, "boolean", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("scryfall-parse-mana", new Operation(
+            "scryfall-parse-mana",
+            "GET",
+            "/scryfall/symbology/parse-mana",
+            List.of(),
+            List.of(
+            new QueryParam("cost", true, "string", List.of()),
+            new QueryParam("pretty", false, "boolean", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("scryfall-tagger-filters", new Operation(
+            "scryfall-tagger-filters",
+            "GET",
+            "/scryfall/tagger/filters",
+            List.of(),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("scryfall-printing-tag", new Operation(
+            "scryfall-printing-tag",
+            "GET",
+            "/scryfall/tagger/printing/lookup",
+            List.of(),
+            List.of(
+            new QueryParam("slug", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("scryfall-tags", new Operation(
+            "scryfall-tags",
+            "GET",
+            "/scryfall/tags",
+            List.of(),
+            List.of(
+            new QueryParam("type", true, "string", List.of("art_tags", "oracle_tags")),
+            new QueryParam("id", false, "string", List.of()),
+            new QueryParam("slug", false, "string", List.of()),
+            new QueryParam("alias", false, "string", List.of()),
+            new QueryParam("page", false, "integer", List.of()),
+            new QueryParam("per_page", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
+            List.of()));
+        m.put("seatgeek-categories", new Operation(
+            "seatgeek-categories",
+            "GET",
+            "/seatgeek/categories",
+            List.of(),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("seatgeek-cities", new Operation(
+            "seatgeek-cities",
+            "GET",
+            "/seatgeek/cities",
+            List.of(),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("seatgeek-event", new Operation(
+            "seatgeek-event",
+            "GET",
+            "/seatgeek/event",
+            List.of(),
+            List.of(
+            new QueryParam("id", true, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("seatgeek-events-by-category", new Operation(
+            "seatgeek-events-by-category",
+            "GET",
+            "/seatgeek/events-by-category",
+            List.of(),
+            List.of(
+            new QueryParam("taxonomy_id", true, "integer", List.of()),
+            new QueryParam("page", false, "integer", List.of()),
+            new QueryParam("per_page", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
+            List.of()));
+        m.put("seatgeek-events-near", new Operation(
+            "seatgeek-events-near",
+            "GET",
+            "/seatgeek/events-near",
+            List.of(),
+            List.of(
+            new QueryParam("lat", true, "number", List.of()),
+            new QueryParam("lon", true, "number", List.of()),
+            new QueryParam("page", false, "integer", List.of()),
+            new QueryParam("per_page", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
             List.of()));
     }
 }

@@ -1077,6 +1077,28 @@ public final class GoogleGroup {
     }
 
     /**
+     * google-map-autocomplete (GET /google/map/autocomplete).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object mapAutocomplete(Map<String, Object> params) {
+        return mapAutocomplete(params, null);
+    }
+
+    /**
+     * google-map-autocomplete (GET /google/map/autocomplete). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object mapAutocomplete(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("google-map-autocomplete", params);
+        return client.request("google-map-autocomplete", params, options);
+    }
+
+    /**
      * google-map-place (GET /google/map/place/{place_id}).
      *
      * @param params operation parameters

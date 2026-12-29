@@ -107,37 +107,6 @@ public final class GdeltGroup {
     }
 
     /**
-     * gdelt-tv-concept-entities (GET /gdelt/tv-concept-entities).
-     *
-     * @param params operation parameters
-     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
-     */
-    public Object tvConceptEntities(Map<String, Object> params) {
-        return tvConceptEntities(params, null);
-    }
-
-    /**
-     * gdelt-tv-concept-entities (GET /gdelt/tv-concept-entities). with explicit request options.
-     *
-     * @param params operation parameters
-     * @param options per-request options, or {@code null} for defaults
-     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
-     */
-    public Object tvConceptEntities(Map<String, Object> params, RequestOptions options) {
-        OperationGroup.checkParams("gdelt-tv-concept-entities", params);
-        return client.request("gdelt-tv-concept-entities", params, options);
-    }
-
-    /**
-     * gdelt-tv-concept-entities (GET /gdelt/tv-concept-entities). with no parameters.
-     *
-     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
-     */
-    public Object tvConceptEntities() {
-        return tvConceptEntities(Map.of(), null);
-    }
-
-    /**
      * gdelt-tv-search (GET /gdelt/tv-search).
      *
      * @param params operation parameters
@@ -157,28 +126,6 @@ public final class GdeltGroup {
     public Object tvSearch(Map<String, Object> params, RequestOptions options) {
         OperationGroup.checkParams("gdelt-tv-search", params);
         return client.request("gdelt-tv-search", params, options);
-    }
-
-    /**
-     * gdelt-tv-showchart (GET /gdelt/tv-showchart).
-     *
-     * @param params operation parameters
-     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
-     */
-    public Object tvShowchart(Map<String, Object> params) {
-        return tvShowchart(params, null);
-    }
-
-    /**
-     * gdelt-tv-showchart (GET /gdelt/tv-showchart). with explicit request options.
-     *
-     * @param params operation parameters
-     * @param options per-request options, or {@code null} for defaults
-     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
-     */
-    public Object tvShowchart(Map<String, Object> params, RequestOptions options) {
-        OperationGroup.checkParams("gdelt-tv-showchart", params);
-        return client.request("gdelt-tv-showchart", params, options);
     }
 
     /**
@@ -254,59 +201,6 @@ public final class GdeltGroup {
     public Object tvTimeline(Map<String, Object> params, RequestOptions options) {
         OperationGroup.checkParams("gdelt-tv-timeline", params);
         return client.request("gdelt-tv-timeline", params, options);
-    }
-
-    /**
-     * gdelt-tv-visual-entities (GET /gdelt/tv-visual-entities).
-     *
-     * @param params operation parameters
-     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
-     */
-    public Object tvVisualEntities(Map<String, Object> params) {
-        return tvVisualEntities(params, null);
-    }
-
-    /**
-     * gdelt-tv-visual-entities (GET /gdelt/tv-visual-entities). with explicit request options.
-     *
-     * @param params operation parameters
-     * @param options per-request options, or {@code null} for defaults
-     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
-     */
-    public Object tvVisualEntities(Map<String, Object> params, RequestOptions options) {
-        OperationGroup.checkParams("gdelt-tv-visual-entities", params);
-        return client.request("gdelt-tv-visual-entities", params, options);
-    }
-
-    /**
-     * gdelt-tv-visual-entities (GET /gdelt/tv-visual-entities). with no parameters.
-     *
-     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
-     */
-    public Object tvVisualEntities() {
-        return tvVisualEntities(Map.of(), null);
-    }
-
-    /**
-     * gdelt-tv-wordcloud (GET /gdelt/tv-wordcloud).
-     *
-     * @param params operation parameters
-     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
-     */
-    public Object tvWordcloud(Map<String, Object> params) {
-        return tvWordcloud(params, null);
-    }
-
-    /**
-     * gdelt-tv-wordcloud (GET /gdelt/tv-wordcloud). with explicit request options.
-     *
-     * @param params operation parameters
-     * @param options per-request options, or {@code null} for defaults
-     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
-     */
-    public Object tvWordcloud(Map<String, Object> params, RequestOptions options) {
-        OperationGroup.checkParams("gdelt-tv-wordcloud", params);
-        return client.request("gdelt-tv-wordcloud", params, options);
     }
 
 }

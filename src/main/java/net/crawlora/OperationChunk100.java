@@ -9,10 +9,10 @@ final class OperationChunk100 {
     private OperationChunk100() {}
 
     static void populate(Map<String, Operation> m) {
-        m.put("truthsocial-instance", new Operation(
-            "truthsocial-instance",
+        m.put("tiktok-mobile-live-effects", new Operation(
+            "tiktok-mobile-live-effects",
             "GET",
-            "/truthsocial/instance",
+            "/tiktok/mobile/live/effects",
             List.of(),
             List.of(),
             List.of(),
@@ -21,10 +21,10 @@ final class OperationChunk100 {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("truthsocial-landing-statuses", new Operation(
-            "truthsocial-landing-statuses",
+        m.put("tiktok-mobile-live-gifts", new Operation(
+            "tiktok-mobile-live-gifts",
             "GET",
-            "/truthsocial/landing/statuses",
+            "/tiktok/mobile/live/gifts",
             List.of(),
             List.of(),
             List.of(),
@@ -33,371 +33,414 @@ final class OperationChunk100 {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("truthsocial-oembed", new Operation(
-            "truthsocial-oembed",
+        m.put("tiktok-mobile-live-hashtags", new Operation(
+            "tiktok-mobile-live-hashtags",
             "GET",
-            "/truthsocial/oembed",
+            "/tiktok/mobile/live/hashtags",
+            List.of(),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("tiktok-mobile-live-room", new Operation(
+            "tiktok-mobile-live-room",
+            "GET",
+            "/tiktok/mobile/live/room",
             List.of(),
             List.of(
-            new QueryParam("url", true, "string", List.of()),
-            new QueryParam("maxwidth", false, "integer", List.of()),
-            new QueryParam("maxheight", false, "integer", List.of())),
+            new QueryParam("room_id", true, "string", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("truthsocial-status", new Operation(
-            "truthsocial-status",
+        m.put("tiktok-mobile-live-room-by-user", new Operation(
+            "tiktok-mobile-live-room-by-user",
             "GET",
-            "/truthsocial/status",
+            "/tiktok/mobile/live/room-by-user",
             List.of(),
             List.of(
-            new QueryParam("id", true, "string", List.of())),
+            new QueryParam("user_id", true, "string", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("truthsocial-subscription-plans", new Operation(
-            "truthsocial-subscription-plans",
+        m.put("tiktok-mobile-live-search", new Operation(
+            "tiktok-mobile-live-search",
             "GET",
-            "/truthsocial/subscription/plans",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("truthsocial-tv-live-shows", new Operation(
-            "truthsocial-tv-live-shows",
-            "GET",
-            "/truthsocial/tv/live-shows",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("truthsocial-video", new Operation(
-            "truthsocial-video",
-            "GET",
-            "/truthsocial/video",
+            "/tiktok/mobile/live/search",
             List.of(),
             List.of(
-            new QueryParam("id", true, "string", List.of())),
+            new QueryParam("keyword", true, "string", List.of()),
+            new QueryParam("count", false, "integer", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("truthsocial-video-statuses", new Operation(
-            "truthsocial-video-statuses",
+        m.put("tiktok-mobile-live-tabs", new Operation(
+            "tiktok-mobile-live-tabs",
             "GET",
-            "/truthsocial/video/statuses",
+            "/tiktok/mobile/live/tabs",
             List.of(),
-            List.of(
-            new QueryParam("source", false, "string", List.of()),
-            new QueryParam("max_id", false, "string", List.of())),
+            List.of(),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("twitch-category-banner", new Operation(
-            "twitch-category-banner",
+        m.put("tiktok-mobile-music-beats", new Operation(
+            "tiktok-mobile-music-beats",
             "GET",
-            "/twitch/category-banner",
+            "/tiktok/mobile/music/beats",
             List.of(),
             List.of(
-            new QueryParam("game", true, "string", List.of())),
+            new QueryParam("count", false, "integer", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("twitch-category-directory", new Operation(
-            "twitch-category-directory",
+        m.put("tiktok-mobile-music-chart", new Operation(
+            "tiktok-mobile-music-chart",
             "GET",
-            "/twitch/category-directory",
+            "/tiktok/mobile/music/chart",
             List.of(),
             List.of(
-            new QueryParam("game", true, "string", List.of())),
+            new QueryParam("chart_region", false, "string", List.of("AE", "BR", "CA", "DE", "EG", "FR", "JP", "KR", "LB", "MX", "NG", "SA", "TR", "US", "ZA")),
+            new QueryParam("cursor", false, "integer", List.of()),
+            new QueryParam("count", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
+            List.of("cursor")));
+        m.put("tiktok-mobile-music-choices", new Operation(
+            "tiktok-mobile-music-choices",
+            "GET",
+            "/tiktok/mobile/music/choices",
+            List.of(),
+            List.of(),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("twitch-channel", new Operation(
-            "twitch-channel",
+        m.put("tiktok-mobile-music-collection-list", new Operation(
+            "tiktok-mobile-music-collection-list",
             "GET",
-            "/twitch/channel",
+            "/tiktok/mobile/music/collection-list",
             List.of(),
             List.of(
-            new QueryParam("login", true, "string", List.of())),
+            new QueryParam("count", false, "integer", List.of()),
+            new QueryParam("cursor", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
+            List.of("cursor")));
+        m.put("tiktok-mobile-music-collections", new Operation(
+            "tiktok-mobile-music-collections",
+            "GET",
+            "/tiktok/mobile/music/collections",
+            List.of(),
+            List.of(
+            new QueryParam("count", false, "integer", List.of()),
+            new QueryParam("cursor", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
+            List.of("cursor")));
+        m.put("tiktok-mobile-music-detail", new Operation(
+            "tiktok-mobile-music-detail",
+            "GET",
+            "/tiktok/mobile/music/detail",
+            List.of(),
+            List.of(
+            new QueryParam("music_id", true, "string", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("twitch-channel-about", new Operation(
-            "twitch-channel-about",
+        m.put("tiktok-mobile-music-pick", new Operation(
+            "tiktok-mobile-music-pick",
             "GET",
-            "/twitch/channel-about",
+            "/tiktok/mobile/music/pick",
             List.of(),
             List.of(
-            new QueryParam("login", true, "string", List.of())),
+            new QueryParam("count", false, "integer", List.of()),
+            new QueryParam("cursor", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
+            List.of("cursor")));
+        m.put("tiktok-mobile-music-posts", new Operation(
+            "tiktok-mobile-music-posts",
+            "GET",
+            "/tiktok/mobile/music/posts",
+            List.of(),
+            List.of(
+            new QueryParam("music_id", true, "string", List.of()),
+            new QueryParam("sort", false, "string", List.of("fresh", "popular")),
+            new QueryParam("count", false, "integer", List.of()),
+            new QueryParam("cursor", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
+            List.of("cursor")));
+        m.put("tiktok-mobile-music-related", new Operation(
+            "tiktok-mobile-music-related",
+            "GET",
+            "/tiktok/mobile/music/related",
+            List.of(),
+            List.of(
+            new QueryParam("aweme_id", true, "string", List.of()),
+            new QueryParam("count", false, "integer", List.of()),
+            new QueryParam("cursor", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
+            List.of("cursor")));
+        m.put("tiktok-mobile-music-trending", new Operation(
+            "tiktok-mobile-music-trending",
+            "GET",
+            "/tiktok/mobile/music/trending",
+            List.of(),
+            List.of(
+            new QueryParam("count", false, "integer", List.of()),
+            new QueryParam("cursor", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
+            List.of("cursor")));
+        m.put("tiktok-mobile-mv-videos", new Operation(
+            "tiktok-mobile-mv-videos",
+            "GET",
+            "/tiktok/mobile/mv/videos",
+            List.of(),
+            List.of(
+            new QueryParam("mv_id", true, "string", List.of()),
+            new QueryParam("cursor", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
+            List.of("cursor")));
+        m.put("tiktok-mobile-place-detail", new Operation(
+            "tiktok-mobile-place-detail",
+            "GET",
+            "/tiktok/mobile/place/detail",
+            List.of(),
+            List.of(
+            new QueryParam("poi_id", true, "string", List.of()),
+            new QueryParam("review_count", false, "integer", List.of()),
+            new QueryParam("review_cursor", false, "integer", List.of()),
+            new QueryParam("merged_count", false, "integer", List.of()),
+            new QueryParam("video_cursor", false, "integer", List.of()),
+            new QueryParam("enter_from", false, "string", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("twitch-channel-badges", new Operation(
-            "twitch-channel-badges",
+        m.put("tiktok-mobile-place-info", new Operation(
+            "tiktok-mobile-place-info",
             "GET",
-            "/twitch/channel-badges",
+            "/tiktok/mobile/place/info",
             List.of(),
             List.of(
-            new QueryParam("login", true, "string", List.of())),
+            new QueryParam("poi_id", true, "string", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("twitch-channel-collaborators", new Operation(
-            "twitch-channel-collaborators",
+        m.put("tiktok-mobile-place-media", new Operation(
+            "tiktok-mobile-place-media",
             "GET",
-            "/twitch/channel-collaborators",
+            "/tiktok/mobile/place/media",
             List.of(),
             List.of(
-            new QueryParam("login", true, "string", List.of())),
+            new QueryParam("poi_id", true, "string", List.of()),
+            new QueryParam("cursor", false, "string", List.of()),
+            new QueryParam("size", false, "integer", List.of()),
+            new QueryParam("data_version", false, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
+            List.of("cursor")));
+        m.put("tiktok-mobile-place-photos", new Operation(
+            "tiktok-mobile-place-photos",
+            "GET",
+            "/tiktok/mobile/place/photos",
+            List.of(),
+            List.of(
+            new QueryParam("poi_id", true, "string", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("twitch-channel-drops", new Operation(
-            "twitch-channel-drops",
+        m.put("tiktok-mobile-place-reviews", new Operation(
+            "tiktok-mobile-place-reviews",
             "GET",
-            "/twitch/channel-drops",
+            "/tiktok/mobile/place/reviews",
             List.of(),
             List.of(
-            new QueryParam("login", true, "string", List.of())),
+            new QueryParam("poi_id", true, "string", List.of()),
+            new QueryParam("cursor", false, "integer", List.of()),
+            new QueryParam("count", false, "integer", List.of()),
+            new QueryParam("sort_type", false, "integer", List.of("1", "2"))),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
+            List.of("cursor")));
+        m.put("tiktok-mobile-place-videos", new Operation(
+            "tiktok-mobile-place-videos",
+            "GET",
+            "/tiktok/mobile/place/videos",
+            List.of(),
+            List.of(
+            new QueryParam("poi_id", true, "string", List.of()),
+            new QueryParam("count", false, "integer", List.of()),
+            new QueryParam("cursor", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
+            List.of("cursor")));
+        m.put("tiktok-mobile-playlist-detail", new Operation(
+            "tiktok-mobile-playlist-detail",
+            "GET",
+            "/tiktok/mobile/playlist/detail",
+            List.of(),
+            List.of(
+            new QueryParam("mix_id", true, "string", List.of()),
+            new QueryParam("user_id", false, "string", List.of()),
+            new QueryParam("sec_user_id", false, "string", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("twitch-channel-goals", new Operation(
-            "twitch-channel-goals",
+        m.put("tiktok-mobile-playlist-list", new Operation(
+            "tiktok-mobile-playlist-list",
             "GET",
-            "/twitch/channel-goals",
+            "/tiktok/mobile/playlist/list",
             List.of(),
             List.of(
-            new QueryParam("login", true, "string", List.of())),
+            new QueryParam("user_id", false, "string", List.of()),
+            new QueryParam("sec_user_id", false, "string", List.of()),
+            new QueryParam("cursor", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
+            List.of("cursor")));
+        m.put("tiktok-mobile-playlist-videos", new Operation(
+            "tiktok-mobile-playlist-videos",
+            "GET",
+            "/tiktok/mobile/playlist/videos",
+            List.of(),
+            List.of(
+            new QueryParam("mix_id", true, "string", List.of()),
+            new QueryParam("cursor", false, "integer", List.of()),
+            new QueryParam("count", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
+            List.of("cursor")));
+        m.put("tiktok-mobile-search", new Operation(
+            "tiktok-mobile-search",
+            "GET",
+            "/tiktok/mobile/search",
+            List.of(),
+            List.of(
+            new QueryParam("keyword", true, "string", List.of()),
+            new QueryParam("count", false, "integer", List.of()),
+            new QueryParam("offset", false, "integer", List.of()),
+            new QueryParam("search_id", false, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
+            List.of()));
+        m.put("tiktok-mobile-search-effects", new Operation(
+            "tiktok-mobile-search-effects",
+            "GET",
+            "/tiktok/mobile/search/effects",
+            List.of(),
+            List.of(
+            new QueryParam("keyword", true, "string", List.of()),
+            new QueryParam("count", false, "integer", List.of()),
+            new QueryParam("cursor", false, "integer", List.of()),
+            new QueryParam("search_id", false, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
+            List.of("cursor")));
+        m.put("tiktok-mobile-search-hashtags", new Operation(
+            "tiktok-mobile-search-hashtags",
+            "GET",
+            "/tiktok/mobile/search/hashtags",
+            List.of(),
+            List.of(
+            new QueryParam("keyword", true, "string", List.of()),
+            new QueryParam("count", false, "integer", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("twitch-channel-guests", new Operation(
-            "twitch-channel-guests",
+        m.put("tiktok-mobile-search-music", new Operation(
+            "tiktok-mobile-search-music",
             "GET",
-            "/twitch/channel-guests",
+            "/tiktok/mobile/search/music",
             List.of(),
             List.of(
-            new QueryParam("login", true, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("twitch-channel-home-carousel", new Operation(
-            "twitch-channel-home-carousel",
-            "GET",
-            "/twitch/channel-home-carousel",
-            List.of(),
-            List.of(
-            new QueryParam("login", true, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("twitch-channel-leaderboards", new Operation(
-            "twitch-channel-leaderboards",
-            "GET",
-            "/twitch/channel-leaderboards",
-            List.of(),
-            List.of(
-            new QueryParam("login", true, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("twitch-channel-panels", new Operation(
-            "twitch-channel-panels",
-            "GET",
-            "/twitch/channel-panels",
-            List.of(),
-            List.of(
-            new QueryParam("login", true, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("twitch-channel-shell", new Operation(
-            "twitch-channel-shell",
-            "GET",
-            "/twitch/channel-shell",
-            List.of(),
-            List.of(
-            new QueryParam("login", true, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("twitch-channel-support-buttons", new Operation(
-            "twitch-channel-support-buttons",
-            "GET",
-            "/twitch/channel-support-buttons",
-            List.of(),
-            List.of(
-            new QueryParam("login", true, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("twitch-clips", new Operation(
-            "twitch-clips",
-            "GET",
-            "/twitch/clips",
-            List.of(),
-            List.of(
-            new QueryParam("login", true, "string", List.of()),
-            new QueryParam("limit", false, "integer", List.of()),
-            new QueryParam("filter", false, "string", List.of("last_day", "last_week", "last_month", "all_time"))),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("twitch-schedule", new Operation(
-            "twitch-schedule",
-            "GET",
-            "/twitch/schedule",
-            List.of(),
-            List.of(
-            new QueryParam("channel", true, "string", List.of()),
-            new QueryParam("weeks", false, "integer", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("twitch-search", new Operation(
-            "twitch-search",
-            "GET",
-            "/twitch/search",
-            List.of(),
-            List.of(
-            new QueryParam("query", true, "string", List.of()),
-            new QueryParam("limit", false, "integer", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("twitch-streams", new Operation(
-            "twitch-streams",
-            "GET",
-            "/twitch/streams",
-            List.of(),
-            List.of(
-            new QueryParam("game", true, "string", List.of()),
-            new QueryParam("limit", false, "integer", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("twitch-team", new Operation(
-            "twitch-team",
-            "GET",
-            "/twitch/team",
-            List.of(),
-            List.of(
-            new QueryParam("team", true, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("twitch-top-games", new Operation(
-            "twitch-top-games",
-            "GET",
-            "/twitch/top-games",
-            List.of(),
-            List.of(
-            new QueryParam("limit", false, "integer", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("twitch-videos", new Operation(
-            "twitch-videos",
-            "GET",
-            "/twitch/videos",
-            List.of(),
-            List.of(
-            new QueryParam("login", true, "string", List.of()),
-            new QueryParam("limit", false, "integer", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("twitch-vod-comments", new Operation(
-            "twitch-vod-comments",
-            "GET",
-            "/twitch/vod-comments",
-            List.of(),
-            List.of(
-            new QueryParam("video", true, "string", List.of()),
+            new QueryParam("keyword", true, "string", List.of()),
+            new QueryParam("count", false, "integer", List.of()),
             new QueryParam("offset", false, "integer", List.of())),
             List.of(),
             null,
@@ -405,240 +448,321 @@ final class OperationChunk100 {
             List.of("ApiKeyAuth"),
             true,
             List.of()));
-        m.put("tyomarkkinatori-codes", new Operation(
-            "tyomarkkinatori-codes",
+        m.put("tiktok-mobile-search-photos", new Operation(
+            "tiktok-mobile-search-photos",
             "GET",
-            "/tyomarkkinatori/codes",
+            "/tiktok/mobile/search/photos",
             List.of(),
             List.of(
-            new QueryParam("codeset", true, "string", List.of("municipality", "region", "country", "language", "work_time", "work_time_detail", "continuity_of_work", "employment_relationship", "source", "industry", "driving_license", "wage_principle", "wage_range", "temporary_duration", "criminal_record_check", "permit_card", "advertiser_type", "posting_status"))),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("tyomarkkinatori-job", new Operation(
-            "tyomarkkinatori-job",
-            "GET",
-            "/tyomarkkinatori/job",
-            List.of(),
-            List.of(
-            new QueryParam("id", true, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("tyomarkkinatori-occupations", new Operation(
-            "tyomarkkinatori-occupations",
-            "GET",
-            "/tyomarkkinatori/occupations",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("tyomarkkinatori-search", new Operation(
-            "tyomarkkinatori-search",
-            "GET",
-            "/tyomarkkinatori/search",
-            List.of(),
-            List.of(
-            new QueryParam("q", false, "string", List.of()),
-            new QueryParam("free_text_operator", false, "string", List.of("AND", "OR")),
-            new QueryParam("region", false, "array", List.of("01", "02", "04", "05", "06", "07", "08", "09", "10", "11", "12", "13", "14", "15", "16", "17", "18", "19", "21")),
-            new QueryParam("municipality", false, "array", List.of()),
-            new QueryParam("country", false, "array", List.of()),
-            new QueryParam("foreign_countries", false, "boolean", List.of()),
-            new QueryParam("isco", false, "array", List.of()),
-            new QueryParam("work_time", false, "array", List.of("01", "02")),
-            new QueryParam("work_time_detail", false, "array", List.of("01", "02", "03", "04", "05", "06", "07", "08")),
-            new QueryParam("continuity_of_work", false, "array", List.of("01", "02", "0201", "0202", "0203")),
-            new QueryParam("employment_relationship", false, "array", List.of("01", "0101", "02", "03", "04")),
-            new QueryParam("posting_language", false, "array", List.of("fi", "sv", "en")),
-            new QueryParam("work_language", false, "array", List.of()),
-            new QueryParam("source", false, "array", List.of("TMT", "ATMT", "API", "SYSTEM", "KIPA")),
-            new QueryParam("official_municipality", false, "array", List.of()),
-            new QueryParam("published_after", false, "string", List.of()),
-            new QueryParam("closes_before", false, "string", List.of()),
-            new QueryParam("sort", false, "string", List.of("LATEST", "MOST_RELEVANT", "CLOSING")),
-            new QueryParam("page", false, "integer", List.of()),
-            new QueryParam("page_size", false, "integer", List.of())),
+            new QueryParam("keyword", true, "string", List.of()),
+            new QueryParam("count", false, "integer", List.of()),
+            new QueryParam("offset", false, "integer", List.of()),
+            new QueryParam("sort_type", false, "integer", List.of()),
+            new QueryParam("publish_time", false, "integer", List.of()),
+            new QueryParam("search_source", false, "string", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             true,
             List.of()));
-        m.put("ubereats-feed", new Operation(
-            "ubereats-feed",
+        m.put("tiktok-mobile-search-place", new Operation(
+            "tiktok-mobile-search-place",
             "GET",
-            "/ubereats/feed",
+            "/tiktok/mobile/search/place",
             List.of(),
             List.of(
-            new QueryParam("latitude", true, "number", List.of()),
-            new QueryParam("longitude", true, "number", List.of()),
+            new QueryParam("keyword", true, "string", List.of()),
+            new QueryParam("count", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("tiktok-mobile-search-pre-info", new Operation(
+            "tiktok-mobile-search-pre-info",
+            "GET",
+            "/tiktok/mobile/search/pre-info",
+            List.of(),
+            List.of(
+            new QueryParam("keyword", false, "string", List.of()),
+            new QueryParam("count", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("tiktok-mobile-search-stream", new Operation(
+            "tiktok-mobile-search-stream",
+            "GET",
+            "/tiktok/mobile/search/stream",
+            List.of(),
+            List.of(
+            new QueryParam("keyword", true, "string", List.of()),
+            new QueryParam("count", false, "integer", List.of()),
             new QueryParam("offset", false, "integer", List.of()),
-            new QueryParam("limit", false, "integer", List.of())),
+            new QueryParam("search_source", false, "string", List.of()),
+            new QueryParam("sort_type", false, "integer", List.of("0", "1", "3")),
+            new QueryParam("publish_time", false, "integer", List.of()),
+            new QueryParam("filter_selected", false, "string", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             true,
             List.of()));
-        m.put("ubereats-search", new Operation(
-            "ubereats-search",
+        m.put("tiktok-mobile-search-sug", new Operation(
+            "tiktok-mobile-search-sug",
             "GET",
-            "/ubereats/search",
+            "/tiktok/mobile/search/sug",
             List.of(),
             List.of(
-            new QueryParam("latitude", true, "number", List.of()),
-            new QueryParam("longitude", true, "number", List.of()),
-            new QueryParam("query", false, "string", List.of()),
-            new QueryParam("offset", false, "integer", List.of()),
-            new QueryParam("limit", false, "integer", List.of()),
-            new QueryParam("cursor", false, "string", List.of())),
+            new QueryParam("keyword", true, "string", List.of()),
+            new QueryParam("count", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("tiktok-mobile-search-tabs", new Operation(
+            "tiktok-mobile-search-tabs",
+            "GET",
+            "/tiktok/mobile/search/tabs",
+            List.of(),
+            List.of(
+            new QueryParam("keyword", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("tiktok-mobile-search-user", new Operation(
+            "tiktok-mobile-search-user",
+            "GET",
+            "/tiktok/mobile/search/user",
+            List.of(),
+            List.of(
+            new QueryParam("keyword", true, "string", List.of()),
+            new QueryParam("count", false, "integer", List.of()),
+            new QueryParam("cursor", false, "integer", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             true,
             List.of("cursor")));
-        m.put("ubereats-store", new Operation(
-            "ubereats-store",
+        m.put("tiktok-mobile-search-videos", new Operation(
+            "tiktok-mobile-search-videos",
             "GET",
-            "/ubereats/store/{store_id}",
-            List.of("store_id"),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("ubereats-store-menu", new Operation(
-            "ubereats-store-menu",
-            "GET",
-            "/ubereats/store/{store_id}/menu",
-            List.of("store_id"),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("ubereats-store-reviews", new Operation(
-            "ubereats-store-reviews",
-            "GET",
-            "/ubereats/store/{store_id}/reviews",
-            List.of("store_id"),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("ufc-athletes", new Operation(
-            "ufc-athletes",
-            "GET",
-            "/ufc/athletes",
+            "/tiktok/mobile/search/videos",
             List.of(),
             List.of(
-            new QueryParam("page", false, "integer", List.of()),
-            new QueryParam("search", false, "string", List.of())),
+            new QueryParam("keyword", true, "string", List.of()),
+            new QueryParam("count", false, "integer", List.of()),
+            new QueryParam("offset", false, "integer", List.of()),
+            new QueryParam("sort_type", false, "integer", List.of("0", "1", "3")),
+            new QueryParam("publish_time", false, "integer", List.of()),
+            new QueryParam("search_source", false, "string", List.of()),
+            new QueryParam("search_id", false, "string", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             true,
             List.of()));
-        m.put("ufc-athlete", new Operation(
-            "ufc-athlete",
+        m.put("tiktok-mobile-translation-description", new Operation(
+            "tiktok-mobile-translation-description",
             "GET",
-            "/ufc/athletes/{slug}",
-            List.of("slug"),
+            "/tiktok/mobile/translation/description",
+            List.of(),
             List.of(
-            new QueryParam("page", false, "integer", List.of())),
+            new QueryParam("item_id", true, "string", List.of()),
+            new QueryParam("target_lang", false, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("tiktok-mobile-trending-categories", new Operation(
+            "tiktok-mobile-trending-categories",
+            "GET",
+            "/tiktok/mobile/trending/categories",
+            List.of(),
+            List.of(
+            new QueryParam("count", false, "integer", List.of()),
+            new QueryParam("cursor", false, "integer", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             true,
-            List.of()));
-        m.put("ufc-events", new Operation(
-            "ufc-events",
+            List.of("cursor")));
+        m.put("tiktok-mobile-trending-effects", new Operation(
+            "tiktok-mobile-trending-effects",
             "GET",
-            "/ufc/events",
+            "/tiktok/mobile/trending/effects",
             List.of(),
             List.of(
-            new QueryParam("page", false, "integer", List.of())),
+            new QueryParam("count", false, "integer", List.of()),
+            new QueryParam("cursor", false, "integer", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             true,
-            List.of()));
-        m.put("ufc-event", new Operation(
-            "ufc-event",
+            List.of("cursor")));
+        m.put("tiktok-mobile-user-followers", new Operation(
+            "tiktok-mobile-user-followers",
             "GET",
-            "/ufc/events/{event}",
-            List.of("event"),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("ufc-fight", new Operation(
-            "ufc-fight",
-            "GET",
-            "/ufc/fights/{fight_id}",
-            List.of("fight_id"),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("ufc-rankings", new Operation(
-            "ufc-rankings",
-            "GET",
-            "/ufc/rankings",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("ufcstats-events", new Operation(
-            "ufcstats-events",
-            "GET",
-            "/ufcstats/events",
+            "/tiktok/mobile/user/followers",
             List.of(),
             List.of(
-            new QueryParam("scope", false, "string", List.of("completed", "upcoming")),
-            new QueryParam("page", false, "string", List.of())),
+            new QueryParam("user_id", true, "string", List.of()),
+            new QueryParam("count", false, "integer", List.of()),
+            new QueryParam("cursor", false, "integer", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             true,
-            List.of()));
-        m.put("ufcstats-event", new Operation(
-            "ufcstats-event",
+            List.of("cursor")));
+        m.put("tiktok-mobile-user-following", new Operation(
+            "tiktok-mobile-user-following",
             "GET",
-            "/ufcstats/events/{id}",
+            "/tiktok/mobile/user/following",
+            List.of(),
+            List.of(
+            new QueryParam("user_id", true, "string", List.of()),
+            new QueryParam("count", false, "integer", List.of()),
+            new QueryParam("cursor", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
+            List.of("cursor")));
+        m.put("tiktok-mobile-user-original-effects", new Operation(
+            "tiktok-mobile-user-original-effects",
+            "GET",
+            "/tiktok/mobile/user/original-effects",
+            List.of(),
+            List.of(
+            new QueryParam("user_id", true, "string", List.of()),
+            new QueryParam("cursor", false, "integer", List.of()),
+            new QueryParam("count", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
+            List.of("cursor")));
+        m.put("tiktok-mobile-user-original-music", new Operation(
+            "tiktok-mobile-user-original-music",
+            "GET",
+            "/tiktok/mobile/user/original-music",
+            List.of(),
+            List.of(
+            new QueryParam("user_id", true, "string", List.of()),
+            new QueryParam("cursor", false, "integer", List.of()),
+            new QueryParam("count", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
+            List.of("cursor")));
+        m.put("tiktok-mobile-user-posts", new Operation(
+            "tiktok-mobile-user-posts",
+            "GET",
+            "/tiktok/mobile/user/posts",
+            List.of(),
+            List.of(
+            new QueryParam("user_id", false, "string", List.of()),
+            new QueryParam("sec_user_id", false, "string", List.of()),
+            new QueryParam("count", false, "integer", List.of()),
+            new QueryParam("cursor", false, "integer", List.of()),
+            new QueryParam("sort_type", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
+            List.of("cursor")));
+        m.put("tiktok-mobile-user-profile", new Operation(
+            "tiktok-mobile-user-profile",
+            "GET",
+            "/tiktok/mobile/user/profile",
+            List.of(),
+            List.of(
+            new QueryParam("user_id", false, "string", List.of()),
+            new QueryParam("sec_user_id", false, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("tiktok-mobile-user-recommendations", new Operation(
+            "tiktok-mobile-user-recommendations",
+            "GET",
+            "/tiktok/mobile/user/recommendations",
+            List.of(),
+            List.of(
+            new QueryParam("count", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("tiktok-mobile-video-detail", new Operation(
+            "tiktok-mobile-video-detail",
+            "GET",
+            "/tiktok/mobile/video/detail",
+            List.of(),
+            List.of(
+            new QueryParam("aweme_id", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("tiktok-mobile-video-subtitles", new Operation(
+            "tiktok-mobile-video-subtitles",
+            "GET",
+            "/tiktok/mobile/video/subtitles",
+            List.of(),
+            List.of(
+            new QueryParam("video_id", true, "string", List.of()),
+            new QueryParam("language", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("tiktok-popular-trend-country-industry-meta", new Operation(
+            "tiktok-popular-trend-country-industry-meta",
+            "GET",
+            "/tiktok/popular-trend/country-industry-meta",
+            List.of(),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("tiktok-post", new Operation(
+            "tiktok-post",
+            "GET",
+            "/tiktok/post/{id}",
             List.of("id"),
             List.of(),
             List.of(),
@@ -647,26 +771,26 @@ final class OperationChunk100 {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("ufcstats-fighters", new Operation(
-            "ufcstats-fighters",
+        m.put("tiktok-profile-post", new Operation(
+            "tiktok-profile-post",
             "GET",
-            "/ufcstats/fighters",
+            "/tiktok/posts",
             List.of(),
             List.of(
-            new QueryParam("char", false, "string", List.of()),
-            new QueryParam("query", false, "string", List.of()),
-            new QueryParam("page", false, "string", List.of())),
+            new QueryParam("secUid", true, "string", List.of()),
+            new QueryParam("cursor", false, "integer", List.of()),
+            new QueryParam("sort_type", false, "integer", List.of("0", "1", "2"))),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             true,
-            List.of()));
-        m.put("ufcstats-fighter", new Operation(
-            "ufcstats-fighter",
+            List.of("cursor")));
+        m.put("tiktok-profile", new Operation(
+            "tiktok-profile",
             "GET",
-            "/ufcstats/fighters/{id}",
-            List.of("id"),
+            "/tiktok/profile/{handler}",
+            List.of("handler"),
             List.of(),
             List.of(),
             null,
@@ -674,157 +798,76 @@ final class OperationChunk100 {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("ufcstats-fight", new Operation(
-            "ufcstats-fight",
+        m.put("tiktok-search", new Operation(
+            "tiktok-search",
             "GET",
-            "/ufcstats/fights/{id}",
-            List.of("id"),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("ufcstats-stat-leaders", new Operation(
-            "ufcstats-stat-leaders",
-            "GET",
-            "/ufcstats/stat-leaders/{category}",
-            List.of("category"),
-            List.of(
-            new QueryParam("fighter_status", false, "string", List.of("0", "1")),
-            new QueryParam("weight_class", false, "string", List.of("HW", "LHW", "MW", "WW", "LW", "FTW", "BW", "FLW", "WBW", "WFLW", "WSW")),
-            new QueryParam("country", false, "string", List.of("aus", "bra", "can", "chn", "jpn", "kor", "mex", "nzl", "rus", "swe", "gbr", "usa")),
-            new QueryParam("locale", false, "string", List.of("en", "pt", "ru"))),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("ulta-categories", new Operation(
-            "ulta-categories",
-            "GET",
-            "/ulta/categories",
+            "/tiktok/search",
             List.of(),
             List.of(
-            new QueryParam("department", false, "string", List.of("makeup-nails", "skin-care", "hair-care", "fragrance", "body-care", "wellness", "mens-care", "tools-brushes"))),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("ulta-category", new Operation(
-            "ulta-category",
-            "GET",
-            "/ulta/category",
-            List.of(),
-            List.of(
-            new QueryParam("category", true, "string", List.of()),
-            new QueryParam("filter", false, "string", List.of()),
-            new QueryParam("page", false, "integer", List.of())),
+            new QueryParam("keyword", true, "string", List.of()),
+            new QueryParam("cursor", false, "integer", List.of()),
+            new QueryParam("count", false, "integer", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             true,
-            List.of()));
-        m.put("ulta-product-questions", new Operation(
-            "ulta-product-questions",
+            List.of("cursor")));
+        m.put("tiktok-search-hashtag", new Operation(
+            "tiktok-search-hashtag",
             "GET",
-            "/ulta/product/questions",
+            "/tiktok/search/hashtag",
             List.of(),
             List.of(
-            new QueryParam("product_id", true, "string", List.of()),
-            new QueryParam("page", false, "integer", List.of())),
+            new QueryParam("keyword", true, "string", List.of()),
+            new QueryParam("cursor", false, "integer", List.of()),
+            new QueryParam("count", false, "integer", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             true,
-            List.of()));
-        m.put("ulta-product-reviews", new Operation(
-            "ulta-product-reviews",
+            List.of("cursor")));
+        m.put("tiktok-search-user", new Operation(
+            "tiktok-search-user",
             "GET",
-            "/ulta/product/reviews",
+            "/tiktok/search/user",
             List.of(),
             List.of(
-            new QueryParam("product_id", true, "string", List.of()),
-            new QueryParam("page", false, "integer", List.of())),
+            new QueryParam("keyword", true, "string", List.of()),
+            new QueryParam("cursor", false, "integer", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             true,
-            List.of()));
-        m.put("ulta-product", new Operation(
-            "ulta-product",
+            List.of("cursor")));
+        m.put("tiktok-shortdrama-categories", new Operation(
+            "tiktok-shortdrama-categories",
             "GET",
-            "/ulta/product/{productId}",
-            List.of("productId"),
-            List.of(
-            new QueryParam("sku", false, "string", List.of())),
+            "/tiktok/shortdrama/categories",
+            List.of(),
+            List.of(),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("ulta-search", new Operation(
-            "ulta-search",
+        m.put("tiktok-shortdrama-creator", new Operation(
+            "tiktok-shortdrama-creator",
             "GET",
-            "/ulta/search",
+            "/tiktok/shortdrama/creator",
             List.of(),
             List.of(
-            new QueryParam("query", true, "string", List.of()),
-            new QueryParam("page", false, "integer", List.of())),
+            new QueryParam("sec_uid", true, "string", List.of()),
+            new QueryParam("cursor", false, "string", List.of()),
+            new QueryParam("count", false, "integer", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             true,
-            List.of()));
-        m.put("ulta-stores", new Operation(
-            "ulta-stores",
-            "GET",
-            "/ulta/stores",
-            List.of(),
-            List.of(
-            new QueryParam("search", false, "string", List.of()),
-            new QueryParam("lat", false, "number", List.of()),
-            new QueryParam("lng", false, "number", List.of()),
-            new QueryParam("radius_meters", false, "integer", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("ulta-suggest", new Operation(
-            "ulta-suggest",
-            "GET",
-            "/ulta/suggest",
-            List.of(),
-            List.of(
-            new QueryParam("query", true, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("upwork-freelancer", new Operation(
-            "upwork-freelancer",
-            "GET",
-            "/upwork/freelancer/{id}",
-            List.of("id"),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
+            List.of("cursor")));
     }
 }

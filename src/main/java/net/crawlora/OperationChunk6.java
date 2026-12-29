@@ -9,6 +9,300 @@ final class OperationChunk6 {
     private OperationChunk6() {}
 
     static void populate(Map<String, Operation> m) {
+        m.put("bigcommerce-category", new Operation(
+            "bigcommerce-category",
+            "GET",
+            "/bigcommerce/category",
+            List.of(),
+            List.of(
+            new QueryParam("url", true, "string", List.of()),
+            new QueryParam("page", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
+            List.of()));
+        m.put("bigcommerce-product", new Operation(
+            "bigcommerce-product",
+            "GET",
+            "/bigcommerce/product",
+            List.of(),
+            List.of(
+            new QueryParam("url", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("bigcommerce-search", new Operation(
+            "bigcommerce-search",
+            "GET",
+            "/bigcommerce/search",
+            List.of(),
+            List.of(
+            new QueryParam("url", true, "string", List.of()),
+            new QueryParam("q", true, "string", List.of()),
+            new QueryParam("page", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
+            List.of()));
+        m.put("bilibili-anime-home", new Operation(
+            "bilibili-anime-home",
+            "GET",
+            "/bilibili/anime-home",
+            List.of(),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("bilibili-article", new Operation(
+            "bilibili-article",
+            "GET",
+            "/bilibili/article",
+            List.of(),
+            List.of(
+            new QueryParam("id", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("bilibili-article-categories", new Operation(
+            "bilibili-article-categories",
+            "GET",
+            "/bilibili/article-categories",
+            List.of(),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("bilibili-article-ranking", new Operation(
+            "bilibili-article-ranking",
+            "GET",
+            "/bilibili/article-ranking",
+            List.of(),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("bilibili-articles", new Operation(
+            "bilibili-articles",
+            "GET",
+            "/bilibili/articles",
+            List.of(),
+            List.of(
+            new QueryParam("category_id", false, "integer", List.of()),
+            new QueryParam("order", false, "string", List.of("newest", "likes", "comments", "favorites", "views")),
+            new QueryParam("page", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
+            List.of()));
+        m.put("bilibili-autocomplete", new Operation(
+            "bilibili-autocomplete",
+            "GET",
+            "/bilibili/autocomplete",
+            List.of(),
+            List.of(
+            new QueryParam("q", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("bilibili-categories", new Operation(
+            "bilibili-categories",
+            "GET",
+            "/bilibili/categories",
+            List.of(),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("bilibili-category-ranking", new Operation(
+            "bilibili-category-ranking",
+            "GET",
+            "/bilibili/category-ranking",
+            List.of(),
+            List.of(
+            new QueryParam("category_id", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("bilibili-category-tags", new Operation(
+            "bilibili-category-tags",
+            "GET",
+            "/bilibili/category-tags",
+            List.of(),
+            List.of(
+            new QueryParam("category_id", true, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("bilibili-category-videos", new Operation(
+            "bilibili-category-videos",
+            "GET",
+            "/bilibili/category-videos",
+            List.of(),
+            List.of(
+            new QueryParam("category_id", true, "integer", List.of()),
+            new QueryParam("order", false, "string", List.of("plays", "comments", "favorites", "coins", "danmaku", "newest")),
+            new QueryParam("from", false, "string", List.of()),
+            new QueryParam("to", false, "string", List.of()),
+            new QueryParam("q", false, "string", List.of()),
+            new QueryParam("page", false, "integer", List.of()),
+            new QueryParam("page_size", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
+            List.of()));
+        m.put("bilibili-comic-ranking", new Operation(
+            "bilibili-comic-ranking",
+            "GET",
+            "/bilibili/comic-ranking",
+            List.of(),
+            List.of(
+            new QueryParam("ranking", false, "string", List.of("new", "chinese", "korean", "tipped", "monthly_tickets", "treasure", "rising", "free", "male", "female", "finished"))),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("bilibili-comment-replies", new Operation(
+            "bilibili-comment-replies",
+            "GET",
+            "/bilibili/comment-replies",
+            List.of(),
+            List.of(
+            new QueryParam("content_type", false, "string", List.of("video", "article")),
+            new QueryParam("id", true, "string", List.of()),
+            new QueryParam("comment_id", true, "string", List.of()),
+            new QueryParam("page", false, "integer", List.of()),
+            new QueryParam("page_size", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
+            List.of()));
+        m.put("bilibili-comments", new Operation(
+            "bilibili-comments",
+            "GET",
+            "/bilibili/comments",
+            List.of(),
+            List.of(
+            new QueryParam("content_type", false, "string", List.of("video", "article")),
+            new QueryParam("id", true, "string", List.of()),
+            new QueryParam("sort", false, "string", List.of("hot", "newest")),
+            new QueryParam("cursor", false, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
+            List.of("cursor")));
+        m.put("bilibili-creator", new Operation(
+            "bilibili-creator",
+            "GET",
+            "/bilibili/creator",
+            List.of(),
+            List.of(
+            new QueryParam("mid", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("bilibili-creator-articles", new Operation(
+            "bilibili-creator-articles",
+            "GET",
+            "/bilibili/creator-articles",
+            List.of(),
+            List.of(
+            new QueryParam("mid", true, "string", List.of()),
+            new QueryParam("order", false, "string", List.of("newest", "views", "favorites")),
+            new QueryParam("page", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
+            List.of()));
+        m.put("bilibili-creator-collection-videos", new Operation(
+            "bilibili-creator-collection-videos",
+            "GET",
+            "/bilibili/creator-collection-videos",
+            List.of(),
+            List.of(
+            new QueryParam("mid", true, "string", List.of()),
+            new QueryParam("id", true, "string", List.of()),
+            new QueryParam("kind", false, "string", List.of("season", "series")),
+            new QueryParam("page", false, "integer", List.of()),
+            new QueryParam("page_size", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
+            List.of()));
+        m.put("bilibili-creator-collections", new Operation(
+            "bilibili-creator-collections",
+            "GET",
+            "/bilibili/creator-collections",
+            List.of(),
+            List.of(
+            new QueryParam("mid", true, "string", List.of()),
+            new QueryParam("page", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
+            List.of()));
+        m.put("bilibili-creator-stats", new Operation(
+            "bilibili-creator-stats",
+            "GET",
+            "/bilibili/creator-stats",
+            List.of(),
+            List.of(
+            new QueryParam("mids", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
         m.put("bilibili-creator-top-video", new Operation(
             "bilibili-creator-top-video",
             "GET",
@@ -22,12 +316,324 @@ final class OperationChunk6 {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
+        m.put("bilibili-creator-videos", new Operation(
+            "bilibili-creator-videos",
+            "GET",
+            "/bilibili/creator-videos",
+            List.of(),
+            List.of(
+            new QueryParam("mid", true, "string", List.of()),
+            new QueryParam("q", false, "string", List.of()),
+            new QueryParam("order", false, "string", List.of("newest", "plays")),
+            new QueryParam("page", false, "integer", List.of()),
+            new QueryParam("page_size", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
+            List.of()));
+        m.put("bilibili-esports-filters", new Operation(
+            "bilibili-esports-filters",
+            "GET",
+            "/bilibili/esports-filters",
+            List.of(),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("bilibili-esports-matches", new Operation(
+            "bilibili-esports-matches",
+            "GET",
+            "/bilibili/esports-matches",
+            List.of(),
+            List.of(
+            new QueryParam("game_id", false, "integer", List.of()),
+            new QueryParam("tournament_id", false, "integer", List.of()),
+            new QueryParam("team_id", false, "integer", List.of()),
+            new QueryParam("status", false, "string", List.of("any", "upcoming", "live", "finished")),
+            new QueryParam("from", false, "string", List.of()),
+            new QueryParam("to", false, "string", List.of()),
+            new QueryParam("sort", false, "string", List.of("oldest", "newest")),
+            new QueryParam("page", false, "integer", List.of()),
+            new QueryParam("page_size", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
+            List.of()));
+        m.put("bilibili-event-cities", new Operation(
+            "bilibili-event-cities",
+            "GET",
+            "/bilibili/event-cities",
+            List.of(),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("bilibili-events", new Operation(
+            "bilibili-events",
+            "GET",
+            "/bilibili/events",
+            List.of(),
+            List.of(
+            new QueryParam("city_id", false, "integer", List.of()),
+            new QueryParam("type", false, "string", List.of("all", "performance", "exhibition", "local")),
+            new QueryParam("page", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
+            List.of()));
         m.put("bilibili-guochuang-home", new Operation(
             "bilibili-guochuang-home",
             "GET",
             "/bilibili/guochuang-home",
             List.of(),
             List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("bilibili-live-areas", new Operation(
+            "bilibili-live-areas",
+            "GET",
+            "/bilibili/live-areas",
+            List.of(),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("bilibili-live-room", new Operation(
+            "bilibili-live-room",
+            "GET",
+            "/bilibili/live-room",
+            List.of(),
+            List.of(
+            new QueryParam("room_id", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("bilibili-live-rooms", new Operation(
+            "bilibili-live-rooms",
+            "GET",
+            "/bilibili/live-rooms",
+            List.of(),
+            List.of(
+            new QueryParam("main_area_id", false, "integer", List.of()),
+            new QueryParam("area_id", false, "integer", List.of()),
+            new QueryParam("sort", false, "string", List.of("popular", "newest", "income")),
+            new QueryParam("page", false, "integer", List.of()),
+            new QueryParam("page_size", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
+            List.of()));
+        m.put("bilibili-live-status", new Operation(
+            "bilibili-live-status",
+            "GET",
+            "/bilibili/live-status",
+            List.of(),
+            List.of(
+            new QueryParam("mids", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("bilibili-live-supporters", new Operation(
+            "bilibili-live-supporters",
+            "GET",
+            "/bilibili/live-supporters",
+            List.of(),
+            List.of(
+            new QueryParam("room_id", true, "string", List.of()),
+            new QueryParam("mid", true, "string", List.of()),
+            new QueryParam("kind", false, "string", List.of("members", "contributors")),
+            new QueryParam("page", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
+            List.of()));
+        m.put("bilibili-media-filters", new Operation(
+            "bilibili-media-filters",
+            "GET",
+            "/bilibili/media-filters",
+            List.of(),
+            List.of(
+            new QueryParam("type", false, "string", List.of("anime", "movie", "documentary", "guochuang", "tv", "variety", "short_drama"))),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("bilibili-media-index", new Operation(
+            "bilibili-media-index",
+            "GET",
+            "/bilibili/media-index",
+            List.of(),
+            List.of(
+            new QueryParam("type", false, "string", List.of("anime", "movie", "documentary", "guochuang", "tv", "variety", "short_drama")),
+            new QueryParam("order", false, "string", List.of("updated", "danmaku", "plays", "followers", "score", "started", "released", "overall")),
+            new QueryParam("direction", false, "string", List.of("desc", "asc")),
+            new QueryParam("style_id", false, "string", List.of()),
+            new QueryParam("area", false, "string", List.of()),
+            new QueryParam("year", false, "string", List.of()),
+            new QueryParam("season_month", false, "string", List.of()),
+            new QueryParam("release_date", false, "string", List.of()),
+            new QueryParam("is_finish", false, "string", List.of()),
+            new QueryParam("season_status", false, "string", List.of()),
+            new QueryParam("copyright", false, "string", List.of()),
+            new QueryParam("season_version", false, "string", List.of()),
+            new QueryParam("spoken_language_type", false, "string", List.of()),
+            new QueryParam("producer_id", false, "string", List.of()),
+            new QueryParam("page", false, "integer", List.of()),
+            new QueryParam("page_size", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
+            List.of()));
+        m.put("bilibili-media-ranking", new Operation(
+            "bilibili-media-ranking",
+            "GET",
+            "/bilibili/media-ranking",
+            List.of(),
+            List.of(
+            new QueryParam("type", false, "string", List.of("anime", "movie", "documentary", "guochuang", "tv", "variety"))),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("bilibili-media-recommendations", new Operation(
+            "bilibili-media-recommendations",
+            "GET",
+            "/bilibili/media-recommendations",
+            List.of(),
+            List.of(
+            new QueryParam("season_id", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("bilibili-media-reviews", new Operation(
+            "bilibili-media-reviews",
+            "GET",
+            "/bilibili/media-reviews",
+            List.of(),
+            List.of(
+            new QueryParam("media_id", true, "string", List.of()),
+            new QueryParam("kind", false, "string", List.of("short", "long")),
+            new QueryParam("sort", false, "string", List.of("default", "newest")),
+            new QueryParam("cursor", false, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
+            List.of("cursor")));
+        m.put("bilibili-media-schedule", new Operation(
+            "bilibili-media-schedule",
+            "GET",
+            "/bilibili/media-schedule",
+            List.of(),
+            List.of(
+            new QueryParam("type", false, "string", List.of("anime", "movie", "guochuang")),
+            new QueryParam("days_before", false, "integer", List.of()),
+            new QueryParam("days_after", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("bilibili-media-season", new Operation(
+            "bilibili-media-season",
+            "GET",
+            "/bilibili/media-season",
+            List.of(),
+            List.of(
+            new QueryParam("season_id", false, "string", List.of()),
+            new QueryParam("episode_id", false, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("bilibili-music-chart", new Operation(
+            "bilibili-music-chart",
+            "GET",
+            "/bilibili/music-chart",
+            List.of(),
+            List.of(
+            new QueryParam("id", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("bilibili-music-charts", new Operation(
+            "bilibili-music-charts",
+            "GET",
+            "/bilibili/music-charts",
+            List.of(),
+            List.of(
+            new QueryParam("chart", false, "string", List.of("hot", "fan_made", "original"))),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("bilibili-music-track", new Operation(
+            "bilibili-music-track",
+            "GET",
+            "/bilibili/music-track",
+            List.of(),
+            List.of(
+            new QueryParam("id", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("bilibili-music-videos", new Operation(
+            "bilibili-music-videos",
+            "GET",
+            "/bilibili/music-videos",
+            List.of(),
+            List.of(
+            new QueryParam("id", true, "string", List.of())),
             List.of(),
             null,
             false,
@@ -71,404 +677,28 @@ final class OperationChunk6 {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("bilibili-vertical-home", new Operation(
-            "bilibili-vertical-home",
+        m.put("bilibili-related-videos", new Operation(
+            "bilibili-related-videos",
             "GET",
-            "/bilibili/vertical-home",
+            "/bilibili/related-videos",
             List.of(),
             List.of(
-            new QueryParam("category", true, "string", List.of("documentary", "movie", "tv", "variety"))),
+            new QueryParam("id", true, "string", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("bilibili-weekly", new Operation(
-            "bilibili-weekly",
+        m.put("bilibili-search-articles", new Operation(
+            "bilibili-search-articles",
             "GET",
-            "/bilibili/weekly",
-            List.of(),
-            List.of(
-            new QueryParam("number", false, "integer", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("billboard-article", new Operation(
-            "billboard-article",
-            "GET",
-            "/billboard/article",
-            List.of(),
-            List.of(
-            new QueryParam("url", true, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("billboard-author", new Operation(
-            "billboard-author",
-            "GET",
-            "/billboard/author",
-            List.of(),
-            List.of(
-            new QueryParam("url", true, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("billboard-headlines", new Operation(
-            "billboard-headlines",
-            "GET",
-            "/billboard/headlines",
-            List.of(),
-            List.of(
-            new QueryParam("section", true, "string", List.of("music", "music-news", "chart-beat", "awards", "concerts", "country", "features", "latin", "lyrics", "pop", "rb-hip-hop", "reviews", "rock", "business", "business-news", "legal", "management", "publishing", "radio", "record-labels", "streaming", "tech", "touring", "culture", "events", "lifestyle", "politics", "pride", "product-recommendations", "tv-film", "media", "lists", "photos-media", "podcasts", "videos", "espanol", "cultura-entretenimiento", "musica", "negocios", "noticias", "pro"))),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("billboard-news", new Operation(
-            "billboard-news",
-            "GET",
-            "/billboard/news",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("billboard-sections", new Operation(
-            "billboard-sections",
-            "GET",
-            "/billboard/sections",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("billing-me", new Operation(
-            "billing-me",
-            "GET",
-            "/billing/me",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("billing-me-checkout", new Operation(
-            "billing-me-checkout",
-            "POST",
-            "/billing/me/checkout",
-            List.of(),
-            List.of(),
-            List.of(),
-            "request",
-            true,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("billing-me-credit-packs", new Operation(
-            "billing-me-credit-packs",
-            "GET",
-            "/billing/me/credit-packs",
-            List.of(),
-            List.of(
-            new QueryParam("limit", false, "integer", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("billing-me-credit-pack-checkout", new Operation(
-            "billing-me-credit-pack-checkout",
-            "POST",
-            "/billing/me/credit-packs/checkout",
-            List.of(),
-            List.of(),
-            List.of(),
-            "request",
-            true,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("billing-me-events", new Operation(
-            "billing-me-events",
-            "GET",
-            "/billing/me/events",
-            List.of(),
-            List.of(
-            new QueryParam("limit", false, "integer", List.of()),
-            new QueryParam("from", false, "string", List.of()),
-            new QueryParam("to", false, "string", List.of()),
-            new QueryParam("endpoint", false, "string", List.of()),
-            new QueryParam("request_id", false, "string", List.of()),
-            new QueryParam("event_status", false, "string", List.of("reserved", "charged", "non_billable", "failed")),
-            new QueryParam("billable", false, "boolean", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("billing-me-periods", new Operation(
-            "billing-me-periods",
-            "GET",
-            "/billing/me/periods",
-            List.of(),
-            List.of(
-            new QueryParam("limit", false, "integer", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("billing-me-period", new Operation(
-            "billing-me-period",
-            "GET",
-            "/billing/me/periods/{period_key}",
-            List.of("period_key"),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("billing-me-period-statement", new Operation(
-            "billing-me-period-statement",
-            "GET",
-            "/billing/me/periods/{period_key}/statement",
-            List.of("period_key"),
-            List.of(
-            new QueryParam("include_events", false, "boolean", List.of()),
-            new QueryParam("event_limit", false, "integer", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("billing-me-period-statement-download", new Operation(
-            "billing-me-period-statement-download",
-            "GET",
-            "/billing/me/periods/{period_key}/statement/download",
-            List.of("period_key"),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("billing-me-portal", new Operation(
-            "billing-me-portal",
-            "POST",
-            "/billing/me/portal",
-            List.of(),
-            List.of(),
-            List.of(),
-            "request",
-            true,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("billing-me-rejections", new Operation(
-            "billing-me-rejections",
-            "GET",
-            "/billing/me/rejections",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("billing-me-spend-controls", new Operation(
-            "billing-me-spend-controls",
-            "GET",
-            "/billing/me/spend-controls",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("billing-me-spend-controls-update", new Operation(
-            "billing-me-spend-controls-update",
-            "PUT",
-            "/billing/me/spend-controls",
-            List.of(),
-            List.of(),
-            List.of(),
-            "request",
-            true,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("billing-me-subscription-change", new Operation(
-            "billing-me-subscription-change",
-            "POST",
-            "/billing/me/subscription/change",
-            List.of(),
-            List.of(),
-            List.of(),
-            "request",
-            true,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("billing-me-subscription-change-cancel", new Operation(
-            "billing-me-subscription-change-cancel",
-            "POST",
-            "/billing/me/subscription/change/cancel",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("billing-me-subscription-preview", new Operation(
-            "billing-me-subscription-preview",
-            "POST",
-            "/billing/me/subscription/preview",
-            List.of(),
-            List.of(),
-            List.of(),
-            "request",
-            true,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("bing-images", new Operation(
-            "bing-images",
-            "GET",
-            "/bing/images",
+            "/bilibili/search-articles",
             List.of(),
             List.of(
             new QueryParam("q", true, "string", List.of()),
-            new QueryParam("page", false, "integer", List.of()),
-            new QueryParam("count", false, "integer", List.of()),
-            new QueryParam("country", false, "string", List.of()),
-            new QueryParam("lang", false, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            true,
-            List.of()));
-        m.put("bing-news", new Operation(
-            "bing-news",
-            "GET",
-            "/bing/news",
-            List.of(),
-            List.of(
-            new QueryParam("q", true, "string", List.of()),
-            new QueryParam("page", false, "integer", List.of()),
-            new QueryParam("count", false, "integer", List.of()),
-            new QueryParam("country", false, "string", List.of()),
-            new QueryParam("lang", false, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            true,
-            List.of()));
-        m.put("bing-search", new Operation(
-            "bing-search",
-            "GET",
-            "/bing/search",
-            List.of(),
-            List.of(
-            new QueryParam("q", true, "string", List.of()),
-            new QueryParam("page", false, "integer", List.of()),
-            new QueryParam("count", false, "integer", List.of()),
-            new QueryParam("country", false, "string", List.of()),
-            new QueryParam("lang", false, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            true,
-            List.of()));
-        m.put("bing-suggest", new Operation(
-            "bing-suggest",
-            "GET",
-            "/bing/suggest",
-            List.of(),
-            List.of(
-            new QueryParam("q", true, "string", List.of()),
-            new QueryParam("count", false, "integer", List.of()),
-            new QueryParam("country", false, "string", List.of()),
-            new QueryParam("lang", false, "string", List.of()),
-            new QueryParam("rich", false, "boolean", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("bing-videos", new Operation(
-            "bing-videos",
-            "GET",
-            "/bing/videos",
-            List.of(),
-            List.of(
-            new QueryParam("q", true, "string", List.of()),
-            new QueryParam("page", false, "integer", List.of()),
-            new QueryParam("count", false, "integer", List.of()),
-            new QueryParam("country", false, "string", List.of()),
-            new QueryParam("lang", false, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            true,
-            List.of()));
-        m.put("birminghammail-article", new Operation(
-            "birminghammail-article",
-            "GET",
-            "/birminghammail/article",
-            List.of(),
-            List.of(
-            new QueryParam("url", true, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("birminghammail-author", new Operation(
-            "birminghammail-author",
-            "GET",
-            "/birminghammail/author",
-            List.of(),
-            List.of(
-            new QueryParam("slug", false, "string", List.of()),
-            new QueryParam("url", false, "string", List.of()),
+            new QueryParam("order", false, "string", List.of("relevance", "newest", "views", "likes", "comments")),
+            new QueryParam("category", false, "string", List.of("all", "animation", "games", "film", "life", "hobbies", "light_novels", "technology", "notes")),
             new QueryParam("page", false, "integer", List.of())),
             List.of(),
             null,
@@ -476,320 +706,136 @@ final class OperationChunk6 {
             List.of("ApiKeyAuth"),
             true,
             List.of()));
-        m.put("birminghammail-headlines", new Operation(
-            "birminghammail-headlines",
+        m.put("bilibili-search-creators", new Operation(
+            "bilibili-search-creators",
             "GET",
-            "/birminghammail/headlines",
-            List.of(),
-            List.of(
-            new QueryParam("section", true, "string", List.of("news", "news/midlands-news", "news/uk-news", "news/world-news", "news/showbiz-tv", "news/cost-of-living", "news/money", "news/health", "black-country", "motoring", "motoring/motoring-news", "sport", "sport/football", "sport/football/football-news", "sport/football/transfer-news", "whats-on", "whats-on/whats-on-news", "whats-on/family-kids-news", "whats-on/food-drink-news", "whats-on/music-nightlife-news", "whats-on/shopping", "travel", "special-features"))),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("birminghammail-news", new Operation(
-            "birminghammail-news",
-            "GET",
-            "/birminghammail/news",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("birminghammail-sections", new Operation(
-            "birminghammail-sections",
-            "GET",
-            "/birminghammail/sections",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("bleacherreport-article", new Operation(
-            "bleacherreport-article",
-            "GET",
-            "/bleacherreport/article",
-            List.of(),
-            List.of(
-            new QueryParam("url", true, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("bleacherreport-author", new Operation(
-            "bleacherreport-author",
-            "GET",
-            "/bleacherreport/author",
-            List.of(),
-            List.of(
-            new QueryParam("slug", false, "string", List.of()),
-            new QueryParam("url", false, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("bleacherreport-headlines", new Operation(
-            "bleacherreport-headlines",
-            "GET",
-            "/bleacherreport/headlines",
-            List.of(),
-            List.of(
-            new QueryParam("section", true, "string", List.of("nba", "nfl", "mlb", "nhl", "wnba", "college-football", "college-basketball", "womens-college-basketball", "world-football", "tennis", "golf", "nascar", "formula-1", "mma", "boxing", "wwe", "all-elite-wrestling", "olympics", "nba-rumors", "nba-draft", "nfl-rumors", "nfl-draft", "fantasy-football", "mlb-rumors", "mlb-prospects", "nhl-rumors", "nhl-draft", "recruiting", "college-basketball-recruiting", "bracketology"))),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("bleacherreport-news", new Operation(
-            "bleacherreport-news",
-            "GET",
-            "/bleacherreport/news",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("bleacherreport-sections", new Operation(
-            "bleacherreport-sections",
-            "GET",
-            "/bleacherreport/sections",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("bloomberg-article", new Operation(
-            "bloomberg-article",
-            "GET",
-            "/bloomberg/article",
-            List.of(),
-            List.of(
-            new QueryParam("url", true, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("bloomberg-author", new Operation(
-            "bloomberg-author",
-            "GET",
-            "/bloomberg/author",
-            List.of(),
-            List.of(
-            new QueryParam("url", true, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("bloomberg-categories", new Operation(
-            "bloomberg-categories",
-            "GET",
-            "/bloomberg/categories",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("bloomberg-headlines", new Operation(
-            "bloomberg-headlines",
-            "GET",
-            "/bloomberg/headlines",
-            List.of(),
-            List.of(
-            new QueryParam("section", true, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("bloomberg-news", new Operation(
-            "bloomberg-news",
-            "GET",
-            "/bloomberg/news",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("bloomberg-news-sitemaps", new Operation(
-            "bloomberg-news-sitemaps",
-            "GET",
-            "/bloomberg/news-sitemaps",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("bluesky-author-feed", new Operation(
-            "bluesky-author-feed",
-            "GET",
-            "/bluesky/author-feed",
-            List.of(),
-            List.of(
-            new QueryParam("actor", true, "string", List.of()),
-            new QueryParam("limit", false, "integer", List.of()),
-            new QueryParam("cursor", false, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            true,
-            List.of("cursor")));
-        m.put("bluesky-followers", new Operation(
-            "bluesky-followers",
-            "GET",
-            "/bluesky/followers",
-            List.of(),
-            List.of(
-            new QueryParam("actor", true, "string", List.of()),
-            new QueryParam("limit", false, "integer", List.of()),
-            new QueryParam("cursor", false, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            true,
-            List.of("cursor")));
-        m.put("bluesky-follows", new Operation(
-            "bluesky-follows",
-            "GET",
-            "/bluesky/follows",
-            List.of(),
-            List.of(
-            new QueryParam("actor", true, "string", List.of()),
-            new QueryParam("limit", false, "integer", List.of()),
-            new QueryParam("cursor", false, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            true,
-            List.of("cursor")));
-        m.put("bluesky-post-likes", new Operation(
-            "bluesky-post-likes",
-            "GET",
-            "/bluesky/post-likes",
-            List.of(),
-            List.of(
-            new QueryParam("uri", true, "string", List.of()),
-            new QueryParam("limit", false, "integer", List.of()),
-            new QueryParam("cursor", false, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            true,
-            List.of("cursor")));
-        m.put("bluesky-post-quotes", new Operation(
-            "bluesky-post-quotes",
-            "GET",
-            "/bluesky/post-quotes",
-            List.of(),
-            List.of(
-            new QueryParam("uri", true, "string", List.of()),
-            new QueryParam("limit", false, "integer", List.of()),
-            new QueryParam("cursor", false, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            true,
-            List.of("cursor")));
-        m.put("bluesky-post-reposted-by", new Operation(
-            "bluesky-post-reposted-by",
-            "GET",
-            "/bluesky/post-reposted-by",
-            List.of(),
-            List.of(
-            new QueryParam("uri", true, "string", List.of()),
-            new QueryParam("limit", false, "integer", List.of()),
-            new QueryParam("cursor", false, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            true,
-            List.of("cursor")));
-        m.put("bluesky-post-thread", new Operation(
-            "bluesky-post-thread",
-            "GET",
-            "/bluesky/post-thread",
-            List.of(),
-            List.of(
-            new QueryParam("uri", true, "string", List.of()),
-            new QueryParam("depth", false, "integer", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("bluesky-posts", new Operation(
-            "bluesky-posts",
-            "GET",
-            "/bluesky/posts",
-            List.of(),
-            List.of(
-            new QueryParam("uris", true, "array", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("bluesky-profile", new Operation(
-            "bluesky-profile",
-            "GET",
-            "/bluesky/profile",
-            List.of(),
-            List.of(
-            new QueryParam("actor", true, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("bluesky-search-actors", new Operation(
-            "bluesky-search-actors",
-            "GET",
-            "/bluesky/search-actors",
+            "/bilibili/search-creators",
             List.of(),
             List.of(
             new QueryParam("q", true, "string", List.of()),
-            new QueryParam("limit", false, "integer", List.of()),
+            new QueryParam("order", false, "string", List.of("relevance", "most_fans", "fewest_fans", "highest_level", "lowest_level")),
+            new QueryParam("user_type", false, "string", List.of("any", "uploader", "ordinary", "verified")),
+            new QueryParam("page", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
+            List.of()));
+        m.put("bilibili-search-live", new Operation(
+            "bilibili-search-live",
+            "GET",
+            "/bilibili/search-live",
+            List.of(),
+            List.of(
+            new QueryParam("q", true, "string", List.of()),
+            new QueryParam("kind", false, "string", List.of("rooms", "streamers")),
+            new QueryParam("order", false, "string", List.of("popular", "newest")),
+            new QueryParam("page", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
+            List.of()));
+        m.put("bilibili-search-media", new Operation(
+            "bilibili-search-media",
+            "GET",
+            "/bilibili/search-media",
+            List.of(),
+            List.of(
+            new QueryParam("q", true, "string", List.of()),
+            new QueryParam("kind", false, "string", List.of("anime", "film")),
+            new QueryParam("page", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
+            List.of()));
+        m.put("bilibili-search-topics", new Operation(
+            "bilibili-search-topics",
+            "GET",
+            "/bilibili/search-topics",
+            List.of(),
+            List.of(
+            new QueryParam("q", true, "string", List.of()),
+            new QueryParam("cursor", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
+            List.of("cursor")));
+        m.put("bilibili-search-videos", new Operation(
+            "bilibili-search-videos",
+            "GET",
+            "/bilibili/search-videos",
+            List.of(),
+            List.of(
+            new QueryParam("q", true, "string", List.of()),
+            new QueryParam("order", false, "string", List.of("relevance", "plays", "newest", "danmaku", "favorites", "comments")),
+            new QueryParam("duration", false, "string", List.of("any", "under_10", "10_to_30", "30_to_60", "over_60")),
+            new QueryParam("category_id", false, "integer", List.of()),
+            new QueryParam("from", false, "string", List.of()),
+            new QueryParam("to", false, "string", List.of()),
+            new QueryParam("page", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
+            List.of()));
+        m.put("bilibili-tag", new Operation(
+            "bilibili-tag",
+            "GET",
+            "/bilibili/tag",
+            List.of(),
+            List.of(
+            new QueryParam("id", false, "string", List.of()),
+            new QueryParam("name", false, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("bilibili-tag-videos", new Operation(
+            "bilibili-tag-videos",
+            "GET",
+            "/bilibili/tag-videos",
+            List.of(),
+            List.of(
+            new QueryParam("id", true, "string", List.of()),
+            new QueryParam("page", false, "integer", List.of()),
+            new QueryParam("page_size", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
+            List.of()));
+        m.put("bilibili-topic", new Operation(
+            "bilibili-topic",
+            "GET",
+            "/bilibili/topic",
+            List.of(),
+            List.of(
+            new QueryParam("id", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("bilibili-topic-posts", new Operation(
+            "bilibili-topic-posts",
+            "GET",
+            "/bilibili/topic-posts",
+            List.of(),
+            List.of(
+            new QueryParam("id", true, "string", List.of()),
+            new QueryParam("sort", false, "string", List.of("hot", "newest")),
             new QueryParam("cursor", false, "string", List.of())),
             List.of(),
             null,
@@ -797,12 +843,26 @@ final class OperationChunk6 {
             List.of("ApiKeyAuth"),
             true,
             List.of("cursor")));
-        m.put("bluesky-trending-topics", new Operation(
-            "bluesky-trending-topics",
+        m.put("bilibili-trending-searches", new Operation(
+            "bilibili-trending-searches",
             "GET",
-            "/bluesky/trending-topics",
+            "/bilibili/trending-searches",
             List.of(),
+            List.of(
+            new QueryParam("limit", false, "integer", List.of())),
             List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("bilibili-vertical-home", new Operation(
+            "bilibili-vertical-home",
+            "GET",
+            "/bilibili/vertical-home",
+            List.of(),
+            List.of(
+            new QueryParam("category", true, "string", List.of("documentary", "movie", "tv", "variety"))),
             List.of(),
             null,
             false,

@@ -290,3 +290,15 @@ Object auctions = client.request("yahooauctions-categories", Map.of());
 Object flea = client.request("yahooflea-barter-fan-favorites", Map.of("q", "cards"));
 Object yuyutei = client.request("yuyutei-card", Map.of("game", "ws", "set", "set-id", "card_id", "card-id"));
 ```
+
+```java
+Object crunchbase = client.request("crunchbase-filters", Map.of());
+Object hackernews = client.request("hackernews-maxitem", Map.of());
+Object kworb = client.request("kworb-radio", Map.of());
+Object linkme = client.request("linkme-page", Map.of());
+Object pillar = client.request("pillar-page", Map.of());
+Object stan = client.request("stan-page", Map.of());
+Object steamcharts = client.request("steamcharts-search", Map.of("q", "dota 2"));
+Object taplink = client.request("taplink-page", Map.of());
+Object tcdb = client.request("tcdb-card-of-the-day", Map.of());
+```

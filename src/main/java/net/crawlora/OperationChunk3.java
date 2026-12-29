@@ -9,6 +9,145 @@ final class OperationChunk3 {
     private OperationChunk3() {}
 
     static void populate(Map<String, Operation> m) {
+        m.put("apple-maps-guide", new Operation(
+            "apple-maps-guide",
+            "GET",
+            "/apple-maps/guides/guide",
+            List.of(),
+            List.of(
+            new QueryParam("guide_id", true, "string", List.of()),
+            new QueryParam("lang", false, "string", List.of()),
+            new QueryParam("country", false, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("apple-maps-guides-lookup", new Operation(
+            "apple-maps-guides-lookup",
+            "GET",
+            "/apple-maps/guides/lookup",
+            List.of(),
+            List.of(
+            new QueryParam("guide_ids", true, "string", List.of()),
+            new QueryParam("lang", false, "string", List.of()),
+            new QueryParam("country", false, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("apple-maps-guides-nearby", new Operation(
+            "apple-maps-guides-nearby",
+            "GET",
+            "/apple-maps/guides/nearby",
+            List.of(),
+            List.of(
+            new QueryParam("latitude", true, "number", List.of()),
+            new QueryParam("longitude", true, "number", List.of()),
+            new QueryParam("span", false, "number", List.of()),
+            new QueryParam("lang", false, "string", List.of()),
+            new QueryParam("country", false, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("apple-maps-guides-publisher", new Operation(
+            "apple-maps-guides-publisher",
+            "GET",
+            "/apple-maps/guides/publisher",
+            List.of(),
+            List.of(
+            new QueryParam("publisher_id", true, "string", List.of()),
+            new QueryParam("city_id", false, "string", List.of()),
+            new QueryParam("lang", false, "string", List.of()),
+            new QueryParam("country", false, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("apple-maps-guides-publishers", new Operation(
+            "apple-maps-guides-publishers",
+            "GET",
+            "/apple-maps/guides/publishers",
+            List.of(),
+            List.of(
+            new QueryParam("city_id", false, "string", List.of()),
+            new QueryParam("lang", false, "string", List.of()),
+            new QueryParam("country", false, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("apple-maps-place", new Operation(
+            "apple-maps-place",
+            "GET",
+            "/apple-maps/place",
+            List.of(),
+            List.of(
+            new QueryParam("place_id", true, "string", List.of()),
+            new QueryParam("lang", false, "string", List.of()),
+            new QueryParam("country", false, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("apple-maps-place-photos", new Operation(
+            "apple-maps-place-photos",
+            "GET",
+            "/apple-maps/place/photos",
+            List.of(),
+            List.of(
+            new QueryParam("place_id", true, "string", List.of()),
+            new QueryParam("lang", false, "string", List.of()),
+            new QueryParam("country", false, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("apple-maps-places", new Operation(
+            "apple-maps-places",
+            "GET",
+            "/apple-maps/places",
+            List.of(),
+            List.of(
+            new QueryParam("place_ids", true, "string", List.of()),
+            new QueryParam("lang", false, "string", List.of()),
+            new QueryParam("country", false, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("apple-maps-reverse-geocode", new Operation(
+            "apple-maps-reverse-geocode",
+            "GET",
+            "/apple-maps/reverse-geocode",
+            List.of(),
+            List.of(
+            new QueryParam("latitude", true, "number", List.of()),
+            new QueryParam("longitude", true, "number", List.of()),
+            new QueryParam("lang", false, "string", List.of()),
+            new QueryParam("country", false, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
         m.put("apple-maps-search", new Operation(
             "apple-maps-search",
             "GET",
@@ -852,126 +991,6 @@ final class OperationChunk3 {
             List.of(),
             List.of(
             new QueryParam("store_id", false, "integer", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("arbys-directory", new Operation(
-            "arbys-directory",
-            "GET",
-            "/arbys/directory",
-            List.of(),
-            List.of(
-            new QueryParam("state", false, "string", List.of()),
-            new QueryParam("city", false, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("arbys-location", new Operation(
-            "arbys-location",
-            "GET",
-            "/arbys/location",
-            List.of(),
-            List.of(
-            new QueryParam("store_id", true, "integer", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("arbys-locations", new Operation(
-            "arbys-locations",
-            "GET",
-            "/arbys/locations",
-            List.of(),
-            List.of(
-            new QueryParam("latitude", true, "number", List.of()),
-            new QueryParam("longitude", true, "number", List.of()),
-            new QueryParam("radius", false, "integer", List.of()),
-            new QueryParam("limit", false, "integer", List.of()),
-            new QueryParam("page", false, "integer", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            true,
-            List.of()));
-        m.put("arbys-menu", new Operation(
-            "arbys-menu",
-            "GET",
-            "/arbys/menu",
-            List.of(),
-            List.of(
-            new QueryParam("category", true, "string", List.of()),
-            new QueryParam("store_id", false, "integer", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("arenaclub-auction-wins", new Operation(
-            "arenaclub-auction-wins",
-            "GET",
-            "/arenaclub/auction-wins",
-            List.of(),
-            List.of(
-            new QueryParam("limit", false, "integer", List.of()),
-            new QueryParam("offset", false, "integer", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            true,
-            List.of()));
-        m.put("arenaclub-auction", new Operation(
-            "arenaclub-auction",
-            "GET",
-            "/arenaclub/auctions/{id}",
-            List.of("id"),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("arenaclub-item-by-cert", new Operation(
-            "arenaclub-item-by-cert",
-            "GET",
-            "/arenaclub/items/by-cert/{cert}",
-            List.of("cert"),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("arenaclub-item", new Operation(
-            "arenaclub-item",
-            "GET",
-            "/arenaclub/items/{id}",
-            List.of("id"),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("arenaclub-card-ladder-value", new Operation(
-            "arenaclub-card-ladder-value",
-            "GET",
-            "/arenaclub/items/{id}/card-ladder-value",
-            List.of("id"),
-            List.of(),
             List.of(),
             null,
             false,

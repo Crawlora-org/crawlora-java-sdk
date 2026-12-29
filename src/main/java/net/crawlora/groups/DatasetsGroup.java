@@ -222,6 +222,103 @@ public final class DatasetsGroup {
     }
 
     /**
+     * datasets-alt-card-sales-facets (GET /datasets/alt-card-sales/facets).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object altCardSalesFacets(Map<String, Object> params) {
+        return altCardSalesFacets(params, null);
+    }
+
+    /**
+     * datasets-alt-card-sales-facets (GET /datasets/alt-card-sales/facets). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object altCardSalesFacets(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("datasets-alt-card-sales-facets", params);
+        return client.request("datasets-alt-card-sales-facets", params, options);
+    }
+
+    /**
+     * datasets-alt-card-sales-history (GET /datasets/alt-card-sales/history/{asset_id}).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object altCardSalesHistory(Map<String, Object> params) {
+        return altCardSalesHistory(params, null);
+    }
+
+    /**
+     * datasets-alt-card-sales-history (GET /datasets/alt-card-sales/history/{asset_id}). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object altCardSalesHistory(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("datasets-alt-card-sales-history", params);
+        return client.request("datasets-alt-card-sales-history", params, options);
+    }
+
+    /**
+     * datasets-alt-card-sales-item (GET /datasets/alt-card-sales/items/{id}).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object altCardSalesItem(Map<String, Object> params) {
+        return altCardSalesItem(params, null);
+    }
+
+    /**
+     * datasets-alt-card-sales-item (GET /datasets/alt-card-sales/items/{id}). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object altCardSalesItem(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("datasets-alt-card-sales-item", params);
+        return client.request("datasets-alt-card-sales-item", params, options);
+    }
+
+    /**
+     * datasets-alt-card-sales-search (GET /datasets/alt-card-sales/search).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object altCardSalesSearch(Map<String, Object> params) {
+        return altCardSalesSearch(params, null);
+    }
+
+    /**
+     * datasets-alt-card-sales-search (GET /datasets/alt-card-sales/search). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object altCardSalesSearch(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("datasets-alt-card-sales-search", params);
+        return client.request("datasets-alt-card-sales-search", params, options);
+    }
+
+    /**
+     * datasets-alt-card-sales-search (GET /datasets/alt-card-sales/search). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object altCardSalesSearch() {
+        return altCardSalesSearch(Map.of(), null);
+    }
+
+    /**
      * datasets-antibot-domains-facets (GET /datasets/antibot-domains/facets).
      *
      * @param params operation parameters
@@ -650,6 +747,81 @@ public final class DatasetsGroup {
     }
 
     /**
+     * datasets-apps-editorial-facets (GET /datasets/apps-editorial/facets).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object appsEditorialFacets(Map<String, Object> params) {
+        return appsEditorialFacets(params, null);
+    }
+
+    /**
+     * datasets-apps-editorial-facets (GET /datasets/apps-editorial/facets). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object appsEditorialFacets(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("datasets-apps-editorial-facets", params);
+        return client.request("datasets-apps-editorial-facets", params, options);
+    }
+
+    /**
+     * datasets-apps-editorial-item (GET /datasets/apps-editorial/items/{id}).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object appsEditorialItem(Map<String, Object> params) {
+        return appsEditorialItem(params, null);
+    }
+
+    /**
+     * datasets-apps-editorial-item (GET /datasets/apps-editorial/items/{id}). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object appsEditorialItem(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("datasets-apps-editorial-item", params);
+        return client.request("datasets-apps-editorial-item", params, options);
+    }
+
+    /**
+     * datasets-apps-editorial-search (GET /datasets/apps-editorial/search).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object appsEditorialSearch(Map<String, Object> params) {
+        return appsEditorialSearch(params, null);
+    }
+
+    /**
+     * datasets-apps-editorial-search (GET /datasets/apps-editorial/search). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object appsEditorialSearch(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("datasets-apps-editorial-search", params);
+        return client.request("datasets-apps-editorial-search", params, options);
+    }
+
+    /**
+     * datasets-apps-editorial-search (GET /datasets/apps-editorial/search). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object appsEditorialSearch() {
+        return appsEditorialSearch(Map.of(), null);
+    }
+
+    /**
      * datasets-apps-reviews-facets (GET /datasets/apps-reviews/facets).
      *
      * @param params operation parameters
@@ -797,6 +969,81 @@ public final class DatasetsGroup {
      */
     public Object appsSearch() {
         return appsSearch(Map.of(), null);
+    }
+
+    /**
+     * datasets-audible-audiobooks-facets (GET /datasets/audible-audiobooks/facets).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object audibleAudiobooksFacets(Map<String, Object> params) {
+        return audibleAudiobooksFacets(params, null);
+    }
+
+    /**
+     * datasets-audible-audiobooks-facets (GET /datasets/audible-audiobooks/facets). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object audibleAudiobooksFacets(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("datasets-audible-audiobooks-facets", params);
+        return client.request("datasets-audible-audiobooks-facets", params, options);
+    }
+
+    /**
+     * datasets-audible-audiobooks-item (GET /datasets/audible-audiobooks/items/{asin}).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object audibleAudiobooksItem(Map<String, Object> params) {
+        return audibleAudiobooksItem(params, null);
+    }
+
+    /**
+     * datasets-audible-audiobooks-item (GET /datasets/audible-audiobooks/items/{asin}). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object audibleAudiobooksItem(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("datasets-audible-audiobooks-item", params);
+        return client.request("datasets-audible-audiobooks-item", params, options);
+    }
+
+    /**
+     * datasets-audible-audiobooks-search (GET /datasets/audible-audiobooks/search).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object audibleAudiobooksSearch(Map<String, Object> params) {
+        return audibleAudiobooksSearch(params, null);
+    }
+
+    /**
+     * datasets-audible-audiobooks-search (GET /datasets/audible-audiobooks/search). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object audibleAudiobooksSearch(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("datasets-audible-audiobooks-search", params);
+        return client.request("datasets-audible-audiobooks-search", params, options);
+    }
+
+    /**
+     * datasets-audible-audiobooks-search (GET /datasets/audible-audiobooks/search). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object audibleAudiobooksSearch() {
+        return audibleAudiobooksSearch(Map.of(), null);
     }
 
     /**
@@ -1022,6 +1269,81 @@ public final class DatasetsGroup {
      */
     public Object bilibiliCreatorsSearch() {
         return bilibiliCreatorsSearch(Map.of(), null);
+    }
+
+    /**
+     * datasets-boxofficemojo-weekends-facets (GET /datasets/boxofficemojo-weekends/facets).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object boxofficemojoWeekendsFacets(Map<String, Object> params) {
+        return boxofficemojoWeekendsFacets(params, null);
+    }
+
+    /**
+     * datasets-boxofficemojo-weekends-facets (GET /datasets/boxofficemojo-weekends/facets). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object boxofficemojoWeekendsFacets(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("datasets-boxofficemojo-weekends-facets", params);
+        return client.request("datasets-boxofficemojo-weekends-facets", params, options);
+    }
+
+    /**
+     * datasets-boxofficemojo-weekends-item (GET /datasets/boxofficemojo-weekends/items/{id}).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object boxofficemojoWeekendsItem(Map<String, Object> params) {
+        return boxofficemojoWeekendsItem(params, null);
+    }
+
+    /**
+     * datasets-boxofficemojo-weekends-item (GET /datasets/boxofficemojo-weekends/items/{id}). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object boxofficemojoWeekendsItem(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("datasets-boxofficemojo-weekends-item", params);
+        return client.request("datasets-boxofficemojo-weekends-item", params, options);
+    }
+
+    /**
+     * datasets-boxofficemojo-weekends-search (GET /datasets/boxofficemojo-weekends/search).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object boxofficemojoWeekendsSearch(Map<String, Object> params) {
+        return boxofficemojoWeekendsSearch(params, null);
+    }
+
+    /**
+     * datasets-boxofficemojo-weekends-search (GET /datasets/boxofficemojo-weekends/search). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object boxofficemojoWeekendsSearch(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("datasets-boxofficemojo-weekends-search", params);
+        return client.request("datasets-boxofficemojo-weekends-search", params, options);
+    }
+
+    /**
+     * datasets-boxofficemojo-weekends-search (GET /datasets/boxofficemojo-weekends/search). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object boxofficemojoWeekendsSearch() {
+        return boxofficemojoWeekendsSearch(Map.of(), null);
     }
 
     /**
@@ -1577,6 +1899,456 @@ public final class DatasetsGroup {
     }
 
     /**
+     * datasets-crunchbase-acquisitions-facets (GET /datasets/crunchbase-acquisitions/facets).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object crunchbaseAcquisitionsFacets(Map<String, Object> params) {
+        return crunchbaseAcquisitionsFacets(params, null);
+    }
+
+    /**
+     * datasets-crunchbase-acquisitions-facets (GET /datasets/crunchbase-acquisitions/facets). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object crunchbaseAcquisitionsFacets(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("datasets-crunchbase-acquisitions-facets", params);
+        return client.request("datasets-crunchbase-acquisitions-facets", params, options);
+    }
+
+    /**
+     * datasets-crunchbase-acquisitions-item (GET /datasets/crunchbase-acquisitions/items/{permalink}).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object crunchbaseAcquisitionsItem(Map<String, Object> params) {
+        return crunchbaseAcquisitionsItem(params, null);
+    }
+
+    /**
+     * datasets-crunchbase-acquisitions-item (GET /datasets/crunchbase-acquisitions/items/{permalink}). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object crunchbaseAcquisitionsItem(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("datasets-crunchbase-acquisitions-item", params);
+        return client.request("datasets-crunchbase-acquisitions-item", params, options);
+    }
+
+    /**
+     * datasets-crunchbase-acquisitions-search (GET /datasets/crunchbase-acquisitions/search).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object crunchbaseAcquisitionsSearch(Map<String, Object> params) {
+        return crunchbaseAcquisitionsSearch(params, null);
+    }
+
+    /**
+     * datasets-crunchbase-acquisitions-search (GET /datasets/crunchbase-acquisitions/search). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object crunchbaseAcquisitionsSearch(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("datasets-crunchbase-acquisitions-search", params);
+        return client.request("datasets-crunchbase-acquisitions-search", params, options);
+    }
+
+    /**
+     * datasets-crunchbase-acquisitions-search (GET /datasets/crunchbase-acquisitions/search). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object crunchbaseAcquisitionsSearch() {
+        return crunchbaseAcquisitionsSearch(Map.of(), null);
+    }
+
+    /**
+     * datasets-crunchbase-changes-facets (GET /datasets/crunchbase-changes/facets).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object crunchbaseChangesFacets(Map<String, Object> params) {
+        return crunchbaseChangesFacets(params, null);
+    }
+
+    /**
+     * datasets-crunchbase-changes-facets (GET /datasets/crunchbase-changes/facets). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object crunchbaseChangesFacets(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("datasets-crunchbase-changes-facets", params);
+        return client.request("datasets-crunchbase-changes-facets", params, options);
+    }
+
+    /**
+     * datasets-crunchbase-changes-item (GET /datasets/crunchbase-changes/items/{id}).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object crunchbaseChangesItem(Map<String, Object> params) {
+        return crunchbaseChangesItem(params, null);
+    }
+
+    /**
+     * datasets-crunchbase-changes-item (GET /datasets/crunchbase-changes/items/{id}). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object crunchbaseChangesItem(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("datasets-crunchbase-changes-item", params);
+        return client.request("datasets-crunchbase-changes-item", params, options);
+    }
+
+    /**
+     * datasets-crunchbase-changes-search (GET /datasets/crunchbase-changes/search).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object crunchbaseChangesSearch(Map<String, Object> params) {
+        return crunchbaseChangesSearch(params, null);
+    }
+
+    /**
+     * datasets-crunchbase-changes-search (GET /datasets/crunchbase-changes/search). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object crunchbaseChangesSearch(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("datasets-crunchbase-changes-search", params);
+        return client.request("datasets-crunchbase-changes-search", params, options);
+    }
+
+    /**
+     * datasets-crunchbase-changes-search (GET /datasets/crunchbase-changes/search). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object crunchbaseChangesSearch() {
+        return crunchbaseChangesSearch(Map.of(), null);
+    }
+
+    /**
+     * datasets-crunchbase-events-facets (GET /datasets/crunchbase-events/facets).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object crunchbaseEventsFacets(Map<String, Object> params) {
+        return crunchbaseEventsFacets(params, null);
+    }
+
+    /**
+     * datasets-crunchbase-events-facets (GET /datasets/crunchbase-events/facets). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object crunchbaseEventsFacets(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("datasets-crunchbase-events-facets", params);
+        return client.request("datasets-crunchbase-events-facets", params, options);
+    }
+
+    /**
+     * datasets-crunchbase-events-item (GET /datasets/crunchbase-events/items/{permalink}).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object crunchbaseEventsItem(Map<String, Object> params) {
+        return crunchbaseEventsItem(params, null);
+    }
+
+    /**
+     * datasets-crunchbase-events-item (GET /datasets/crunchbase-events/items/{permalink}). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object crunchbaseEventsItem(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("datasets-crunchbase-events-item", params);
+        return client.request("datasets-crunchbase-events-item", params, options);
+    }
+
+    /**
+     * datasets-crunchbase-events-search (GET /datasets/crunchbase-events/search).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object crunchbaseEventsSearch(Map<String, Object> params) {
+        return crunchbaseEventsSearch(params, null);
+    }
+
+    /**
+     * datasets-crunchbase-events-search (GET /datasets/crunchbase-events/search). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object crunchbaseEventsSearch(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("datasets-crunchbase-events-search", params);
+        return client.request("datasets-crunchbase-events-search", params, options);
+    }
+
+    /**
+     * datasets-crunchbase-events-search (GET /datasets/crunchbase-events/search). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object crunchbaseEventsSearch() {
+        return crunchbaseEventsSearch(Map.of(), null);
+    }
+
+    /**
+     * datasets-crunchbase-funding-rounds-facets (GET /datasets/crunchbase-funding-rounds/facets).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object crunchbaseFundingRoundsFacets(Map<String, Object> params) {
+        return crunchbaseFundingRoundsFacets(params, null);
+    }
+
+    /**
+     * datasets-crunchbase-funding-rounds-facets (GET /datasets/crunchbase-funding-rounds/facets). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object crunchbaseFundingRoundsFacets(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("datasets-crunchbase-funding-rounds-facets", params);
+        return client.request("datasets-crunchbase-funding-rounds-facets", params, options);
+    }
+
+    /**
+     * datasets-crunchbase-funding-rounds-item (GET /datasets/crunchbase-funding-rounds/items/{permalink}).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object crunchbaseFundingRoundsItem(Map<String, Object> params) {
+        return crunchbaseFundingRoundsItem(params, null);
+    }
+
+    /**
+     * datasets-crunchbase-funding-rounds-item (GET /datasets/crunchbase-funding-rounds/items/{permalink}). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object crunchbaseFundingRoundsItem(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("datasets-crunchbase-funding-rounds-item", params);
+        return client.request("datasets-crunchbase-funding-rounds-item", params, options);
+    }
+
+    /**
+     * datasets-crunchbase-funding-rounds-search (GET /datasets/crunchbase-funding-rounds/search).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object crunchbaseFundingRoundsSearch(Map<String, Object> params) {
+        return crunchbaseFundingRoundsSearch(params, null);
+    }
+
+    /**
+     * datasets-crunchbase-funding-rounds-search (GET /datasets/crunchbase-funding-rounds/search). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object crunchbaseFundingRoundsSearch(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("datasets-crunchbase-funding-rounds-search", params);
+        return client.request("datasets-crunchbase-funding-rounds-search", params, options);
+    }
+
+    /**
+     * datasets-crunchbase-funding-rounds-search (GET /datasets/crunchbase-funding-rounds/search). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object crunchbaseFundingRoundsSearch() {
+        return crunchbaseFundingRoundsSearch(Map.of(), null);
+    }
+
+    /**
+     * datasets-crunchbase-hubs-facets (GET /datasets/crunchbase-hubs/facets).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object crunchbaseHubsFacets(Map<String, Object> params) {
+        return crunchbaseHubsFacets(params, null);
+    }
+
+    /**
+     * datasets-crunchbase-hubs-facets (GET /datasets/crunchbase-hubs/facets). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object crunchbaseHubsFacets(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("datasets-crunchbase-hubs-facets", params);
+        return client.request("datasets-crunchbase-hubs-facets", params, options);
+    }
+
+    /**
+     * datasets-crunchbase-hubs-item (GET /datasets/crunchbase-hubs/items/{permalink}).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object crunchbaseHubsItem(Map<String, Object> params) {
+        return crunchbaseHubsItem(params, null);
+    }
+
+    /**
+     * datasets-crunchbase-hubs-item (GET /datasets/crunchbase-hubs/items/{permalink}). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object crunchbaseHubsItem(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("datasets-crunchbase-hubs-item", params);
+        return client.request("datasets-crunchbase-hubs-item", params, options);
+    }
+
+    /**
+     * datasets-crunchbase-hubs-search (GET /datasets/crunchbase-hubs/search).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object crunchbaseHubsSearch(Map<String, Object> params) {
+        return crunchbaseHubsSearch(params, null);
+    }
+
+    /**
+     * datasets-crunchbase-hubs-search (GET /datasets/crunchbase-hubs/search). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object crunchbaseHubsSearch(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("datasets-crunchbase-hubs-search", params);
+        return client.request("datasets-crunchbase-hubs-search", params, options);
+    }
+
+    /**
+     * datasets-crunchbase-hubs-search (GET /datasets/crunchbase-hubs/search). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object crunchbaseHubsSearch() {
+        return crunchbaseHubsSearch(Map.of(), null);
+    }
+
+    /**
+     * datasets-crunchbase-news-facets (GET /datasets/crunchbase-news/facets).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object crunchbaseNewsFacets(Map<String, Object> params) {
+        return crunchbaseNewsFacets(params, null);
+    }
+
+    /**
+     * datasets-crunchbase-news-facets (GET /datasets/crunchbase-news/facets). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object crunchbaseNewsFacets(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("datasets-crunchbase-news-facets", params);
+        return client.request("datasets-crunchbase-news-facets", params, options);
+    }
+
+    /**
+     * datasets-crunchbase-news-item (GET /datasets/crunchbase-news/items/{permalink}).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object crunchbaseNewsItem(Map<String, Object> params) {
+        return crunchbaseNewsItem(params, null);
+    }
+
+    /**
+     * datasets-crunchbase-news-item (GET /datasets/crunchbase-news/items/{permalink}). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object crunchbaseNewsItem(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("datasets-crunchbase-news-item", params);
+        return client.request("datasets-crunchbase-news-item", params, options);
+    }
+
+    /**
+     * datasets-crunchbase-news-search (GET /datasets/crunchbase-news/search).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object crunchbaseNewsSearch(Map<String, Object> params) {
+        return crunchbaseNewsSearch(params, null);
+    }
+
+    /**
+     * datasets-crunchbase-news-search (GET /datasets/crunchbase-news/search). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object crunchbaseNewsSearch(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("datasets-crunchbase-news-search", params);
+        return client.request("datasets-crunchbase-news-search", params, options);
+    }
+
+    /**
+     * datasets-crunchbase-news-search (GET /datasets/crunchbase-news/search). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object crunchbaseNewsSearch() {
+        return crunchbaseNewsSearch(Map.of(), null);
+    }
+
+    /**
      * datasets-crunchbase-organizations-facets (GET /datasets/crunchbase-organizations/facets).
      *
      * @param params operation parameters
@@ -1724,6 +2496,81 @@ public final class DatasetsGroup {
      */
     public Object crunchbasePeopleSearch() {
         return crunchbasePeopleSearch(Map.of(), null);
+    }
+
+    /**
+     * datasets-crunchbase-unicorns-facets (GET /datasets/crunchbase-unicorns/facets).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object crunchbaseUnicornsFacets(Map<String, Object> params) {
+        return crunchbaseUnicornsFacets(params, null);
+    }
+
+    /**
+     * datasets-crunchbase-unicorns-facets (GET /datasets/crunchbase-unicorns/facets). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object crunchbaseUnicornsFacets(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("datasets-crunchbase-unicorns-facets", params);
+        return client.request("datasets-crunchbase-unicorns-facets", params, options);
+    }
+
+    /**
+     * datasets-crunchbase-unicorns-item (GET /datasets/crunchbase-unicorns/items/{permalink}).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object crunchbaseUnicornsItem(Map<String, Object> params) {
+        return crunchbaseUnicornsItem(params, null);
+    }
+
+    /**
+     * datasets-crunchbase-unicorns-item (GET /datasets/crunchbase-unicorns/items/{permalink}). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object crunchbaseUnicornsItem(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("datasets-crunchbase-unicorns-item", params);
+        return client.request("datasets-crunchbase-unicorns-item", params, options);
+    }
+
+    /**
+     * datasets-crunchbase-unicorns-search (GET /datasets/crunchbase-unicorns/search).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object crunchbaseUnicornsSearch(Map<String, Object> params) {
+        return crunchbaseUnicornsSearch(params, null);
+    }
+
+    /**
+     * datasets-crunchbase-unicorns-search (GET /datasets/crunchbase-unicorns/search). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object crunchbaseUnicornsSearch(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("datasets-crunchbase-unicorns-search", params);
+        return client.request("datasets-crunchbase-unicorns-search", params, options);
+    }
+
+    /**
+     * datasets-crunchbase-unicorns-search (GET /datasets/crunchbase-unicorns/search). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object crunchbaseUnicornsSearch() {
+        return crunchbaseUnicornsSearch(Map.of(), null);
     }
 
     /**
@@ -2002,6 +2849,81 @@ public final class DatasetsGroup {
      */
     public Object facebookPagesSearch() {
         return facebookPagesSearch(Map.of(), null);
+    }
+
+    /**
+     * datasets-fanaticscollect-card-sales-facets (GET /datasets/fanaticscollect-card-sales/facets).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object fanaticscollectCardSalesFacets(Map<String, Object> params) {
+        return fanaticscollectCardSalesFacets(params, null);
+    }
+
+    /**
+     * datasets-fanaticscollect-card-sales-facets (GET /datasets/fanaticscollect-card-sales/facets). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object fanaticscollectCardSalesFacets(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("datasets-fanaticscollect-card-sales-facets", params);
+        return client.request("datasets-fanaticscollect-card-sales-facets", params, options);
+    }
+
+    /**
+     * datasets-fanaticscollect-card-sales-item (GET /datasets/fanaticscollect-card-sales/items/{id}).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object fanaticscollectCardSalesItem(Map<String, Object> params) {
+        return fanaticscollectCardSalesItem(params, null);
+    }
+
+    /**
+     * datasets-fanaticscollect-card-sales-item (GET /datasets/fanaticscollect-card-sales/items/{id}). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object fanaticscollectCardSalesItem(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("datasets-fanaticscollect-card-sales-item", params);
+        return client.request("datasets-fanaticscollect-card-sales-item", params, options);
+    }
+
+    /**
+     * datasets-fanaticscollect-card-sales-search (GET /datasets/fanaticscollect-card-sales/search).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object fanaticscollectCardSalesSearch(Map<String, Object> params) {
+        return fanaticscollectCardSalesSearch(params, null);
+    }
+
+    /**
+     * datasets-fanaticscollect-card-sales-search (GET /datasets/fanaticscollect-card-sales/search). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object fanaticscollectCardSalesSearch(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("datasets-fanaticscollect-card-sales-search", params);
+        return client.request("datasets-fanaticscollect-card-sales-search", params, options);
+    }
+
+    /**
+     * datasets-fanaticscollect-card-sales-search (GET /datasets/fanaticscollect-card-sales/search). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object fanaticscollectCardSalesSearch() {
+        return fanaticscollectCardSalesSearch(Map.of(), null);
     }
 
     /**
@@ -2499,6 +3421,81 @@ public final class DatasetsGroup {
     }
 
     /**
+     * datasets-h1b-sponsors-facets (GET /datasets/h1b-sponsors/facets).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object h1BSponsorsFacets(Map<String, Object> params) {
+        return h1BSponsorsFacets(params, null);
+    }
+
+    /**
+     * datasets-h1b-sponsors-facets (GET /datasets/h1b-sponsors/facets). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object h1BSponsorsFacets(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("datasets-h1b-sponsors-facets", params);
+        return client.request("datasets-h1b-sponsors-facets", params, options);
+    }
+
+    /**
+     * datasets-h1b-sponsors-item (GET /datasets/h1b-sponsors/items/{id}).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object h1BSponsorsItem(Map<String, Object> params) {
+        return h1BSponsorsItem(params, null);
+    }
+
+    /**
+     * datasets-h1b-sponsors-item (GET /datasets/h1b-sponsors/items/{id}). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object h1BSponsorsItem(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("datasets-h1b-sponsors-item", params);
+        return client.request("datasets-h1b-sponsors-item", params, options);
+    }
+
+    /**
+     * datasets-h1b-sponsors-search (GET /datasets/h1b-sponsors/search).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object h1BSponsorsSearch(Map<String, Object> params) {
+        return h1BSponsorsSearch(params, null);
+    }
+
+    /**
+     * datasets-h1b-sponsors-search (GET /datasets/h1b-sponsors/search). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object h1BSponsorsSearch(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("datasets-h1b-sponsors-search", params);
+        return client.request("datasets-h1b-sponsors-search", params, options);
+    }
+
+    /**
+     * datasets-h1b-sponsors-search (GET /datasets/h1b-sponsors/search). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object h1BSponsorsSearch() {
+        return h1BSponsorsSearch(Map.of(), null);
+    }
+
+    /**
      * datasets-housing-markets-facets (GET /datasets/housing-markets/facets).
      *
      * @param params operation parameters
@@ -2880,6 +3877,81 @@ public final class DatasetsGroup {
      */
     public Object journalistsSearch() {
         return journalistsSearch(Map.of(), null);
+    }
+
+    /**
+     * datasets-justwatch-titles-facets (GET /datasets/justwatch-titles/facets).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object justwatchTitlesFacets(Map<String, Object> params) {
+        return justwatchTitlesFacets(params, null);
+    }
+
+    /**
+     * datasets-justwatch-titles-facets (GET /datasets/justwatch-titles/facets). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object justwatchTitlesFacets(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("datasets-justwatch-titles-facets", params);
+        return client.request("datasets-justwatch-titles-facets", params, options);
+    }
+
+    /**
+     * datasets-justwatch-titles-item (GET /datasets/justwatch-titles/items/{id}).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object justwatchTitlesItem(Map<String, Object> params) {
+        return justwatchTitlesItem(params, null);
+    }
+
+    /**
+     * datasets-justwatch-titles-item (GET /datasets/justwatch-titles/items/{id}). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object justwatchTitlesItem(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("datasets-justwatch-titles-item", params);
+        return client.request("datasets-justwatch-titles-item", params, options);
+    }
+
+    /**
+     * datasets-justwatch-titles-search (GET /datasets/justwatch-titles/search).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object justwatchTitlesSearch(Map<String, Object> params) {
+        return justwatchTitlesSearch(params, null);
+    }
+
+    /**
+     * datasets-justwatch-titles-search (GET /datasets/justwatch-titles/search). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object justwatchTitlesSearch(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("datasets-justwatch-titles-search", params);
+        return client.request("datasets-justwatch-titles-search", params, options);
+    }
+
+    /**
+     * datasets-justwatch-titles-search (GET /datasets/justwatch-titles/search). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object justwatchTitlesSearch() {
+        return justwatchTitlesSearch(Map.of(), null);
     }
 
     /**
@@ -4233,6 +5305,81 @@ public final class DatasetsGroup {
     }
 
     /**
+     * datasets-sec-insider-trades-facets (GET /datasets/sec-insider-trades/facets).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object secInsiderTradesFacets(Map<String, Object> params) {
+        return secInsiderTradesFacets(params, null);
+    }
+
+    /**
+     * datasets-sec-insider-trades-facets (GET /datasets/sec-insider-trades/facets). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object secInsiderTradesFacets(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("datasets-sec-insider-trades-facets", params);
+        return client.request("datasets-sec-insider-trades-facets", params, options);
+    }
+
+    /**
+     * datasets-sec-insider-trades-item (GET /datasets/sec-insider-trades/items/{id}).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object secInsiderTradesItem(Map<String, Object> params) {
+        return secInsiderTradesItem(params, null);
+    }
+
+    /**
+     * datasets-sec-insider-trades-item (GET /datasets/sec-insider-trades/items/{id}). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object secInsiderTradesItem(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("datasets-sec-insider-trades-item", params);
+        return client.request("datasets-sec-insider-trades-item", params, options);
+    }
+
+    /**
+     * datasets-sec-insider-trades-search (GET /datasets/sec-insider-trades/search).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object secInsiderTradesSearch(Map<String, Object> params) {
+        return secInsiderTradesSearch(params, null);
+    }
+
+    /**
+     * datasets-sec-insider-trades-search (GET /datasets/sec-insider-trades/search). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object secInsiderTradesSearch(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("datasets-sec-insider-trades-search", params);
+        return client.request("datasets-sec-insider-trades-search", params, options);
+    }
+
+    /**
+     * datasets-sec-insider-trades-search (GET /datasets/sec-insider-trades/search). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object secInsiderTradesSearch() {
+        return secInsiderTradesSearch(Map.of(), null);
+    }
+
+    /**
      * datasets-sec-institutional-positions-facets (GET /datasets/sec-institutional-positions/facets).
      *
      * @param params operation parameters
@@ -4283,6 +5430,178 @@ public final class DatasetsGroup {
      */
     public Object secInstitutionalPositionsSearch() {
         return secInstitutionalPositionsSearch(Map.of(), null);
+    }
+
+    /**
+     * datasets-snkrdunk-card-sales-facets (GET /datasets/snkrdunk-card-sales/facets).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object snkrdunkCardSalesFacets(Map<String, Object> params) {
+        return snkrdunkCardSalesFacets(params, null);
+    }
+
+    /**
+     * datasets-snkrdunk-card-sales-facets (GET /datasets/snkrdunk-card-sales/facets). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object snkrdunkCardSalesFacets(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("datasets-snkrdunk-card-sales-facets", params);
+        return client.request("datasets-snkrdunk-card-sales-facets", params, options);
+    }
+
+    /**
+     * datasets-snkrdunk-card-sales-history (GET /datasets/snkrdunk-card-sales/history/{code}).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object snkrdunkCardSalesHistory(Map<String, Object> params) {
+        return snkrdunkCardSalesHistory(params, null);
+    }
+
+    /**
+     * datasets-snkrdunk-card-sales-history (GET /datasets/snkrdunk-card-sales/history/{code}). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object snkrdunkCardSalesHistory(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("datasets-snkrdunk-card-sales-history", params);
+        return client.request("datasets-snkrdunk-card-sales-history", params, options);
+    }
+
+    /**
+     * datasets-snkrdunk-card-sales-item (GET /datasets/snkrdunk-card-sales/items/{id}).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object snkrdunkCardSalesItem(Map<String, Object> params) {
+        return snkrdunkCardSalesItem(params, null);
+    }
+
+    /**
+     * datasets-snkrdunk-card-sales-item (GET /datasets/snkrdunk-card-sales/items/{id}). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object snkrdunkCardSalesItem(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("datasets-snkrdunk-card-sales-item", params);
+        return client.request("datasets-snkrdunk-card-sales-item", params, options);
+    }
+
+    /**
+     * datasets-snkrdunk-card-sales-search (GET /datasets/snkrdunk-card-sales/search).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object snkrdunkCardSalesSearch(Map<String, Object> params) {
+        return snkrdunkCardSalesSearch(params, null);
+    }
+
+    /**
+     * datasets-snkrdunk-card-sales-search (GET /datasets/snkrdunk-card-sales/search). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object snkrdunkCardSalesSearch(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("datasets-snkrdunk-card-sales-search", params);
+        return client.request("datasets-snkrdunk-card-sales-search", params, options);
+    }
+
+    /**
+     * datasets-snkrdunk-card-sales-search (GET /datasets/snkrdunk-card-sales/search). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object snkrdunkCardSalesSearch() {
+        return snkrdunkCardSalesSearch(Map.of(), null);
+    }
+
+    /**
+     * datasets-sofascore-matches-facets (GET /datasets/sofascore-matches/facets).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object sofascoreMatchesFacets(Map<String, Object> params) {
+        return sofascoreMatchesFacets(params, null);
+    }
+
+    /**
+     * datasets-sofascore-matches-facets (GET /datasets/sofascore-matches/facets). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object sofascoreMatchesFacets(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("datasets-sofascore-matches-facets", params);
+        return client.request("datasets-sofascore-matches-facets", params, options);
+    }
+
+    /**
+     * datasets-sofascore-matches-item (GET /datasets/sofascore-matches/items/{id}).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object sofascoreMatchesItem(Map<String, Object> params) {
+        return sofascoreMatchesItem(params, null);
+    }
+
+    /**
+     * datasets-sofascore-matches-item (GET /datasets/sofascore-matches/items/{id}). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object sofascoreMatchesItem(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("datasets-sofascore-matches-item", params);
+        return client.request("datasets-sofascore-matches-item", params, options);
+    }
+
+    /**
+     * datasets-sofascore-matches-search (GET /datasets/sofascore-matches/search).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object sofascoreMatchesSearch(Map<String, Object> params) {
+        return sofascoreMatchesSearch(params, null);
+    }
+
+    /**
+     * datasets-sofascore-matches-search (GET /datasets/sofascore-matches/search). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object sofascoreMatchesSearch(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("datasets-sofascore-matches-search", params);
+        return client.request("datasets-sofascore-matches-search", params, options);
+    }
+
+    /**
+     * datasets-sofascore-matches-search (GET /datasets/sofascore-matches/search). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object sofascoreMatchesSearch() {
+        return sofascoreMatchesSearch(Map.of(), null);
     }
 
     /**
@@ -5133,6 +6452,81 @@ public final class DatasetsGroup {
     }
 
     /**
+     * datasets-tmdb-titles-facets (GET /datasets/tmdb-titles/facets).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object tmdbTitlesFacets(Map<String, Object> params) {
+        return tmdbTitlesFacets(params, null);
+    }
+
+    /**
+     * datasets-tmdb-titles-facets (GET /datasets/tmdb-titles/facets). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object tmdbTitlesFacets(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("datasets-tmdb-titles-facets", params);
+        return client.request("datasets-tmdb-titles-facets", params, options);
+    }
+
+    /**
+     * datasets-tmdb-titles-item (GET /datasets/tmdb-titles/items/{id}).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object tmdbTitlesItem(Map<String, Object> params) {
+        return tmdbTitlesItem(params, null);
+    }
+
+    /**
+     * datasets-tmdb-titles-item (GET /datasets/tmdb-titles/items/{id}). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object tmdbTitlesItem(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("datasets-tmdb-titles-item", params);
+        return client.request("datasets-tmdb-titles-item", params, options);
+    }
+
+    /**
+     * datasets-tmdb-titles-search (GET /datasets/tmdb-titles/search).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object tmdbTitlesSearch(Map<String, Object> params) {
+        return tmdbTitlesSearch(params, null);
+    }
+
+    /**
+     * datasets-tmdb-titles-search (GET /datasets/tmdb-titles/search). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object tmdbTitlesSearch(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("datasets-tmdb-titles-search", params);
+        return client.request("datasets-tmdb-titles-search", params, options);
+    }
+
+    /**
+     * datasets-tmdb-titles-search (GET /datasets/tmdb-titles/search). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object tmdbTitlesSearch() {
+        return tmdbTitlesSearch(Map.of(), null);
+    }
+
+    /**
      * datasets-trustmrr-facets (GET /datasets/trustmrr/facets).
      *
      * @param params operation parameters
@@ -5699,6 +7093,134 @@ public final class DatasetsGroup {
      */
     public Object xboxGamesSearch() {
         return xboxGamesSearch(Map.of(), null);
+    }
+
+    /**
+     * datasets-yelp-businesses-categories (GET /datasets/yelp-businesses/categories).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object yelpBusinessesCategories(Map<String, Object> params) {
+        return yelpBusinessesCategories(params, null);
+    }
+
+    /**
+     * datasets-yelp-businesses-categories (GET /datasets/yelp-businesses/categories). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object yelpBusinessesCategories(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("datasets-yelp-businesses-categories", params);
+        return client.request("datasets-yelp-businesses-categories", params, options);
+    }
+
+    /**
+     * datasets-yelp-businesses-categories (GET /datasets/yelp-businesses/categories). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object yelpBusinessesCategories() {
+        return yelpBusinessesCategories(Map.of(), null);
+    }
+
+    /**
+     * datasets-yelp-businesses-facets (GET /datasets/yelp-businesses/facets).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object yelpBusinessesFacets(Map<String, Object> params) {
+        return yelpBusinessesFacets(params, null);
+    }
+
+    /**
+     * datasets-yelp-businesses-facets (GET /datasets/yelp-businesses/facets). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object yelpBusinessesFacets(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("datasets-yelp-businesses-facets", params);
+        return client.request("datasets-yelp-businesses-facets", params, options);
+    }
+
+    /**
+     * datasets-yelp-businesses-item (GET /datasets/yelp-businesses/items/{business_id}).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object yelpBusinessesItem(Map<String, Object> params) {
+        return yelpBusinessesItem(params, null);
+    }
+
+    /**
+     * datasets-yelp-businesses-item (GET /datasets/yelp-businesses/items/{business_id}). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object yelpBusinessesItem(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("datasets-yelp-businesses-item", params);
+        return client.request("datasets-yelp-businesses-item", params, options);
+    }
+
+    /**
+     * datasets-yelp-businesses-nearby (GET /datasets/yelp-businesses/nearby).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object yelpBusinessesNearby(Map<String, Object> params) {
+        return yelpBusinessesNearby(params, null);
+    }
+
+    /**
+     * datasets-yelp-businesses-nearby (GET /datasets/yelp-businesses/nearby). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object yelpBusinessesNearby(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("datasets-yelp-businesses-nearby", params);
+        return client.request("datasets-yelp-businesses-nearby", params, options);
+    }
+
+    /**
+     * datasets-yelp-businesses-search (GET /datasets/yelp-businesses/search).
+     *
+     * @param params operation parameters
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object yelpBusinessesSearch(Map<String, Object> params) {
+        return yelpBusinessesSearch(params, null);
+    }
+
+    /**
+     * datasets-yelp-businesses-search (GET /datasets/yelp-businesses/search). with explicit request options.
+     *
+     * @param params operation parameters
+     * @param options per-request options, or {@code null} for defaults
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object yelpBusinessesSearch(Map<String, Object> params, RequestOptions options) {
+        OperationGroup.checkParams("datasets-yelp-businesses-search", params);
+        return client.request("datasets-yelp-businesses-search", params, options);
+    }
+
+    /**
+     * datasets-yelp-businesses-search (GET /datasets/yelp-businesses/search). with no parameters.
+     *
+     * @return the parsed JSON response (Map/List/String/Number/Boolean), or an InputStream in stream mode
+     */
+    public Object yelpBusinessesSearch() {
+        return yelpBusinessesSearch(Map.of(), null);
     }
 
     /**

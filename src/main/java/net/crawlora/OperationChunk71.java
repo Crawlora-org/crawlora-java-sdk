@@ -9,11 +9,11 @@ final class OperationChunk71 {
     private OperationChunk71() {}
 
     static void populate(Map<String, Operation> m) {
-        m.put("pgatour-player", new Operation(
-            "pgatour-player",
+        m.put("openligadb-result-types", new Operation(
+            "openligadb-result-types",
             "GET",
-            "/pgatour/players/{player_id}",
-            List.of("player_id"),
+            "/openligadb/result-types",
+            List.of(),
             List.of(),
             List.of(),
             null,
@@ -21,594 +21,79 @@ final class OperationChunk71 {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("pgatour-player-career", new Operation(
-            "pgatour-player-career",
+        m.put("openligadb-sports", new Operation(
+            "openligadb-sports",
             "GET",
-            "/pgatour/players/{player_id}/career",
-            List.of("player_id"),
+            "/openligadb/sports",
             List.of(),
             List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("pgatour-player-results", new Operation(
-            "pgatour-player-results",
-            "GET",
-            "/pgatour/players/{player_id}/results",
-            List.of("player_id"),
-            List.of(
-            new QueryParam("type", false, "string", List.of("season", "tournament", "course", "majors", "career")),
-            new QueryParam("tour", false, "string", List.of()),
-            new QueryParam("season", false, "string", List.of()),
-            new QueryParam("tournament_id", false, "string", List.of()),
-            new QueryParam("course_id", false, "string", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("pgatour-player-stats", new Operation(
-            "pgatour-player-stats",
+        m.put("openligadb-table", new Operation(
+            "openligadb-table",
             "GET",
-            "/pgatour/players/{player_id}/stats",
-            List.of("player_id"),
-            List.of(
-            new QueryParam("tour", false, "string", List.of()),
-            new QueryParam("season", false, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("pgatour-priority-rankings", new Operation(
-            "pgatour-priority-rankings",
-            "GET",
-            "/pgatour/priority-rankings",
+            "/openligadb/table",
             List.of(),
             List.of(
-            new QueryParam("tour", false, "string", List.of("R", "S", "H", "Y")),
-            new QueryParam("year", false, "integer", List.of())),
+            new QueryParam("league_shortcut", true, "string", List.of()),
+            new QueryParam("season", true, "integer", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("pgatour-records", new Operation(
-            "pgatour-records",
+        m.put("openligadb-team-pair-matches", new Operation(
+            "openligadb-team-pair-matches",
             "GET",
-            "/pgatour/records",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("pgatour-record-stat", new Operation(
-            "pgatour-record-stat",
-            "GET",
-            "/pgatour/records/{record_id}",
-            List.of("record_id"),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("pgatour-schedule", new Operation(
-            "pgatour-schedule",
-            "GET",
-            "/pgatour/schedule",
+            "/openligadb/team-pair-matches",
             List.of(),
             List.of(
-            new QueryParam("tour", false, "string", List.of("R", "S", "H", "Y")),
-            new QueryParam("season", false, "integer", List.of())),
+            new QueryParam("team_id_1", true, "integer", List.of()),
+            new QueryParam("team_id_2", true, "integer", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("pgatour-schedule-seasons", new Operation(
-            "pgatour-schedule-seasons",
+        m.put("openligadb-teams", new Operation(
+            "openligadb-teams",
             "GET",
-            "/pgatour/schedule/seasons",
+            "/openligadb/teams",
             List.of(),
             List.of(
-            new QueryParam("tour", false, "string", List.of("R", "S", "H", "Y"))),
+            new QueryParam("league_shortcut", true, "string", List.of()),
+            new QueryParam("season", true, "integer", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("pgatour-scorecard", new Operation(
-            "pgatour-scorecard",
+        m.put("opensea-activity", new Operation(
+            "opensea-activity",
             "GET",
-            "/pgatour/scorecard",
+            "/opensea/activity",
             List.of(),
             List.of(
-            new QueryParam("tournament_id", true, "string", List.of()),
-            new QueryParam("player_id", true, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("pgatour-scorecard-stats", new Operation(
-            "pgatour-scorecard-stats",
-            "GET",
-            "/pgatour/scorecard-stats",
-            List.of(),
-            List.of(
-            new QueryParam("tournament_id", true, "string", List.of()),
-            new QueryParam("player_id", true, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("pgatour-shot-details", new Operation(
-            "pgatour-shot-details",
-            "GET",
-            "/pgatour/shot-details",
-            List.of(),
-            List.of(
-            new QueryParam("tournament_id", true, "string", List.of()),
-            new QueryParam("player_id", true, "string", List.of()),
-            new QueryParam("round", true, "integer", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("pgatour-signature-standings", new Operation(
-            "pgatour-signature-standings",
-            "GET",
-            "/pgatour/signature-standings",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("pgatour-stats", new Operation(
-            "pgatour-stats",
-            "GET",
-            "/pgatour/stats",
-            List.of(),
-            List.of(
-            new QueryParam("tour", false, "string", List.of("R", "S", "H", "Y"))),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("pgatour-stat-detail", new Operation(
-            "pgatour-stat-detail",
-            "GET",
-            "/pgatour/stats/{stat_id}",
-            List.of("stat_id"),
-            List.of(
-            new QueryParam("tour", false, "string", List.of("R", "S", "H", "Y")),
-            new QueryParam("year", false, "integer", List.of()),
-            new QueryParam("query_type", false, "string", List.of("THROUGH_EVENT", "EVENT_ONLY")),
-            new QueryParam("tournament_id", false, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("pgatour-stat-options", new Operation(
-            "pgatour-stat-options",
-            "GET",
-            "/pgatour/stats/{stat_id}/options",
-            List.of("stat_id"),
-            List.of(
-            new QueryParam("tour", false, "string", List.of("R", "S", "H", "Y")),
-            new QueryParam("year", false, "integer", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("pgatour-tournament-leaderboard", new Operation(
-            "pgatour-tournament-leaderboard",
-            "GET",
-            "/pgatour/tournament-leaderboard",
-            List.of(),
-            List.of(
-            new QueryParam("tournament_id", true, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("pgatour-tournament-links", new Operation(
-            "pgatour-tournament-links",
-            "GET",
-            "/pgatour/tournament-links",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("pgatour-tournament-broadcast", new Operation(
-            "pgatour-tournament-broadcast",
-            "GET",
-            "/pgatour/tournaments/{year}/{slug}/{id}/broadcast",
-            List.of("year", "slug", "id"),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("pgatour-tournament-course-stats", new Operation(
-            "pgatour-tournament-course-stats",
-            "GET",
-            "/pgatour/tournaments/{year}/{slug}/{id}/course-stats",
-            List.of("year", "slug", "id"),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("pgatour-tournament-field", new Operation(
-            "pgatour-tournament-field",
-            "GET",
-            "/pgatour/tournaments/{year}/{slug}/{id}/field",
-            List.of("year", "slug", "id"),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("pgatour-tournament-overview", new Operation(
-            "pgatour-tournament-overview",
-            "GET",
-            "/pgatour/tournaments/{year}/{slug}/{id}/overview",
-            List.of("year", "slug", "id"),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("pgatour-tournament-past-results", new Operation(
-            "pgatour-tournament-past-results",
-            "GET",
-            "/pgatour/tournaments/{year}/{slug}/{id}/past-results",
-            List.of("year", "slug", "id"),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("pgatour-tournament-tee-times", new Operation(
-            "pgatour-tournament-tee-times",
-            "GET",
-            "/pgatour/tournaments/{year}/{slug}/{id}/tee-times",
-            List.of("year", "slug", "id"),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("pgatour-tournament-weather", new Operation(
-            "pgatour-tournament-weather",
-            "GET",
-            "/pgatour/tournaments/{year}/{slug}/{id}/weather",
-            List.of("year", "slug", "id"),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("phillyinquirer-article", new Operation(
-            "phillyinquirer-article",
-            "GET",
-            "/phillyinquirer/article",
-            List.of(),
-            List.of(
-            new QueryParam("url", true, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("phillyinquirer-author", new Operation(
-            "phillyinquirer-author",
-            "GET",
-            "/phillyinquirer/author",
-            List.of(),
-            List.of(
-            new QueryParam("slug", false, "string", List.of()),
-            new QueryParam("url", false, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("phillyinquirer-headlines", new Operation(
-            "phillyinquirer-headlines",
-            "GET",
-            "/phillyinquirer/headlines",
-            List.of(),
-            List.of(
-            new QueryParam("section", true, "string", List.of("arts", "business", "college-sports", "crime", "eagles", "education", "entertainment", "flyers", "food", "health", "high-school-sports", "life", "news", "opinion", "phillies", "politics", "real-estate", "science", "sixers", "soccer", "south-jersey", "sports", "transportation", "weather"))),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("phillyinquirer-news", new Operation(
-            "phillyinquirer-news",
-            "GET",
-            "/phillyinquirer/news",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("phillyinquirer-sections", new Operation(
-            "phillyinquirer-sections",
-            "GET",
-            "/phillyinquirer/sections",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("philstar-article", new Operation(
-            "philstar-article",
-            "GET",
-            "/philstar/article",
-            List.of(),
-            List.of(
-            new QueryParam("url", true, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("philstar-author", new Operation(
-            "philstar-author",
-            "GET",
-            "/philstar/author",
-            List.of(),
-            List.of(
-            new QueryParam("id", false, "string", List.of()),
-            new QueryParam("url", false, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("philstar-headlines", new Operation(
-            "philstar-headlines",
-            "GET",
-            "/philstar/headlines",
-            List.of(),
-            List.of(
-            new QueryParam("section", true, "string", List.of("headlines", "headlines-climate-and-environment", "headlines-weather", "opinion", "nation", "world", "business", "business-agriculture", "business-banking", "business-biz-memos", "business-business-as-usual", "business-motoring", "business-real-estate", "business-science-and-environment", "business-stock-commentary", "business-technology", "business-telecoms", "sports", "sports-deans-corner", "esport", "entertainment", "entertainment-korean-wave", "entertainment-movies", "entertainment-music", "movies", "music", "lifestyle", "lifestyle-arts-and-culture", "lifestyle-business-life", "lifestyle-fashion-and-beauty", "lifestyle-food-and-leisure", "lifestyle-gadgets", "lifestyle-health-and-family", "lifestyle-modern-living", "lifestyle-on-the-radar", "lifestyle-pet-life", "lifestyle-shopping-guide", "lifestyle-the-budgetarian", "lifestyle-travel-and-tourism", "news-commentary", "videos", "brandspace", "campus", "exam-results", "lotto-results", "other-sections-comics", "other-sections-daily-bread", "other-sections-education-and-home", "other-sections-exam-results", "other-sections-forex", "other-sections-letters-to-the-editor", "other-sections-lotto-results", "other-sections-newsmakers", "other-sections-star-cover", "other-sections-supplements", "other-sections-the-good-news", "other-sections-word-of-the-day", "pang-masa", "pang-masa-pang-movies", "pang-masa-para-malibang", "pang-masa-para-manalo", "pang-masa-pm-sports", "pang-masa-police-metro", "pang-masa-punto-mo", "pilipino-star-ngayon", "pilipino-star-ngayon-bansa", "pilipino-star-ngayon-dr-love", "pilipino-star-ngayon-komiks", "pilipino-star-ngayon-kutob", "pilipino-star-ngayon-litra-talk", "pilipino-star-ngayon-metro", "pilipino-star-ngayon-opinyon", "pilipino-star-ngayon-palaro", "pilipino-star-ngayon-probinsiya", "pilipino-star-ngayon-showbiz", "pilipino-star-ngayon-true-confessions", "banat", "banat-balita", "banat-imong-kapalaran", "banat-kalingawan", "banat-opinyon", "banat-palaro", "banat-punsoy", "banat-showbiz", "the-freeman", "the-freeman-cebu-business", "the-freeman-cebu-entertainment", "the-freeman-cebu-lifestyle", "the-freeman-cebu-news", "the-freeman-cebu-sports", "the-freeman-metro-cebu", "the-freeman-opinion", "the-freeman-region"))),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("philstar-news", new Operation(
-            "philstar-news",
-            "GET",
-            "/philstar/news",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("philstar-sections", new Operation(
-            "philstar-sections",
-            "GET",
-            "/philstar/sections",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("phonearena-article", new Operation(
-            "phonearena-article",
-            "GET",
-            "/phonearena/article",
-            List.of(),
-            List.of(
-            new QueryParam("url", true, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("phonearena-author", new Operation(
-            "phonearena-author",
-            "GET",
-            "/phonearena/author",
-            List.of(),
-            List.of(
-            new QueryParam("slug", false, "string", List.of()),
-            new QueryParam("url", false, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("phonearena-headlines", new Operation(
-            "phonearena-headlines",
-            "GET",
-            "/phonearena/headlines",
-            List.of(),
-            List.of(
-            new QueryParam("section", true, "string", List.of("news", "news-month", "reviews"))),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("phonearena-news", new Operation(
-            "phonearena-news",
-            "GET",
-            "/phonearena/news",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("phonearena-sections", new Operation(
-            "phonearena-sections",
-            "GET",
-            "/phonearena/sections",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("physorg-article", new Operation(
-            "physorg-article",
-            "GET",
-            "/physorg/article",
-            List.of(),
-            List.of(
-            new QueryParam("url", true, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("physorg-headlines", new Operation(
-            "physorg-headlines",
-            "GET",
-            "/physorg/headlines",
-            List.of(),
-            List.of(
-            new QueryParam("section", true, "string", List.of("nanotech-news", "physics-news", "space-news", "earth-news", "chemistry-news", "biology-news", "science-news", "breaking", "editorials"))),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("physorg-news", new Operation(
-            "physorg-news",
-            "GET",
-            "/physorg/news",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("physorg-sections", new Operation(
-            "physorg-sections",
-            "GET",
-            "/physorg/sections",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("pinedrama-browse", new Operation(
-            "pinedrama-browse",
-            "GET",
-            "/pinedrama/browse",
-            List.of(),
-            List.of(
+            new QueryParam("limit", false, "integer", List.of()),
             new QueryParam("cursor", false, "string", List.of()),
-            new QueryParam("count", false, "integer", List.of())),
+            new QueryParam("event_types", false, "string", List.of("SALE", "LISTING", "OFFER", "TRANSFER", "MINT", "COLLECTION_OFFER", "TRAIT_OFFER"))),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             true,
             List.of("cursor")));
-        m.put("pinedrama-drama", new Operation(
-            "pinedrama-drama",
+        m.put("opensea-categories", new Operation(
+            "opensea-categories",
             "GET",
-            "/pinedrama/drama",
-            List.of(),
-            List.of(
-            new QueryParam("collection_id", true, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("pinedrama-filters", new Operation(
-            "pinedrama-filters",
-            "GET",
-            "/pinedrama/filters",
+            "/opensea/categories",
             List.of(),
             List.of(),
             List.of(),
@@ -617,13 +102,207 @@ final class OperationChunk71 {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("pinedrama-home", new Operation(
-            "pinedrama-home",
+        m.put("opensea-chains", new Operation(
+            "opensea-chains",
             "GET",
-            "/pinedrama/home",
+            "/opensea/chains",
             List.of(),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("opensea-collection", new Operation(
+            "opensea-collection",
+            "GET",
+            "/opensea/collection/{slug}",
+            List.of("slug"),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("opensea-collection-activity", new Operation(
+            "opensea-collection-activity",
+            "GET",
+            "/opensea/collection/{slug}/activity",
+            List.of("slug"),
             List.of(
-            new QueryParam("scene", false, "integer", List.of("1", "5")),
+            new QueryParam("limit", false, "integer", List.of()),
+            new QueryParam("cursor", false, "string", List.of()),
+            new QueryParam("event_types", false, "string", List.of("SALE", "LISTING", "OFFER", "TRANSFER", "MINT", "COLLECTION_OFFER", "TRAIT_OFFER"))),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
+            List.of("cursor")));
+        m.put("opensea-collection-best-deals", new Operation(
+            "opensea-collection-best-deals",
+            "GET",
+            "/opensea/collection/{slug}/best-deals",
+            List.of("slug"),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("opensea-collection-chart", new Operation(
+            "opensea-collection-chart",
+            "GET",
+            "/opensea/collection/{slug}/chart",
+            List.of("slug"),
+            List.of(
+            new QueryParam("metric", false, "string", List.of("floor_price", "volume")),
+            new QueryParam("timeframe", false, "string", List.of("ONE_HOUR", "ONE_DAY", "SEVEN_DAYS", "THIRTY_DAYS", "ALL_TIME"))),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("opensea-collection-depth", new Operation(
+            "opensea-collection-depth",
+            "GET",
+            "/opensea/collection/{slug}/depth",
+            List.of("slug"),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("opensea-collection-holders", new Operation(
+            "opensea-collection-holders",
+            "GET",
+            "/opensea/collection/{slug}/holders",
+            List.of("slug"),
+            List.of(
+            new QueryParam("limit", false, "integer", List.of()),
+            new QueryParam("cursor", false, "string", List.of()),
+            new QueryParam("sort_direction", false, "string", List.of("ASC", "DESC"))),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
+            List.of("cursor")));
+        m.put("opensea-collection-items", new Operation(
+            "opensea-collection-items",
+            "GET",
+            "/opensea/collection/{slug}/items",
+            List.of("slug"),
+            List.of(
+            new QueryParam("limit", false, "integer", List.of()),
+            new QueryParam("cursor", false, "string", List.of()),
+            new QueryParam("sort_by", false, "string", List.of("PRICE", "LAST_SALE_DATE", "RARITY", "CREATED_DATE")),
+            new QueryParam("sort_direction", false, "string", List.of("ASC", "DESC")),
+            new QueryParam("listed_only", false, "boolean", List.of()),
+            new QueryParam("traits", false, "string", List.of()),
+            new QueryParam("min_price", false, "number", List.of()),
+            new QueryParam("max_price", false, "number", List.of()),
+            new QueryParam("min_rarity", false, "integer", List.of()),
+            new QueryParam("max_rarity", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
+            List.of("cursor")));
+        m.put("opensea-collection-offers", new Operation(
+            "opensea-collection-offers",
+            "GET",
+            "/opensea/collection/{slug}/offers",
+            List.of("slug"),
+            List.of(
+            new QueryParam("limit", false, "integer", List.of()),
+            new QueryParam("cursor", false, "string", List.of()),
+            new QueryParam("sort_direction", false, "string", List.of("ASC", "DESC"))),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
+            List.of("cursor")));
+        m.put("opensea-collection-rarest-items", new Operation(
+            "opensea-collection-rarest-items",
+            "GET",
+            "/opensea/collection/{slug}/rarest-items",
+            List.of("slug"),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("opensea-collection-search-items", new Operation(
+            "opensea-collection-search-items",
+            "GET",
+            "/opensea/collection/{slug}/search-items",
+            List.of("slug"),
+            List.of(
+            new QueryParam("query", true, "string", List.of()),
+            new QueryParam("limit", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("opensea-collection-social-proof", new Operation(
+            "opensea-collection-social-proof",
+            "GET",
+            "/opensea/collection/{slug}/social-proof",
+            List.of("slug"),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("opensea-collection-top-sales", new Operation(
+            "opensea-collection-top-sales",
+            "GET",
+            "/opensea/collection/{slug}/top-sales",
+            List.of("slug"),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("opensea-collection-trait-offers", new Operation(
+            "opensea-collection-trait-offers",
+            "GET",
+            "/opensea/collection/{slug}/trait-offers",
+            List.of("slug"),
+            List.of(
+            new QueryParam("limit", false, "integer", List.of()),
+            new QueryParam("cursor", false, "string", List.of()),
+            new QueryParam("sort_direction", false, "string", List.of("ASC", "DESC"))),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
+            List.of("cursor")));
+        m.put("opensea-collection-traits", new Operation(
+            "opensea-collection-traits",
+            "GET",
+            "/opensea/collection/{slug}/traits",
+            List.of("slug"),
+            List.of(
+            new QueryParam("limit", false, "integer", List.of()),
             new QueryParam("cursor", false, "string", List.of())),
             List.of(),
             null,
@@ -631,26 +310,39 @@ final class OperationChunk71 {
             List.of("ApiKeyAuth"),
             true,
             List.of("cursor")));
-        m.put("pinedrama-recent", new Operation(
-            "pinedrama-recent",
+        m.put("opensea-collections", new Operation(
+            "opensea-collections",
             "GET",
-            "/pinedrama/recent",
+            "/opensea/collections",
             List.of(),
             List.of(
-            new QueryParam("days", false, "integer", List.of("7", "30")),
-            new QueryParam("cursor", false, "string", List.of()),
-            new QueryParam("count", false, "integer", List.of())),
+            new QueryParam("slugs", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("opensea-drops", new Operation(
+            "opensea-drops",
+            "GET",
+            "/opensea/drops",
+            List.of(),
+            List.of(
+            new QueryParam("type", false, "string", List.of("UPCOMING", "RECENTLY_MINTED")),
+            new QueryParam("limit", false, "integer", List.of()),
+            new QueryParam("cursor", false, "string", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             true,
             List.of("cursor")));
-        m.put("pinedrama-scenes", new Operation(
-            "pinedrama-scenes",
+        m.put("opensea-item", new Operation(
+            "opensea-item",
             "GET",
-            "/pinedrama/scenes",
-            List.of(),
+            "/opensea/item/{chain}/{contract_address}/{token_id}",
+            List.of("chain", "contract_address", "token_id"),
             List.of(),
             List.of(),
             null,
@@ -658,23 +350,26 @@ final class OperationChunk71 {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("ping", new Operation(
-            "ping",
+        m.put("opensea-item-activity", new Operation(
+            "opensea-item-activity",
             "GET",
-            "/ping",
-            List.of(),
-            List.of(),
+            "/opensea/item/{chain}/{contract_address}/{token_id}/activity",
+            List.of("chain", "contract_address", "token_id"),
+            List.of(
+            new QueryParam("limit", false, "integer", List.of()),
+            new QueryParam("cursor", false, "string", List.of()),
+            new QueryParam("event_types", false, "string", List.of("SALE", "LISTING", "OFFER", "TRANSFER", "MINT", "COLLECTION_OFFER", "TRAIT_OFFER"))),
             List.of(),
             null,
             false,
-            List.of(),
-            false,
-            List.of()));
-        m.put("pinterest-board", new Operation(
-            "pinterest-board",
+            List.of("ApiKeyAuth"),
+            true,
+            List.of("cursor")));
+        m.put("opensea-item-chart", new Operation(
+            "opensea-item-chart",
             "GET",
-            "/pinterest/board/{username}/{slug}",
-            List.of("username", "slug"),
+            "/opensea/item/{chain}/{contract_address}/{token_id}/chart",
+            List.of("chain", "contract_address", "token_id"),
             List.of(),
             List.of(),
             null,
@@ -682,11 +377,11 @@ final class OperationChunk71 {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("pinterest-categories", new Operation(
-            "pinterest-categories",
+        m.put("opensea-item-depth", new Operation(
+            "opensea-item-depth",
             "GET",
-            "/pinterest/categories",
-            List.of(),
+            "/opensea/item/{chain}/{contract_address}/{token_id}/depth",
+            List.of("chain", "contract_address", "token_id"),
             List.of(),
             List.of(),
             null,
@@ -694,60 +389,67 @@ final class OperationChunk71 {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("pinterest-idea", new Operation(
-            "pinterest-idea",
+        m.put("opensea-item-listings", new Operation(
+            "opensea-item-listings",
             "GET",
-            "/pinterest/ideas/{id}",
-            List.of("id"),
-            List.of(),
+            "/opensea/item/{chain}/{contract_address}/{token_id}/listings",
+            List.of("chain", "contract_address", "token_id"),
+            List.of(
+            new QueryParam("limit", false, "integer", List.of()),
+            new QueryParam("cursor", false, "string", List.of()),
+            new QueryParam("sort_direction", false, "string", List.of("ASC", "DESC"))),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("pinterest-pin", new Operation(
-            "pinterest-pin",
+            true,
+            List.of("cursor")));
+        m.put("opensea-item-offers", new Operation(
+            "opensea-item-offers",
             "GET",
-            "/pinterest/pin/{id}",
-            List.of("id"),
-            List.of(),
+            "/opensea/item/{chain}/{contract_address}/{token_id}/offers",
+            List.of("chain", "contract_address", "token_id"),
+            List.of(
+            new QueryParam("limit", false, "integer", List.of()),
+            new QueryParam("cursor", false, "string", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("pinterest-search", new Operation(
-            "pinterest-search",
+            true,
+            List.of("cursor")));
+        m.put("opensea-item-owners", new Operation(
+            "opensea-item-owners",
             "GET",
-            "/pinterest/search",
+            "/opensea/item/{chain}/{contract_address}/{token_id}/owners",
+            List.of("chain", "contract_address", "token_id"),
+            List.of(
+            new QueryParam("limit", false, "integer", List.of()),
+            new QueryParam("cursor", false, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
+            List.of("cursor")));
+        m.put("opensea-most-watched", new Operation(
+            "opensea-most-watched",
+            "GET",
+            "/opensea/most-watched",
             List.of(),
             List.of(
-            new QueryParam("query", true, "string", List.of())),
+            new QueryParam("limit", false, "integer", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("pinterest-user", new Operation(
-            "pinterest-user",
+        m.put("opensea-profile", new Operation(
+            "opensea-profile",
             "GET",
-            "/pinterest/user/{username}",
-            List.of("username"),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("pinterest-user-boards", new Operation(
-            "pinterest-user-boards",
-            "GET",
-            "/pinterest/user/{username}/boards",
-            List.of("username"),
+            "/opensea/profile/{identifier}",
+            List.of("identifier"),
             List.of(),
             List.of(),
             null,
@@ -755,31 +457,392 @@ final class OperationChunk71 {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("pinterest-user-pins", new Operation(
-            "pinterest-user-pins",
+        m.put("opensea-profile-activity", new Operation(
+            "opensea-profile-activity",
             "GET",
-            "/pinterest/user/{username}/pins",
-            List.of("username"),
+            "/opensea/profile/{identifier}/activity",
+            List.of("identifier"),
+            List.of(
+            new QueryParam("limit", false, "integer", List.of()),
+            new QueryParam("cursor", false, "string", List.of()),
+            new QueryParam("event_types", false, "string", List.of("SALE", "LISTING", "OFFER", "TRANSFER", "MINT", "COLLECTION_OFFER", "TRAIT_OFFER"))),
             List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
+            List.of("cursor")));
+        m.put("opensea-profile-collections", new Operation(
+            "opensea-profile-collections",
+            "GET",
+            "/opensea/profile/{identifier}/collections",
+            List.of("identifier"),
+            List.of(
+            new QueryParam("limit", false, "integer", List.of()),
+            new QueryParam("cursor", false, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
+            List.of("cursor")));
+        m.put("opensea-profile-created", new Operation(
+            "opensea-profile-created",
+            "GET",
+            "/opensea/profile/{identifier}/created",
+            List.of("identifier"),
+            List.of(
+            new QueryParam("limit", false, "integer", List.of()),
+            new QueryParam("cursor", false, "string", List.of()),
+            new QueryParam("sort_by", false, "string", List.of("VOLUME", "ONE_DAY_VOLUME", "FLOOR_PRICE", "SALES")),
+            new QueryParam("sort_direction", false, "string", List.of("ASC", "DESC"))),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
+            List.of("cursor")));
+        m.put("opensea-profile-items", new Operation(
+            "opensea-profile-items",
+            "GET",
+            "/opensea/profile/{identifier}/items",
+            List.of("identifier"),
+            List.of(
+            new QueryParam("limit", false, "integer", List.of()),
+            new QueryParam("cursor", false, "string", List.of()),
+            new QueryParam("sort_direction", false, "string", List.of("ASC", "DESC"))),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
+            List.of("cursor")));
+        m.put("opensea-profile-search-items", new Operation(
+            "opensea-profile-search-items",
+            "GET",
+            "/opensea/profile/{identifier}/search-items",
+            List.of("identifier"),
+            List.of(
+            new QueryParam("query", true, "string", List.of()),
+            new QueryParam("limit", false, "integer", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("pitchbook-advisor", new Operation(
-            "pitchbook-advisor",
+        m.put("opensea-rankings", new Operation(
+            "opensea-rankings",
             "GET",
-            "/pitchbook/advisor",
+            "/opensea/rankings",
             List.of(),
             List.of(
-            new QueryParam("id", false, "string", List.of()),
-            new QueryParam("url", false, "string", List.of())),
+            new QueryParam("ranking", false, "string", List.of("TOP", "TRENDING", "NEW")),
+            new QueryParam("timeframe", false, "string", List.of("ONE_HOUR", "ONE_DAY", "SEVEN_DAYS", "THIRTY_DAYS", "ALL_TIME")),
+            new QueryParam("limit", false, "integer", List.of()),
+            new QueryParam("cursor", false, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
+            List.of("cursor")));
+        m.put("opensea-search-collections", new Operation(
+            "opensea-search-collections",
+            "GET",
+            "/opensea/search/collections",
+            List.of(),
+            List.of(
+            new QueryParam("query", true, "string", List.of()),
+            new QueryParam("limit", false, "integer", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
+            List.of()));
+        m.put("opensea-top-movers", new Operation(
+            "opensea-top-movers",
+            "GET",
+            "/opensea/top-movers",
+            List.of(),
+            List.of(
+            new QueryParam("limit", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("opentable-restaurant", new Operation(
+            "opentable-restaurant",
+            "GET",
+            "/opentable/restaurant",
+            List.of(),
+            List.of(
+            new QueryParam("restaurant_id", true, "string", List.of()),
+            new QueryParam("date_time", false, "string", List.of()),
+            new QueryParam("party_size", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("opentable-restaurant-menus", new Operation(
+            "opentable-restaurant-menus",
+            "GET",
+            "/opentable/restaurant/menus",
+            List.of(),
+            List.of(
+            new QueryParam("restaurant_id", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("opentable-restaurant-reviews", new Operation(
+            "opentable-restaurant-reviews",
+            "GET",
+            "/opentable/restaurant/reviews",
+            List.of(),
+            List.of(
+            new QueryParam("restaurant_id", true, "string", List.of()),
+            new QueryParam("page", false, "integer", List.of()),
+            new QueryParam("size", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
+            List.of()));
+        m.put("opentable-search", new Operation(
+            "opentable-search",
+            "GET",
+            "/opentable/search",
+            List.of(),
+            List.of(
+            new QueryParam("term", true, "string", List.of()),
+            new QueryParam("latitude", true, "number", List.of()),
+            new QueryParam("longitude", true, "number", List.of()),
+            new QueryParam("date_time", false, "string", List.of()),
+            new QueryParam("party_size", false, "integer", List.of()),
+            new QueryParam("size", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("otto-categories", new Operation(
+            "otto-categories",
+            "GET",
+            "/otto/categories",
+            List.of(),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("otto-product", new Operation(
+            "otto-product",
+            "GET",
+            "/otto/product",
+            List.of(),
+            List.of(
+            new QueryParam("url", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("otto-search", new Operation(
+            "otto-search",
+            "GET",
+            "/otto/search",
+            List.of(),
+            List.of(
+            new QueryParam("q", true, "string", List.of()),
+            new QueryParam("offset", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
+            List.of()));
+        m.put("pagesix-article", new Operation(
+            "pagesix-article",
+            "GET",
+            "/pagesix/article",
+            List.of(),
+            List.of(
+            new QueryParam("url", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("pagesix-author", new Operation(
+            "pagesix-author",
+            "GET",
+            "/pagesix/author",
+            List.of(),
+            List.of(
+            new QueryParam("url", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("pagesix-headlines", new Operation(
+            "pagesix-headlines",
+            "GET",
+            "/pagesix/headlines",
+            List.of(),
+            List.of(
+            new QueryParam("section", true, "string", List.of("awards", "beauty", "california-society", "celebrity-news", "contributor-content", "entertainment", "fashion", "hollywood", "hollywood-awards-watch", "hollywood-media-news", "hollywood-studio-news", "lifestyle", "los-angeles-society", "media", "miami-society", "movies", "music", "new-york-city-society", "palm-beach-society", "parents", "real-estate", "royal-family", "shopping", "society", "sports", "style", "taylor-swift", "travel", "tv", "washington-dc-society"))),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("pagesix-news", new Operation(
+            "pagesix-news",
+            "GET",
+            "/pagesix/news",
+            List.of(),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("pagesix-sections", new Operation(
+            "pagesix-sections",
+            "GET",
+            "/pagesix/sections",
+            List.of(),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("pandaexpress-categories", new Operation(
+            "pandaexpress-categories",
+            "GET",
+            "/pandaexpress/categories",
+            List.of(),
+            List.of(
+            new QueryParam("store_id", true, "integer", List.of()),
+            new QueryParam("include_single_use", false, "boolean", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("pandaexpress-directory", new Operation(
+            "pandaexpress-directory",
+            "GET",
+            "/pandaexpress/directory",
+            List.of(),
+            List.of(
+            new QueryParam("country", false, "string", List.of()),
+            new QueryParam("state", false, "string", List.of()),
+            new QueryParam("page", false, "integer", List.of()),
+            new QueryParam("limit", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
+            List.of()));
+        m.put("pandaexpress-item", new Operation(
+            "pandaexpress-item",
+            "GET",
+            "/pandaexpress/item",
+            List.of(),
+            List.of(
+            new QueryParam("store_id", true, "integer", List.of()),
+            new QueryParam("product_id", true, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("pandaexpress-menu", new Operation(
+            "pandaexpress-menu",
+            "GET",
+            "/pandaexpress/menu",
+            List.of(),
+            List.of(
+            new QueryParam("store_id", true, "integer", List.of()),
+            new QueryParam("category_id", false, "integer", List.of()),
+            new QueryParam("include_single_use", false, "boolean", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("pandaexpress-nearby", new Operation(
+            "pandaexpress-nearby",
+            "GET",
+            "/pandaexpress/nearby",
+            List.of(),
+            List.of(
+            new QueryParam("lat", true, "number", List.of()),
+            new QueryParam("lng", true, "number", List.of()),
+            new QueryParam("radius", false, "number", List.of()),
+            new QueryParam("limit", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("pandaexpress-store", new Operation(
+            "pandaexpress-store",
+            "GET",
+            "/pandaexpress/store",
+            List.of(),
+            List.of(
+            new QueryParam("store_id", false, "integer", List.of()),
+            new QueryParam("store_number", false, "string", List.of()),
+            new QueryParam("include_hours", false, "boolean", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("pandamart-search", new Operation(
+            "pandamart-search",
+            "GET",
+            "/pandamart/search",
+            List.of(),
+            List.of(
+            new QueryParam("market", false, "string", List.of("sg", "pk", "bd", "hk", "my", "ph")),
+            new QueryParam("latitude", true, "number", List.of()),
+            new QueryParam("longitude", true, "number", List.of()),
+            new QueryParam("limit", false, "integer", List.of()),
+            new QueryParam("offset", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
             List.of()));
     }
 }

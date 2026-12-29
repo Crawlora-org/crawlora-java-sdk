@@ -9,52 +9,192 @@ final class OperationChunk108 {
     private OperationChunk108() {}
 
     static void populate(Map<String, Operation> m) {
-        m.put("yahoo-search", new Operation(
-            "yahoo-search",
+        m.put("wattpad-languages", new Operation(
+            "wattpad-languages",
             "GET",
-            "/yahoo-search/search",
+            "/wattpad/languages",
+            List.of(),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("wattpad-part", new Operation(
+            "wattpad-part",
+            "GET",
+            "/wattpad/part",
             List.of(),
             List.of(
-            new QueryParam("q", true, "string", List.of()),
+            new QueryParam("part_id", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("wattpad-part-comments", new Operation(
+            "wattpad-part-comments",
+            "GET",
+            "/wattpad/part-comments",
+            List.of(),
+            List.of(
+            new QueryParam("part_id", true, "string", List.of()),
+            new QueryParam("limit", false, "integer", List.of()),
+            new QueryParam("offset", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
+            List.of()));
+        m.put("wattpad-search", new Operation(
+            "wattpad-search",
+            "GET",
+            "/wattpad/search",
+            List.of(),
+            List.of(
+            new QueryParam("query", false, "string", List.of()),
+            new QueryParam("filter", false, "string", List.of("hot", "new", "featured")),
+            new QueryParam("category", false, "integer", List.of()),
+            new QueryParam("language", false, "integer", List.of("1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12", "13", "14", "15", "16", "17", "18", "19", "20", "21", "22", "23", "24", "25", "26", "27", "28", "29", "30", "32", "33", "34", "35", "36", "37", "38", "39", "40", "41", "42", "43", "44", "46", "47", "48", "49", "50", "51", "53")),
+            new QueryParam("limit", false, "integer", List.of()),
+            new QueryParam("offset", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
+            List.of()));
+        m.put("wattpad-search-users", new Operation(
+            "wattpad-search-users",
+            "GET",
+            "/wattpad/search-users",
+            List.of(),
+            List.of(
+            new QueryParam("query", true, "string", List.of()),
+            new QueryParam("limit", false, "integer", List.of()),
+            new QueryParam("offset", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
+            List.of()));
+        m.put("wattpad-story", new Operation(
+            "wattpad-story",
+            "GET",
+            "/wattpad/story",
+            List.of(),
+            List.of(
+            new QueryParam("story_id", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("wattpad-story-parts", new Operation(
+            "wattpad-story-parts",
+            "GET",
+            "/wattpad/story-parts",
+            List.of(),
+            List.of(
+            new QueryParam("story_id", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("wattpad-story-recommendations", new Operation(
+            "wattpad-story-recommendations",
+            "GET",
+            "/wattpad/story-recommendations",
+            List.of(),
+            List.of(
+            new QueryParam("story_id", true, "string", List.of()),
+            new QueryParam("limit", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("wattpad-user", new Operation(
+            "wattpad-user",
+            "GET",
+            "/wattpad/user",
+            List.of(),
+            List.of(
+            new QueryParam("username", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("wattpad-user-stories", new Operation(
+            "wattpad-user-stories",
+            "GET",
+            "/wattpad/user-stories",
+            List.of(),
+            List.of(
+            new QueryParam("username", true, "string", List.of()),
+            new QueryParam("limit", false, "integer", List.of()),
+            new QueryParam("offset", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
+            List.of()));
+        m.put("wayfair-categories", new Operation(
+            "wayfair-categories",
+            "GET",
+            "/wayfair/categories",
+            List.of(),
+            List.of(
+            new QueryParam("q", false, "string", List.of()),
             new QueryParam("page", false, "integer", List.of()),
-            new QueryParam("time_range", false, "string", List.of("day", "week", "month"))),
+            new QueryParam("page_size", false, "integer", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             true,
             List.of()));
-        m.put("yahoo-search-suggest", new Operation(
-            "yahoo-search-suggest",
+        m.put("wayfair-category", new Operation(
+            "wayfair-category",
             "GET",
-            "/yahoo-search/suggest",
+            "/wayfair/category",
             List.of(),
             List.of(
-            new QueryParam("q", true, "string", List.of()),
-            new QueryParam("count", false, "integer", List.of())),
+            new QueryParam("category", true, "string", List.of()),
+            new QueryParam("page", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
+            List.of()));
+        m.put("wayfair-product", new Operation(
+            "wayfair-product",
+            "GET",
+            "/wayfair/product/{id}",
+            List.of("id"),
+            List.of(),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("yahoo-search-videos", new Operation(
-            "yahoo-search-videos",
+        m.put("wccftech-article", new Operation(
+            "wccftech-article",
             "GET",
-            "/yahoo-search/videos",
-            List.of(),
-            List.of(
-            new QueryParam("q", true, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("yahoo-shopping-article", new Operation(
-            "yahoo-shopping-article",
-            "GET",
-            "/yahoo-shopping/article",
+            "/wccftech/article",
             List.of(),
             List.of(
             new QueryParam("url", true, "string", List.of())),
@@ -64,24 +204,190 @@ final class OperationChunk108 {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("yahoo-shopping-author", new Operation(
-            "yahoo-shopping-author",
+        m.put("wccftech-author", new Operation(
+            "wccftech-author",
             "GET",
-            "/yahoo-shopping/author",
+            "/wccftech/author",
             List.of(),
             List.of(
-            new QueryParam("author", true, "string", List.of()),
-            new QueryParam("page", false, "integer", List.of())),
+            new QueryParam("slug", false, "string", List.of()),
+            new QueryParam("url", false, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("wccftech-headlines", new Operation(
+            "wccftech-headlines",
+            "GET",
+            "/wccftech/headlines",
+            List.of(),
+            List.of(
+            new QueryParam("section", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("wccftech-news", new Operation(
+            "wccftech-news",
+            "GET",
+            "/wccftech/news",
+            List.of(),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("wccftech-sections", new Operation(
+            "wccftech-sections",
+            "GET",
+            "/wccftech/sections",
+            List.of(),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("web-capabilities", new Operation(
+            "web-capabilities",
+            "GET",
+            "/web/capabilities",
+            List.of(),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("web-crawl", new Operation(
+            "web-crawl",
+            "POST",
+            "/web/crawl",
+            List.of(),
+            List.of(),
+            List.of(),
+            "request",
+            true,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("web-crawl-status", new Operation(
+            "web-crawl-status",
+            "GET",
+            "/web/crawl/{job_id}",
+            List.of("job_id"),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("web-crawl-cancel", new Operation(
+            "web-crawl-cancel",
+            "POST",
+            "/web/crawl/{job_id}/cancel",
+            List.of("job_id"),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("web-crawl-results", new Operation(
+            "web-crawl-results",
+            "GET",
+            "/web/crawl/{job_id}/results",
+            List.of("job_id"),
+            List.of(
+            new QueryParam("cursor", false, "string", List.of()),
+            new QueryParam("limit", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
+            List.of("cursor")));
+        m.put("web-map", new Operation(
+            "web-map",
+            "POST",
+            "/web/map",
+            List.of(),
+            List.of(),
+            List.of(),
+            "request",
+            true,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("web-scrape", new Operation(
+            "web-scrape",
+            "POST",
+            "/web/scrape",
+            List.of(),
+            List.of(),
+            List.of(),
+            "scrapeOption",
+            true,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("web-search", new Operation(
+            "web-search",
+            "POST",
+            "/web/search",
+            List.of(),
+            List.of(),
+            List.of(),
+            "request",
+            true,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("web-techstack", new Operation(
+            "web-techstack",
+            "POST",
+            "/web/techstack",
+            List.of(),
+            List.of(),
+            List.of(),
+            "request",
+            true,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("webstaurantstore-category", new Operation(
+            "webstaurantstore-category",
+            "GET",
+            "/webstaurantstore/category",
+            List.of(),
+            List.of(
+            new QueryParam("url", false, "string", List.of()),
+            new QueryParam("category_id", false, "integer", List.of()),
+            new QueryParam("slug", false, "string", List.of()),
+            new QueryParam("order", false, "string", List.of("relevancy_desc", "price_asc", "price_desc", "rating_asc", "rating_desc", "date_asc", "date_desc")),
+            new QueryParam("page", false, "integer", List.of()),
+            new QueryParam("facet_url", false, "string", List.of()),
+            new QueryParam("vendor", false, "string", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             true,
             List.of()));
-        m.put("yahoo-shopping-categories", new Operation(
-            "yahoo-shopping-categories",
+        m.put("webstaurantstore-navigation", new Operation(
+            "webstaurantstore-navigation",
             "GET",
-            "/yahoo-shopping/categories",
+            "/webstaurantstore/navigation",
             List.of(),
             List.of(),
             List.of(),
@@ -90,25 +396,10 @@ final class OperationChunk108 {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("yahoo-shopping-category", new Operation(
-            "yahoo-shopping-category",
+        m.put("webstaurantstore-orders", new Operation(
+            "webstaurantstore-orders",
             "GET",
-            "/yahoo-shopping/category",
-            List.of(),
-            List.of(
-            new QueryParam("category", true, "string", List.of("style", "beauty", "health", "home-garden", "tech", "gift-ideas", "guides", "code-orange", "deals", "toys-games", "general", "pets")),
-            new QueryParam("subcategory", false, "string", List.of()),
-            new QueryParam("page", false, "integer", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            true,
-            List.of()));
-        m.put("yahoo-shopping-experts", new Operation(
-            "yahoo-shopping-experts",
-            "GET",
-            "/yahoo-shopping/experts",
+            "/webstaurantstore/orders",
             List.of(),
             List.of(),
             List.of(),
@@ -117,48 +408,10 @@ final class OperationChunk108 {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("yahoo-shopping-home", new Operation(
-            "yahoo-shopping-home",
+        m.put("webstaurantstore-product", new Operation(
+            "webstaurantstore-product",
             "GET",
-            "/yahoo-shopping/home",
-            List.of(),
-            List.of(
-            new QueryParam("page", false, "integer", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            true,
-            List.of()));
-        m.put("yahoo-shopping-shopping-list", new Operation(
-            "yahoo-shopping-shopping-list",
-            "GET",
-            "/yahoo-shopping/shopping-list",
-            List.of(),
-            List.of(
-            new QueryParam("list", true, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("yahoo-shopping-shopping-lists", new Operation(
-            "yahoo-shopping-shopping-lists",
-            "GET",
-            "/yahoo-shopping/shopping-lists",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("yahoo-shopping-sitemap", new Operation(
-            "yahoo-shopping-sitemap",
-            "GET",
-            "/yahoo-shopping/sitemap",
+            "/webstaurantstore/product",
             List.of(),
             List.of(
             new QueryParam("url", true, "string", List.of())),
@@ -168,149 +421,76 @@ final class OperationChunk108 {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("yahoo-shopping-sitemaps", new Operation(
-            "yahoo-shopping-sitemaps",
+        m.put("webstaurantstore-search", new Operation(
+            "webstaurantstore-search",
             "GET",
-            "/yahoo-shopping/sitemaps",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("yahoo-shopping-store", new Operation(
-            "yahoo-shopping-store",
-            "GET",
-            "/yahoo-shopping/store",
-            List.of(),
-            List.of(
-            new QueryParam("store", true, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("yahoo-shopping-stores", new Operation(
-            "yahoo-shopping-stores",
-            "GET",
-            "/yahoo-shopping/stores",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("yahoo-shopping-suggest", new Operation(
-            "yahoo-shopping-suggest",
-            "GET",
-            "/yahoo-shopping/suggest",
+            "/webstaurantstore/search",
             List.of(),
             List.of(
             new QueryParam("q", true, "string", List.of()),
-            new QueryParam("count", false, "integer", List.of())),
+            new QueryParam("order", false, "string", List.of("relevancy_desc", "price_asc", "price_desc", "rating_asc", "rating_desc", "date_asc", "date_desc")),
+            new QueryParam("page", false, "integer", List.of()),
+            new QueryParam("parts", false, "boolean", List.of()),
+            new QueryParam("vendor", false, "string", List.of()),
+            new QueryParam("facet_url", false, "string", List.of()),
+            new QueryParam("category_id", false, "integer", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
-            false,
+            true,
             List.of()));
-        m.put("yahoo-sports-college-rankings", new Operation(
-            "yahoo-sports-college-rankings",
+        m.put("webstaurantstore-sitemap-categories", new Operation(
+            "webstaurantstore-sitemap-categories",
             "GET",
-            "/yahoo-sports/college-rankings",
+            "/webstaurantstore/sitemap/categories",
             List.of(),
             List.of(
-            new QueryParam("league", true, "string", List.of("college-football", "college-basketball", "college-womens-basketball")),
-            new QueryParam("poll_type", false, "string", List.of()),
-            new QueryParam("date", false, "string", List.of()),
-            new QueryParam("tz", false, "string", List.of())),
+            new QueryParam("shard", true, "string", List.of("business-1", "commercial-furniture-1", "disposables-1", "equipment-parts-1", "food-beverage-1", "industrial-supplies-1", "janitorial-supplies-1", "office-products-1", "refrigeration-equipment-1", "restaurant-equipment-1", "smallwares-1", "storage-transport-1", "tabletop-1")),
+            new QueryParam("offset", false, "integer", List.of()),
+            new QueryParam("limit", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
+            List.of()));
+        m.put("webstaurantstore-sitemap-categories-index", new Operation(
+            "webstaurantstore-sitemap-categories-index",
+            "GET",
+            "/webstaurantstore/sitemap/categories/index",
+            List.of(),
+            List.of(),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("yahoo-sports-draft", new Operation(
-            "yahoo-sports-draft",
+        m.put("webtoon-canvas", new Operation(
+            "webtoon-canvas",
             "GET",
-            "/yahoo-sports/draft",
+            "/webtoon/canvas",
             List.of(),
             List.of(
-            new QueryParam("league", true, "string", List.of("nfl", "nba")),
-            new QueryParam("view", false, "string", List.of("results", "mock", "big-board", "news"))),
+            new QueryParam("genre_tab", false, "string", List.of("ALL", "ACTION", "ALL_AGES", "ANIMALS", "BL_GL", "COMEDY", "CRIME_MYSTERY", "DRAMA", "FANTASY", "HEARTWARMING", "HISTORICAL", "HORROR", "INSPIRATIONAL", "POST_APOCALYPTIC", "ROMANCE", "ROMANTIC_FANTASY", "SCHOOL", "SF", "SHORT_STORY", "SLICE_OF_LIFE", "SPORTS", "SUPERNATURAL", "SUPER_HERO", "THRILLER", "TIPTOON", "ZOMBIES")),
+            new QueryParam("sort", false, "string", List.of("MANA", "LIKEIT", "UPDATE")),
+            new QueryParam("page", false, "integer", List.of()),
+            new QueryParam("language", false, "string", List.of("en", "zh-hant", "th", "id", "es", "fr", "de"))),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
-            false,
+            true,
             List.of()));
-        m.put("yahoo-sports-dropdown-catalog", new Operation(
-            "yahoo-sports-dropdown-catalog",
+        m.put("webtoon-comment-replies", new Operation(
+            "webtoon-comment-replies",
             "GET",
-            "/yahoo-sports/dropdown-catalog",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("yahoo-sports-game", new Operation(
-            "yahoo-sports-game",
-            "GET",
-            "/yahoo-sports/game",
+            "/webtoon/comment-replies",
             List.of(),
             List.of(
-            new QueryParam("league", true, "string", List.of("nfl", "nba", "wnba", "mlb", "nhl", "college-football", "college-basketball", "college-womens-basketball", "soccer", "mls", "premier-league", "la-liga", "serie-a", "bundesliga", "ligue-1", "champions-league", "nwsl", "ligamx-apertura", "ligamx-clausura", "copa-america", "club-world-cup", "world-cup", "concacaf-champions-cup", "concacaf-gold-cup", "concacaf-league", "womens-world-cup", "europa-league", "euro-championship")),
-            new QueryParam("game", false, "string", List.of()),
-            new QueryParam("game_url", false, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("yahoo-sports-golf-leaderboard", new Operation(
-            "yahoo-sports-golf-leaderboard",
-            "GET",
-            "/yahoo-sports/golf-leaderboard",
-            List.of(),
-            List.of(
-            new QueryParam("tournament", true, "string", List.of()),
-            new QueryParam("season", false, "integer", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("yahoo-sports-golf-player", new Operation(
-            "yahoo-sports-golf-player",
-            "GET",
-            "/yahoo-sports/golf-player",
-            List.of(),
-            List.of(
-            new QueryParam("player_url", true, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("yahoo-sports-golf-player-news", new Operation(
-            "yahoo-sports-golf-player-news",
-            "GET",
-            "/yahoo-sports/golf-player-news",
-            List.of(),
-            List.of(
-            new QueryParam("player_url", true, "string", List.of()),
-            new QueryParam("mode", false, "string", List.of("top", "latest")),
+            new QueryParam("comment_id", true, "string", List.of()),
+            new QueryParam("limit", false, "integer", List.of()),
             new QueryParam("cursor", false, "string", List.of())),
             List.of(),
             null,
@@ -318,209 +498,187 @@ final class OperationChunk108 {
             List.of("ApiKeyAuth"),
             true,
             List.of("cursor")));
-        m.put("yahoo-sports-golf-players", new Operation(
-            "yahoo-sports-golf-players",
+        m.put("webtoon-comments", new Operation(
+            "webtoon-comments",
             "GET",
-            "/yahoo-sports/golf-players",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("yahoo-sports-golf-schedule", new Operation(
-            "yahoo-sports-golf-schedule",
-            "GET",
-            "/yahoo-sports/golf-schedule",
+            "/webtoon/comments",
             List.of(),
             List.of(
-            new QueryParam("tour", true, "string", List.of("pga-tour", "pga-european-tours", "lpga-tour", "champions-tour", "european-tour", "korn-ferry-tour")),
-            new QueryParam("season", false, "integer", List.of())),
+            new QueryParam("title_no", true, "integer", List.of()),
+            new QueryParam("episode_no", true, "integer", List.of()),
+            new QueryParam("type", false, "string", List.of("originals", "canvas")),
+            new QueryParam("sort", false, "string", List.of("newest", "top")),
+            new QueryParam("limit", false, "integer", List.of()),
+            new QueryParam("cursor", false, "string", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("yahoo-sports-home", new Operation(
-            "yahoo-sports-home",
+            true,
+            List.of("cursor")));
+        m.put("webtoon-creator", new Operation(
+            "webtoon-creator",
             "GET",
-            "/yahoo-sports/home",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("yahoo-sports-injury-report", new Operation(
-            "yahoo-sports-injury-report",
-            "GET",
-            "/yahoo-sports/injury-report",
+            "/webtoon/creator",
             List.of(),
             List.of(
-            new QueryParam("league", true, "string", List.of("nfl", "nba", "mlb", "nhl")),
-            new QueryParam("team_id", false, "string", List.of())),
+            new QueryParam("creator_id", true, "string", List.of()),
+            new QueryParam("language", false, "string", List.of("en", "zh-hant", "th", "id", "es", "fr", "de"))),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("yahoo-sports-league-schedule", new Operation(
-            "yahoo-sports-league-schedule",
+        m.put("webtoon-episode-likes", new Operation(
+            "webtoon-episode-likes",
             "GET",
-            "/yahoo-sports/league-schedule",
+            "/webtoon/episode-likes",
             List.of(),
             List.of(
-            new QueryParam("league", true, "string", List.of("nfl", "nba", "mlb", "nhl", "wnba", "college-football", "college-basketball", "college-womens-basketball")),
-            new QueryParam("season", false, "integer", List.of()),
-            new QueryParam("date", false, "string", List.of()),
-            new QueryParam("week", false, "integer", List.of()),
-            new QueryParam("seasonPhase", false, "string", List.of("PRESEASON", "REGULAR_SEASON", "POSTSEASON")),
-            new QueryParam("leagueFilter", false, "string", List.of())),
+            new QueryParam("title_no", true, "integer", List.of()),
+            new QueryParam("episodes", true, "string", List.of()),
+            new QueryParam("type", false, "string", List.of("originals", "canvas"))),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("yahoo-sports-leagues", new Operation(
-            "yahoo-sports-leagues",
+        m.put("webtoon-episodes-feed", new Operation(
+            "webtoon-episodes-feed",
             "GET",
-            "/yahoo-sports/leagues",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("yahoo-sports-mma-fight-card", new Operation(
-            "yahoo-sports-mma-fight-card",
-            "GET",
-            "/yahoo-sports/mma-fight-card",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("yahoo-sports-mma-schedule", new Operation(
-            "yahoo-sports-mma-schedule",
-            "GET",
-            "/yahoo-sports/mma-schedule",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("yahoo-sports-more-news", new Operation(
-            "yahoo-sports-more-news",
-            "GET",
-            "/yahoo-sports/more-news",
+            "/webtoon/episodes-feed",
             List.of(),
             List.of(
-            new QueryParam("page", false, "integer", List.of())),
+            new QueryParam("title_no", true, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("webtoon-genre", new Operation(
+            "webtoon-genre",
+            "GET",
+            "/webtoon/genre",
+            List.of(),
+            List.of(
+            new QueryParam("genre", true, "string", List.of()),
+            new QueryParam("sort", false, "string", List.of("MANA", "LIKEIT", "UPDATE")),
+            new QueryParam("language", false, "string", List.of("en", "zh-hant", "th", "id", "es", "fr", "de"))),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("webtoon-genres", new Operation(
+            "webtoon-genres",
+            "GET",
+            "/webtoon/genres",
+            List.of(),
+            List.of(
+            new QueryParam("language", false, "string", List.of("en", "zh-hant", "th", "id", "es", "fr", "de"))),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("webtoon-locales", new Operation(
+            "webtoon-locales",
+            "GET",
+            "/webtoon/locales",
+            List.of(),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("webtoon-originals", new Operation(
+            "webtoon-originals",
+            "GET",
+            "/webtoon/originals",
+            List.of(),
+            List.of(
+            new QueryParam("day", true, "string", List.of("monday", "tuesday", "wednesday", "thursday", "friday", "saturday", "sunday", "complete")),
+            new QueryParam("sort", false, "string", List.of("MANA", "LIKEIT", "UPDATE")),
+            new QueryParam("language", false, "string", List.of("en", "zh-hant", "th", "id", "es", "fr", "de"))),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("webtoon-rankings", new Operation(
+            "webtoon-rankings",
+            "GET",
+            "/webtoon/rankings",
+            List.of(),
+            List.of(
+            new QueryParam("tab", false, "string", List.of("trending", "popular", "originals", "canvas")),
+            new QueryParam("language", false, "string", List.of("en", "zh-hant", "th", "id", "es", "fr", "de"))),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("webtoon-search", new Operation(
+            "webtoon-search",
+            "GET",
+            "/webtoon/search",
+            List.of(),
+            List.of(
+            new QueryParam("keyword", true, "string", List.of()),
+            new QueryParam("scope", false, "string", List.of("all", "originals", "canvas")),
+            new QueryParam("page", false, "integer", List.of()),
+            new QueryParam("language", false, "string", List.of("en", "zh-hant", "th", "id", "es", "fr", "de"))),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             true,
             List.of()));
-        m.put("yahoo-sports-motorsports-race", new Operation(
-            "yahoo-sports-motorsports-race",
+        m.put("webtoon-search-suggest", new Operation(
+            "webtoon-search-suggest",
             "GET",
-            "/yahoo-sports/motorsports-race",
+            "/webtoon/search-suggest",
             List.of(),
             List.of(
-            new QueryParam("series", true, "string", List.of("f1", "nascar")),
-            new QueryParam("race", true, "string", List.of())),
+            new QueryParam("keyword", true, "string", List.of()),
+            new QueryParam("language", false, "string", List.of("en", "zh-hant", "th", "id", "es", "fr", "de")),
+            new QueryParam("start", false, "integer", List.of()),
+            new QueryParam("display", false, "integer", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("yahoo-sports-motorsports-schedule", new Operation(
-            "yahoo-sports-motorsports-schedule",
+            true,
+            List.of("start")));
+        m.put("webtoon-series", new Operation(
+            "webtoon-series",
             "GET",
-            "/yahoo-sports/motorsports-schedule",
+            "/webtoon/series",
             List.of(),
             List.of(
-            new QueryParam("series", true, "string", List.of("f1", "nascar")),
-            new QueryParam("season", false, "integer", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("yahoo-sports-navigation", new Operation(
-            "yahoo-sports-navigation",
-            "GET",
-            "/yahoo-sports/navigation",
-            List.of(),
-            List.of(
-            new QueryParam("section_url", false, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("yahoo-sports-network-catalog", new Operation(
-            "yahoo-sports-network-catalog",
-            "GET",
-            "/yahoo-sports/network-catalog",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("yahoo-sports-news", new Operation(
-            "yahoo-sports-news",
-            "GET",
-            "/yahoo-sports/news",
-            List.of(),
-            List.of(
-            new QueryParam("league", true, "string", List.of("nfl", "nba", "wnba", "mlb", "nhl", "college-football", "college-basketball", "college-womens-basketball", "soccer", "mls", "premier-league", "la-liga", "serie-a", "bundesliga", "ligue-1", "champions-league", "nwsl", "ligamx-apertura", "ligamx-clausura", "copa-america", "club-world-cup", "world-cup", "concacaf-champions-cup", "concacaf-gold-cup", "concacaf-league", "womens-world-cup", "europa-league", "euro-championship"))),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("yahoo-sports-newsletter-archive", new Operation(
-            "yahoo-sports-newsletter-archive",
-            "GET",
-            "/yahoo-sports/newsletter-archive",
-            List.of(),
-            List.of(
-            new QueryParam("newsletter", true, "string", List.of()),
-            new QueryParam("page", false, "integer", List.of())),
+            new QueryParam("title_no", true, "integer", List.of()),
+            new QueryParam("page", false, "integer", List.of()),
+            new QueryParam("type", false, "string", List.of("originals", "canvas")),
+            new QueryParam("sort", false, "string", List.of("newest", "oldest"))),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             true,
             List.of()));
-        m.put("yahoo-sports-newsletters", new Operation(
-            "yahoo-sports-newsletters",
+        m.put("wendys-categories", new Operation(
+            "wendys-categories",
             "GET",
-            "/yahoo-sports/newsletters",
+            "/wendys/categories",
             List.of(),
             List.of(),
             List.of(),
@@ -529,290 +687,151 @@ final class OperationChunk108 {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("yahoo-sports-odds-featured", new Operation(
-            "yahoo-sports-odds-featured",
+        m.put("wendys-directory", new Operation(
+            "wendys-directory",
             "GET",
-            "/yahoo-sports/odds-featured",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("yahoo-sports-odds-game", new Operation(
-            "yahoo-sports-odds-game",
-            "GET",
-            "/yahoo-sports/odds-game",
+            "/wendys/directory",
             List.of(),
             List.of(
-            new QueryParam("game_id", true, "string", List.of()),
-            new QueryParam("tz", false, "string", List.of())),
+            new QueryParam("path", false, "string", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("yahoo-sports-odds-games", new Operation(
-            "yahoo-sports-odds-games",
+        m.put("wendys-item", new Operation(
+            "wendys-item",
             "GET",
-            "/yahoo-sports/odds-games",
+            "/wendys/item",
             List.of(),
             List.of(
-            new QueryParam("league", true, "string", List.of("nfl", "ncaaf", "nba", "mlb", "nhl", "ncaab", "ncaaw", "wnba", "soccer.l.fbgb", "soccer.l.fbchampions", "soccer.l.mls", "soccer.l.fbes", "soccer.l.fbwcup", "golf", "ten"))),
+            new QueryParam("category", true, "string", List.of()),
+            new QueryParam("item", true, "string", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("yahoo-sports-odds-trending", new Operation(
-            "yahoo-sports-odds-trending",
+        m.put("wendys-menu", new Operation(
+            "wendys-menu",
             "GET",
-            "/yahoo-sports/odds-trending",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("yahoo-sports-olympics-medals", new Operation(
-            "yahoo-sports-olympics-medals",
-            "GET",
-            "/yahoo-sports/olympics-medals",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("yahoo-sports-player", new Operation(
-            "yahoo-sports-player",
-            "GET",
-            "/yahoo-sports/player",
+            "/wendys/menu",
             List.of(),
             List.of(
-            new QueryParam("league", true, "string", List.of("nfl", "nba", "wnba", "mlb", "nhl", "college-football", "college-basketball", "college-womens-basketball", "soccer", "mls", "premier-league", "la-liga", "serie-a", "bundesliga", "ligue-1", "champions-league", "nwsl", "ligamx-apertura", "ligamx-clausura", "copa-america", "club-world-cup", "world-cup", "concacaf-champions-cup", "concacaf-gold-cup", "concacaf-league", "womens-world-cup", "europa-league", "euro-championship")),
-            new QueryParam("player", true, "string", List.of())),
+            new QueryParam("category", true, "string", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("yahoo-sports-player-search", new Operation(
-            "yahoo-sports-player-search",
+        m.put("wendys-nearby", new Operation(
+            "wendys-nearby",
             "GET",
-            "/yahoo-sports/player-search",
+            "/wendys/nearby",
             List.of(),
             List.of(
-            new QueryParam("league", true, "string", List.of("nfl", "nba", "mlb", "golf")),
-            new QueryParam("name", true, "string", List.of())),
+            new QueryParam("latitude", false, "number", List.of()),
+            new QueryParam("longitude", false, "number", List.of()),
+            new QueryParam("address", false, "string", List.of()),
+            new QueryParam("radius", false, "integer", List.of()),
+            new QueryParam("limit", false, "integer", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("yahoo-sports-playoff-bracket", new Operation(
-            "yahoo-sports-playoff-bracket",
+        m.put("wendys-nutrition", new Operation(
+            "wendys-nutrition",
             "GET",
-            "/yahoo-sports/playoff-bracket",
+            "/wendys/nutrition",
             List.of(),
             List.of(
-            new QueryParam("league", true, "string", List.of("nfl", "nba", "mlb", "wnba", "college-football", "college-basketball", "college-womens-basketball")),
-            new QueryParam("season", false, "integer", List.of())),
+            new QueryParam("category", true, "string", List.of()),
+            new QueryParam("item", true, "string", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("yahoo-sports-playoff-bracket-catalog", new Operation(
-            "yahoo-sports-playoff-bracket-catalog",
+        m.put("wendys-restaurant", new Operation(
+            "wendys-restaurant",
             "GET",
-            "/yahoo-sports/playoff-bracket-catalog",
+            "/wendys/restaurant",
             List.of(),
             List.of(
-            new QueryParam("league", true, "string", List.of("nfl", "nba", "mlb", "wnba", "college-football", "college-basketball", "college-womens-basketball"))),
+            new QueryParam("store_id", true, "string", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("yahoo-sports-rss-catalog", new Operation(
-            "yahoo-sports-rss-catalog",
+        m.put("wendys-store", new Operation(
+            "wendys-store",
             "GET",
-            "/yahoo-sports/rss-catalog",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("yahoo-sports-rss-feed", new Operation(
-            "yahoo-sports-rss-feed",
-            "GET",
-            "/yahoo-sports/rss-feed",
+            "/wendys/store",
             List.of(),
             List.of(
-            new QueryParam("feed", true, "string", List.of())),
+            new QueryParam("path", true, "string", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("yahoo-sports-schedule-catalog", new Operation(
-            "yahoo-sports-schedule-catalog",
+        m.put("wendys-store-menu", new Operation(
+            "wendys-store-menu",
             "GET",
-            "/yahoo-sports/schedule-catalog",
+            "/wendys/store-menu",
             List.of(),
             List.of(
-            new QueryParam("league", true, "string", List.of("nfl", "nba", "mlb", "nhl", "wnba", "college-football", "college-basketball", "college-womens-basketball"))),
+            new QueryParam("store_id", true, "string", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("yahoo-sports-scoreboard", new Operation(
-            "yahoo-sports-scoreboard",
+        m.put("wendys-time-slots", new Operation(
+            "wendys-time-slots",
             "GET",
-            "/yahoo-sports/scoreboard",
+            "/wendys/time-slots",
             List.of(),
             List.of(
-            new QueryParam("league", true, "string", List.of("nfl", "nba", "wnba", "mlb", "nhl", "college-football", "college-basketball", "college-womens-basketball", "soccer", "mls", "premier-league", "la-liga", "serie-a", "bundesliga", "ligue-1", "champions-league", "nwsl", "ligamx-apertura", "ligamx-clausura", "copa-america", "club-world-cup", "world-cup", "concacaf-champions-cup", "concacaf-gold-cup", "concacaf-league", "womens-world-cup", "europa-league", "euro-championship")),
-            new QueryParam("date", false, "string", List.of()),
-            new QueryParam("month", false, "integer", List.of()),
-            new QueryParam("competition_id", false, "string", List.of()),
-            new QueryParam("season", false, "integer", List.of())),
+            new QueryParam("store_id", true, "string", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("yahoo-sports-section-stream", new Operation(
-            "yahoo-sports-section-stream",
+        m.put("whataburger-sitemap", new Operation(
+            "whataburger-sitemap",
             "GET",
-            "/yahoo-sports/section-stream",
+            "/whataburger/sitemap",
             List.of(),
             List.of(
-            new QueryParam("section_url", true, "string", List.of()),
-            new QueryParam("page_offset", false, "integer", List.of())),
+            new QueryParam("page", false, "integer", List.of()),
+            new QueryParam("page_size", false, "integer", List.of()),
+            new QueryParam("kind", false, "string", List.of("store", "curbside", "delivery", "directory"))),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
-            false,
+            true,
             List.of()));
-        m.put("yahoo-sports-soccer-scoreboard", new Operation(
-            "yahoo-sports-soccer-scoreboard",
+        m.put("whataburger-store", new Operation(
+            "whataburger-store",
             "GET",
-            "/yahoo-sports/soccer-scoreboard",
+            "/whataburger/store",
             List.of(),
             List.of(
-            new QueryParam("date", false, "string", List.of()),
-            new QueryParam("month", false, "integer", List.of()),
-            new QueryParam("competition_id", false, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("yahoo-sports-sportsbook-catalog", new Operation(
-            "yahoo-sports-sportsbook-catalog",
-            "GET",
-            "/yahoo-sports/sportsbook-catalog",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("yahoo-sports-standings", new Operation(
-            "yahoo-sports-standings",
-            "GET",
-            "/yahoo-sports/standings",
-            List.of(),
-            List.of(
-            new QueryParam("league", true, "string", List.of("nfl", "nba", "wnba", "mlb", "nhl", "college-football", "college-basketball", "mls", "premier-league", "la-liga", "serie-a", "bundesliga", "ligue-1", "champions-league", "nwsl", "ligamx-apertura", "ligamx-clausura", "world-cup", "europa-league")),
-            new QueryParam("season", false, "integer", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("yahoo-sports-stats", new Operation(
-            "yahoo-sports-stats",
-            "GET",
-            "/yahoo-sports/stats",
-            List.of(),
-            List.of(
-            new QueryParam("league", true, "string", List.of("nfl", "nba", "mlb", "nhl", "wnba", "college-football", "college-basketball", "mls", "premier-league", "la-liga", "serie-a", "bundesliga", "ligue-1", "ligamx-clausura", "world-cup", "concacaf-gold-cup", "golf")),
-            new QueryParam("pageType", false, "string", List.of("individual", "weekly", "team")),
-            new QueryParam("selectedTable", false, "integer", List.of()),
-            new QueryParam("qualified", false, "boolean", List.of()),
-            new QueryParam("leagueStructure", false, "string", List.of()),
-            new QueryParam("positionIds", false, "string", List.of()),
-            new QueryParam("cutTypeIds", false, "string", List.of()),
-            new QueryParam("sortStatId", false, "string", List.of()),
-            new QueryParam("week", false, "integer", List.of()),
-            new QueryParam("weekSeasonPhase", false, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("yahoo-sports-stats-catalog", new Operation(
-            "yahoo-sports-stats-catalog",
-            "GET",
-            "/yahoo-sports/stats-catalog",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("yahoo-sports-stats-discovery", new Operation(
-            "yahoo-sports-stats-discovery",
-            "GET",
-            "/yahoo-sports/stats-discovery",
-            List.of(),
-            List.of(
-            new QueryParam("league", true, "string", List.of("nfl", "nba", "mlb", "nhl", "wnba", "college-football", "college-basketball", "mls", "premier-league", "la-liga", "serie-a", "bundesliga", "ligue-1", "ligamx-clausura", "world-cup", "concacaf-gold-cup", "golf")),
-            new QueryParam("pageType", false, "string", List.of("individual", "weekly", "team"))),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("yahoo-sports-team", new Operation(
-            "yahoo-sports-team",
-            "GET",
-            "/yahoo-sports/team",
-            List.of(),
-            List.of(
-            new QueryParam("league", true, "string", List.of("nfl", "nba", "wnba", "mlb", "nhl", "college-football", "college-basketball", "college-womens-basketball", "soccer", "mls", "premier-league", "la-liga", "serie-a", "bundesliga", "ligue-1", "champions-league", "nwsl", "ligamx-apertura", "ligamx-clausura", "copa-america", "club-world-cup", "world-cup", "concacaf-champions-cup", "concacaf-gold-cup", "concacaf-league", "womens-world-cup", "europa-league", "euro-championship")),
-            new QueryParam("team", true, "string", List.of())),
+            new QueryParam("path", true, "string", List.of())),
             List.of(),
             null,
             false,

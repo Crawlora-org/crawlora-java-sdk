@@ -9,10 +9,328 @@ final class OperationChunk107 {
     private OperationChunk107() {}
 
     static void populate(Map<String, Operation> m) {
-        m.put("yahoo-autos-article", new Operation(
-            "yahoo-autos-article",
+        m.put("vlr-event-agents", new Operation(
+            "vlr-event-agents",
             "GET",
-            "/yahoo-autos/article",
+            "/vlr/event-agents",
+            List.of(),
+            List.of(
+            new QueryParam("id", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("vlr-event-matches", new Operation(
+            "vlr-event-matches",
+            "GET",
+            "/vlr/event-matches",
+            List.of(),
+            List.of(
+            new QueryParam("id", true, "string", List.of()),
+            new QueryParam("series_id", false, "string", List.of()),
+            new QueryParam("group", false, "string", List.of("completed", "upcoming"))),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("vlr-event-stats", new Operation(
+            "vlr-event-stats",
+            "GET",
+            "/vlr/event-stats",
+            List.of(),
+            List.of(
+            new QueryParam("id", true, "string", List.of()),
+            new QueryParam("side", false, "string", List.of("all", "t", "ct")),
+            new QueryParam("role", false, "string", List.of()),
+            new QueryParam("agent", false, "string", List.of()),
+            new QueryParam("map", false, "string", List.of()),
+            new QueryParam("stage", false, "string", List.of()),
+            new QueryParam("min_rounds", false, "integer", List.of()),
+            new QueryParam("sort", false, "string", List.of()),
+            new QueryParam("dir", false, "string", List.of("desc", "asc"))),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("vlr-events", new Operation(
+            "vlr-events",
+            "GET",
+            "/vlr/events",
+            List.of(),
+            List.of(
+            new QueryParam("tier", false, "string", List.of("all", "vct", "vcl", "t3", "gc", "cg", "off")),
+            new QueryParam("region", false, "string", List.of("all", "americas", "emea", "pacific", "china")),
+            new QueryParam("page", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
+            List.of()));
+        m.put("vlr-forum-categories", new Operation(
+            "vlr-forum-categories",
+            "GET",
+            "/vlr/forum-categories",
+            List.of(),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("vlr-forum-threads", new Operation(
+            "vlr-forum-threads",
+            "GET",
+            "/vlr/forum-threads",
+            List.of(),
+            List.of(
+            new QueryParam("category", false, "string", List.of("valorant-discussion", "off-topic", "site-feedback")),
+            new QueryParam("page", false, "integer", List.of()),
+            new QueryParam("sort", false, "string", List.of("hot", "new", "top"))),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
+            List.of()));
+        m.put("vlr-match", new Operation(
+            "vlr-match",
+            "GET",
+            "/vlr/match",
+            List.of(),
+            List.of(
+            new QueryParam("id", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("vlr-match-economy", new Operation(
+            "vlr-match-economy",
+            "GET",
+            "/vlr/match-economy",
+            List.of(),
+            List.of(
+            new QueryParam("id", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("vlr-match-performance", new Operation(
+            "vlr-match-performance",
+            "GET",
+            "/vlr/match-performance",
+            List.of(),
+            List.of(
+            new QueryParam("id", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("vlr-match-rounds", new Operation(
+            "vlr-match-rounds",
+            "GET",
+            "/vlr/match-rounds",
+            List.of(),
+            List.of(
+            new QueryParam("id", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("vlr-matches", new Operation(
+            "vlr-matches",
+            "GET",
+            "/vlr/matches",
+            List.of(),
+            List.of(
+            new QueryParam("page", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
+            List.of()));
+        m.put("vlr-news", new Operation(
+            "vlr-news",
+            "GET",
+            "/vlr/news",
+            List.of(),
+            List.of(
+            new QueryParam("page", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
+            List.of()));
+        m.put("vlr-news-article", new Operation(
+            "vlr-news-article",
+            "GET",
+            "/vlr/news-article",
+            List.of(),
+            List.of(
+            new QueryParam("id", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("vlr-player", new Operation(
+            "vlr-player",
+            "GET",
+            "/vlr/player",
+            List.of(),
+            List.of(
+            new QueryParam("id", true, "string", List.of()),
+            new QueryParam("timespan", false, "string", List.of("all", "30d", "60d", "90d"))),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("vlr-player-matches", new Operation(
+            "vlr-player-matches",
+            "GET",
+            "/vlr/player-matches",
+            List.of(),
+            List.of(
+            new QueryParam("id", true, "string", List.of()),
+            new QueryParam("page", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
+            List.of()));
+        m.put("vlr-rankings", new Operation(
+            "vlr-rankings",
+            "GET",
+            "/vlr/rankings",
+            List.of(),
+            List.of(
+            new QueryParam("region", false, "string", List.of("north-america", "europe", "brazil", "asia-pacific", "korea", "china", "japan", "la-s", "la-n", "oceania", "mena", "gc", "collegiate")),
+            new QueryParam("limit", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("vlr-results", new Operation(
+            "vlr-results",
+            "GET",
+            "/vlr/results",
+            List.of(),
+            List.of(
+            new QueryParam("page", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
+            List.of()));
+        m.put("vlr-search", new Operation(
+            "vlr-search",
+            "GET",
+            "/vlr/search",
+            List.of(),
+            List.of(
+            new QueryParam("q", true, "string", List.of()),
+            new QueryParam("type", false, "string", List.of("all", "teams", "events", "players"))),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("vlr-stats", new Operation(
+            "vlr-stats",
+            "GET",
+            "/vlr/stats",
+            List.of(),
+            List.of(
+            new QueryParam("tier", false, "string", List.of()),
+            new QueryParam("region", false, "string", List.of()),
+            new QueryParam("timespan", false, "string", List.of()),
+            new QueryParam("side", false, "string", List.of("all", "t", "ct")),
+            new QueryParam("role", false, "string", List.of()),
+            new QueryParam("agent", false, "string", List.of()),
+            new QueryParam("map", false, "string", List.of()),
+            new QueryParam("min_rounds", false, "integer", List.of()),
+            new QueryParam("from", false, "string", List.of()),
+            new QueryParam("to", false, "string", List.of()),
+            new QueryParam("min_rating", false, "integer", List.of("0", "1300", "1400", "1500", "1550", "1650", "1750", "1850")),
+            new QueryParam("sort", false, "string", List.of("rating", "maps", "rnd", "acs", "kd", "kast", "adr", "kpr", "apr", "fkfd", "fkpr", "fdpr", "hsp", "clp", "cl", "kmax", "k", "d", "a", "fk", "fd")),
+            new QueryParam("dir", false, "string", List.of("asc", "desc")),
+            new QueryParam("page", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
+            List.of()));
+        m.put("vlr-team", new Operation(
+            "vlr-team",
+            "GET",
+            "/vlr/team",
+            List.of(),
+            List.of(
+            new QueryParam("id", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("vlr-team-maps", new Operation(
+            "vlr-team-maps",
+            "GET",
+            "/vlr/team-maps",
+            List.of(),
+            List.of(
+            new QueryParam("id", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("vlr-team-matches", new Operation(
+            "vlr-team-matches",
+            "GET",
+            "/vlr/team-matches",
+            List.of(),
+            List.of(
+            new QueryParam("id", true, "string", List.of()),
+            new QueryParam("page", false, "integer", List.of()),
+            new QueryParam("group", false, "string", List.of("completed", "upcoming"))),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
+            List.of()));
+        m.put("vox-article", new Operation(
+            "vox-article",
+            "GET",
+            "/vox/article",
             List.of(),
             List.of(
             new QueryParam("url", true, "string", List.of())),
@@ -22,36 +340,10 @@ final class OperationChunk107 {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("yahoo-autos-category", new Operation(
-            "yahoo-autos-category",
+        m.put("vox-author", new Operation(
+            "vox-author",
             "GET",
-            "/yahoo-autos/category",
-            List.of(),
-            List.of(
-            new QueryParam("category", true, "string", List.of("auto-shows", "classic-and-collector", "deals-and-buying-guides", "ev-and-future-tech", "general", "new-vehicles-and-reviews", "ownership", "people-and-culture", "policy-and-environment", "safety-and-recalls")),
-            new QueryParam("page", false, "integer", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            true,
-            List.of()));
-        m.put("yahoo-autos-home", new Operation(
-            "yahoo-autos-home",
-            "GET",
-            "/yahoo-autos/home",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("yahoo-entertainment-article", new Operation(
-            "yahoo-entertainment-article",
-            "GET",
-            "/yahoo-entertainment/article",
+            "/vox/author",
             List.of(),
             List.of(
             new QueryParam("url", true, "string", List.of())),
@@ -61,36 +353,23 @@ final class OperationChunk107 {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("yahoo-entertainment-category", new Operation(
-            "yahoo-entertainment-category",
+        m.put("vox-headlines", new Operation(
+            "vox-headlines",
             "GET",
-            "/yahoo-entertainment/category",
+            "/vox/headlines",
             List.of(),
             List.of(
-            new QueryParam("category", true, "string", List.of("celebrity", "movies", "music", "tv")),
-            new QueryParam("page", false, "integer", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            true,
-            List.of()));
-        m.put("yahoo-entertainment-home", new Operation(
-            "yahoo-entertainment-home",
-            "GET",
-            "/yahoo-entertainment/home",
-            List.of(),
-            List.of(),
+            new QueryParam("section", true, "string", List.of("politics", "culture", "policy", "world", "money", "technology", "science-and-health", "climate", "future-perfect", "explainers"))),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("yahoo-finance-calendars", new Operation(
-            "yahoo-finance-calendars",
+        m.put("vox-news", new Operation(
+            "vox-news",
             "GET",
-            "/yahoo-finance/calendars",
+            "/vox/news",
             List.of(),
             List.of(),
             List.of(),
@@ -99,28 +378,76 @@ final class OperationChunk107 {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("yahoo-finance-calendar", new Operation(
-            "yahoo-finance-calendar",
+        m.put("vox-sections", new Operation(
+            "vox-sections",
             "GET",
-            "/yahoo-finance/calendars/{type}",
-            List.of("type"),
+            "/vox/sections",
+            List.of(),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("vrbo-location-suggestions", new Operation(
+            "vrbo-location-suggestions",
+            "GET",
+            "/vrbo/locations/search",
+            List.of(),
             List.of(
-            new QueryParam("start", false, "string", List.of()),
-            new QueryParam("end", false, "string", List.of()),
-            new QueryParam("limit", false, "integer", List.of()),
-            new QueryParam("offset", false, "integer", List.of()),
-            new QueryParam("market_cap", false, "number", List.of()),
-            new QueryParam("filter_most_active", false, "boolean", List.of())),
+            new QueryParam("search_term", true, "string", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
-            true,
-            List.of("start")));
-        m.put("yahoo-finance-download", new Operation(
-            "yahoo-finance-download",
+            false,
+            List.of()));
+        m.put("vrbo-property", new Operation(
+            "vrbo-property",
+            "GET",
+            "/vrbo/properties/{property_id}",
+            List.of("property_id"),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("vrbo-rate-calendar", new Operation(
+            "vrbo-rate-calendar",
+            "GET",
+            "/vrbo/properties/{property_id}/rate-calendar",
+            List.of("property_id"),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("vrbo-property-reviews", new Operation(
+            "vrbo-property-reviews",
+            "GET",
+            "/vrbo/properties/{property_id}/reviews",
+            List.of("property_id"),
+            List.of(
+            new QueryParam("start_index", false, "integer", List.of()),
+            new QueryParam("size", false, "integer", List.of()),
+            new QueryParam("sort_by", false, "string", List.of("HIGHEST_TO_LOWEST_RATED", "LOWEST_TO_HIGHEST_RATED", "NEWEST_TO_OLDEST", "NEWEST_TO_OLDEST_BY_LANGUAGE", "NEWEST_TO_OLDEST_BY_RELEVANCY")),
+            new QueryParam("include_recent_reviews", false, "boolean", List.of()),
+            new QueryParam("include_ratings_only_reviews", false, "boolean", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("vrbo-search", new Operation(
+            "vrbo-search",
             "POST",
-            "/yahoo-finance/download",
+            "/vrbo/search",
             List.of(),
             List.of(),
             List.of(),
@@ -129,10 +456,10 @@ final class OperationChunk107 {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("yahoo-finance-industries", new Operation(
-            "yahoo-finance-industries",
+        m.put("vrbo-travel-pages", new Operation(
+            "vrbo-travel-pages",
             "GET",
-            "/yahoo-finance/industries",
+            "/vrbo/travel-pages",
             List.of(),
             List.of(),
             List.of(),
@@ -141,11 +468,11 @@ final class OperationChunk107 {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("yahoo-finance-industry", new Operation(
-            "yahoo-finance-industry",
+        m.put("vrbo-travel-page-detail", new Operation(
+            "vrbo-travel-page-detail",
             "GET",
-            "/yahoo-finance/industries/{key}",
-            List.of("key"),
+            "/vrbo/travel-pages/{slug}",
+            List.of("slug"),
             List.of(),
             List.of(),
             null,
@@ -153,451 +480,10 @@ final class OperationChunk107 {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("yahoo-finance-lookup", new Operation(
-            "yahoo-finance-lookup",
+        m.put("walesonline-article", new Operation(
+            "walesonline-article",
             "GET",
-            "/yahoo-finance/lookup",
-            List.of(),
-            List.of(
-            new QueryParam("query", true, "string", List.of()),
-            new QueryParam("type", false, "string", List.of("all", "equity", "etf", "mutualfund", "index", "future", "currency", "cryptocurrency")),
-            new QueryParam("count", false, "integer", List.of()),
-            new QueryParam("start", false, "integer", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            true,
-            List.of("start")));
-        m.put("yahoo-finance-market-status", new Operation(
-            "yahoo-finance-market-status",
-            "GET",
-            "/yahoo-finance/market/{market}/status",
-            List.of("market"),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("yahoo-finance-market-summary", new Operation(
-            "yahoo-finance-market-summary",
-            "GET",
-            "/yahoo-finance/market/{market}/summary",
-            List.of("market"),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("yahoo-finance-screener-custom", new Operation(
-            "yahoo-finance-screener-custom",
-            "POST",
-            "/yahoo-finance/screener",
-            List.of(),
-            List.of(),
-            List.of(),
-            "request",
-            true,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("yahoo-finance-screener", new Operation(
-            "yahoo-finance-screener",
-            "GET",
-            "/yahoo-finance/screener/{id}",
-            List.of("id"),
-            List.of(
-            new QueryParam("count", false, "integer", List.of()),
-            new QueryParam("offset", false, "integer", List.of()),
-            new QueryParam("sort_field", false, "string", List.of()),
-            new QueryParam("sort_asc", false, "boolean", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            true,
-            List.of()));
-        m.put("yahoo-finance-screeners", new Operation(
-            "yahoo-finance-screeners",
-            "GET",
-            "/yahoo-finance/screeners",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("yahoo-finance-search", new Operation(
-            "yahoo-finance-search",
-            "GET",
-            "/yahoo-finance/search",
-            List.of(),
-            List.of(
-            new QueryParam("q", true, "string", List.of()),
-            new QueryParam("quotes_count", false, "integer", List.of()),
-            new QueryParam("news_count", false, "integer", List.of()),
-            new QueryParam("lists_count", false, "integer", List.of()),
-            new QueryParam("include_research", false, "boolean", List.of()),
-            new QueryParam("enable_fuzzy_query", false, "boolean", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("yahoo-finance-sectors", new Operation(
-            "yahoo-finance-sectors",
-            "GET",
-            "/yahoo-finance/sectors",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("yahoo-finance-sector", new Operation(
-            "yahoo-finance-sector",
-            "GET",
-            "/yahoo-finance/sectors/{key}",
-            List.of("key"),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("yahoo-finance-ticker-actions", new Operation(
-            "yahoo-finance-ticker-actions",
-            "GET",
-            "/yahoo-finance/ticker/{symbol}/actions",
-            List.of("symbol"),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("yahoo-finance-ticker-analysts", new Operation(
-            "yahoo-finance-ticker-analysts",
-            "GET",
-            "/yahoo-finance/ticker/{symbol}/analysts",
-            List.of("symbol"),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("yahoo-finance-ticker-calendar", new Operation(
-            "yahoo-finance-ticker-calendar",
-            "GET",
-            "/yahoo-finance/ticker/{symbol}/calendar",
-            List.of("symbol"),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("yahoo-finance-ticker-capital-gains", new Operation(
-            "yahoo-finance-ticker-capital-gains",
-            "GET",
-            "/yahoo-finance/ticker/{symbol}/capital-gains",
-            List.of("symbol"),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("yahoo-finance-ticker-dividends", new Operation(
-            "yahoo-finance-ticker-dividends",
-            "GET",
-            "/yahoo-finance/ticker/{symbol}/dividends",
-            List.of("symbol"),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("yahoo-finance-ticker-earnings", new Operation(
-            "yahoo-finance-ticker-earnings",
-            "GET",
-            "/yahoo-finance/ticker/{symbol}/earnings",
-            List.of("symbol"),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("yahoo-finance-ticker-earnings-dates", new Operation(
-            "yahoo-finance-ticker-earnings-dates",
-            "GET",
-            "/yahoo-finance/ticker/{symbol}/earnings-dates",
-            List.of("symbol"),
-            List.of(
-            new QueryParam("limit", false, "integer", List.of()),
-            new QueryParam("offset", false, "integer", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            true,
-            List.of()));
-        m.put("yahoo-finance-ticker-financials", new Operation(
-            "yahoo-finance-ticker-financials",
-            "GET",
-            "/yahoo-finance/ticker/{symbol}/financials",
-            List.of("symbol"),
-            List.of(
-            new QueryParam("statement", false, "string", List.of("income", "income-statement", "balance-sheet", "balance", "cash-flow", "cashflow")),
-            new QueryParam("period", false, "string", List.of("annual", "quarterly", "trailing"))),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("yahoo-finance-ticker-funds", new Operation(
-            "yahoo-finance-ticker-funds",
-            "GET",
-            "/yahoo-finance/ticker/{symbol}/funds",
-            List.of("symbol"),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("yahoo-finance-ticker-history", new Operation(
-            "yahoo-finance-ticker-history",
-            "GET",
-            "/yahoo-finance/ticker/{symbol}/history",
-            List.of("symbol"),
-            List.of(
-            new QueryParam("period", false, "string", List.of()),
-            new QueryParam("start", false, "string", List.of()),
-            new QueryParam("end", false, "string", List.of()),
-            new QueryParam("interval", false, "string", List.of()),
-            new QueryParam("include_prepost", false, "boolean", List.of()),
-            new QueryParam("include_actions", false, "boolean", List.of()),
-            new QueryParam("auto_adjust", false, "boolean", List.of()),
-            new QueryParam("back_adjust", false, "boolean", List.of()),
-            new QueryParam("keepna", false, "boolean", List.of()),
-            new QueryParam("rounding", false, "boolean", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            true,
-            List.of("start")));
-        m.put("yahoo-finance-ticker-history-metadata", new Operation(
-            "yahoo-finance-ticker-history-metadata",
-            "GET",
-            "/yahoo-finance/ticker/{symbol}/history-metadata",
-            List.of("symbol"),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("yahoo-finance-ticker-holders", new Operation(
-            "yahoo-finance-ticker-holders",
-            "GET",
-            "/yahoo-finance/ticker/{symbol}/holders",
-            List.of("symbol"),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("yahoo-finance-ticker-info", new Operation(
-            "yahoo-finance-ticker-info",
-            "GET",
-            "/yahoo-finance/ticker/{symbol}/info",
-            List.of("symbol"),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("yahoo-finance-ticker-isin", new Operation(
-            "yahoo-finance-ticker-isin",
-            "GET",
-            "/yahoo-finance/ticker/{symbol}/isin",
-            List.of("symbol"),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("yahoo-finance-ticker-news", new Operation(
-            "yahoo-finance-ticker-news",
-            "GET",
-            "/yahoo-finance/ticker/{symbol}/news",
-            List.of("symbol"),
-            List.of(
-            new QueryParam("count", false, "integer", List.of()),
-            new QueryParam("tab", false, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("yahoo-finance-ticker-options", new Operation(
-            "yahoo-finance-ticker-options",
-            "GET",
-            "/yahoo-finance/ticker/{symbol}/options",
-            List.of("symbol"),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("yahoo-finance-ticker-options-expiration", new Operation(
-            "yahoo-finance-ticker-options-expiration",
-            "GET",
-            "/yahoo-finance/ticker/{symbol}/options/{expiration}",
-            List.of("symbol", "expiration"),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("yahoo-finance-ticker-quote", new Operation(
-            "yahoo-finance-ticker-quote",
-            "GET",
-            "/yahoo-finance/ticker/{symbol}/quote",
-            List.of("symbol"),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("yahoo-finance-ticker-sec-filings", new Operation(
-            "yahoo-finance-ticker-sec-filings",
-            "GET",
-            "/yahoo-finance/ticker/{symbol}/sec-filings",
-            List.of("symbol"),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("yahoo-finance-ticker-shares", new Operation(
-            "yahoo-finance-ticker-shares",
-            "GET",
-            "/yahoo-finance/ticker/{symbol}/shares",
-            List.of("symbol"),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("yahoo-finance-ticker-shares-full", new Operation(
-            "yahoo-finance-ticker-shares-full",
-            "GET",
-            "/yahoo-finance/ticker/{symbol}/shares-full",
-            List.of("symbol"),
-            List.of(
-            new QueryParam("start", false, "string", List.of()),
-            new QueryParam("end", false, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            true,
-            List.of("start")));
-        m.put("yahoo-finance-ticker-splits", new Operation(
-            "yahoo-finance-ticker-splits",
-            "GET",
-            "/yahoo-finance/ticker/{symbol}/splits",
-            List.of("symbol"),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("yahoo-finance-ticker-sustainability", new Operation(
-            "yahoo-finance-ticker-sustainability",
-            "GET",
-            "/yahoo-finance/ticker/{symbol}/sustainability",
-            List.of("symbol"),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("yahoo-finance-ticker-valuation", new Operation(
-            "yahoo-finance-ticker-valuation",
-            "GET",
-            "/yahoo-finance/ticker/{symbol}/valuation",
-            List.of("symbol"),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("yahoo-finance-trending", new Operation(
-            "yahoo-finance-trending",
-            "GET",
-            "/yahoo-finance/trending/{region}",
-            List.of("region"),
-            List.of(
-            new QueryParam("count", false, "integer", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("yahoo-health-article", new Operation(
-            "yahoo-health-article",
-            "GET",
-            "/yahoo-health/article",
+            "/walesonline/article",
             List.of(),
             List.of(
             new QueryParam("url", true, "string", List.of())),
@@ -607,13 +493,14 @@ final class OperationChunk107 {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("yahoo-health-category", new Operation(
-            "yahoo-health-category",
+        m.put("walesonline-author", new Operation(
+            "walesonline-author",
             "GET",
-            "/yahoo-health/category",
+            "/walesonline/author",
             List.of(),
             List.of(
-            new QueryParam("category", true, "string", List.of("conditions", "general", "healthcare", "treatments", "wellness", "your-body")),
+            new QueryParam("slug", false, "string", List.of()),
+            new QueryParam("url", false, "string", List.of()),
             new QueryParam("page", false, "integer", List.of())),
             List.of(),
             null,
@@ -621,10 +508,23 @@ final class OperationChunk107 {
             List.of("ApiKeyAuth"),
             true,
             List.of()));
-        m.put("yahoo-health-home", new Operation(
-            "yahoo-health-home",
+        m.put("walesonline-headlines", new Operation(
+            "walesonline-headlines",
             "GET",
-            "/yahoo-health/home",
+            "/walesonline/headlines",
+            List.of(),
+            List.of(
+            new QueryParam("section", true, "string", List.of("news", "news/wales-news", "news/uk-news", "news/world-news", "news/politics", "news/local-news", "news/education", "news/health", "news/cost-of-living", "news/homes-property", "news/motoring", "news/motoring/motoring-news", "news/news-opinion", "sport", "sport/football", "sport/football/football-news", "sport/football/transfer-news", "sport/rugby", "sport/rugby/rugby-news", "sport/boxing", "sport/other-sport", "sport/other-sport/athletics", "whats-on", "whats-on/whats-on-news", "whats-on/arts-culture-news", "whats-on/family-kids-news", "whats-on/food-drink-news", "whats-on/music-nightlife-news", "whats-on/restaurants-bars", "whats-on/shopping", "whats-on/travel", "lifestyle", "lifestyle/showbiz", "lifestyle/tv", "lifestyle/welsh-homes", "special-features", "in-your-area"))),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("walesonline-news", new Operation(
+            "walesonline-news",
+            "GET",
+            "/walesonline/news",
             List.of(),
             List.of(),
             List.of(),
@@ -633,10 +533,82 @@ final class OperationChunk107 {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("yahoo-life-article", new Operation(
-            "yahoo-life-article",
+        m.put("walesonline-sections", new Operation(
+            "walesonline-sections",
             "GET",
-            "/yahoo-life/article",
+            "/walesonline/sections",
+            List.of(),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("walgreens-stores", new Operation(
+            "walgreens-stores",
+            "GET",
+            "/walgreens/stores",
+            List.of(),
+            List.of(
+            new QueryParam("latitude", false, "number", List.of()),
+            new QueryParam("longitude", false, "number", List.of()),
+            new QueryParam("zip", false, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("wallapop-categories", new Operation(
+            "wallapop-categories",
+            "GET",
+            "/wallapop/categories",
+            List.of(),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("wallapop-filter-options", new Operation(
+            "wallapop-filter-options",
+            "GET",
+            "/wallapop/filter-options",
+            List.of(),
+            List.of(
+            new QueryParam("filter_id", true, "string", List.of()),
+            new QueryParam("category_id", true, "integer", List.of()),
+            new QueryParam("brand", false, "string", List.of()),
+            new QueryParam("q", false, "string", List.of()),
+            new QueryParam("sort", false, "string", List.of("closest", "most_relevance", "newest", "price_low_to_high", "price_high_to_low")),
+            new QueryParam("options_query", false, "string", List.of()),
+            new QueryParam("cursor", false, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
+            List.of("cursor")));
+        m.put("wallapop-filters", new Operation(
+            "wallapop-filters",
+            "GET",
+            "/wallapop/filters",
+            List.of(),
+            List.of(
+            new QueryParam("q", false, "string", List.of()),
+            new QueryParam("category_id", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("wallapop-item-detail", new Operation(
+            "wallapop-item-detail",
+            "GET",
+            "/wallapop/item",
             List.of(),
             List.of(
             new QueryParam("url", true, "string", List.of())),
@@ -646,82 +618,114 @@ final class OperationChunk107 {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("yahoo-life-home", new Operation(
-            "yahoo-life-home",
+        m.put("wallapop-search", new Operation(
+            "wallapop-search",
             "GET",
-            "/yahoo-life/home",
-            List.of(),
-            List.of(),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("yahoo-news-article", new Operation(
-            "yahoo-news-article",
-            "GET",
-            "/yahoo-news/article",
+            "/wallapop/search",
             List.of(),
             List.of(
-            new QueryParam("url", true, "string", List.of())),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("yahoo-news-category", new Operation(
-            "yahoo-news-category",
-            "GET",
-            "/yahoo-news/category",
-            List.of(),
-            List.of(
-            new QueryParam("category", true, "string", List.of("us", "world", "politics", "science", "weather-news", "originals"))),
-            List.of(),
-            null,
-            false,
-            List.of("ApiKeyAuth"),
-            false,
-            List.of()));
-        m.put("yahoo-news-comments", new Operation(
-            "yahoo-news-comments",
-            "GET",
-            "/yahoo-news/comments",
-            List.of(),
-            List.of(
-            new QueryParam("content_id", true, "string", List.of()),
-            new QueryParam("sort", false, "string", List.of("top", "popular", "newest", "oldest")),
-            new QueryParam("cursor", false, "string", List.of()),
-            new QueryParam("count", false, "integer", List.of())),
+            new QueryParam("q", false, "string", List.of()),
+            new QueryParam("latitude", false, "number", List.of()),
+            new QueryParam("longitude", false, "number", List.of()),
+            new QueryParam("category_id", false, "integer", List.of()),
+            new QueryParam("sort", false, "string", List.of("closest", "most_relevance", "newest", "price_low_to_high", "price_high_to_low")),
+            new QueryParam("min_price", false, "number", List.of()),
+            new QueryParam("max_price", false, "number", List.of()),
+            new QueryParam("condition", false, "string", List.of()),
+            new QueryParam("is_shippable", false, "string", List.of("true")),
+            new QueryParam("time_filter", false, "string", List.of("today", "lastWeek", "lastMonth")),
+            new QueryParam("distance_in_km", false, "integer", List.of()),
+            new QueryParam("filter", false, "array", List.of()),
+            new QueryParam("cursor", false, "string", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             true,
             List.of("cursor")));
-        m.put("yahoo-news-comment-replies", new Operation(
-            "yahoo-news-comment-replies",
+        m.put("wallapop-seller", new Operation(
+            "wallapop-seller",
             "GET",
-            "/yahoo-news/comments/replies",
+            "/wallapop/seller",
             List.of(),
             List.of(
-            new QueryParam("content_id", true, "string", List.of()),
-            new QueryParam("comment_id", true, "string", List.of()),
-            new QueryParam("sort", false, "string", List.of("newest", "oldest")),
-            new QueryParam("cursor", false, "string", List.of()),
-            new QueryParam("count", false, "integer", List.of())),
+            new QueryParam("user_id", true, "string", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
-            true,
-            List.of("cursor")));
-        m.put("yahoo-news-home", new Operation(
-            "yahoo-news-home",
+            false,
+            List.of()));
+        m.put("wallapop-seller-extra-info", new Operation(
+            "wallapop-seller-extra-info",
             "GET",
-            "/yahoo-news/home",
+            "/wallapop/seller-extra-info",
             List.of(),
+            List.of(
+            new QueryParam("user_id", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("wallapop-seller-items", new Operation(
+            "wallapop-seller-items",
+            "GET",
+            "/wallapop/seller-items",
+            List.of(),
+            List.of(
+            new QueryParam("user_id", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("wallapop-seller-reviews", new Operation(
+            "wallapop-seller-reviews",
+            "GET",
+            "/wallapop/seller-reviews",
+            List.of(),
+            List.of(
+            new QueryParam("user_id", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("wallapop-seller-reviews-summary", new Operation(
+            "wallapop-seller-reviews-summary",
+            "GET",
+            "/wallapop/seller-reviews-summary",
+            List.of(),
+            List.of(
+            new QueryParam("user_id", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("wallapop-seller-stats", new Operation(
+            "wallapop-seller-stats",
+            "GET",
+            "/wallapop/seller-stats",
+            List.of(),
+            List.of(
+            new QueryParam("user_id", true, "string", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("walmart-product", new Operation(
+            "walmart-product",
+            "GET",
+            "/walmart/product/{item_id}",
+            List.of("item_id"),
             List.of(),
             List.of(),
             null,
@@ -729,68 +733,104 @@ final class OperationChunk107 {
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("yahoo-news-related", new Operation(
-            "yahoo-news-related",
+        m.put("walmart-product-reviews", new Operation(
+            "walmart-product-reviews",
             "GET",
-            "/yahoo-news/related",
+            "/walmart/product/{item_id}/reviews",
+            List.of("item_id"),
             List.of(),
-            List.of(
-            new QueryParam("content_id", true, "string", List.of()),
-            new QueryParam("cursor", false, "string", List.of()),
-            new QueryParam("count", false, "integer", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
-            true,
-            List.of("cursor")));
-        m.put("yahoo-news-suggest", new Operation(
-            "yahoo-news-suggest",
+            false,
+            List.of()));
+        m.put("walmart-search", new Operation(
+            "walmart-search",
             "GET",
-            "/yahoo-news/suggest",
+            "/walmart/search",
             List.of(),
             List.of(
             new QueryParam("q", true, "string", List.of()),
-            new QueryParam("count", false, "integer", List.of())),
+            new QueryParam("page", false, "integer", List.of()),
+            new QueryParam("sort", false, "string", List.of("best_match", "price_low", "price_high", "best_seller", "new_arrivals", "rating_high"))),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
+            List.of()));
+        m.put("wapo-article", new Operation(
+            "wapo-article",
+            "GET",
+            "/wapo/article",
+            List.of(),
+            List.of(
+            new QueryParam("url", true, "string", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("yahoo-search-images", new Operation(
-            "yahoo-search-images",
+        m.put("wapo-author", new Operation(
+            "wapo-author",
             "GET",
-            "/yahoo-search/images",
+            "/wapo/author",
             List.of(),
             List.of(
-            new QueryParam("q", true, "string", List.of())),
+            new QueryParam("slug", false, "string", List.of()),
+            new QueryParam("url", false, "string", List.of()),
+            new QueryParam("page", false, "integer", List.of())),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            true,
+            List.of()));
+        m.put("wapo-headlines", new Operation(
+            "wapo-headlines",
+            "GET",
+            "/wapo/headlines",
+            List.of(),
+            List.of(
+            new QueryParam("section", true, "string", List.of())),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("yahoo-search-local", new Operation(
-            "yahoo-search-local",
+        m.put("wapo-news", new Operation(
+            "wapo-news",
             "GET",
-            "/yahoo-search/local",
+            "/wapo/news",
             List.of(),
-            List.of(
-            new QueryParam("q", true, "string", List.of())),
+            List.of(),
             List.of(),
             null,
             false,
             List.of("ApiKeyAuth"),
             false,
             List.of()));
-        m.put("yahoo-search-news", new Operation(
-            "yahoo-search-news",
+        m.put("wapo-sections", new Operation(
+            "wapo-sections",
             "GET",
-            "/yahoo-search/news",
+            "/wapo/sections",
             List.of(),
-            List.of(
-            new QueryParam("q", true, "string", List.of())),
+            List.of(),
+            List.of(),
+            null,
+            false,
+            List.of("ApiKeyAuth"),
+            false,
+            List.of()));
+        m.put("wattpad-categories", new Operation(
+            "wattpad-categories",
+            "GET",
+            "/wattpad/categories",
+            List.of(),
+            List.of(),
             List.of(),
             null,
             false,
